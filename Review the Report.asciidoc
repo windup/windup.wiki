@@ -8,6 +8,7 @@ When you execute Windup, the report is generated in the `OUTPUT_REPORT_DIRECTORY
 
 You should see something like the following:
 
-        Image goes here.
+        image::./images/Report-index-page.png[]
 
 
+image:../images/windup-logo-large.png[Windup Logo]
