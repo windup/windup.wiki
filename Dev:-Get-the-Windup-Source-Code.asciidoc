@@ -9,6 +9,11 @@ topic branches, and make pull requests back to the Windup repository.
 If you don't have the Git client (`git`), get it from:
 http://git-scm.com/
 
+* Be sure to generate an SSH key and add the public key to your GitHub account: https://help.github.com/articles/generating-ssh-keys
+* You should also configure your name and email identity using the following commands:
+
+            git config --global user_name "FIRST_NAME LAST_NAME"
+            git config --global user_email "YOUR_EMAIL_ADDRESS"
 
 == Fork and Clone the Windup Repository
 
