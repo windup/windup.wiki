@@ -108,6 +108,7 @@ mv forge-distribution-2.10.1.Final Forge
 # Configure Forge and Install Windup
 export FORGE_HOME=./Forge/
 export PATH=$PATH:$FORGE_HOME/bin
+rm -rf ~/.forge/addons/
 forge -b --install org.jboss.windup:ui,2.0.0-SNAPSHOT
 forge -b --install org.jboss.windup.rules.apps:rules-java,2.0.0-SNAPSHOT
 forge -b --install org.jboss.windup.rules.apps:rules-java-ee,2.0.0-SNAPSHOT
