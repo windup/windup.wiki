@@ -30,3 +30,7 @@
 * Test the new image in a page.
 
         image:../images/IMAGE_NAME.png[New Image]
+
++ 
+For example:
+image:../images/windup-logo-large.png[Windup Logo]
