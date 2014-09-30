@@ -1,0 +1,32 @@
+= Add Images to the Windup Wiki
+
+* Fork https://github.com/windup/windup/wiki
+* Clone the Windup Wiki into a `windup.wiki/` directory using the SSH clone URL: 
+
+         git clone git@github.com:USER_NAME/windup.git windup.wiki
+
+* Navigate to the new `windup.wiki/` directory.
+
+* Check out a branch to work in.
+
+        git checkout -b BRANCH_NAME origin/master
+
+* Copy the image into the `windup.wiki/images` directory
+
+        cp IMAGE_NAME.png images/
+
+* Add the new image to Git
+
+        git add images/IMAGE_NAME.png
+
+* Commit the change
+
+        git commit -m "Add new image"
+
+* Push the change to your Windup Wiki repository.
+
+        git push origin HEAD:master
+
+* Test the new image in a page.
+
+        image:../images/IMAGE_NAME.png[New Image]
