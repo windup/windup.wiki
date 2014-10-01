@@ -33,7 +33,7 @@
 
 * Test the new image in a page on your own Wiki.
 
-        image:../images/IMAGE_NAME.png[New Image]
+        image:images/IMAGE_NAME.png[New Image]
 
 + 
 For example:
