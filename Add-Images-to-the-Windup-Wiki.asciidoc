@@ -41,6 +41,8 @@ For example:
 +
 image:../images/windup-logo-large.png[Windup Logo]
 
+image:images/windup-logo-large.png[Windup Logo]
+
 * If it works, push the image to the upstream repository
 
         git push upstream HEAD:master
