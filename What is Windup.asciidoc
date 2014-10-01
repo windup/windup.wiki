@@ -1,4 +1,4 @@
-image:../images/windup-logo-wiki-header.jpg[Windup Logo] 
+image:images/windup-logo-wiki-header.jpg[Windup Logo] 
 
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
