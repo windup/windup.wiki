@@ -7,9 +7,13 @@
 
 * Navigate to the new `windup.wiki/` directory.
 
+* Add the upstream repository.
+
+        git remote add -f upstream git@github.com:windup/windup.wiki.git
+
 * Check out a branch to work in.
 
-        git checkout -b BRANCH_NAME origin/master
+        git checkout -b BRANCH_NAME upstream/master
 
 * Copy the image into the `windup.wiki/images` directory
 
@@ -27,10 +31,17 @@
 
         git push origin HEAD:master
 
-* Test the new image in a page.
+* Test the new image in a page on your own Wiki.
 
         image:../images/IMAGE_NAME.png[New Image]
 
 + 
 For example:
+
++
 image:../images/windup-logo-large.png[Windup Logo]
+
+* If it works, push the image to the upstream repository
+
+        git push upstream HEAD:master
+
