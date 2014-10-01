@@ -39,12 +39,6 @@
 For example:
 
 +
-image:../images/windup-logo-large.png[Windup Logo]
-
-+
-Another example:
-
-+
 image:images/windup-logo-large.png[Windup Logo]
 
 * If it works, push the image to the upstream repository
