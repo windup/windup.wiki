@@ -1,0 +1,42 @@
+= Execute Windup
+
+1. Download the Windup ZIP distribution from http://repository.jboss.org/nexus/content/groups/public/org/jboss/windup/windup-distribution/2.0.0.Beta1/windup-distribution-2.0.0.Beta1-offline.zip 
+2. Extract the ZIP file in to a directory of your choice.
+3. Open a terminal, navigate to the `windup-distribution-2.0.0.Beta1/bin` directory, and type:
++
+---------------------------------------------------------------------------
+./windup
+---------------------------------------------------------------------------
+4. At the prompt, type:
++
+---------------------------------------------------------------------------
+windup-migrate-app -input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
+---------------------------------------------------------------------------
++
+Where:
+
+* `INPUT_ARCHIVE_OR_FOLDER` is the fully qualified application archive or source path
+* `OUTPUT_REPORT_DIRECTORY` is the fully qualified path to the folder that will contain the the report information produced by Windup.
+* `PACKAGE_1`, `PACKAGE_2`, `PACKAGE_N` are the packages to be evaluated by Windup.
+
+3. You should see the following result upon completion of the command:
++
+____________________________________________
+***SUCCESS*** Windup execution successful!
+____________________________________________
+4.  Open the `OUTPUT_REPORT_DIRECTORY/index.html` file in a browser to access the report.
+The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the supporting information for the report:
+        OUTPUT_REPORT_DIRECTORY
+            graph/
+            renderedGraph/
+            reports/
+            stats/
+            index.html
+
++
+For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
+5. To see the list of available parameters for the `windup-migrate-app` command, execute:
++ 
+---------------------------------------------------------------------------
+man windup-migrate-app
+---------------------------------------------------------------------------
