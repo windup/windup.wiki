@@ -24,4 +24,28 @@ image:images/report-index-page.png[Report Index Page]
 +
 image:images/report-example.png[Report Example]
 
+== Understand the Report Layout
+
+The report header contains summary information about the level of effort required for the migration of the specific archive or application. It is comprised of the following columns:
+
+Name:: 
+The name of the file being analyzed
+
+Technology::
+The type of file being analyzed. For example:
+* Java Source
+* Decompiled Java File
+* Manifest
+* Properties
+* EJB XML
+* Spring XML
+* Web XML
+* Hibernate Cfg
+* Hibernate Mapping
+
+Issues::
+
+Estimated Story Points::
+
+
 
