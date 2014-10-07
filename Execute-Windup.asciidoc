@@ -19,6 +19,11 @@ Where:
 * `INPUT_ARCHIVE_OR_FOLDER` is the fully qualified application archive or source path
 * `OUTPUT_REPORT_DIRECTORY` is the fully qualified path to the folder that will contain the the report information produced by Windup.
 * `PACKAGE_1`, `PACKAGE_2`, `PACKAGE_N` are the packages to be evaluated by Windup.
++
+For example: 
++
+windup-migrate-app --input /home/username/windup-source/test-files/seam-booking-5.2/ --output /home/username/windup-reports/windup-report-seam-booking --packages org.jboss.seam
+
 
 4. You should see the following result upon completion of the command:
 +
