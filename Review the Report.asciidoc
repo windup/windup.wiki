@@ -2,7 +2,7 @@
 
 This page is under construction. Check back later for more information!
 
-== Open the Report
+== About the Report
 
 When you execute Windup, the report is generated in the `OUTPUT_REPORT_DIRECTORY` you specify for the `--output` argument in the command line. This output directory contains the following files and subdirectories:
 
@@ -13,12 +13,15 @@ When you execute Windup, the report is generated in the `OUTPUT_REPORT_DIRECTORY
             stats/
             index.html
 
-Use your favorite browser to open the `index.html` file located in that output report directory. You should see something like the following:
+== Open the Report
 
+1. Use your favorite browser to open the `index.html` file located in that output report directory. You should see something like the following:
+
++
 image:images/report-index-page.png[Report Index Page]
 
-Click on the link under the *Name* column to view the report.
-
+2. Click on the link under the *Name* column to view the report.
++
 image:images/report-example.png[Report Example]
 
 
