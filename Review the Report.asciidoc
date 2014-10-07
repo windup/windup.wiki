@@ -18,3 +18,7 @@ Use your favorite browser to open the `index.html` file located in that output r
 image:images/report-index-page.png[Report Index Page]
 
 Click on the link under the *Name* column to view the report.
+
+image:images/report-example.png[Report Example]
+
+
