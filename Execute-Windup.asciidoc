@@ -27,7 +27,7 @@ windup-migrate-app --input /home/username/windup-source/test-files/seam-booking-
 ---------------------------------------------------------------------------
 +
 ---------------------------------------------------------------------------
-windup-migrate-app --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --packages com.acme
+windup-migrate-app --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --packages com.acme org.apache
 ---------------------------------------------------------------------------
 4. You should see the following result upon completion of the command:
 +
