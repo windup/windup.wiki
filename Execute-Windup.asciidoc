@@ -1,12 +1,14 @@
 = Execute Windup
 
-1. Open a terminal, navigate to the `WINDUP_HOME/bin` directory, and type:
+1. Open a terminal and navigate to the `WINDUP_HOME/bin` directory
+
+2. Type the following command:
 +
 ---------------------------------------------------------------------------
 For Linux:    WINDUP_HOME/bin $ ./windup
 For Windows:  C:\WINDUP_HOME\bin> windup
 ---------------------------------------------------------------------------
-2. At the prompt, type:
+3. At the prompt, type:
 +
 ---------------------------------------------------------------------------
 windup-migrate-app -input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
@@ -18,13 +20,14 @@ Where:
 * `OUTPUT_REPORT_DIRECTORY` is the fully qualified path to the folder that will contain the the report information produced by Windup.
 * `PACKAGE_1`, `PACKAGE_2`, `PACKAGE_N` are the packages to be evaluated by Windup.
 
-3. You should see the following result upon completion of the command:
+4. You should see the following result upon completion of the command:
 +
 ____________________________________________
 ***SUCCESS*** Windup execution successful!
 ____________________________________________
-4.  Open the `OUTPUT_REPORT_DIRECTORY/index.html` file in a browser to access the report.
+5.  Open the `OUTPUT_REPORT_DIRECTORY/index.html` file in a browser to access the report.
 The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the supporting information for the report:
+
         OUTPUT_REPORT_DIRECTORY
             graph/
             renderedGraph/
@@ -32,9 +35,10 @@ The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the suppor
             stats/
             index.html
 
-+
-For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
-5. To see the list of available parameters for the `windup-migrate-app` command, execute:
+
+6. For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
+
+7. To see the list of available parameters for the `windup-migrate-app` command, execute:
 + 
 ---------------------------------------------------------------------------
 man windup-migrate-app
