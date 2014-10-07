@@ -5,7 +5,7 @@ Windup User Guide
 This guide is for engineers, consultants, or others who plan to use 
 Windup 2.0 to migrate Java applications or other components.
 
-* link:What-is-Windup[What is Windup]?
-* Download and Install Windup 2.0.
+* link:What-is-Windup[What is Windup?]
+* link:Install-Windup[Install Windup]
 * link:./Execute-Windup[Execute Windup]
 * link:Review-the-Report[Review the Report]
