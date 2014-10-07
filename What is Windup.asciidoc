@@ -44,5 +44,3 @@ profile the resource
 == Follow Windup on Twitter!
 
 Follow Windup on https://twitter.com/jbosswindup[Twitter@JBossWindup] for updates and more!
-
-link:Build-Windup[Next Page: Build Windup]
