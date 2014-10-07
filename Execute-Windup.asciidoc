@@ -1,13 +1,12 @@
 = Execute Windup
 
-1. Download the Windup ZIP distribution from http://repository.jboss.org/nexus/content/groups/public/org/jboss/windup/windup-distribution/2.0.0.Beta1/windup-distribution-2.0.0.Beta1-offline.zip 
-2. Extract the ZIP file in to a directory of your choice.
-3. Open a terminal, navigate to the `windup-distribution-2.0.0.Beta1/bin` directory, and type:
+1. Open a terminal, navigate to the `WINDUP_HOME/bin` directory, and type:
 +
 ---------------------------------------------------------------------------
-./windup
+For Linux:    WINDUP_HOME/bin $ ./windup
+For Windows:  C:\WINDUP_HOME\bin> windup
 ---------------------------------------------------------------------------
-4. At the prompt, type:
+2. At the prompt, type:
 +
 ---------------------------------------------------------------------------
 windup-migrate-app -input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
