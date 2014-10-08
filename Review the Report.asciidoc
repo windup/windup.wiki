@@ -18,15 +18,25 @@ When you execute Windup, the report is generated in the `OUTPUT_REPORT_DIRECTORY
 1. Use your favorite browser to open the `index.html` file located in that output report directory. You should see something like the following:
 
 +
-image:images/report-index-page.png[Report Index Page]
+image:images/report-index-page.png[Report Index Page, 500]
 
-2. Click on the link under the *Name* column to view the report.
-+
-image:images/report-example.png[Report Example, 50, 50]
+2. Click on the link under the *Name* column to view the Windup report details.
 
 == Understand the Report Layout
 
-The report header contains summary information about the level of effort required for the migration of the specific archive or application. It is comprised of the following columns:
+=== Summary Page
+
+The first section of the report summarizes the migration effort. It provides the total _Story Points_ and a graphically displays the effort by technology. A _Story Point_ is a term commonly used in Scrum Agile software development methodology to estimate the level of effort needed to implement a feature or change.  It does not necessarily translate to man-hours, but the value should be consistent across tasks.
+
+The following is an example of the summary section of a Windup Report.
+
++
+image:images/report-javaee-ear-01-summary.png[Report Summary Page, 500]
+
+=== Archive Analysis Pages
+
+There is a separate report section for each archive or directory in the application that is analyzed by Windup. Each section begins with a summary of the story points required, followed by a table detailing the changes required for each file in the archive. The report contains the following columns.
+
 
 Name:: 
 The name of the file being analyzed
@@ -43,9 +53,11 @@ The type of file being analyzed. For example:
 * Hibernate Cfg
 * Hibernate Mapping
 
-Issues::
+Issues:: Warnings about areas of code that need review or changes.
 
-Estimated Story Points::
+Estimated Story Points:: Level of effort required for the archive
 
+The following is an example of the archive analysis summary section of a Windup Report.
 
-
++
+image:images/report-javaee-ear-03-services-jar.png[Report Archive Page, 500]
