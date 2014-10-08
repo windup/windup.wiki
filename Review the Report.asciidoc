@@ -22,7 +22,7 @@ image:images/report-index-page.png[Report Index Page]
 
 2. Click on the link under the *Name* column to view the report.
 +
-image:images/report-example.png[Report Example]
+image:images/report-example.png[Report Example, 50, 50]
 
 == Understand the Report Layout
 
