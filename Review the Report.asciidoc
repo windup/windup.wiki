@@ -17,7 +17,6 @@ When you execute Windup, the report is generated in the `OUTPUT_REPORT_DIRECTORY
 
 1. Use your favorite browser to open the `index.html` file located in that output report directory. You should see something like the following:
 
-+
 image:images/report-index-page.png[Report Index Page, 500]
 
 2. Click on the link under the *Name* column to view the Windup report details.
@@ -30,7 +29,6 @@ The first section of the report summarizes the migration effort. It provides the
 
 The following is an example of the summary section of a Windup Report.
 
-+
 image:images/report-javaee-ear-01-summary.png[Report Summary Page, 500]
 
 === Archive Analysis Pages
@@ -59,5 +57,4 @@ Estimated Story Points:: Level of effort required for the archive
 
 The following is an example of the archive analysis summary section of a Windup Report.
 
-+
 image:images/report-javaee-ear-03-services-jar.png[Report Archive Page, 500]
