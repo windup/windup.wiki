@@ -36,3 +36,4 @@ Mapped (Level of effort):: There is a standard mapping algorithm to port the cod
 
 Custom (Level of effort):: The code or file must be rewritten or modified to work in the new environment.
 
+Story Point:: A term commonly used in Scrum Agile software development methodology to estimate the level of effort needed to implement a feature or change. It does not necessarily translate to man-hours, but the value should be consistent across tasks.
