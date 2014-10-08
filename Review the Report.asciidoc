@@ -15,11 +15,11 @@ When you execute Windup, the report is generated in the `OUTPUT_REPORT_DIRECTORY
 
 == Open the Report
 
-1. Use your favorite browser to open the `index.html` file located in that output report directory. You should see something like the following:
+Use your favorite browser to open the `index.html` file located in that output report directory. You should see something like the following:
 
 image:images/report-index-page.png[Report Index Page, 500]
 
-2. Click on the link under the *Name* column to view the Windup report details.
+Click on the link under the *Name* column to view the Windup report details.
 
 == Understand the Report Layout
 
