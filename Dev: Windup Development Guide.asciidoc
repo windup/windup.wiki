@@ -1,4 +1,4 @@
-= Developer Guide
+= Windup Development Guide
 
 This guide is for developers who plan to contribute source code updates
 or core rule add-ons to the Windup 2.0 project.
