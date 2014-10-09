@@ -12,7 +12,7 @@ To help us make Windup cover most application constructs and server configuratio
 * link:Execute-Windup[Try Windup] on your application. Be sure to link:Report-an-Issue-with-Windup[report any issues] you encounter.
 * Write an Windup rule to automate the migration process.
 ** Create a test for the new rule.
-* You can <<contribute-to-windup-rules>>.
+* You can <<contribute-windup-rules>>.
 * You can also <<Contribute to the Project Source Code>>.
 
 Any level of involvement is greatly appreciated.
