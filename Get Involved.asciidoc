@@ -13,7 +13,7 @@ To help us make Windup cover most application constructs and server configuratio
 * Write an Windup rule to automate the migration process.
 ** Create a test for the new rule.
 * You can <<contribute-windup-rules>>.
-* You can also <<Contribute to the Project Source Code>>.
+* You can also <<contribute-to-the-project-source-code>>.
 
 Any level of involvement is greatly appreciated.
 
