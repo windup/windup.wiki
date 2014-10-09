@@ -13,6 +13,8 @@ sequel to the original Windup 0.7.x, which has moved to the
 https://github.com/windup/windup-legacy[windup-legacy] GitHub repository.
 
 * link:What-is-Windup[What is Windup]?
+* link:Get-Involved[Get Involved] - We need your feedback!
+* link:Report-an-Issue-with-Windup[Report Issues] - If you run into any problems executing Windup or understanding the instructions, please report it so we can make it better.
 
 == Windup Guides
 
