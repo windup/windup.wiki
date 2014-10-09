@@ -1,0 +1,14 @@
+= Report an Issue with Windup
+
+If you encounter an issue executing Windup, please file a Windup JIRA Issue.
+
+1. Open a browser to the following URL: https://issues.jboss.org/secure/CreateIssue!default.jspa
+2. Choose the "Windup" *Project* and "Bug" *Issue Type*, then click `Next`.
+3. On the next screen complete the following fields:
+
+* *Summary*: Enter a brief description of the problem or issue.
+* *Environment*: Details about your operating system, version of Java, and any other pertinent information.
+* *Description*: Detailed description of the issue, including any exceptions and logs. 
+
+4. Click the `Create` button to create the JIRA issue. 
+5. If the application or archive causing the issue does not contain sensitive information and you are comfortable sharing it with the Windup development team, attach it to the issue by choosing `More -> Attach Files`. You are provided with an option to restrict visibility to JBoss employees.
