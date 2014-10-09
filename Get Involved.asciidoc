@@ -1,10 +1,31 @@
-[[get-involved]]
-Get Involved
-~~~~~~~~~~~~
+= Get Involved
 
-[[contribute-to-the-project-source-code]]
-Contribute to the Project Source Code
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+== How can you help?
+
+To help us make Windup cover most application constructs and server configurations, including yours, you can help with any of the following items. Some items require only a few minutes of your time!
+
+* link:mailto:windup-users@redhat.com[Let us know] what Windup migration rules should cover.
+* Provide example applications to test migration rules.
+* Identify application components and problem areas that may be difficult to migrate.
+** Write a short description of these problem migration areas.
+** Write a brief guide describing how to solve the problem migration areas.
+* link:Execute-Windup[Try Windup] on your application. Be sure to link:Report-an-Issue-with-Windup[report any issues] you encounter.
+* Write an Windup rule to automate the migration process.
+** Create a test for the new rule.
+* You can <<Contribute to Windup Rules>>.
+* You can also <<Contribute to the Project Source Code>>.
+
+Any level of involvement is greatly appreciated.
+
+== Contribute Windup Rules
+
+Check back later for details about how to contribute rules to the Windup
+project. 
+
+For more information about how to contribute rules to the Windup
+project, see the link:Rules:-Rules-Development-Guide[Rules Development Guide].
+
+== Contribute to the Project Source Code
 
 The Windup project source code is located in this GitHub repository:
 https://github.com/windup/windup.
@@ -14,32 +35,8 @@ link:./Dev:-Get-the-Windup-Source-Code[Get the Windup Source Code].
 * For instructions on how to build Windup, see
 link:./Dev:-Build-Windup-from-Source[Build Windup from Source]
 
-For more information about how to develop code for the the Windup
+For more information about how to develop code for the Windup
 project, see the
-link:./Dev:-Developer-Guide[Developer Guide].
+link:Dev:-Windup-Development-Guide[Windup Development Guide].
 
-[[contribute-windup-rules]]
-Contribute Windup Rules
-^^^^^^^^^^^^^^^^^^^^^^^
 
-Check back later for details about how to contribute rules to the Windup
-project.
-
-[[how-can-you-help]]
-How can you help?
-^^^^^^^^^^^^^^^^^
-
-To help us make Windup cover most application constructs and server configurations, including yours, you may try the following, from 5-minute thinking to few days of coding:
-
-* link:mailto:windup-users@redhat.com[Tell us] what should Windup migration rules cover.
-* link:Execute-Windup[Try Windup] and link:http://issues.jboss.com/browse/WINDUP[report bugs] (if any ;-)
-* Provide example applications to test migration rules.
-* Identify components and problem areas that may be difficult to
-migrate.
-* Write a short description of these problem migration areas.
-* Write a brief guide describing how to deal with problem migration
-areas.
-* Write an Windup rule to automate the migration process.
-* Create a test for the new rule.
-
-Any level of involvement is greatly appreciated.
