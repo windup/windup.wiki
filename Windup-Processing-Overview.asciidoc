@@ -5,3 +5,9 @@ _NOTE: This is a work-in-progress that has not yet been reviewed for accuracy!_
 This section describes what happens within Windup when you execute the tool against your application or archive.
 
 The first step in the process is to create a model of the application data. Windup analyzes the application and uses a graph database to save the relations between the various components in the application. The purpose of this phase is to build the data model that will be accessed later in the process by the rules engine.
+
+The next step in the process is the execution of the rules.The rules execute against the graph database model.
+
+Possible Output:
+HTML
+Scripts
