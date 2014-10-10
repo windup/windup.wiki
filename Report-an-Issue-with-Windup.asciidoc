@@ -1,9 +1,25 @@
 = Report an Issue with Windup
 
-If you encounter an issue executing Windup, please file a Windup JIRA Issue.
+Windup uses JIRA as its issue tracking system. If you encounter an issue executing Windup, please file a Windup JIRA Issue.
 
-1. Open a browser to the following URL: https://issues.jboss.org/secure/CreateIssue!default.jspa
-2. Choose the following options and click `Next`.
+== Create a JIRA Account
+
+If you do not yet have a JIRA account, create one using the following procedure.
+
+1. Open a browser to the following URL: https://issues.jboss.org/secure/Dashboard.jspa
+2. Click the _Sign Up_ link in the top right side of the page.
+3. Enter your email address and click the `Confirm address` button.
+4. Follow the instructions sent to your email address.
+
+== Create a JIRA Issue
+
+1. Open a browser to the following URL: https://issues.jboss.org/secure/CreateIssue!default.jspa. 
+
+* If you have not yet logged in, click the _Log In_ link at the top right side of the page.
+* Enter your credentials and click the `LOGIN` button.
+* You are then redirected back to the *Create Issue* page.
+
+2. Choose the following options and click the `Next` button.
 
 * *Project*:  _Windup_ 
 * *Issue Type*:  _Bug_
