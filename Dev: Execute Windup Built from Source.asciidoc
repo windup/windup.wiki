@@ -4,17 +4,13 @@ _These instructions are for developers who are new to Windup and unfamiliar with
 
 Experienced users may jump to <<quick-refresher-for-experienced-windup-users>>.
 
-== Install Windup into Forge
-
-NOTE: If you installed the Windup add-ons into a previous version of Forge, delete the `${user.home}/.forge/addons/` directory. Otherwise you may see the following error when you execute Windup:  
+NOTE: If you used older versions of Windup, delete the `${user.home}/.forge/addons/` directory. Otherwise you may see various errors when executing, like:  
            _Command: windup-migrate-app was not found_
 
 
-1.  link:http://forge.jboss.org/document/installation[Download, and install] the latest version of
-http://forge.jboss.org/[Forge 2] for your OS. This is currently Forge 2.12.1.Final.
-2.  link:./Dev:-Build-Windup-from-Source[Build Windup from Source].
-3.  Unzip `dist/target/windup-distribution-2.0.0-offline.zip` (version may differ)
-4.  In the unzipped directory, run `bin/windup.sh` or (`bin/windup.bat` on Windows)
+1.  link:./Dev:-Build-Windup-from-Source[Build Windup from Source].
+2.  Unzip `dist/target/windup-distribution-2.0.0-offline.zip` (version may differ)
+3.  In the unzipped directory, run `bin/windup.sh` or (`bin/windup.bat` on Windows)
 ____________________________________
 Installation completed successfully.
 ____________________________________
