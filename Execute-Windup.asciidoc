@@ -52,27 +52,26 @@ Where:
 +
 See <<windup-command-examples>> below for concrete examples of Windup commands using source code directories and archives located in the Windup GitHub repository.
 
-4. You should see the following result upon completion of the command:
+5. You should see the following result upon completion of the command:
 +
 ____________________________________________
 ***SUCCESS*** Windup execution successful!
 ____________________________________________
-5.  Open the `OUTPUT_REPORT_DIRECTORY/index.html` file in a browser to access the report.
+6.  Open the `OUTPUT_REPORT_DIRECTORY/index.html` file in a browser to access the report.
 The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the supporting information for the report:
 
-        OUTPUT_REPORT_DIRECTORY
+        OUTPUT_REPORT_DIRECTORY/
             graph/
             renderedGraph/
             reports/
             stats/
             index.html
 
-
-6. For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
+7. For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
 
 == Windup Help
 
-To see the list of available parameters for the `windup-migrate-app` command, execute:
+To see the list of available parameters for the `windup-migrate-app` command, execute the following command in the Windup prompt:
 
     man windup-migrate-app
 
