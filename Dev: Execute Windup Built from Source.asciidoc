@@ -9,22 +9,16 @@ NOTE: If you used older versions of Windup, delete the `${user.home}/.forge/addo
 
 
 1.  link:./Dev:-Build-Windup-from-Source[Build Windup from Source].
-2.  Unzip `dist/target/windup-distribution-2.0.0-offline.zip` (version may differ)
-3.  In the unzipped directory, run `bin/windup.sh` or (`bin/windup.bat` on Windows)
-____________________________________
-Installation completed successfully.
-____________________________________
+2.  Unzip `dist/target/windup-distribution-2.0.0-offline.zip` (version may differ).
+3.  In the unzipped directory, run `bin/windup.sh` or (`bin/windup.bat` on Windows).
+
 
 == Run Windup
 
-You can run Windup interactively or in batch mode using the Forge `windup-migrate-app` command. 
-
-=== Run Windup Interactively
-
-1.  Start Forge 2:
+1.  Start Windup environment (provided by Forge 2): In the unzipped directory, run `bin/windup.sh` or (`bin/windup.bat` on Windows).
 +
 -----
-forge
+bin/windup.sh
 -----
 2.  Run Windup using the following syntax:
 +
