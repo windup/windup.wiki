@@ -13,16 +13,8 @@ NOTE: If you installed the Windup add-ons into a previous version of Forge, dele
 1.  link:http://forge.jboss.org/document/installation[Download, and install] the latest version of
 http://forge.jboss.org/[Forge 2] for your OS. This is currently Forge 2.12.1.Final.
 2.  link:./Dev:-Build-Windup-from-Source[Build Windup from Source].
-3.  Install the Windup UI Addon and Rules addons using the following commands:
-+
----------------------------------------------------------------------------
-forge -b --install org.jboss.windup:ui,2.0.0-SNAPSHOT
-forge -b --install org.jboss.windup.rules.apps:rules-java,2.0.0-SNAPSHOT
-forge -b --install org.jboss.windup.rules.apps:rules-java-ee,2.0.0-SNAPSHOT
----------------------------------------------------------------------------
-+
-You should see the following message upon the completion of each of the above commands.
-+
+3.  Unzip `dist/target/windup-distribution-2.0.0-offline.zip` (version may differ)
+4.  In the unzipped directory, run `bin/windup.sh` or (`bin/windup.bat` on Windows)
 ____________________________________
 Installation completed successfully.
 ____________________________________
