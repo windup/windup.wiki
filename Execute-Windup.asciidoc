@@ -36,9 +36,7 @@ For Windows:  C:\WINDUP_HOME\bin> windup
    JBoss Forge, version [ 2.10.0.Final ] - JBoss, by Red Hat, Inc. [ http://forge.jboss.org ]   
    [bin]$
 
-4. The syntax to evaluate an application using the Windup tool requires that you specify the location of the input archive or folder, the location of a folder to contain the output reporting information, and the application packages to evaluate. 
-
- At the prompt, type:
+4. The syntax to evaluate an application using the Windup tool requires that you specify the location of the input archive or folder, the location of a folder to contain the output reporting information, and the application packages to evaluate. At the prompt, type:
 +
 ---------------------------------------------------------------------------
 windup-migrate-app --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
