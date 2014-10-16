@@ -1,6 +1,8 @@
 = Execute Windup (Built from Windup Source)
 
-These instructions are for developers who are new to Windup and unfamiliar with the procedures to execute Windup. Experienced users may jump to <<quick-refresher-for-experienced-windup-users>>.
+_These instructions are for developers who are new to Windup and unfamiliar with the procedures to execute Windup._
+
+Experienced users may jump to <<quick-refresher-for-experienced-windup-users>>.
 
 == Install Windup into Forge
 
