@@ -1,16 +1,40 @@
 = Execute Windup
 
-These instructions are for users who run Windup extracted from the ZIP download.
+_These instructions are for users who run Windup using the tool extracted from the ZIP download._
+
+== Prerequisites
+
+Before you begin, you must gather the following information.
+
+1. Windup requires that you specify the fully qualified path of the application archive or folder you plan to migrate. This is passed using the `--input` argument on the command line.
+2. You must also specify the fully qualified path to a folder that will contain the resulting report information. If the folder does not exist, it is created by Windup. This path is passed using the `--output` argument on the command line.
+3. You must also provide a list of the application packages to be evaluated. In most cases, you are interested only in evaluating the custom application class packages and not the standard Java EE or 3rd party packages. For example, if the _MyCustomApp_ application uses the package `com.mycustomapp`, you provide that package using the `--packages` argument on the command line. It is not necessary to provide the standard Java EE packages, like `java.util` or `javax.ejb`. It is usually not necessary to provide package names for 3rd party software that follows the Java EE spec, for example, `org.apache`.
+
+== Run Windup
 
 1. Open a terminal and navigate to the `WINDUP_HOME/bin` directory
 
-2. Type the following command:
+2. Type the following command to start Windup:
 +
 ---------------------------------------------------------------------------
 For Linux:    WINDUP_HOME/bin $ ./windup
 For Windows:  C:\WINDUP_HOME\bin> windup
 ---------------------------------------------------------------------------
-3. At the prompt, type:
+3. You are presented with the following prompt.
+
+   Using Windup at /home/username/windup-distribution-2.0.0.Beta1  
+    _____                    
+   |  ___|__  _ __ __ _  ___ 
+   | |_ / _ \| `__/ _` |/ _ \  \\
+   |  _| (_) | | | (_| |  __/  //
+   |_|  \___/|_|  \__, |\___| 
+                   |___/      
+   JBoss Forge, version [ 2.10.0.Final ] - JBoss, by Red Hat, Inc. [ http://forge.jboss.org ]   
+   [bin]$
+
+4. The syntax to evaluate an application using the Windup tool requires that you specify the location of the input archive or folder, the location of a folder to contain the output reporting information, and the application packages to evaluate. 
+
+ At the prompt, type:
 +
 ---------------------------------------------------------------------------
 windup-migrate-app --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
@@ -22,7 +46,7 @@ Where:
 * `OUTPUT_REPORT_DIRECTORY` is the fully qualified path to the folder that will contain the the report information produced by Windup.
 * `PACKAGE_1`, `PACKAGE_2`, `PACKAGE_N` are the packages to be evaluated by Windup.
 +
-The following examples report against applications located in the Windup source `test-files` directory: 
+The following examples report against applications located in the https://github.com/windup/windup/tree/master/test-files[Windup source test-files] directory: 
 +
 ---------------------------------------------------------------------------
 windup-migrate-app --input /home/username/windup-source/test-files/seam-booking-5.2/ --output /home/username/windup-reports/seam-booking-report --packages org.jboss.seam
