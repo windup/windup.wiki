@@ -8,7 +8,7 @@ Before you begin, you must gather the following information.
 
 1. Windup requires that you specify the fully qualified path of the application archive or folder you plan to migrate. This is passed using the `--input` argument on the command line.
 2. You must also specify the fully qualified path to a folder that will contain the resulting report information. If the folder does not exist, it is created by Windup. This path is passed using the `--output` argument on the command line.
-3. You must also provide a list of the application packages to be evaluated. In most cases, you are interested only in evaluating the custom application class packages and not the standard Java EE or 3rd party packages. For example, if the _MyCustomApp_ application uses the package `com.mycustomapp`, you provide that package using the `--packages` argument on the command line. It is not necessary to provide the standard Java EE packages, like `java.util` or `javax.ejb`. It is usually not necessary to provide package names for 3rd party software that follows the Java EE spec, for example, `org.apache`.
+3. You must also provide a list of the application packages to be evaluated. In most cases, you are interested only in evaluating the custom application class packages and not the standard Java EE or 3rd party packages. For example, if the _MyCustomApp_ application uses the package `com.mycustomapp`, you provide that package using the `--packages` argument on the command line. It is not necessary to provide the standard Java EE packages, like `java.util` or `javax.ejb`. While you can provide package names for standard Java EE 3rd party software like `org.apache`, it is not usually necessary.
 
 == Run Windup
 
@@ -46,15 +46,8 @@ Where:
 * `OUTPUT_REPORT_DIRECTORY` is the fully qualified path to the folder that will contain the the report information produced by Windup.
 * `PACKAGE_1`, `PACKAGE_2`, `PACKAGE_N` are the packages to be evaluated by Windup.
 +
-The following examples report against applications located in the https://github.com/windup/windup/tree/master/test-files[Windup source test-files] directory: 
-+
----------------------------------------------------------------------------
-windup-migrate-app --input /home/username/windup-source/test-files/seam-booking-5.2/ --output /home/username/windup-reports/seam-booking-report --packages org.jboss.seam
----------------------------------------------------------------------------
-+
----------------------------------------------------------------------------
-windup-migrate-app --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --packages com.acme org.apache
----------------------------------------------------------------------------
+See <<windup-command-examples>> below for concrete examples of Windup commands using source code directories and archives located in the Windup GitHub repository.
+
 4. You should see the following result upon completion of the command:
 +
 ____________________________________________
@@ -73,8 +66,24 @@ The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the suppor
 
 6. For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
 
-7. To see the list of available parameters for the `windup-migrate-app` command, execute:
-+ 
----------------------------------------------------------------------------
-man windup-migrate-app
----------------------------------------------------------------------------
+== Windup Help
+
+To see the list of available parameters for the `windup-migrate-app` command, execute:
+
+    man windup-migrate-app
+
+== Windup Command Examples
+
+The following Windup command examples report against applications located in the https://github.com/windup/windup/tree/master/test-files[Windup source test-files] directory.
+
+=== Source Code Example
+
+The following command runs against the https://github.com/windup/windup/tree/master/test-files/seam-booking-5.2[seam-booking-5.2] application source code. It evaluates all `org.jboss.seam` packages and creates a folder named 'seam-booking-report' in the `/home/username/windup-reports/` directory to contain the reporting output.
+
+   windup-migrate-app --input /home/username/windup-source/test-files/seam-booking-5.2/ --output /home/username/windup-reports/seam-booking-report --packages org.jboss.seam
+
+=== Archive Example
+
+The following command runs against the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[jee-example-app-1.0.0.ear] EAR archive. It evaluates all `com.acme` and `org.apache` packages and creates a folder named 'jee-example-app-1.0.0.ear-report' in the `/home/username/windup-reports/` directory to contain the reporting output.
+
+    windup-migrate-app --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --packages com.acme org.apache
