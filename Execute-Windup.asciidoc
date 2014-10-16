@@ -8,7 +8,7 @@ Before you begin, you must gather the following information.
 
 1. Windup requires that you specify the fully qualified path of the application archive or folder you plan to migrate. This is passed using the `--input` argument on the command line.
 2. You must also specify the fully qualified path to a folder that will contain the resulting report information. If the folder does not exist, it is created by Windup. This path is passed using the `--output` argument on the command line.
-3. You must also provide a list of the application packages to be evaluated. In most cases, you are interested only in evaluating the custom application class packages and not the standard Java EE or 3rd party packages. For example, if the _MyCustomApp_ application uses the package `com.mycustomapp`, you provide that package using the `--packages` argument on the command line. It is not necessary to provide the standard Java EE packages, like `java.util` or `javax.ejb`. While you can provide package names for standard Java EE 3rd party software like `org.apache`, it is not usually necessary.
+3. You must also provide a list of the application packages to be evaluated. In most cases, you are interested only in evaluating the custom application class packages and not the standard Java EE or 3rd party packages. For example, if the _MyCustomApp_ application uses the package `com.mycustomapp`, you provide that package using the `--packages` argument on the command line. It is not necessary to provide the standard Java EE packages, like `java.util` or `javax.ejb`. While you can provide package names for standard Java EE 3rd party software like `org.apache`, it is usually best not to include them.
 
 == Run Windup
 
