@@ -11,7 +11,7 @@ NOTE: If you installed the Windup add-ons into a previous version of Forge, dele
 
 
 1.  link:http://forge.jboss.org/document/installation[Download, and install] the latest version of
-http://forge.jboss.org/[Forge 2] for your OS. This is currently Forge 2.8.1.Final.
+http://forge.jboss.org/[Forge 2] for your OS. This is currently Forge 2.12.1.Final.
 2.  link:./Dev:-Build-Windup-from-Source[Build Windup from Source].
 3.  Install the Windup UI Addon and Rules addons using the following commands:
 +
