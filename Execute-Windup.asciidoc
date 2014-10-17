@@ -25,16 +25,21 @@ For Linux:    WINDUP_HOME/bin $ ./windup
 For Windows:  C:\WINDUP_HOME\bin> windup
 ---------------------------------------------------------------------------
 3. You are presented with the following prompt.
++
+---------------------------------------------------------------------------
+Using Windup at /home/username/windup-distribution-2.0.0.Beta2
 
-   Using Windup at /home/username/windup-distribution-2.0.0.Beta1  
-    _____                    
-   |  ___|__  _ __ __ _  ___ 
-   | |_ / _ \| `__/ _` |/ _ \  \\
-   |  _| (_) | | | (_| |  __/  //
-   |_|  \___/|_|  \__, |\___| 
-                   |___/      
-   JBoss Forge, version [ 2.10.0.Final ] - JBoss, by Red Hat, Inc. [ http://forge.jboss.org ]   
-   [bin]$
+ _       ___           __          
+| |     / (_)___  ____/ /_  ______ 
+| | /| / / / __ \/ __  / / / / __ \
+| |/ |/ / / / / / /_/ / /_/ / /_/ /
+|__/|__/_/_/ /_/\__,_/\__,_/ .___/ 
+                          /_/      
+
+JBoss Windup, version [ 2.0.0.Beta2 ] - JBoss, by Red Hat, Inc. [ http://windup.jboss.org ]
+
+[windup-distribution-2.0.0.Beta2]$ 
+---------------------------------------------------------------------------
 
 4. The syntax to evaluate an application using the Windup tool requires that you specify the location of the input archive or folder, the location of a folder to contain the output reporting information, and the application packages to evaluate. At the prompt, type:
 +
