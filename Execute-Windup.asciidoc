@@ -52,10 +52,17 @@ See <<windup-command-examples>> below for concrete examples of Windup commands u
 
 5. You should see the following result upon completion of the command:
 +
-____________________________________________
+--------
 ***SUCCESS*** Windup execution successful!
-____________________________________________
-6.  Open the `OUTPUT_REPORT_DIRECTORY/index.html` file in a browser to access the report.
+--------
+
+6. To exit Windup, type:
++
+--------
+exit
+--------
+
+7.  Open the `OUTPUT_REPORT_DIRECTORY/index.html` file in a browser to access the report.
 The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the supporting information for the report:
 
         OUTPUT_REPORT_DIRECTORY/
@@ -65,7 +72,7 @@ The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the suppor
             stats/
             index.html
 
-7. For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
+8. For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
 
 == Windup Help
 
