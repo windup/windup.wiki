@@ -120,12 +120,12 @@ firefox Report/index.html
 == Executing as installed Forge addons
 
 ------------------
-# Install Forge
+## Install Forge
 wget -O forge.zip https://repository.jboss.org/nexus/service/local/repositories/releases/content/org/jboss/forge/forge-distribution/2.12.0.Final/forge-distribution-2.12.0.Final-offline.zip
 unzip forge.zip
 mv forge-distribution-2.12.0.Final Forge
 
-# Configure Forge and Install Windup
+## Configure Forge and Install Windup
 export FORGE_HOME=./Forge/
 export PATH=$PATH:$FORGE_HOME/bin
 rm -rf ~/.forge/addons/
@@ -133,16 +133,16 @@ forge -b --install org.jboss.windup:ui,2.0.0-SNAPSHOT
 forge -b --install org.jboss.windup.rules.apps:rules-java,2.0.0-SNAPSHOT
 forge -b --install org.jboss.windup.rules.apps:rules-java-ee,2.0.0-SNAPSHOT
 
-# Start Forge
+## Start Forge
 forge
 
-# execute Windup
-# windup-migrate-app --input /home/username/work/Migration/TestApps/_apps/BradApp --output Report --packages org com net
+## Execute Windup
+$ windup-migrate-app --input /home/username/work/Migration/TestApps/_apps/BradApp --output Report --packages org com net
 
-# Exit forge
-# exit
+## Exit forge
+$ exit
 
-# View the Report
+## View the Report
 firefox Report/index.html
 ------------------
 
