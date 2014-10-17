@@ -1,11 +1,23 @@
-[[debugging-a-test-using-netbeans]]
 Debugging a test using NetBeans
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 * Click the `Debug Test File` button, or
 `Menu > Debug > Debug Test File`.
 
-[[profiling-a-test-using-netbeans]]
+Debugging Windup dist run
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+There are two options.
+* Either `bin/windup --debug`
+* Or set `FORGE_OPTS`:
++
+-------------------------------------------------------------------------------------------------------------
+export FORGE_OPTS="-Xdebug -Xnoagent -Djava.compiler=NONE -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=8000"
+--------------------------------------------------------------------------------------------------------------
+
+
+
+
 Profiling a test using NetBeans
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
