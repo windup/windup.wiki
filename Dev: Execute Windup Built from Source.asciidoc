@@ -99,13 +99,31 @@ The following command runs against the https://github.com/windup/windup/blob/mas
 
 
 == Quick Refresher for Experienced Windup Users
+------------------
+mkdir tmp
+cd tmp
+unzip -q ../dist/target/windup-*.zip
+cd windup-*
+rm -rf ~/.forge/addons/
+bin/windup.sh
 
+## Execute Windup
+$ windup-migrate-app --input /home/username/work/Migration/TestApps/_apps/BradApp --output Report --packages org com net
+
+## Exit forge
+$ exit
+
+## View the Report
+firefox Report/index.html
+------------------
+
+== Executing as installed Forge addons
 
 ------------------
 # Install Forge
-wget -O forge.zip https://repository.jboss.org/nexus/service/local/repositories/releases/content/org/jboss/forge/forge-distribution/2.10.1.Final/forge-distribution-2.10.1.Final-offline.zip
+wget -O forge.zip https://repository.jboss.org/nexus/service/local/repositories/releases/content/org/jboss/forge/forge-distribution/2.12.0.Final/forge-distribution-2.12.0.Final-offline.zip
 unzip forge.zip
-mv forge-distribution-2.10.1.Final Forge
+mv forge-distribution-2.12.0.Final Forge
 
 # Configure Forge and Install Windup
 export FORGE_HOME=./Forge/
