@@ -1,6 +1,6 @@
 = Install Windup
 
-1. Download the Windup ZIP distribution from http://repository.jboss.org/nexus/content/groups/public/org/jboss/windup/windup-distribution/2.0.0.Beta1/windup-distribution-2.0.0.Beta1-offline.zip 
+1. Download the latest Windup ZIP distribution from http://repository.jboss.org/nexus/content/groups/public/org/jboss/windup/windup-distribution. This is currently http://repository.jboss.org/nexus/content/groups/public/org/jboss/windup/windup-distribution/2.0.0.Beta2/windup-distribution-2.0.0.Beta2-offline.zip[windup-distribution-2.0.0.Beta2].
 2. Extract the ZIP file in to a directory of your choice. 
 
 NOTE: The documentation uses the replaceable value `WINDUP_HOME` to denote the path to the Windup installation. When you encounter this value in the documentation, be sure to replace it with the actual path to your Windup installation.
