@@ -10,9 +10,9 @@ ________________________________________________________________________________
 ----
 pull() {
   cmd="git fetch upstream master "
-  for var in "$@"
+  for PR in "$@"
   do
-    cmd="$cmd pull/$var/head:pullRequest$var"
+    cmd="$cmd pull/$PR/head:pullRequest$PR"
   done
 
   $cmd
@@ -22,13 +22,13 @@ pull() {
   git rebase upstream/master
   git checkout -b pulls
 
-  for var in "$@"
+  for PR in "$@"
     do
-    git checkout pullRequest$var
+    git checkout pullRequest$PR
     git rebase pulls
     git checkout pulls
-    git merge pullRequest$var
-    git branch -D pullRequest$var
+    git merge pullRequest$PR
+    git branch -D pullRequest$PR
   done
 }
 ----
