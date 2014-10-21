@@ -23,4 +23,4 @@ rules for Windup 2.0.
 
 == External Rule Examples
 
-* Quickstarts
+* link:https://github.com/windup/windup-quickstarts[Review the quickstarts]
