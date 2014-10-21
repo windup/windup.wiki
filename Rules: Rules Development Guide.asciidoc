@@ -17,7 +17,7 @@ rules for Windup 2.0.
 
 == Create Rules Using Java
 
-* link:Rules:-Rule-Structure[Rule Structure]
+* link:./Rules:-Rule-Structure[Rule Structure]
 
 == Create Rules Using XML
 
