@@ -5,17 +5,19 @@ rules for Windup 2.0.
 
 == Get Started
 
+* link:What-is-Windup[What is Windup]?
 * link:Install-Windup[Install Windup]
 * TBD: Add link to JavaDoc
 
 == Understand the Rule Processing
 
-* link:./Rules:-Rules-Execution-Lifecycle[Rules Execution Lifecycle]
-* link:./Rules:-Concepts-&-Philosophy[Concepts & Philosphy]
+* link:Windup-Processing-Overview[Windup Processing Overview]
+* link:Rules:-Rules-Execution-Lifecycle[Rules Execution Lifecycle]
+* link:Rules:-Concepts-&-Philosophy[Concepts & Philosphy]
 
 == Create Rules Using Java
 
-* link:./Rules:-Rule-Structure[Rule Structure]
+* link:Rules:-Rule-Structure[Rule Structure]
 
 == Create Rules Using XML
 
