@@ -23,6 +23,8 @@ rules for Windup 2.0.
 
 * TBD
 
+== Test the Rule
+
 == External Rule Examples
 
 * link:https://github.com/windup/windup-quickstarts[Review the quickstarts]
