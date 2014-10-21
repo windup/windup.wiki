@@ -12,8 +12,8 @@ rules for Windup 2.0.
 == Understand the Rule Processing
 
 * link:Windup-Processing-Overview[Windup Processing Overview]
-* link:Rules:-Rules-Execution-Lifecycle[Rules Execution Lifecycle]
-* link:Rules:-Concepts-&-Philosophy[Concepts & Philosphy]
+* link:./Rules:-Rules-Execution-Lifecycle[Rules Execution Lifecycle]
+* link:./Rules:-Concepts-&-Philosophy[Concepts & Philosphy]
 
 == Create Rules Using Java
 
