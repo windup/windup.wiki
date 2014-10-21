@@ -20,3 +20,7 @@ rules for Windup 2.0.
 == Create Rules Using XML
 
 * TBD
+
+== External Rule Examples
+
+* Quickstarts
