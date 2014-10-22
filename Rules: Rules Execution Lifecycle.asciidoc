@@ -57,6 +57,7 @@ This phase is called to perform high-level composition operations on the
 graph. For example, it may link items found in XML files to the related
 Java classes or references to server resources in Java classes.
 MIGRATION_RULES::
+This is the default phase for all rules unless overridden. 
 During this phase, migration rules attach data to the graph associated
 with migration. This could include: - Hints to migrators for manual
 migration - Automated migration of schemas or source segments -
