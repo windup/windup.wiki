@@ -183,6 +183,7 @@ public class MyJavaHintsRuleProvider extends WindupRuleProvider
     }
 ----
 For more information about rule phases, see link:Rules:-Rules-Execution-Lifecycle#rule-phases[Rules Execution Lifecycles].
+
 3. To control the order in which the rule is executed, implement the `getExecuteBefore()` or `getExecuteAfter()` method.
 +
 [source,java]
@@ -207,16 +208,12 @@ public List<Class<? extends WindupRuleProvider>> getExecuteAfter()
 }
 ----
 
-[[high-level-conditions-and-operations]]
-High-level conditions and operations
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+4. Finally, add the rule to the rule provider. 
 
-* And finally, create the rule itself.
-
-The following is a specific high-level rule which uses high-level
-conditions (`JavaClass`) and operations (`Classification`). See the
-documentation of those conditions and operations for the details.
-
+* High-level Conditions and Operations
++
+The following is a specific high-level rule which uses high-level conditions (`JavaClass`) and operations (`Classification`). See the documentation of those conditions and operations for the details.
++
 [source,java]
 ----
 @Override
@@ -224,44 +221,34 @@ public Configuration getConfiguration(GraphContext context)
 {
     return ConfigurationBuilder.begin()
         .addRule()
-        .when(         
-              JavaClass.references("weblogic.servlet.annotation.WLServlet").at(TypeReferenceLocation.ANNOTATION).as("ann"
-)
-            )
-            .perform(
-                Iteration.over().perform(   
-                    Classification.of("ann").as("WebLogic @WLServlet")
-                       .with(Link.to("Java Ee 6 @WebServlet", "https://access.redhat.com/documentation/en-US/Red_Hat_JBoss_Operations_Network/3.1/html/Dev_Complete_Resource_Reference/JBossAS7-JBossAS7_Standalone_Server-JCA-Workmanager.html"))
-                       .withEffort(0)
-                    .and(Hint.in("ann").withText("Migrate to Java EE 6 @WebServlet.").withEffort(8))
-                )
-                .endIteration()
-            );
-    }
+        .when(
+            JavaClass.references("weblogic.servlet.annotation.WLServlet").at(TypeReferenceLocation.ANNOTATION)
+        )
+        .perform(
+            Classification.as("WebLogic @WLServlet")
+               .with(Link.to("Java EE 6 @WebServlet", "https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/index.html"))
+               .withEffort(0)
+               .and(Hint.withText("Migrate to Java EE 6 @WebServlet.").withEffort(8))
+        );
+}
 ----
-
-For more examples, see the
++
+For more examples of rule providers, see the
 https://github.com/windup/windup/blob/master/rules/app/java-ee/src/main/java/org/jboss/windup/rules/apps/legacy/java/BaseConfig.java#L53[BaseConfig.java]
 rule.
-
-[[low-level-conditions-and-operations]]
-Low-level Conditions and Operations
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+* Low-level Conditions and Operations
++
 As you can see, the conditions and operations above are Java-specific.
 They come with the `Java Basic` ruleset. The list of existing rulesets
 will be part of the project documentation. Each ruleset will be
 accompanied with a documentation for its `Condition`s and `Operation`s
 (and also `Model`s).
-
++
 These high-level elements provided by rulesets may cover majority of
 cases, but not all. Then, you will need to dive into the mid-level
 Windup building elements.
-
-[[mid-level]]
-Mid-level
-~~~~~~~~~
-
+* Mid-level Conditions and Operations
++
 NOTE: For examples of rules addons, see the Windup quickstarts located here: https://github.com/windup/windup-quickstarts
 
 
