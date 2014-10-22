@@ -1,98 +1,128 @@
-The code from this example is in this
-https://github.com/OndraZizka/windup-quickstarts[Git repo].
+= Rules Tutorial
 
-[[creating-an-addon]]
-Creating an addon
-~~~~~~~~~~~~~~~~~
+NOTE: For examples of rules addons, see the Windup quickstarts located here: https://github.com/windup/windup-quickstarts
 
-* Create a Maven project.
-* Add `windup-rules-parent`.
+== Create a Rule addon
+
+1. Create a Maven project.
+2. Modify the project `pom.xml` file as follows
+
+* Add the following properties:
 +
 [source,xml]
 ----
 <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <version.windup>2.0.0-SNAPSHOT</version.windup>
+    <maven.compiler.source>1.7</maven.compiler.source>
+    <maven.compiler.target>1.7</maven.compiler.target>
+    <version.windup>2.0.0.Beta3</version.windup>
+    <version.forge>2.12.1.Final</version.forge>
 </properties>
-
-<parent>
-    <groupId>org.jboss.windup.rules</groupId>
-    <artifactId>windup-rules-parent</artifactId>
-    <version>${version.windup}</version>
-</parent>
 ----
 
-* Add Windup dependencies. The dependencies you need depend on what
-Windup API you will use.
-
-_Dependencies are still settling down and the classes location are
-subject to change._
-
-Windup is a Forge/Furnace based application. As such, it has a
-modularized design, which requires a bit of additional knowledge. Should
-you need any additional dependencies, refer to link:./Dev:-Dependencies[Dev:
-Dependencies].
-
+* Add a dependency management section for the Windup BOM. 
++
 [source,xml]
 ----
-<dependencies>
-    <!-- Windup deps -->
-    <dependency>
-        <groupId>org.jboss.windup.graph</groupId>
-        <artifactId>windup-graph</artifactId>
-        <classifier>forge-addon</classifier>
-        <version>${version.windup}</version>
-        <scope>provided</scope>
-    </dependency>
-    <dependency>
-        <groupId>org.jboss.windup.config</groupId>
-        <artifactId>windup-config</artifactId>
-        <classifier>forge-addon</classifier>
-        <version>${version.windup}</version>
-        <scope>provided</scope>
-    </dependency>
-    <dependency>
-        <groupId>org.jboss.windup.utils</groupId>
-        <artifactId>utils</artifactId>
-        <classifier>forge-addon</classifier>
-        <version>${version.windup}</version>
-        <scope>provided</scope>
-    </dependency>
-    <dependency>
-         <groupId>org.jboss.windup.reporting</groupId>
-         <artifactId>windup-reporting</artifactId>
-         <version>${version.windup}</version>
-         <classifier>forge-addon</classifier>
-         <scope>provided</scope>
-    </dependency>
-    <dependency>
-        <groupId>org.jboss.forge.furnace.container</groupId>
-        <artifactId>cdi</artifactId>
-        <classifier>forge-addon</classifier>
-        <scope>provided</scope>
-    </dependency>
-    <!-- Test dependencies -->
-    <dependency>
-        <groupId>org.jboss.forge.furnace.test</groupId>
-        <artifactId>furnace-test-harness</artifactId>
-        <scope>test</scope>
-    </dependency>
-    <dependency>
-        <groupId>org.jboss.forge.furnace.test</groupId>
-        <artifactId>arquillian-furnace-classpath</artifactId>
-        <scope>test</scope>
-    </dependency>    
-    <dependency>
-        <groupId>org.jboss.windup.exec</groupId>
-        <artifactId>windup-exec</artifactId>
-        <version>${version.windup}</version>
-        <classifier>forge-addon</classifier>
-        <scope>test</scope>
-    </dependency>
-</dependencies>
+<dependencyManagement>
+    <dependencies>
+        <!-- Windup BOM -->
+        <dependency>
+            <groupId>org.jboss.windup</groupId>
+            <artifactId>windup-bom</artifactId>
+            <version>${version.windup}</version>
+            <type>pom</type>
+               <scope>import</scope>
+         </dependency>
+    </dependencies>
+</dependencyManagement>
 ----
 
-* Make it a Forge addon.
+* Add a `<dependencies>` section to include Windup, rulesets, and test dependencies required by your rule addon. Windup is a Forge/Furnace based application and has a modular design, so the dependencies will vary depending on the Windup APIs used by the rule. For more information on Windup dependencies, see link:/Dev:-Dependencies[Dev: Dependencies]. 
++
+The following are examples of some dependencies you may need for your rule addon.
++
+[source,xml]
+----
+<!-- Windup API dependencies -->
+<dependency>
+    <groupId>org.jboss.windup.graph</groupId>
+    <artifactId>windup-graph</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.windup.config</groupId>
+    <artifactId>windup-config</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.windup.ext</groupId>
+    <artifactId>windup-config-groovy</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.windup.utils</groupId>
+    <artifactId>utils</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.windup.reporting</groupId>
+    <artifactId>windup-reporting</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
+
+<!-- Dependencies on other rulesets -->
+<dependency>
+    <groupId>org.jboss.windup.rules.apps</groupId>
+    <artifactId>rules-java</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.forge.furnace.container</groupId>
+    <artifactId>cdi-api</artifactId>
+    <scope>provided</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.forge.furnace.container</groupId>
+    <artifactId>cdi</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
+
+<!-- Test dependencies -->
+<dependency>
+    <groupId>org.jboss.forge.furnace.test</groupId>
+    <artifactId>furnace-test-harness</artifactId>
+    <scope>test</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.forge.furnace.test</groupId>
+    <artifactId>arquillian-furnace-classpath</artifactId>
+    <scope>test</scope>
+</dependency>
+<dependency>
+    <groupId>junit</groupId>
+    <artifactId>junit</artifactId>
+    <version>4.11</version>
+    <type>jar</type>
+</dependency>
+
+<dependency>
+    <groupId>org.jboss.windup.exec</groupId>
+    <artifactId>windup-exec</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>test</scope>
+</dependency>
+
+----
+
+* Add the `<plugins>` section to make it a Forge addon.
 +
 [source,xml]
 ----
