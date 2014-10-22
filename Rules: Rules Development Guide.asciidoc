@@ -7,7 +7,7 @@ rules for Windup 2.0.
 
 * link:What-is-Windup[What is Windup]?
 * link:Install-Windup[Install Windup]
-* link:http://windup.github.io/windup/docs/javadoc/2.0.0.Beta2/[Windup JavaDoc reference]
+* link:http://windup.github.io/windup/docs/javadoc/latest/[Windup API JavaDoc reference]
 
 == Understand the Rule Processing
 
