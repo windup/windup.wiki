@@ -41,17 +41,26 @@ JBoss Windup, version [ 2.0.0.Beta3 ] - JBoss, by Red Hat, Inc. [ http://windup.
 [windup-distribution-2.0.0.Beta3]$ 
 ---------------------------------------------------------------------------
 
-4. The syntax to evaluate an application using the Windup tool requires that you specify the location of the input archive or folder, the location of a folder to contain the output reporting information, and the application packages to evaluate. At the prompt, type:
+4. The syntax to evaluate an application using the Windup tool requires that you specify the location of the input archive or source code folder, the location of a folder to contain the output reporting information, and the application packages to evaluate. To evaluate an application archive, use the following syntax:
 +
 ---------------------------------------------------------------------------
-windup-migrate-app --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
+windup-migrate-app --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
 ---------------------------------------------------------------------------
 +
 Where:
++
+---------------------------------------------------------------------------
+*INPUT_ARCHIVE_OR_FOLDER* is the fully qualified application archive or source path
+*OUTPUT_REPORT_DIRECTORY* is the fully qualified path to the folder that will contain the the report information produced by Windup.
+*PACKAGE_1*, *PACKAGE_2*, *PACKAGE_N* are the packages to be evaluated by Windup.
+---------------------------------------------------------------------------
 
-* `INPUT_ARCHIVE_OR_FOLDER` is the fully qualified application archive or source path
-* `OUTPUT_REPORT_DIRECTORY` is the fully qualified path to the folder that will contain the the report information produced by Windup.
-* `PACKAGE_1`, `PACKAGE_2`, `PACKAGE_N` are the packages to be evaluated by Windup.
++
+To run Windup against application source code, you must add the `--source true` argument:
++
+---------------------------------------------------------------------------
+windup-migrate-app --sourceMode true --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
+---------------------------------------------------------------------------
 +
 See <<windup-command-examples>> below for concrete examples of Windup commands using source code directories and archives located in the Windup GitHub repository.
 
