@@ -10,3 +10,4 @@ Rules may have metadata:
 ```java
 TBD - I think this is already in some page about rules creation.
 ```
+Javadoc: http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/WindupRulesetMetadata.html
