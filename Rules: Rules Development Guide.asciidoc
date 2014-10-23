@@ -6,8 +6,10 @@ rules for Windup 2.0.
 == Get Started
 
 * link:What-is-Windup[What is Windup]?
+* link:Get-Involved[Get Involved] - We need your feedback!
 * link:Install-Windup[Install Windup]
 * link:http://windup.github.io/windup/docs/javadoc/latest/[Windup API JavaDoc reference]
+* link:./Install-and-Configure-Maven[Install and Configure Maven]
 
 == Understand the Rule Processing
 
@@ -18,6 +20,7 @@ rules for Windup 2.0.
 == Create Rules Using Java
 
 * link:./Rules:-Rule-Structure[Rule Structure]
+* link:./Rules:-Java-Rule-Addon-Tutorial
 
 == Create Rules Using XML
 
