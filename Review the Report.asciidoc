@@ -81,7 +81,11 @@ Later in the code, warnings appear for the creation of the InitialContext and fo
 
 image:images/report-javaee-ear-file-detail-part2.png[File Detail - Part 2, 500]
 
-== Other Reporting Information
+== Additional Reports That Are Available
 
-Additional information is located within the Windup `OUTPUT_REPORT_DIRECTORY` folder. For example, the `OUTPUT_REPORT_DIRECTORY/reports/ruleproviders.html` page provides the list of rule providers that executed when running Windup.
+Additional information is located within the Windup `OUTPUT_REPORT_DIRECTORY` folder. 
+
+=== RuleProviders Report
+
+The `OUTPUT_REPORT_DIRECTORY/reports/ruleproviders.html` page provides the list of rule providers that executed when running the Windup migration command against the application.
 
