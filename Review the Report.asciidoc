@@ -83,4 +83,5 @@ image:images/report-javaee-ear-file-detail-part2.png[File Detail - Part 2, 500]
 
 == Other Reporting Information
 
-Additional information is located within the Windup `OUTPUT_REPORT_DIRECTORY` folder. For example, the OUTPUT_REPORT_DIRECTORY/reports/ruleproviders.html page provides details of the rule provider executions. 
+Additional information is located within the Windup `OUTPUT_REPORT_DIRECTORY` folder. For example, the `OUTPUT_REPORT_DIRECTORY/reports/ruleproviders.html` page provides the list of rule providers that executed when running Windup.
+
