@@ -85,7 +85,8 @@ image:images/report-javaee-ear-file-detail-part2.png[File Detail - Part 2, 500]
 
 You can find additional information within the Windup `OUTPUT_REPORT_DIRECTORY/reports` folder. 
 
-=== RuleProviders Report
+=== Rule Provider Execution Report
 
 The `OUTPUT_REPORT_DIRECTORY/reports/ruleproviders.html` page provides the list of rule providers that executed when running the Windup migration command against the application.
 
+image:images/report-javaee-ear-ruleprovider.png[RuleProvider Report, 500]
