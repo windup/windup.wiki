@@ -81,9 +81,9 @@ Later in the code, warnings appear for the creation of the InitialContext and fo
 
 image:images/report-javaee-ear-file-detail-part2.png[File Detail - Part 2, 500]
 
-== Additional Reports That Are Available
+== Additional Reports
 
-Additional information is located within the Windup `OUTPUT_REPORT_DIRECTORY` folder. 
+You can find additional information within the Windup `OUTPUT_REPORT_DIRECTORY/reports` folder. 
 
 === RuleProviders Report
 
