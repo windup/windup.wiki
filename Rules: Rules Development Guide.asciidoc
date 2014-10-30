@@ -20,13 +20,18 @@ rules for Windup 2.0.
 == Create Rules Using Java
 
 * link:./Rules:-Rule-Structure[Rule Structure]
-* link:./Rules:-Java-Rule-Addon-Tutorial
+* link:./Rules:-Java-Rule-Addon-Tutorial[Create a Java-based Rule Addon]
 
 == Create Rules Using XML
 
-* TBD
+* Create an XML-based Rule Addon
 
 == Test the Rule
+
+== Review the Report
+
+* link:Review-the-Report[Review the Report]
+
 
 == External Rule Examples
 
