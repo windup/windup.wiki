@@ -34,13 +34,13 @@ The first section of the report summarizes the migration effort. It provides the
 The following is an example of the summary section of a Windup Report. 
 
 * The migration of the *JEE Example App* EAR is assigned a total of 42 story points. A pie chart shows the breakdown of story points by package. 
-* This is followed by a section for each of the archives contained in the EAR. It provides the total of the story points assigned to the archive. It also lists the files contained in archive along with the warnings and story point assigned to each file.
+* This is followed by a section for each of the archives contained in the EAR. It provides the total of the story points assigned to the archive and lists the files contained in archive along with the warnings and story point assigned to each file.
 
 image:images/report-javaee-ear-summary.png[Report Summary Page, 500]
 
-=== Archive Analysis Pages
+=== Archive Analysis Sections
 
-There is a separate report section for each archive or directory in the application that is analyzed by Windup. Each section begins with a summary of the story points required, followed by a table detailing the changes required for each file in the archive. The report contains the following columns.
+Each archive summary begins with a total of the story points assigned to its migration, followed by a table detailing the changes required for each file in the archive. The report contains the following columns.
 
 Name:: 
 The name of the file being analyzed
@@ -59,8 +59,7 @@ The type of file being analyzed. For example:
 
 Issues:: Warnings about areas of code that need review or changes.
 
-Estimated Story Points:: Level of effort required for the archive
-
+Estimated Story Points:: Level of effort required for migrating the file.
 
 The following is an example of the archive analysis summary section of a Windup Report. In this example, it's the analysis of the `WINDUP_SOURCE/test-files/jee-example-app-1.0.0.ear/jee-example-services.jar`.
 
@@ -68,4 +67,6 @@ image:images/report-javaee-ear-03-services-jar.png[Report Archive Page, 500]
 
 === File Analysis Pages
 
-The analysis of the `jee-example-services.jar` lists the files in the JAR and the warnings and story points assigned to each one. Notice the `com.acme.anvil.listener.AnvilWebLifecycleListener` file has 5 warnings and is assigned 7 story points.
+The analysis of the `jee-example-services.jar` lists the files in the JAR and the warnings and story points assigned to each one. Notice the `com.acme.anvil.listener.AnvilWebLifecycleListener` file has 5 warnings and is assigned 7 story points. Click on the file to see the detail.
+
+
