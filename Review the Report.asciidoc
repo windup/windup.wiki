@@ -70,7 +70,7 @@ image:images/report-javaee-ear-03-services-jar.png[Report Archive Page, 500]
 The analysis of the `jee-example-services.jar` lists the files in the JAR and the warnings and story points assigned to each one. Notice the `com.acme.anvil.listener.AnvilWebLifecycleListener` file has 5 warnings and is assigned 7 story points. Click on the file to see the detail. 
 
 * The *Information* section provides a summary of the story points and notes that the file was decompiled by Windup. 
-* This is followed by the file source code listings. Warnings appear in the file at the point where  migration is required. 
+* This is followed by the file source code listing. Warnings appear in the file at the point where  migration is required. 
 
 
 In this example, warnings appear at the import of `weblogic.application.ApplicationLifecycleEvent` and report that the class is proprietary to WebLogic and must be removed.
@@ -80,3 +80,7 @@ image:images/report-javaee-ear-file-detail-part1.png[File Detail - Part 1, 500]
 Later in the code, warnings appear for the creation of the InitialContext and for the object name when registering and unregistering an MBeans
 
 image:images/report-javaee-ear-file-detail-part2.png[File Detail - Part 2, 500]
+
+== Other Reporting Information
+
+Additional information is located within the Windup `OUTPUT_REPORT_DIRECTORY` folder. For example, the OUTPUT_REPORT_DIRECTORY/reports/ruleproviders.html page provides details of the rule provider executions. 
