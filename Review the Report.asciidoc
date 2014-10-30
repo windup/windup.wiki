@@ -83,7 +83,7 @@ image:images/report-javaee-ear-file-detail-part2.png[File Detail - Part 2, 500]
 
 == Additional Reports
 
-You can find additional information within the Windup `OUTPUT_REPORT_DIRECTORY/reports` folder. 
+Explore the Windup `OUTPUT_REPORT_DIRECTORY/reports` folder to find additional reporting information.
 
 === Rule Provider Execution Report
 
