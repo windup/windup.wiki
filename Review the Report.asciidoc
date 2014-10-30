@@ -27,18 +27,18 @@ Click on the link under the *Name* column to view the Windup report details.
 
 == Understand the Report Layout
 
-=== Summary Page
+=== Application Report Page
 
-The first section of the report summarizes the migration effort. It provides the total _Story Points_ and a graphically displays the effort by technology. A _Story Point_ is a term commonly used in Scrum Agile software development methodology to estimate the level of effort needed to implement a feature or change.  It does not necessarily translate to man-hours, but the value should be consistent across tasks.
-
-The following is an example of the summary section of a Windup Report. 
+The first section of the application report page summarizes the migration effort. It provides the total _Story Points_ and a graphically displays the effort by technology. A _Story Point_ is a term commonly used in Scrum Agile software development methodology to estimate the level of effort needed to implement a feature or change. It does not necessarily translate to man-hours, but the value should be consistent across tasks.
 
 * The migration of the *JEE Example App* EAR is assigned a total of 42 story points. A pie chart shows the breakdown of story points by package. 
 * This is followed by a section for each of the archives contained in the EAR. It provides the total of the story points assigned to the archive and lists the files contained in archive along with the warnings and story point assigned to each file.
 
+The following is an example of a Windup Application Report. 
+
 image:images/report-javaee-ear-summary.png[Report Summary Page, 500]
 
-=== Archive Analysis Sections
+==== Archive Analysis Sections
 
 Each archive summary begins with a total of the story points assigned to its migration, followed by a table detailing the changes required for each file in the archive. The report contains the following columns.
 
