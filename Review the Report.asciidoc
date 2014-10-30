@@ -33,12 +33,11 @@ The first section of the report summarizes the migration effort. It provides the
 
 The following is an example of the summary section of a Windup Report.
 
-image:images/report-javaee-ear-01-summary.png[Report Summary Page, 500]
+image:images/report-javaee-ear-summary.png[Report Summary Page, 500]
 
 === Archive Analysis Pages
 
 There is a separate report section for each archive or directory in the application that is analyzed by Windup. Each section begins with a summary of the story points required, followed by a table detailing the changes required for each file in the archive. The report contains the following columns.
-
 
 Name:: 
 The name of the file being analyzed
@@ -59,6 +58,11 @@ Issues:: Warnings about areas of code that need review or changes.
 
 Estimated Story Points:: Level of effort required for the archive
 
-The following is an example of the archive analysis summary section of a Windup Report.
+
+The following is an example of the archive analysis summary section of a Windup Report. In this example, it's the analysis of the `WINDUP_SOURCE/test-files/jee-example-app-1.0.0.ear/jee-example-services.jar`.
 
 image:images/report-javaee-ear-03-services-jar.png[Report Archive Page, 500]
+
+=== File Analysis Pages
+
+The analysis of the `jee-example-services.jar` lists the files in the JAR and the warnings and story points assigned to each one. Notice the `com.acme.anvil.listener.AnvilWebLifecycleListener` file has 5 warnings and is assigned 7 story points.
