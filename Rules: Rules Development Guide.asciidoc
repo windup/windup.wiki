@@ -17,16 +17,15 @@ rules for Windup 2.0.
 * link:./Rules:-Rules-Execution-Lifecycle[Rules Execution Lifecycle]
 * link:./Rules:-Concepts-&-Philosophy[Concepts & Philosphy]
 
-== Create Rules Using Java
+== Create and Test Rules Using Java
 
 * link:./Rules:-Rule-Structure[Rule Structure]
 * link:./Rules:-Java-Rule-Addon-Tutorial[Create a Java-based Rule Addon]
 
-== Create Rules Using XML
+== Create and Test Rules Using XML
 
 * Create an XML-based Rule Addon
 
-== Test the Rule
 
 == Review the Report
 
@@ -36,3 +35,8 @@ rules for Windup 2.0.
 == External Rule Examples
 
 * link:https://github.com/windup/windup-quickstarts[Review the quickstarts]
+
+== Additional Help
+
+* link:Report-an-Issue-with-Windup[Report Issues with Windup] 
+* link:Glossary[Glossary of Terms]
