@@ -1,0 +1,35 @@
+= XML Rule Addon Tutorial
+
+You can create a rule addon using Java or XML. This topic describes how to create a rule addon using XML.
+
+== Prerequisites
+
+Before you begin, may want to be familiar with the following documentation:
+
+* Windup rules are based on the ocpsoft *rewrite* project. You can find more information about ocpsoft *rewrite* here: http://ocpsoft.org/rewrite/
+* The JavaDoc for the Windup API is located here: http://windup.github.io/windup/docs/javadoc/latest/
+
+NOTE:  Working examples of XML-based rules can be found in the Windup quickstarts GitHub repository located here: https://github.com/windup/windup-quickstarts
+
+== Create a Rule addon
+
+
+=== Create the XML Rule
+
+**Note:** Windup only analyzes XML files with names ending in `.windup.xml`. Be sure to name XML-based rules using this naming convention!
+
+The XML rule consists of the following elements:
+
+* The `<ruleset>` element defines this as a Windup rule addon.
+
+* The `<rules>` element contains the individual rules.
+
+* A `<rule>` elements is defined for each of the above WebLogic Servlet annotations. Each `rule` contains the following elements.
+
+   * The `<when>` is the condition to match on.
+   * The `<perform>` element is invoked when the condition is met.
+   * The `<otherwise>` element is invoked when the condition is not met.
+
+For examples of rule providers, see the
+https://github.com/windup/windup/blob/master/rules/app/java-ee/src/main/java/org/jboss/windup/rules/apps/legacy/java/BaseConfig.java#L53[BaseConfig.java]
+rule.
