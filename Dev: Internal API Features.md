@@ -12,3 +12,10 @@ WindupRuleProvider ruleProvider =
 GraphService<FooModel> fooModelService = context.getService(FooModel.class);
 FooModel inMemoryModel = fooModelService.create();
 ```
+
+### Performance measurement
+```java
+ExecutionStatistics.get().begin(&quot;Process-01&quot;);
+// ... your code to be timed goes here
+ExecutionStatistics.get().end(&quot;Process-01&quot;);
+```
