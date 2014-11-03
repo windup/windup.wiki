@@ -13,21 +13,43 @@ NOTE:  Working examples of XML-based rules can be found in the Windup quickstart
 
 == Create a Rule addon
 
+The following is an example of n XML-based rule addon.
+
+        <?xml version="1.0"?>
+        <ruleset xmlns="http://windup.jboss.org/v1/xml"
+          id="customruleprovider">
+          <!-- This defaults to MIGRATION_RULES -->
+          <phase>
+            DISCOVERY
+          </phase>
+          <rules>
+            <rule>
+              <when>
+                <true/>
+              </when>
+              <perform>
+                <log message="test log message"/>
+              </perform>
+              <otherwise>
+                <!--  -->
+              </otherwise>
+            </rule>
+          </rules>
+        </ruleset>
 
 === Create the XML Rule
 
 **Note:** Windup only analyzes XML files with names ending in `.windup.xml`. Be sure to name XML-based rules using this naming convention!
 
-The XML rule consists of the following top level elements:
+The XML rule consists of the following level elements:
 
-* The `<ruleset>` element defines this as a Windup rule addon.
-
-* The `<rules>` element contains the individual rules.
-
-* A `<rule>` elements is defined for each of the above WebLogic Servlet annotations. Each `rule` contains the following elements.
-
-   * The `<when>` is the condition to match on.
-   * The `<perform>` element is invoked when the condition is met.
-   * The `<otherwise>` element is invoked when the condition is not met.
+* **<ruleset>**: This element defines this as a Windup rule addon.
+* **<phase>**: This element specifies when the ruleset should execute. See link:./Rules:-Rules-Execution-Lifecycle#rule-phases[Rule Phases in the Rule Execution Lifecyle] for more information.
+* **<rules>**: element contains the individual rules.
+** **<rule>**: This element is a child of the **rules** element. One or more rules can be defined for a ruleset. Each `rule` contains the following elements.
+*** **<when>**: This element defines the condition to match on.
+*** **<perform>**: This element is invoked when the condition is met.
+**** **<log>**: This child element of **perform** is used to log a message. It takes the attribute **message** to define the text message.
+*** The **<otherwise>** element is invoked when the condition is not met.
 
 
