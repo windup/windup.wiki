@@ -1,7 +1,6 @@
 = Start Windup
 
-* If you link:Install-Windup[downloaded and installed] the latest ZIP file distribution of Windup, `WINDUP_HOME` refers to the extracted `windup-distribution-2.0.0.<version>` folder.
-* If you link:Dev:-Execute-Windup-Built-from-Source[built Windup from source], `WINDUP_HOME` refers to the folder extracted from the `dist/target/windup-distribution-2.0.0-<version>.zip ZIP file located in the Windup source directory.
+For information about the use of WINDUP_HOME in the instructions below, see link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable].
 
 1. Open a terminal and navigate to the `WINDUP_HOME/bin` directory
 
