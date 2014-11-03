@@ -1,4 +1,4 @@
-= XML Rule Addon Tutorial
+= Create an XML-based Rule Addon
 
 You can create a rule addon using Java or XML. This topic describes how to create a rule addon using XML.
 
