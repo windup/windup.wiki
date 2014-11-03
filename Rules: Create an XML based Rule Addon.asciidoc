@@ -4,10 +4,10 @@ You can create a rule addon using Java or XML. This topic describes how to creat
 
 == Prerequisites
 
-Before you begin, may want to be familiar with the following documentation:
-
-* Windup rules are based on the ocpsoft *rewrite* project. You can find more information about ocpsoft *rewrite* here: http://ocpsoft.org/rewrite/
-* The JavaDoc for the Windup API is located here: http://windup.github.io/windup/docs/javadoc/latest/
+* You should have already link:Install-Windup[installed Windup]. 
+* Before you begin, you may also want to be familiar with the following documentation:
+** Windup rules are based on the ocpsoft *rewrite* project. You can find more information about ocpsoft *rewrite* here: http://ocpsoft.org/rewrite/
+** The JavaDoc for the Windup API is located here: http://windup.github.io/windup/docs/javadoc/latest/
 
 NOTE:  Working examples of XML-based rules can be found in the Windup quickstarts GitHub repository located here: https://github.com/windup/windup-quickstarts
 
@@ -30,6 +30,4 @@ The XML rule consists of the following top level elements:
    * The `<perform>` element is invoked when the condition is met.
    * The `<otherwise>` element is invoked when the condition is not met.
 
-For examples of rule providers, see the
-https://github.com/windup/windup/blob/master/rules/app/java-ee/src/main/java/org/jboss/windup/rules/apps/legacy/java/BaseConfig.java#L53[BaseConfig.java]
-rule.
+
