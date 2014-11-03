@@ -24,7 +24,7 @@ rules for Windup 2.0.
 
 == Create and Test Rules Using XML
 
-* Create an XML-based Rule Addon
+* link:./Rules:-Java-Rule-Addon-Tutorial[Create an XML-based Rule Addon]
 
 
 == Review the Report
