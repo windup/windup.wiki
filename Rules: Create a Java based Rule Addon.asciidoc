@@ -285,6 +285,13 @@ You should see the following result:
 
 For more information and examples of how to run Windup, see: link:-Execute-Windup[Execute Windup] 
 
+== Review the Output Report
+
+1. Open OUTPUT_REPORT_DIRECTORY /index.html file in a browser.
+2. You are presented with an Overview page containing the application profiles.
+3. Click on the application link to review the detail page. Check to be sure the warning messages, links, and story points match what you expect to see.
+
+
 TBD.
 
 * Models
