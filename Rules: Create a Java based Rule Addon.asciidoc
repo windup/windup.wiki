@@ -256,7 +256,7 @@ These high-level elements provided by rulesets may cover majority of
 cases, but not all. Then, you will need to dive into the mid-level
 Windup building elements.
 * Mid-level Conditions and Operations
-+
+
 
 == Install the Java-based Rule addon
 
@@ -273,6 +273,17 @@ The easiest and fastest way to build the rule addon, install it into the local M
 
 == Test the Java-based Rule addon
 
+Test the Java-based rule addon against your application file by running the `windup-migrate-app` command in the Windup console prompt.
+
+The command uses this syntax:
+
+    windup-migrate-app [--sourceMode true] --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
+
+You should see the following result:
+
+    ***SUCCESS*** Windup report created: QUICKSTART_HOME/windup-reports-java/index.html
+
+For more information and examples of how to run Windup, see: link:-Execute-Windup[Execute Windup] 
 
 TBD.
 
