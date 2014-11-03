@@ -18,7 +18,7 @@ NOTE:  Working examples of XML-based rules can be found in the Windup quickstart
 
 **Note:** Windup only analyzes XML files with names ending in `.windup.xml`. Be sure to name XML-based rules using this naming convention!
 
-The XML rule consists of the following elements:
+The XML rule consists of the following top level elements:
 
 * The `<ruleset>` element defines this as a Windup rule addon.
 
