@@ -19,3 +19,4 @@ ExecutionStatistics.get().begin("Process-01");
 // ... your code to be timed goes here
 ExecutionStatistics.get().end("Process-01");
 ```
+The results goes to `stats/detailed_stats.csv`.
