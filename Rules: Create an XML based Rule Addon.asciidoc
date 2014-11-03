@@ -25,9 +25,33 @@ The following is an example of n XML-based rule addon.
           <rules>
             <rule>
               <when>
-                <true/>
+                <javaclass references="javax.servlet.http.HttpServletRequest">
+                  <location>METHOD_PARAMETER</location>
+                </javaclass>
               </when>
               <perform>
+                <hint>
+        	  <message>Message from XML Rule</message>
+                  <link href="http://example.com" description="Description from XML Hint Link" />
+                </hint>
+                <log message="test log message"/>
+              </perform>
+              <otherwise>
+                <!--  -->
+              </otherwise>
+            </rule>
+            <rule>
+              <when>
+                <xmlfile xpath="/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']">
+                  <namespace prefix="w" uri="http://java.sun.com/xml/ns/javaee"/>
+                </xmlfile>
+              </when>
+              <perform>
+                <hint>
+        	  <message>Container Auth</message>
+                </hint>
+                <xslt description="Example XSLT Conversion" extension="-converted-example.xml" 
+                         xsltFile="/exampleconversion.xsl"/>
                 <log message="test log message"/>
               </perform>
               <otherwise>
@@ -48,7 +72,12 @@ The XML rule consists of the following level elements:
 * **<rules>**: element contains the individual rules.
 ** **<rule>**: This element is a child of the **rules** element. One or more rules can be defined for a ruleset. Each `rule` contains the following elements.
 *** **<when>**: This element defines the condition to match on.
+**** **<javaclass references="CLASS_NAME">**
 *** **<perform>**: This element is invoked when the condition is met.
+**** **<hint>**: This child element of **perform** is used to create a `hint`
+***** **<message>**: 
+***** **<link>**:
+**** **<xslt>**: This specifies how to transform the the specified XML file
 **** **<log>**: This child element of **perform** is used to log a message. It takes the attribute **message** to define the text message.
 *** The **<otherwise>** element is invoked when the condition is not met.
 
