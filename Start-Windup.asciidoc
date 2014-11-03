@@ -1,0 +1,30 @@
+= Start Windup
+
+* If you link:Install-Windup[downloaded and installed] the latest ZIP file distribution of Windup, `WINDUP_HOME` refers to the extracted `windup-distribution-2.0.0.<version>` folder.
+* If you link:Dev:-Execute-Windup-Built-from-Source[built Windup from source], `WINDUP_HOME` refers to the folder extracted from the `dist/target/windup-distribution-2.0.0-<version>.zip ZIP file located in the Windup source directory.
+
+1. Open a terminal and navigate to the `WINDUP_HOME/bin` directory
+
+2. Type the following command to start Windup:
++
+---------------------------------------------------------------------------
+For Linux:    WINDUP_HOME/bin $ ./windup
+For Windows:  C:\WINDUP_HOME\bin> windup
+---------------------------------------------------------------------------
+3. You are presented with the following prompt.
++
+---------------------------------------------------------------------------
+Using Windup at /home/username/windup-distribution-2.0.0.Beta4
+
+ _       ___           __          
+| |     / (_)___  ____/ /_  ______ 
+| | /| / / / __ \/ __  / / / / __ \
+| |/ |/ / / / / / /_/ / /_/ / /_/ /
+|__/|__/_/_/ /_/\__,_/\__,_/ .___/ 
+                          /_/      
+
+JBoss Windup, version [ 2.0.0.Beta4 ] - JBoss, by Red Hat, Inc. [ http://windup.jboss.org ]
+
+[windup-distribution-2.0.0.Beta4]$ 
+---------------------------------------------------------------------------
+
