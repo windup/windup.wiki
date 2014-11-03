@@ -16,13 +16,11 @@ rules for Windup 2.0.
 * link:Windup-Processing-Overview[Windup Processing Overview]
 * link:./Rules:-Rules-Execution-Lifecycle[Rules Execution Lifecycle]
 * link:./Rules:-Concepts-&-Philosophy[Concepts & Philosphy]
-
-== Create and Test Rules Using Java
-
 * link:./Rules:-Rule-Structure[Rule Structure]
-* link:./Rules:-Java-Rule-Addon-Tutorial[Create a Java-based Rule Addon]
 
-== Create and Test Rules Using XML
+== Create and Test Rules
+
+* link:./Rules:-Java-Rule-Addon-Tutorial[Create a Java-based Rule Addon]
 
 * link:./Rules:-Java-Rule-Addon-Tutorial[Create an XML-based Rule Addon]
 
