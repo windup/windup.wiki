@@ -15,7 +15,7 @@ FooModel inMemoryModel = fooModelService.create();
 
 ### Performance measurement
 ```java
-ExecutionStatistics.get().begin(&quot;Process-01&quot;);
+ExecutionStatistics.get().begin("Process-01");
 // ... your code to be timed goes here
-ExecutionStatistics.get().end(&quot;Process-01&quot;);
+ExecutionStatistics.get().end("Process-01");
 ```
