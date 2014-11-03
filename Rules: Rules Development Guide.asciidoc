@@ -20,9 +20,9 @@ rules for Windup 2.0.
 
 == Create and Test Rules
 
-* link:./Rules:-Java-Rule-Addon-Tutorial[Create a Java-based Rule Addon]
+* link:./Rules:-Rules:-Create-a-Java-based-Rule-Addon[Create a Java-based Rule Addon]
 
-* link:./Rules:-Java-Rule-Addon-Tutorial[Create an XML-based Rule Addon]
+* link:./Rules:-Create-an-XML-based-Rule-Addon[Create an XML-based Rule Addon]
 
 
 == Review the Report
