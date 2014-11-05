@@ -1,14 +1,18 @@
 Draft.
 
-== Windup configuration
+## Windup configuration
 
-=== Forge parameters
+### Forge commands and options
+Some Forge-related parameters are handled in `Bootstrap`, like `--install` and `--remove`.
 
-=== Windup core parameteres
 
-=== Custom Windup rulesets parameters
+### Windup options
+Other Options are implementations of [`WindupConfigurationOption`](http://windup.github.io/windup/docs/javadoc/2.0.0.Beta2/org/jboss/windup/config/WindupConfigurationOption.html).
 
-Options are implementations of [`WindupConfigurationOption`](http://windup.github.io/windup/docs/javadoc/2.0.0.Beta2/org/jboss/windup/config/WindupConfigurationOption.html). Examples:
-* InputPathOption
-* OutputPathOption
-* ScanPackagesOption
+### Windup core parameteres
+* `org.jboss.windup.exec.configuration.options.InputPathOption`
+* `org.jboss.windup.exec.configuration.options.OutputPathOption`
+
+### Custom Windup rulesets parameters
+Examples:
+* `org.jboss.windup.rules.apps.java.config.ScanPackagesOption`
