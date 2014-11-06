@@ -12,7 +12,7 @@ Just deploy the rexster addon by adding rexster addon into the dependencies
     })
 ```
 
-Then put some debug breakpoint in the specific phase of graph you are interested in and browse http://localhost:8182/ to enjoy the graph!
+Then put some debug breakpoint in the specific phase of graph you are interested in and browse http://localhost:8182/ to enjoy the graph! Username and password: rexster
 
 ### Running rexster when running windup
-Make sure rexster addon is deployed in the furnace and it will be accessible on http://localhost:8182/.
+Make sure rexster addon is deployed in the furnace and it will be accessible on http://localhost:8182/. Username and password: rexster
