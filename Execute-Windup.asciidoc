@@ -2,6 +2,8 @@
 
 _These instructions are for users who run Windup using the tool extracted from the ZIP download._
 
+IMPORTANT:: There is currently a bug in the parser that does not resolve the tilde (~) in a path name correctly. For now, you must fully spell out the complete path name when it is passed as an argument in the Windup command line. For example, use `/home/username/path-to-file` rather than `~/path-to-file`. For details, see https://issues.jboss.org/browse/WINDUP-305.
+
 == Prerequisites
 
 Before you begin, you must gather the following information.
