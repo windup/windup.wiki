@@ -1,18 +1,14 @@
-[[java-based-rules]]
-Java-based Rules
-~~~~~~~~~~~~~~~~
-TBD
+= How to Contribute
 
-[[groovy-based-rules]]
-Groovy-based Rules
-~~~~~~~~~~~~~~~~~~
-TBD
+== Contribute Rules
 
-[[contributing code]]
-Contributing Code - Git Workflow
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* link:./Rules:-Create-a-Java-based-Rule-Addon[Create a Java-based Rule Addon]
+* link:./Rules:-Create-a-Groovy-Rule-Addon[Create a Groovy Rule Addon]
+* link:./Rules:-Create-an-XML-Rule[Create an XML Rule]
 
-To contribute to Windup, link:https://github.com/windup/windup/fork[fork the "windup/windup" repository] to your own Git, clone your fork, commit your work on topic branches, and make pull requests.
+== Contribute Code - Git Workflow
+
+To contribute to the Windup code base, link:https://github.com/windup/windup/fork[fork the "windup/windup" repository] to your own Git, clone your fork, commit your work on topic branches, and make pull requests.
 
 If you don't have the Git client (`git`), get it from: <http://git-scm.com/>
 
