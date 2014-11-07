@@ -1,5 +1,7 @@
 = How to Contribute
 
+_OBSOLETE: I believe this page is obsolete and has been replaced by link:Get-Involved[Get Involved]_
+
 == Contribute Rules
 
 * link:./Rules:-Create-a-Java-based-Rule-Addon[Create a Java-based Rule Addon]
