@@ -1,0 +1,50 @@
+= Features of Windup 2.0
+
+* Shared Data Model
+** Enables Rules to Pass Findings to Other Rules
+** Enables Third Party Plugins to Interact with Other Plugins, Rules and Reports
+** Data Graph Organizes Findings To Be Searchable
+** Data Graph is Queryable 
+** It Enables Complex Rule Interaction
+
+* Extensibility
+** Plugin API to Inject Other Applications into Windup
+** Enable Interaction of Third Party Apps With The Data Graph
+** Means We Don’t Have To Invent Everything.
+
+* More powerful and complex Rules
+** Nested Rules to Handle More Complex Situations
+*** Rather than Writing A Very Complex XPATH or REGEX You Can Now Nest Simple Statements.
+** Interaction – Multiple Rules Linked In And/Or statements Allows:
+*** Classifications
+*** Work Estimates
+*** Multi-Element and Multi-Filing Targeting
+** Rules Are Simpler To Write As Well
+
+* Automation
+** Provide Automatic Migration of Some Elements
+** Integration with Forge
+*** Generates Project
+**** Libraries, Config Files
+** Rules Can Create Forge Inputs and Put Them Into Data Graph.
+** During Automation Phase These Will Be Processed To Produce New Project
+
+* Work Estimation
+** Work Estimation By Classification
+*** Lift and Shift
+*** Already Mapped - 
+*** Custom – Something Not Yet Mapped
+** Defines Effort By Difficulty and Type Of Effort
+*** Kinds of Skills Required
+*** Amount of Effort
+
+* Reports targeted for different audiences
+** IT Management
+*** Ranking of Applications By Cost of Migration
+** Project Management
+*** Work Estimation
+*** Work Type Categorization
+** Developers
+*** Eclipse Plugin
+*** In IDE Views of Code, Hints and Suggested Changes
+
