@@ -1,3 +1,5 @@
+= Java-based Rule Structure
+
 Windup rules are, at the base, built on top of a Java API (which is
 based on the OCPsoft Rewrite API). They resemble natural english
 sentences.
