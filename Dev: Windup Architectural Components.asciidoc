@@ -47,9 +47,14 @@ https://github.com/tinkerpop/blueprints/wiki.
 
 == Pipes
 
-A dataflow framework used to process graph data. It for the
+Pipes is a dataflow framework used to process graph data. It for the
 transformation of data from input to output. For more information, see:
 https://github.com/tinkerpop/pipes/wiki.
+
+== Rexster
+
+Rexster is a graph server that exposes any Blueprints graph through HTTP/REST and a binary protocol called RexPro. Rexster makes extensive use of Blueprints, Pipes, and Gremlin. For more information, see:
+https://github.com/tinkerpop/rexster/wiki.
 
 == OCPsoft Rewrite
 
