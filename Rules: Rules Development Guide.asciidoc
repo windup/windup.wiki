@@ -16,7 +16,6 @@ rules for Windup 2.0.
 * link:Windup-Processing-Overview[Windup Processing Overview]
 * link:./Rules:-Rules-Execution-Lifecycle[Rules Execution Lifecycle]
 * link:./Rules:-Concepts-&-Philosophy[Concepts & Philosphy]
-* link:./Rules:-Rule-Structure[Rule Structure]
 
 == Create and Test Java Rule Addons
 
@@ -25,7 +24,7 @@ rules for Windup 2.0.
 == Create and Test XML Rules
 
 * link:./Rules:-Create-an-XML-Rule[Create an XML Rule]
-
+* link:./Rules:-Java-based-Rule-Structure[Java-based Rule Structure]
 
 == Review the Report
 
