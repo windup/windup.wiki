@@ -1,4 +1,4 @@
-= Create a Java-based Rule Addon
+= Create a Basic Java-based Rule Addon
 
 You can create a rule addon using Java or XML. This topic describes how to create a rule addon using Java.
 
