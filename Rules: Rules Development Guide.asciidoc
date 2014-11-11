@@ -18,9 +18,11 @@ rules for Windup 2.0.
 * link:./Rules:-Concepts-&-Philosophy[Concepts & Philosphy]
 * link:./Rules:-Rule-Structure[Rule Structure]
 
-== Create and Test Rules
+== Create and Test Java Rule Addons
 
 * link:./Rules:-Create-a-Java-based-Rule-Addon[Create a Java-based Rule Addon]
+
+== Create and Test XML Rules
 
 * link:./Rules:-Create-an-XML-Rule[Create an XML Rule]
 
