@@ -36,7 +36,7 @@ If you plan to create Java-based rule addons, you must also do the following:
 
 == External Rule Examples
 
-* link:https://github.com/windup/windup-quickstarts[Review the quickstarts]
+* link:Review-the-Quickstarts[Review the Quickstarts]
 
 == Additional Help
 
