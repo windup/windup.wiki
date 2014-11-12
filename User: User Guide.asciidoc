@@ -9,5 +9,6 @@ Windup 2.0 to migrate Java applications or other components.
 * link:Install-Windup[Install Windup]
 * link:Execute-Windup[Execute Windup]
 * link:Review-the-Report[Review the Report]
+* link:User:-Try-Out-the-Quickstarts[Try Out the Quickstarts]
 * link:Report-an-Issue-with-Windup[Report Issues with Windup] 
 * link:Glossary[Glossary of Terms]
