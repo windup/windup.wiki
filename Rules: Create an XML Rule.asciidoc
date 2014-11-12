@@ -82,4 +82,34 @@ The XML rule consists of the following level elements:
 **** **<log>**: This child element of **perform** is used to log a message. It takes the attribute **message** to define the text message.
 *** The **<otherwise>** element is invoked when the condition is not met.
 
+== Add the Rule to Windup
 
+A Windup rule is installed simply by copying the rule to the appropriate Windup folder. Windup scans for rules in the following locations:
+
+WINDUP_HOME/rules/:: This is the Windup folder where you run the Windup executable. See link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable] for details.
+
+${user.home}/.windup/rules/:: This folder is created by Windup the first time you execute Windup.
++
+--------
+For Linux or Mac:   ~/.windup/rules/
+For Windows: "\Documents and Settings\USER_NAME\.windup\rules\"  -or-  "\Users\USER_NAME\.windup\rules\"
+--------
+
+== Test the XML Rule
+
+* If you have not started Windup, follow the instructions to link:-Start-Windup[start Windup].
+* Test the XML rule against your application file by running the `windup-migrate-app` command in the Windup console prompt.
++
+The command uses this syntax:
++
+--------
+windup-migrate-app [--sourceMode true] --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
+--------
+You should see the following result:
++
+--------
+***SUCCESS*** Windup report created: QUICKSTART_HOME/windup-reports-java/index.html
+--------
+For more information and examples of how to run Windup, see: link:-Execute-Windup[Execute Windup] 
+
+ 
