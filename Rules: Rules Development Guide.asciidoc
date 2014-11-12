@@ -27,7 +27,7 @@ If you plan to create Java-based rule addons, you must also do the following:
 
 == Create and Test XML Rules
 
-* link:./Rules:-Create-an-XML-Rule[Create an XML Rule]
+* link:./Rules:-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
 
 == Review the Report
 
