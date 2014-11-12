@@ -86,6 +86,7 @@ The XML rule consists of the following level elements:
 
 A Windup rule is installed simply by copying the rule to the appropriate Windup folder. Windup scans for rules in the following locations:
 
+
 WINDUP_HOME/rules/:: This is the Windup folder where you run the Windup executable. See link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable] for details.
 
 ${user.home}/.windup/rules/:: This folder is created by Windup the first time you execute Windup.
