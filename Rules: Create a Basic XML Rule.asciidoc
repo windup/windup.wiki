@@ -1,4 +1,4 @@
-= Create an XML Rule
+= Create a Basic XML Rule
 
 You can create a rule addon using Java or a rule using XML or Groovy. This topic describes how to create a rule using XML.
 
@@ -98,16 +98,18 @@ For Windows: "\Documents and Settings\USER_NAME\.windup\rules\"  -or-  "\Users\U
 
 == Test the XML Rule
 
-* If you have not started Windup, follow the instructions to link:-Start-Windup[start Windup].
-* Test the XML rule against your application file by running the `windup-migrate-app` command in the Windup console prompt.
-+
+NOTE: If you have not started Windup, follow the instructions to link:-Start-Windup[start Windup].
+
+Test the XML rule against your application file by running the `windup-migrate-app` command in the Windup console prompt. 
+
 The command uses this syntax:
-+
+
 --------
 windup-migrate-app [--sourceMode true] --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
 --------
+
 You should see the following result:
-+
+
 --------
 ***SUCCESS*** Windup report created: QUICKSTART_HOME/windup-reports-java/index.html
 --------
