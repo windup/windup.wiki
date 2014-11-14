@@ -58,7 +58,7 @@ public class ComputeArchivesSHA512 extends IteratingRuleProvider<ArchiveModel>
 ```
 
 
-## for( ... ){ if( ... ){ ... }; } - iteration with a condition
+## for( ... ){ if( ... ){ ... } } - iteration with a condition
 ```java
         return ConfigurationBuilder.begin()
         .addRule()
