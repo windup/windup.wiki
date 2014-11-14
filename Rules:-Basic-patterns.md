@@ -16,6 +16,34 @@ Example: [CopyJavaConfigToGraphRuleProvider](rules-java/src/main/java/org/jboss/
 ```
 
 
+## for( FooModel.class ){ ... } - Single iteration
+
+For simple iterations, `IteratingRuleProvider` can be used, which makes the `perform` a bit less verbose:
+
+```java
+public class ComputeArchivesSHA512 extends IteratingRuleProvider<ArchiveModel>
+{
+    public ConditionBuilder when() {
+        return Query.find(ArchiveModel.class);
+    }
+
+    // @formatter:off
+    public void perform( GraphRewrite event, EvaluationContext context, ArchiveModel archive ){
+        try( InputStream is = archive.asInputStream() ){
+            String hash = DigestUtils.sha512Hex(is);
+            archive.asVertex().setProperty(KEY_SHA512, hash);
+        }
+        catch( IOException e ){
+            throw new WindupException("Failed to read archive: " + archive.getFilePath() +
+                "\n    Due to: " + e.getMessage(), e);
+        }
+    }
+    // @formatter:on
+
+    @Override public String toStringPerform() { return this.getClass().getSimpleName(); }
+}
+```
+
 
 ## if( ... ){ for( ... ) } - conditional iteration
 ```java
