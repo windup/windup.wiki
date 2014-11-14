@@ -19,6 +19,14 @@ Example: [CopyJavaConfigToGraphRuleProvider](rules-java/src/main/java/org/jboss/
 
 ## if( ... ){ for( ... ) } - conditional iteration
 ```java
+        return ConfigurationBuilder.begin()
+        .addRule()
+        .when(
+            Query.find(ArchiveModel.class)
+        ).perform(
+            Iteration.over(ArchiveModel.class)
+                .perform( ... )
+        )
 ```
 
 
