@@ -22,7 +22,7 @@ Example: [CopyJavaConfigToGraphRuleProvider](rules-java/src/main/java/org/jboss/
 ```
 
 
-## for( ... ){ if( ... ) continue; } - iteration with a condition
+## for( ... ){ if( ... ){ ... }; } - iteration with a condition
 ```java
         return ConfigurationBuilder.begin()
         .addRule()
