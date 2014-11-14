@@ -22,7 +22,7 @@ Example: [CopyJavaConfigToGraphRuleProvider](rules-java/src/main/java/org/jboss/
         return ConfigurationBuilder.begin()
         .addRule()
         .when(
-            Query.find(ArchiveModel.class)
+            new GraphCondition(){ ... }
         ).perform(
             Iteration.over(ArchiveModel.class)
                 .perform( ... )
@@ -35,9 +35,10 @@ Example: [CopyJavaConfigToGraphRuleProvider](rules-java/src/main/java/org/jboss/
         return ConfigurationBuilder.begin()
         .addRule()
         .when(
+            // Stores all ArchiveModel's into variables stack, under that type.
             Query.find(ArchiveModel.class)
         ).perform(
-            Iteration.over(ArchiveModel.class)
+            Iteration.over(ArchiveModel.class) // Picks up ArchiveModel's from the varstack.
                 .when(new AbstractIterationFilter<ArchiveModel>(){
                     @Override
                     public boolean evaluate(GraphRewrite event, EvaluationContext context, ArchiveModel payload)
