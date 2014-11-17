@@ -1,7 +1,11 @@
+= Programmatically Access the Graph
+
+_Note: Needs update. This is out of date!_
+
 (Lower Level API, to cover cases not provided by high level API)
 
-Needs update.
 
+This topic describes how to to programmatically access or update graph data when you create a Java-based rule addon.
 
 [[querying-the-graph]]
 Querying the graph
@@ -27,7 +31,14 @@ but only on the vertices already stored in the the given *name* (used to
 begin query on the result of the other one) * *withProperty()* specify
 the property value of the given vertex
 
-The simple query can look like this:
+The following are examples of simple queries.
+
+Return a list of archives
+
+[source,java]
+----
+Query.find(ArchiveModel.class)
+----
 
 [source,java]
 ----
