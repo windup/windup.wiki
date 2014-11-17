@@ -23,6 +23,7 @@ If you plan to create Java-based rule addons, you must also do the following:
 == Create and Test Java Rule Addons
 
 * link:./Rules:-Java-based-Rule-Structure[Java-based Rule Structure]
+* link:./Rules:-Basic-patterns[Basic Rule Patterns]
 * link:./Rules:-Create-a-Basic-Java-based-Rule-Addon[Create a Basic Java-based Rule Addon]
 * link:./Rules:-Create-an-Advanced-Ruleset[Create an Advanced Ruleset]
 
