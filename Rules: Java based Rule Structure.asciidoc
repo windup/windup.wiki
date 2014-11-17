@@ -6,15 +6,13 @@ sentences.
 
 TODO:
 
-Howto for compound rules, nested rules, rules over multiple sources,
+How-to for compound rules, nested rules, rules over multiple sources,
 negative queries (not matched by anything).
 
-Rules:-Story-Points[How to estimate the migration effort with Story
+link:Rules:-Story-Points[How to estimate the migration effort with Story
 Points] https://issues.jboss.org/browse/WINDUP-255[WINDUP-255]
 
-[[rule-code-structure]]
-Rule code structure
-~~~~~~~~~~~~~~~~~~~
+== Rule Code Structure
 
 Rules are based on OCPsoft Rewrite. That is a framework for events
 processing, like HTTP requests redirects. Although, Windup has only one
@@ -55,9 +53,7 @@ it should be executed. More about phases Rules:-Phases[here].
 Rules consist of the _when_ part, the _perform_, the _otherwise_ part,
 and some others, all of which are optional.
 
-[[when]]
-when()
-^^^^^^^
+=== when()
 
 In the `.when()` part, the rule typically queries the graph, using the
 `Query` API. Results of the query are put on variables stack
@@ -71,9 +67,7 @@ Last noticable but important feature is the ability to use
 https://github.com/tinkerpop/gremlin/wiki[Gremlin] queries. See
 http://gremlindocs.com/[Gremlin docs] for reference manual.
 
-[[perform]]
-perform()
-^^^^^^^^^^
+=== perform()
 
 In the `.perform()` part, the rule typically scans the items of interest
 (Java files, XML files, querying services, ...), processes them, and
@@ -85,9 +79,8 @@ Rules:-Operations[Rules: Operations] for more info. Again, there are
 several convenient implementations for constructs like iteration
 (`Iteration`).
 
-[[iteration]]
-Iteration
-+++++++++
+==== Iteration
+
 
 [source,java]
 ----
@@ -108,26 +101,20 @@ Iteration
     .endIteration()
 ----
 
-[[nested-iterations]]
-Nested iterations
-+++++++++++++++++
+==== Nested iterations
 
 ---
 TBD
 ---
 
-[[otherwise-et-al.]]
-`.otherwise()` et al.
-^^^^^^^^^^^^^^^^^^^^^
+==== `.otherwise()` et al.
 
 Windup rules inherit the rule constructs from OCP Rewrite. For example,
 `.otherwise()` Gives you a chance to perform something in case the
 conditions in `.when()` return false (e.g. they do not match anything).
 For more information, see http://ocpsoft.org/rewrite/[OCP Rewrite web].
 
-[[metadata]]
-Metadata
-~~~~~~~~
+=== Metadata
 
 Rules can specify metadata. Currently, the only appearing in some rules,
 and not actually used, is `RuleMetadata.CATEGORY`.
@@ -140,9 +127,7 @@ and not actually used, is `RuleMetadata.CATEGORY`.
 `.withMetadata()` is basically putting key/value to a
 `Map<Object, Object>`.
 
-[[available-utilities]]
-Available utilities
-~~~~~~~~~~~~~~~~~~~
+== Available utilities
 
 For a list of what key services and constructs can be used in the rule,
-see Rules:-Available-Utilities[Rules: Available Utilities].
+see link:Rules:-Available-Utilities[Rules: Available Utilities].
