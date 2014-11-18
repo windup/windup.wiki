@@ -1,6 +1,6 @@
 = Windup Processing Overview
 
-_NOTE: This is a work-in-progress that has not yet been reviewed for accuracy!_ 
+_TODO: NOTE: This is a work-in-progress that has not yet been reviewed for accuracy!_ 
 
 Windup is a rule-based tool that allows users to write customized rules based on the needs, constructs, and custom APIs used in their applications. 
 
