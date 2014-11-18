@@ -46,11 +46,13 @@ public class ExampleRuleProvider extends WindupRuleProvider
 }
 ----
 
-== Rule Code Structure
+== Add Rule Code Structure
 
-Rules consist of the following:
+Like most rule-based frameworks, Windup rules consist of the following:
 
-Conditions: The .when limits execution of the rule to the  
+* Condition: This is the *when(condition)* that determines if the rule should execute.
+* Operation: This defines what to *perform()* if the condition is met.
+ 
 Rules consist of the _when_ part, the _perform_, the _otherwise_ part,
 and some others, all of which are optional.
 
