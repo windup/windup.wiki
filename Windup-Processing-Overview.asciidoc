@@ -16,7 +16,7 @@ Windup uses the http://www.tinkerpop.com/[TinkerPop] open source graph computing
 
 The next step in the process is the execution of the rules. The rules execute against the graph database model and communicate with each other using the model. Rules can not only query the graph database, but can also update the model with http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/reporting/config/Hint.html[Hint] text and other information based on the result of the rule execution. This allows rules to interact with other rules.
 
-== Generate Findings Based on the Rule Execution Finding
+== Generate Findings Based on the Rule Execution Results
 
 The final step in the process is the generation of reports and scripts. Data is pulled from the graph database model to generate the HTML reports. Windup can also generate scripts to automate migration processes based on the findings.
 
