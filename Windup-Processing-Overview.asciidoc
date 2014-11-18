@@ -8,6 +8,8 @@ The following is a very high level view of what happens within Windup when you e
 
 The first step in the process is to create a model of the application data. Windup analyzes the application, decompiles classes as needed, and uses a graph database to save the relations between the various components in the application. The purpose of this phase is to build the data model that can be accessed later in the process by the rules engine.
 
+Windup uses the TinkerPop open source graph computing framework backed by the Titan graph database. For more information about the TinkerPop and Titan, see link:./Dev:-Windup-Architectural-Components[Windup Architectural Components].
+
 == Execute the Rules Using the Graph Model 
 
 The next step in the process is the execution of the rules.The rules execute using the graph database model. Rules can not only query the graph database, but can also update the model with Hints and other information based on the result of the rule execution. This allows rules to interact with other rules.
