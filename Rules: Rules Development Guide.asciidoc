@@ -17,7 +17,7 @@ If you plan to create Java-based rule addons, you must also do the following:
 == Understand the Rule Processing
 
 * link:Windup-Processing-Overview[Windup Processing Overview]
-* link:./Rules:-Rules-Execution-Lifecycle[Rules Execution Lifecycle]
+* link:./Rules:-Rule-Execution-Lifecycle[Rule Execution Lifecycle]
 * link:./Rules:-Concepts-&-Philosophy[Concepts & Philosphy]
 
 == Create and Test Java Rule Addons
