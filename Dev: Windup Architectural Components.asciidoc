@@ -23,6 +23,11 @@ http://forge.jboss.org/document/run-forge-embedded.
 TinkerPop is an open source graph computing framework. For more
 information, see: http://www.tinkerpop.com/.
 
+== Titan
+
+Titan is a scalable graph database optimized for storing and querying graphs. 
+For more information, see: http://thinkaurelius.github.io/titan/.
+
 == Frames
 
 Frames represents graph data in the form of interrelated Java Objects or
