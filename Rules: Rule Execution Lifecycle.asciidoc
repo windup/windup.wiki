@@ -1,6 +1,6 @@
-= Rules Execution Lifecycle
+= Rule Execution Lifecycle
 
-== Rules Lifecycle
+== Rule Lifecycle
 
 Windup executes each rule in a single threaded mode. The following
 sections describe the phases of rule execution and how rules may specify
