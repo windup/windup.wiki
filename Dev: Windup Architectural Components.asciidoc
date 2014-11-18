@@ -26,7 +26,7 @@ information, see: http://www.tinkerpop.com/.
 == Titan
 
 Titan is a scalable graph database optimized for storing and querying graphs. 
-For more information, see: http://thinkaurelius.github.io/titan/.
+For more information, see: http://thinkaurelius.github.io/titan/ and https://github.com/thinkaurelius/titan/wiki/Beginner%27s-Guide.
 
 == Frames
 
