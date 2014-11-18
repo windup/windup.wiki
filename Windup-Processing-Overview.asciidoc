@@ -4,7 +4,7 @@ _NOTE: This is a work-in-progress that has not yet been reviewed for accuracy!_
 
 Windup is a rule-based tool that allows users to write customized rules based on the needs, constructs, and custom APIs used in their applications. 
 
-The following is a very high level view of what happens within Windup when you execute the tool against your application or archive.
+The following is a very high level overview of what happens within Windup when you execute the tool against your application or archive.
 
 == Build a Graph Model Using the Application Data Input
 
