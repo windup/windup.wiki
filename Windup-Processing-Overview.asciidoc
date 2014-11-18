@@ -2,12 +2,17 @@
 
 _NOTE: This is a work-in-progress that has not yet been reviewed for accuracy!_ 
 
-This section describes what happens within Windup when you execute the tool against your application or archive.
+The following is a very high level view of what happens within Windup when you execute the tool against your application or archive.
 
-The first step in the process is to create a model of the application data. Windup analyzes the application, decompiles classes as needed, and uses a graph database to save the relations between the various components in the application. The purpose of this phase is to build the data model that will be accessed later in the process by the rules engine.
+== Build a Graph Model Using the Application Data Input
 
-The next step in the process is the execution of the rules.The rules execute against the graph database model.
+The first step in the process is to create a model of the application data. Windup analyzes the application, decompiles classes as needed, and uses a graph database to save the relations between the various components in the application. The purpose of this phase is to build the data model that can be accessed later in the process by the rules engine.
 
-Possible Output:
-HTML
-Scripts
+== Execute the Rules Using the Graph Model 
+
+The next step in the process is the execution of the rules.The rules execute using the graph database model. Rules can not only query the graph database, but can also update the model with Hints and other information based on the result of the rule execution. This allows rules to interact with other rules.
+
+== Generate Findings Based on the Rule Execution Finding
+
+The final step in the process is the generation of reports and scripts. Data is pulled from the graph database model to generate the HTML reports. Windup can also generate scripts to automate migration processes based on the findings.
+
