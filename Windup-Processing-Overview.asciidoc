@@ -10,7 +10,8 @@ This topic misleading
 ** Extract data
 ** Find higher level constructs
 ** Report
-Rules are independent
+* Rules are independent
+* See link:./Rules:-Concepts-&-Philosophy
 --------
 
 
