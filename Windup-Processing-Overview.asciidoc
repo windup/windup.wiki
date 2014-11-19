@@ -15,7 +15,7 @@ This topic misleading
 * See link:./Rules:-Concepts-&-Philosophy
 --------
 
-Windup is a rule-based tool that allows users to write customized rules based on the needs, constructs, and custom APIs used in their applications. The Windup tool also uses its own core rules through all phases of the migration process. 
+Windup is a rule-based tool that allows users to write customized rules based on the needs, constructs, and custom APIs used in their applications. The Windup tool also executes its own core rules through all phases of the migration process. 
 
 The following is a very high level conceptual overview of what happens within Windup when you execute the tool against your application or archive.
 
