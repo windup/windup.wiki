@@ -2,8 +2,6 @@
 
 Draft
 
-_TODO:_ OZIZKA - What are we trying to convey here?
-
 == *Decompiler* API in general
 
 3 main use cases: dir, .class, .jar
