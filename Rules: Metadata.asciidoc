@@ -12,9 +12,9 @@ To control ordering, override `executeAfter()` and `executeBefore()`.
 
 To provide categorization for filtering, use `CATEGORY`.
 
-For the rules definition, Windup uses the OCPsoft Rewrite library. Whenever there is something Windup specific which can't be pulled to the upstream implementation, Windup resorts to putting data into a metadata hash map.
+For the rules definition, Windup uses the OCPsoft Rewrite library. Whenever there is something Windup specific which can't be pulled to the upstream implementation, Windup resorts to putting data into a metadata map.
 
-This hash map is typically not used by rule authors, unless they use a custom Windup extension (don't confuse that with custom Ruleset).
+This map is typically not used by rule authors, unless they use a custom Windup extension (don't confuse that with custom Ruleset).
 
 For it's metadata, Windup uses the keys defined in `RuleMetadata`:
 
