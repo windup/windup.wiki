@@ -1,6 +1,6 @@
 = Rule Execution Flow Patterns
 
-_TODO:_ OZIZKA - Can we go through this one?
+_TODO:_ OZIZKA - Can we go through this one? The first example looks like it doesn't even have a condition. So it's basically an 'if(true)'. Should we add another heading for just plain 'perform'?
 
 == if( ... ){ operation(); }  - single conditional operation
 
