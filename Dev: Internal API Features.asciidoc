@@ -1,7 +1,5 @@
 = Internal API Features
 
-_TODO:_ OZIZKA - can we go over this?
-
 == How to know what `RuleProvider` provided a `Rule`
 
 `Rule` implements `Context` which can keep metadata.
