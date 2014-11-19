@@ -1,0 +1,18 @@
+= About this Wiki
+
+== Purpose
+This wiki is a place to create Windup documentation in a collaborative manner, a bit wildly, on the fly.
+It is intended to reflect the state of the Windup source code master branch, however pages may get obsolete as the master changes quickly.
+
+== Areas of Interest
+
+The Wiki pages are divided into the following main areas of interest, which may often overlap. The page names use these prefixes:
+
+* *Dev: ...*: These pages are of interest to Windup core developers.
+* *Rules: ...*: These pages are of interest to rules developers.
+* *User: ...*: These pages that are of interest to Windup users.
+* no prefix: These pages that are also of interest to Windup users.
+
+== Markdown, AsciiDoc, or...?
+
+This Wiki uses AsciiDoc because it is capable of handling the publishing requirements and structural elements needed to draft articles and technical books. If you would like to contribute to the documentation, feel free to use your favorite Wiki language, however, it will ultimately be converted to AsciiDoc.
