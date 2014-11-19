@@ -8,7 +8,7 @@ Rules metadata are used for ordering, filtering, debugging and performance reaso
 
 == Metadata used by Windup
 
-To control ordering, override `executeAfter()` and `executeBefore()`.
+To control ordering, override `getExecuteAfter()` and `getExecuteBefore()`.
 
 [source,java]
 --------
