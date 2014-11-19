@@ -1,10 +1,13 @@
+= Create Custom Reports
+
 (draft)
 
-# Rules: Adding information to the Report
+_TODO:_ OZIZKA - Is this topic about how to create custom reports?
 
-## Adding information to existing reports
 
-## Creating a new report
+== Add Information to an Existing Report
+
+== Create a New Custom Report
 
 Something like `rules-java/src/main/resources/reports/templates/ignored_files.ftl` might be a good example.
 The report itself is created in CreateJavaIgnoredFilesReportRuleProvider.
