@@ -2,9 +2,11 @@
 
 Draft
 
-_TODO:_ OZIZKA - Can we review this?
+== The purpose of rules metadata
 
-The following information is stored as an array in the RuleMetadata:
+== Metadata used by Windup
+
+For it's metadata, Windup uses the keys defined in `RuleMetadata`:
 
 * http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/metadata/RuleMetadata.html#CATEGORY[CATEGORY]: Define which category the rule belongs to, which can be then used to filter the rules to execute (plus all those they depend on). Not implemented yet.
 * http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/metadata/RuleMetadata.html#ORIGIN[ORIGIN]: The rule origin
