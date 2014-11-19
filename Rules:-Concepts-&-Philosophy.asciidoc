@@ -8,8 +8,7 @@ Windup is a rule-based tool that allows users to write customized rules
 based on the needs, constructs, and custom APIs used in their
 applications.
 
-Individual rules should be decoupled, only expressing dependencies on
-each other, and "communicate" through the graph. Each rule will query
+Individual rules should be decoupled, only expressing what rules should precede and follow, and "communicate" through the graph. Each rule will query
 the graph database, use the results for locating the candidates of it's
 interests, process them, and then write the results to the graph
 database.
