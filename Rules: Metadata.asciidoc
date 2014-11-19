@@ -1,22 +1,32 @@
-= Rule Metadata
+= Rules Metadata
 
 Draft
 
 == The purpose of rules metadata
 
+Rules metadata are used for ordering, filtering, debugging and performance reasons.
+
+== Metadata used by Windup
+
+To control ordering, override `executeAfter()` and `executeBefore()`.
+
+To provide categorization for filtering, use `CATEGORY`.
+
 For the rules definition, Windup uses the OCPsoft Rewrite library. Whenever there is something Windup specific which can't be pulled to the upstream implementation, Windup resorts to putting data into a metadata hash map.
 
 This hash map is typically not used by rule authors, unless they use a custom Windup extension (don't confuse that with custom Ruleset).
 
-== Metadata used by Windup
-
 For it's metadata, Windup uses the keys defined in `RuleMetadata`:
 
 * http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/metadata/RuleMetadata.html#CATEGORY[CATEGORY]: Define which category the rule belongs to, which can be then used to filter the rules to execute (plus all those they depend on). Not implemented yet.
-* http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/metadata/RuleMetadata.html#ORIGIN[ORIGIN]: The rule origin
-* http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/metadata/RuleMetadata.html#[AUTO_COMMIT]: Whether to call commit after the rule executes
+
+* String http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/metadata/RuleMetadata.html#ORIGIN[ORIGIN]: The rule origin. Typically a class name.
+
+* http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/metadata/RuleMetadata.html#[AUTO_COMMIT]: Whether to call database `commit()` after the rule executes.
+
 * http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/metadata/RuleMetadata.html#TREAT_EXCEPTIONS_AS_FATAL[TREAT_EXCEPTIONS_AS_FATAL]: If all Exceptions from this Rule are to be treated as fatal.
-* http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/metadata/RuleMetadata.html#RULE_PROVIDER[RULE_PROVIDER]: The WindupRuleProvider that originated the rule. This is used internally, not to be specified by rule author.
+
+* http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/metadata/RuleMetadata.html#RULE_PROVIDER[RULE_PROVIDER]: The `WindupRuleProvider` that originated the rule. This is used internally, not to be specified by rule author.
 
 You can find out more information about rule metadata here: http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/metadata/RuleMetadata.html[RuleMetadata] Javadoc. 
 
@@ -49,4 +59,11 @@ In case you want to apply the same metadata to all rules in some `RuleProvider`,
     }
 --------
 
-http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/WindupRulesetMetadata.html[WindupRulesetMetadata] Javadoc
+
+= Ruleset metadata
+
+Ruleset metadata cover the whole Ruleset, not individual rules.
+For ruleset metadata, unlike rules, Windup uses a type-safe interface `WindupRulesetMetadata`
+(see http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/WindupRulesetMetadata.html[javadoc]).
+
+
