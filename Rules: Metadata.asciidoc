@@ -66,4 +66,4 @@ Ruleset metadata cover the whole Ruleset, not individual rules.
 For ruleset metadata, unlike rules, Windup uses a type-safe interface `WindupRulesetMetadata`
 (see http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/WindupRulesetMetadata.html[javadoc]).
 
-
+Currently, it only defines Ruleset ID.
