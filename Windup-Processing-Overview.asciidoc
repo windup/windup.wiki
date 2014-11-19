@@ -2,6 +2,18 @@
 
 _TODO:_ - NOTE: This is a work-in-progress that has not yet been reviewed for accuracy!
 
+Comments from OZIZKA: 
+--------
+This topic misleading
+* Windup executes rules in some predetermined
+* 3 types of rules or phases
+** Extract data
+** Find higher level constructs
+** Report
+Rules are independent
+--------
+
+
 Windup is a rule-based tool that allows users to write customized rules based on the needs, constructs, and custom APIs used in their applications. 
 
 The following is a very high level overview of what happens within Windup when you execute the tool against your application or archive.
