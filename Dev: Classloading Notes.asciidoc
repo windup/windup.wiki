@@ -2,8 +2,7 @@
 
 Draft - _Page contains temporary notes, to be edited._
 
-_TODO:_ OZIZKA - Is this about finding classes in application archives and folders?
-No: it's for core developers 
+This covers the specific situations when the Windup core developer needs to look up certain runtime classes. Does not relate to rules authoring.
 
 
 == Finding classes
