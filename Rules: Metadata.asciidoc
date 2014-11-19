@@ -15,13 +15,19 @@ The following information is stored as an array in the RuleMetadata:
 You can find out more information about rule metadata here: http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/metadata/RuleMetadata.html[RuleMetadata] Javadoc. 
 
 
-== Define RuleMetadata
+== How to define rule metadata and rule ID
 
-The RuleMetadata is defined using the ??? 
+The `RuleMetadata` is defined using the `.withMetadata(Object key, Object value)`.
 
 [source,java]
 --------
-TBD - I think this is already in some page about rules creation.
+            .addRule()
+            .when(...)
+            .perform(...)
+            .withId("CheckArchivesWithVictims")
+            .withMetadata(RuleMetadata.CATEGORY, ...)
 --------
+
+
 
 http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/WindupRulesetMetadata.html[WindupRulesetMetadata] Javadoc
