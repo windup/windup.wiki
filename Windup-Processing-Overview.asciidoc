@@ -1,19 +1,6 @@
 = Windup Processing Overview
 
-_TODO:_ - NOTE: This is a work-in-progress that has not yet been reviewed for accuracy!
-
-Comments from OZIZKA: 
---------
-This topic misleading
-* rules are involved in all phases of the process
-* Windup executes rules in some predetermined manner
-* There are 3 phases for rules 
-** Extract data
-** Find higher level constructs
-** Report
-* Rules are independent
-* See link:./Rules:-Concepts-&-Philosophy
---------
+_TODO: OZIZKA needs to review this._
 
 Windup is a rule-based tool that allows users to write customized rules based on the needs, constructs, and custom APIs used in their applications. The Windup tool also executes its own core rules through all phases of the migration process. 
 
@@ -27,7 +14,7 @@ For more information about the graph database components, see link:./Dev:-Windup
 
 == Application Migration
 
-The next step in the process is the execution of the migration rules. The rules do not execute against the application input files. Instead, they execute against the graph database model. Because rules are independent and decoupled, they also communicate with each other using the graph database model. Rules can not only query the graph database, but can also update the model with http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/reporting/config/Hint.html[Hint] text and other information based on the result of the rule execution. This allows rules to easily interact with other rules and enables the creation of very complex rule creation.
+The next step in the process is the execution of the migration rules. The rules do not execute against the application input files. Instead, they execute against the graph database model. Because rules are independent and decoupled, they also communicate with each other using the graph database model. Rules can not only query the graph database, but can also update the data model findings and other information based on the result of the rule execution. Rules can also update the data model with http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/reporting/config/Hint.html[Hint] text to be used for reporting purposes. This allows rules to easily interact with other rules and enables the creation of very complex rules.
 
 == Generate Findings Based on the Rule Execution Results
 
