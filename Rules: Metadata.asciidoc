@@ -34,6 +34,19 @@ The `RuleMetadata` is defined using the `.withMetadata(Object key, Object value)
             .withMetadata(RuleMetadata.CATEGORY, ...)
 --------
 
+In case you want to apply the same metadata to all rules in some `RuleProvider`, override it's `enhanceMetadata()` method. The default implementations sets `CATEGORY` to "Uncategorized", `ORIGIN` to it's class'es name, and `RULE_PROVIDER` to the `RuleProvider` object:
 
+[source,java]
+--------
+    public void enhanceMetadata(Context context)
+    {
+        if (!context.containsKey(RuleMetadata.CATEGORY))
+            context.put(RuleMetadata.CATEGORY, "Uncategorized");
+        if (!context.containsKey(RuleMetadata.ORIGIN))
+            context.put(RuleMetadata.ORIGIN, this.getClass().getName());
+        if (!context.containsKey(RuleMetadata.RULE_PROVIDER))
+            context.put(RuleMetadata.RULE_PROVIDER, this);
+    }
+--------
 
 http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/WindupRulesetMetadata.html[WindupRulesetMetadata] Javadoc
