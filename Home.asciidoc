@@ -24,10 +24,10 @@ IMPORTANT:: There is currently a bug in the parser that does not resolve the til
 Windup documentation is organized into guides that target specific
 audiences.
 
-* link:./User:-User-Guide[Windup User Guide]:
+* link:./User-Guide[Windup User Guide]:
 This guide is for engineers, consultants, or others who plan to use
 Windup to migrate applications or other components.
-* link:./Rules:-Rules-Development-Guide[Windup Rules Development Guide]: 
+* link:./Rules-Development-Guide[Windup Rules Development Guide]: 
 This guide provides details for developers, consultants, and others 
 who plan to create custom rule add-ons for the Windup 2.0 project.
 * link:./Dev:-Windup-Development-Guide[Windup Core Development Guide]: 
