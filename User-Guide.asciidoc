@@ -1,6 +1,4 @@
-[[user-guide]]
-Windup User Guide
-~~~~~~~~~~~~~~~~~
+= Windup User Guide
 
 This guide is for engineers, consultants, or others who plan to use 
 Windup 2.0 to migrate Java applications or other components.
