@@ -5,6 +5,7 @@ _TODO:_ - NOTE: This is a work-in-progress that has not yet been reviewed for ac
 Comments from OZIZKA: 
 --------
 This topic misleading
+* rules are involved in all phases 
 * Windup executes rules in some predetermined
 * 3 types of rules or phases
 ** Extract data
