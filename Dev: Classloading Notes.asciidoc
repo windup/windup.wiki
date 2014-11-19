@@ -3,6 +3,7 @@
 Draft - _Page contains temporary notes, to be edited._
 
 _TODO:_ OZIZKA - Is this about finding classes in application archives and folders?
+No: it's for core developers 
 
 
 == Finding classes
