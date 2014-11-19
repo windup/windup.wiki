@@ -10,11 +10,28 @@ Rules metadata are used for ordering, filtering, debugging and performance reaso
 
 To control ordering, override `executeAfter()` and `executeBefore()`.
 
+[source,java]
+--------
+public class MyRules extends WindupRuleProvider
+{
+    public List<Class<? extends WindupRuleProvider>> getExecuteAfter() {
+        return asClassList(UpdateVictimsDbRules.class, ComputeArchivesSHA512.class);
+    }
+--------
+
+
+To specify the rule ID, use `.withId("...")`.
+
+[source,java]
+--------
+            .addRule()
+            .perform(...)
+            .withId("CheckArchivesWithVictims")
+--------
+
+
+For other metadata, either use `.withMetadata()` or override `enhanceMetadata()`.
 To provide categorization for filtering, use `CATEGORY`.
-
-For the rules definition, Windup uses the OCPsoft Rewrite library. Whenever there is something Windup specific which can't be pulled to the upstream implementation, Windup resorts to putting data into a metadata map.
-
-This map is typically not used by rule authors, unless they use a custom Windup extension (don't confuse that with custom Ruleset).
 
 For it's metadata, Windup uses the keys defined in `RuleMetadata`:
 
@@ -31,7 +48,7 @@ For it's metadata, Windup uses the keys defined in `RuleMetadata`:
 You can find out more information about rule metadata here: http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/metadata/RuleMetadata.html[RuleMetadata] Javadoc. 
 
 
-== How to define rule metadata and rule ID
+== How to define rule metadata
 
 The `RuleMetadata` is defined using the `.withMetadata(Object key, Object value)`.
 
@@ -48,16 +65,23 @@ In case you want to apply the same metadata to all rules in some `RuleProvider`,
 
 [source,java]
 --------
-    public void enhanceMetadata(Context context)
-    {
-        if (!context.containsKey(RuleMetadata.CATEGORY))
+public class MyRules extends WindupRuleProvider
+{
+    public void enhanceMetadata(Context context) {
+        if( ! context.containsKey(RuleMetadata.CATEGORY) )
             context.put(RuleMetadata.CATEGORY, "Uncategorized");
-        if (!context.containsKey(RuleMetadata.ORIGIN))
+        if( ! context.containsKey(RuleMetadata.ORIGIN) )
             context.put(RuleMetadata.ORIGIN, this.getClass().getName());
-        if (!context.containsKey(RuleMetadata.RULE_PROVIDER))
+        if( ! context.containsKey(RuleMetadata.RULE_PROVIDER) )
             context.put(RuleMetadata.RULE_PROVIDER, this);
     }
 --------
+
+=== Why a Map?
+
+For the rules definition, Windup uses the OCPsoft Rewrite library. Whenever there is something Windup specific which can't be pulled to the upstream implementation, Windup resorts to putting data into a metadata map.
+
+This map is typically not used by rule authors, unless they use a custom Windup extension (don't confuse that with custom Ruleset).
 
 
 = Ruleset metadata
