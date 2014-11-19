@@ -5,9 +5,9 @@ _TODO:_ - NOTE: This is a work-in-progress that has not yet been reviewed for ac
 Comments from OZIZKA: 
 --------
 This topic misleading
-* rules are involved in all phases 
-* Windup executes rules in some predetermined
-* 3 types of rules or phases
+* rules are involved in all phases of the process
+* Windup executes rules in some predetermined manner
+* There are 3 phases for rules 
 ** Extract data
 ** Find higher level constructs
 ** Report
@@ -15,20 +15,19 @@ This topic misleading
 * See link:./Rules:-Concepts-&-Philosophy
 --------
 
+Windup is a rule-based tool that allows users to write customized rules based on the needs, constructs, and custom APIs used in their applications. The Windup tool also uses its own core rules through all phases of the migration process. 
 
-Windup is a rule-based tool that allows users to write customized rules based on the needs, constructs, and custom APIs used in their applications. 
+The following is a very high level conceptual overview of what happens within Windup when you execute the tool against your application or archive.
 
-The following is a very high level overview of what happens within Windup when you execute the tool against your application or archive.
+== Discovery Phase
 
-== Build a Graph Model Using the Application Data Input
+Wnen you run the `windup-migrate-app` command, Windup executes its own core rules to analyze the application inputs, extract files from archives, and decompile classes. Windup then builds a datamodel, storing component data and relationships in a graph database, which can then be queried and updated as needed by the migration rules and for reporting purposes.
 
-The first step in the process is to create a model of the application data. Windup analyzes the application, decompiles classes as needed, and uses a graph database to save the relations between the various components in the application. The purpose of this phase is to build the data model that can be accessed later in the process by the rules engine.
+For more information about the graph database components, see link:./Dev:-Windup-Architectural-Components[Windup Architectural Components].
 
-Windup uses the http://www.tinkerpop.com/[TinkerPop] open source graph computing framework backed by the http://thinkaurelius.github.io/titan/[Titan] graph database. It also uses https://github.com/tinkerpop/frames/wiki[TinkerPop Frames], which represents graph data in the form interrelated Java Objects or a collection of annotated Java Interfaces. https://github.com/tinkerpop/blueprints/wiki[TinkerPop BluePrint], an industry standard API used to access graph databases, can also be used to access the model. For more information about these components, see link:./Dev:-Windup-Architectural-Components[Windup Architectural Components].
+== Application Migration
 
-== Execute the Rules Using the Graph Model 
-
-The next step in the process is the execution of the rules. The rules execute against the graph database model and communicate with each other using the model. Rules can not only query the graph database, but can also update the model with http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/reporting/config/Hint.html[Hint] text and other information based on the result of the rule execution. This allows rules to interact with other rules.
+The next step in the process is the execution of the migration rules. The rules do not execute against the application input files. Instead, they execute against the graph database model. Because rules are independent and decoupled, they also communicate with each other using the graph database model. Rules can not only query the graph database, but can also update the model with http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/reporting/config/Hint.html[Hint] text and other information based on the result of the rule execution. This allows rules to easily interact with other rules.
 
 == Generate Findings Based on the Rule Execution Results
 
