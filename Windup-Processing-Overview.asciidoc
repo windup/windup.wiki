@@ -27,7 +27,7 @@ For more information about the graph database components, see link:./Dev:-Windup
 
 == Application Migration
 
-The next step in the process is the execution of the migration rules. The rules do not execute against the application input files. Instead, they execute against the graph database model. Because rules are independent and decoupled, they also communicate with each other using the graph database model. Rules can not only query the graph database, but can also update the model with http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/reporting/config/Hint.html[Hint] text and other information based on the result of the rule execution. This allows rules to easily interact with other rules.
+The next step in the process is the execution of the migration rules. The rules do not execute against the application input files. Instead, they execute against the graph database model. Because rules are independent and decoupled, they also communicate with each other using the graph database model. Rules can not only query the graph database, but can also update the model with http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/reporting/config/Hint.html[Hint] text and other information based on the result of the rule execution. This allows rules to easily interact with other rules and enables the creation of very complex rule creation.
 
 == Generate Findings Based on the Rule Execution Results
 
