@@ -23,7 +23,7 @@ Check back later for details about how to contribute rules to the Windup
 project. 
 
 For more information about how to contribute rules to the Windup
-project, see the link:Rules:-Rules-Development-Guide[Rules Development Guide].
+project, see the link:Rules-Development-Guide[Rules Development Guide].
 
 == Contribute to the Project Source Code
 
