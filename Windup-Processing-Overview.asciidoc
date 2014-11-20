@@ -23,5 +23,14 @@ The Windup distribution contains a large number of migration rules, but in some 
 
 == Generate Findings Based on the Rule Execution Results
 
-The final step in the process is the generation of reports and scripts. Data is pulled from the graph database model to generate the HTML reports. Windup can also generate scripts to automate migration processes based on the findings.
+The final step in the process is to pull data from the graph database model to generate of reports and optionally generate scripts. Again, Windup uses rules to generate the final output.
+
+By default, Windup generates the following reports at the end of the application migration process. The reports are located in the `reports/` subdirectory of the output report path specified when you execute Windup:
+
+* Application Report: This report provides a summary of the total estimated effort, or link:Glossary#Story_Point[story points], that are required for the migration. It also provides a detailed list of issues and suggested changes, broken down by archive or folder. 
+* RuleProvider report: This is a detailed listing of the rule providers that fired when running Windup and whether any errors occurred.
+* Additional reports are generated that provide detailed line-by-line migration tips for individual files. 
+
+
+Windup can also generate scripts to automate migration processes based on the findings. For example, some configuration files are easily mapped and can be automatically generated as part of the migration process.
 
