@@ -10,11 +10,16 @@ The following is a very high level conceptual overview of what happens within Wi
 
 Wnen you run the `windup-migrate-app` command, Windup executes its own core rules to analyze the application inputs, extract files from archives, and decompile classes. Windup then builds a datamodel, storing component data and relationships in a graph database, which can then be queried and updated as needed by the migration rules and for reporting purposes.
 
-For more information about the graph database components, see link:./Dev:-Windup-Architectural-Components[Windup Architectural Components].
+For more information about the graph database components, see link:Dev:-Windup-Architectural-Components[Windup Architectural Components].
 
 == Application Migration
 
 The next step in the process is the execution of the migration rules. The rules do not execute against the application input files. Instead, they execute against the graph database model. Because rules are independent and decoupled, they also communicate with each other using the graph database model. Rules can not only query the graph database, but can also update the data model findings and other information based on the result of the rule execution. Rules can also update the data model with http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/reporting/config/Hint.html[Hint] text to be used for reporting purposes. This allows rules to easily interact with other rules and enables the creation of very complex rules.
+
+The Windup distribution contains a large number of migration rules, but in some cases, you may need to create additional custom rules for your specific implementation. Windup's architecture allows you to create Java-based rule addons or XML rules and add easily add them to Windup. Custom rule creation is covered in the following sections:
+
+* link:Rules-Development-Guide#create-and-test-java-rule-addons[Create and Test Java Rule Addons]
+* link:Rules-Development-Guide#create-and-test-xml-rules[Create and Test XML Rules
 
 == Generate Findings Based on the Rule Execution Results
 
