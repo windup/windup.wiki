@@ -4,14 +4,13 @@
 
 When you execute Windup, the report is generated in the `OUTPUT_REPORT_DIRECTORY` you specify for the `--output` argument in the command line. This output directory contains the following files and subdirectories:
 
-        OUTPUT_REPORT_DIRECTORY
-            graph/
-            renderedGraph/
-            reports/
-            stats/
-            index.html
+* `index.html`: This is the landing page for the report.
+* `archives/`: Contains the archives extracted from the application
+* `graph/`: Contains binary graph database files
+* `reports/`: This directory contains the generated HTML report files
+* `stats/`: Contains Windup performance statistics
 
-Note:: The examples below use the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[test-files/jee-example-app-1.0.0.ear] located in the Windup GitHub source repository for input and specify the `com.acme` and `org.apache` package name prefixes to scan. For example:
+The examples below use the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[test-files/jee-example-app-1.0.0.ear] located in the Windup GitHub source repository for input and specify the `com.acme` and `org.apache` package name prefixes to scan. For example:
 
         windup-migrate-app --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --packages com.acme org.apache
 
