@@ -19,7 +19,7 @@ The next step in the process is the execution of the migration rules. The rules 
 The Windup distribution contains a large number of migration rules, but in some cases, you may need to create additional custom rules for your specific implementation. Windup's architecture allows you to create Java-based rule addons or XML rules and add easily add them to Windup. Custom rule creation is covered in the following sections:
 
 * link:Rules-Development-Guide#create-and-test-java-rule-addons[Create and Test Java Rule Addons]
-* link:Rules-Development-Guide#create-and-test-xml-rules[Create and Test XML Rules
+* link:Rules-Development-Guide#create-and-test-xml-rules[Create and Test XML Rules]
 
 == Generate Findings Based on the Rule Execution Results
 
