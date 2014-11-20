@@ -12,7 +12,7 @@ rules for Windup 2.0.
 If you plan to create Java-based rule addons, you must also do the following:
 
 * link:./Install-and-Configure-Maven[Install and Configure Maven]
-* Review the latest link:http://windup.github.io/windup/docs/javadoc/latest/[Windup API JavaDoc reference]
+* link:http://windup.github.io/windup/docs/javadoc/latest/[Windup API JavaDoc reference]: The JavaDoc can serve as a reference for creating Java-based rule addons.
 
 == Understand the Rule Processing
 
