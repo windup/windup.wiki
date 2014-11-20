@@ -1,7 +1,5 @@
 = Review the Report
 
-This page is under construction. Check back later for more information!
-
 == About the Report
 
 When you execute Windup, the report is generated in the `OUTPUT_REPORT_DIRECTORY` you specify for the `--output` argument in the command line. This output directory contains the following files and subdirectories:
