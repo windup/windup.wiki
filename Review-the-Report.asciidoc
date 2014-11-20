@@ -13,13 +13,13 @@ When you execute Windup, the report is generated in the `OUTPUT_REPORT_DIRECTORY
             stats/
             index.html
 
-Note:: The report output examples below use the `test-files/jee-example-app-1.0.0.ear` located in the Windup GitHub source repository and specify the `com.acme` and `org.apache` packages. For example:
+Note:: The report output examples below use the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[test-files/jee-example-app-1.0.0.ear] located in the Windup GitHub source repository and specify the `com.acme` and `org.apache` packages. For example:
 
         windup-migrate-app --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --packages com.acme org.apache
 
 == Open the Report
 
-Use your favorite browser to open the `index.html` file located in that output report directory. You should see something like the following:
+Use your favorite browser to open the `index.html` file located in the output report directory. You should see something like the following:
 
 image:images/report-index-page.png[Report Index Page, 500]
 
