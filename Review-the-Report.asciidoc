@@ -90,3 +90,12 @@ Explore the Windup `OUTPUT_REPORT_DIRECTORY/reports` folder to find additional r
 The `OUTPUT_REPORT_DIRECTORY/reports/ruleproviders.html` page provides the list of rule providers that executed when running the Windup migration command against the application.
 
 image:images/report-javaee-ear-ruleprovider.png[RuleProvider Report, 500]
+
+=== Rule Provider Execution Report
+
+The `OUTPUT_REPORT_DIRECTORY/reports/ruleproviders.html` page provides the list of rule providers that executed when running the Windup migration command against the application.
+
+=== Individual File Analysis Reports
+
+You can directly access the the file analysis report pages by browsing for them by name in the `OUTPUT_REPORT_DIRECTORY/reports/`. 
+
