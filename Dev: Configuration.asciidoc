@@ -1,6 +1,4 @@
-= Windup configuration
-
-_TODO:_ OZIZKA: What is the intent of this page?
+= How Windup configuration is processed
 
 There are three groups of arguments for Windup.
 
