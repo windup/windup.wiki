@@ -12,8 +12,7 @@ Forge parameters are those which treat addons, like, `addon-install` and `addon-
 
 There are only few core args: `--input`, `--output`, `--offline`. TODO: Link.
 
-The other parameters are made available to Windup rules, based on their definition using a special API.
-This page describes that API.
+The other parameters are made available to Windup rules, based on their definition link:https://github.com/windup/windup/wiki/Rules:-Configuration[using a special API].
 
 === The sequence of arguments processing
 
