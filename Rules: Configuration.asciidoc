@@ -1,6 +1,4 @@
-_TODO:_  OZIZKA: Not sure I understand this document.
-
-SGILDA: The rule authors will need to know how to pass configuration from user input to the rules. This page is about that.
+_How to pass configuration from user input to the rules._
 
 
 == Configuration of Custom Rules 
