@@ -2,7 +2,25 @@
 
 _TODO:_ OZIZKA: What is the intent of this page?
 
-Draft.
+There are three groups of arguments for Windup.
+
+* Forge parameters,
+* Windup core parameters,
+* Rule parameters
+
+Forge parameters are those which treat addons, like, `addon-install` and `addon-remove`. TODO: Link
+
+There are only few core args: `--input`, `--output`, `--offline`. TODO: Link.
+
+The other parameters are made available to Windup rules, based on their definition using a special API.
+This page describes that API.
+
+=== The sequence of arguments processing
+
+TODO: Links to classes.
+
+When the user runs ./windup, the `Bootstrap` class catches those args which are for forge, and processes it.
+The other arguments are passed to Windup. Then Windup core process all the parameters, and "distributes them to the right place". And when it comes to executing some rule, it asks for that argument at that place.
 
 
 == Forge commands and options
@@ -10,7 +28,7 @@ Some Forge-related parameters are handled in `Bootstrap`, like `--install` and `
 
 
 == Windup options
-Other Options are implementations of http://windup.github.io/windup/docs/javadoc/2.0.0.Beta2/org/jboss/windup/config/WindupConfigurationOption.html[WindupConfigurationOption].
+Other options are implementations of http://windup.github.io/windup/docs/javadoc/2.0.0.Beta2/org/jboss/windup/config/WindupConfigurationOption.html[WindupConfigurationOption].
   
 Check link:Rules:-Configuration[Rules: Configuration] for more info.
 
