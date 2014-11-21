@@ -3,7 +3,7 @@ _TODO:_  OZIZKA: Not sure I understand this document.
 SGILDA: The rule authors will need to know how to pass configuration from user input to the rules. This page is about that.
 
 
-== Custom Rules Configuration
+== Configuration of Custom Rules 
 
 The rules can be parametrized by user input (e.g. from a command line argument, like `--packages`).
 When creating a custom rule, you might need to allow the user to change the rule's behavior, or need some input from the user, like, a path to some directory, or address of some online service. This page shows how.
