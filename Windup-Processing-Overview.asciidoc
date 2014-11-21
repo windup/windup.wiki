@@ -1,20 +1,20 @@
 = Windup Processing Overview
 
-_TODO: OZIZKA needs to review this._
+**.EDITED**
 
-Windup is a rule-based migration tool that allows users to write customized rules to match custom APIs and technologies used in their applications, high-level design constructs and other specific needs. The Windup tool also executes its own core rules through all phases of the migration process. 
+Windup is a rule-based migration tool that allows you to write customized rules to analyze the APIs, technologies, and architectures used by the applications you plan to migrate. The Windup tool also executes its own core rules through all phases of the migration process. 
 
 The following is a high level conceptual overview of what happens within Windup when you execute the tool against your application or archive.
 
 == Discovery Phase
 
-Wnen you run the `windup-migrate-app` command, Windup executes its own core rules to extract files from archives, decompile classes, and analyze the application. During that, Windup builds a datamodel, storing component data and relationships in a graph database, which can then be queried and updated as needed by the migration rules and for reporting purposes.
+Wnen you run the `windup-migrate-app` command, Windup executes its own core rules to extract files from archives, decompile classes, and analyze the application. In this phase, Windup builds a datamodel, storing component data and relationships in a graph database, which can then be queried and updated as needed by the migration rules and for reporting purposes.
 
 For more information about the graph database components, see link:Dev:-Windup-Architectural-Components[Windup Architectural Components].
 
 == Application Migration
 
-The next step in the process is the execution of the migration rules. In this phase, the rules typically do not execute against the application input files. Instead, they execute against the graph database model. The rules are independent and decoupled. They communicate with each other using the graph database model. Besides querying the graph database, rules can also update the data model with information based on the result of the rule execution. This allows rules to easily interact with other rules and enables the creation of very complex rules.
+The next step in the process is the execution of the migration rules. In this phase, the rules typically do not execute against the application input files. Instead, they execute against the graph database model. Windup rules are independent and decoupled and they communicate with each other using the graph database model. Rules query the graph database to obtain information needed to test the rule condition. They also update the data model with information based on the result of the rule execution. This allows rules to easily interact with other rules and enables the creation of very complex rules.
 
 The Windup distribution contains a large number of migration rules, but in some cases, you may need to create additional custom rules for your specific implementation. Windup's architecture allows you to create Java-based rule addons or XML rules and add easily add them to Windup. Custom rule creation is covered in the following sections:
 
