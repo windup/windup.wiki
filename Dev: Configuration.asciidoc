@@ -38,6 +38,7 @@ The other parameters are made available to Windup rules, based on their definiti
 Each option is an implementations of http://windup.github.io/windup/docs/javadoc/2.0.0.Beta2/org/jboss/windup/config/WindupConfigurationOption.html[WindupConfigurationOption].
   
 Examples:
+
 * `org.jboss.windup.rules.apps.java.config.ScanPackagesOption`
 * `org.jboss.windup.rules.apps.java.config.ExcludePackagesOption`
 * `org.jboss.windup.rules.apps.java.config.SourceModeOption`
