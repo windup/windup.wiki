@@ -13,14 +13,14 @@ There are these groups of arguments for Windup:
 Forge related parameters are those which treat addons and affect Forge execution mode:
 
 * --install
---remove
---list
---addonDir
---immutableAddonDir
---batchMode
---evaluate
---debug
---version
+* --remove
+* --list
+* --addonDir
+* --immutableAddonDir
+* --batchMode
+* --evaluate
+* --debug
+* --version
 
 They are handled in `Bootstrap` class.
 
