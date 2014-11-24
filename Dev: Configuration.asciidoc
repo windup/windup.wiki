@@ -31,6 +31,7 @@ There are only few core parameters:
 * `--output` - `OutputPathOption`
 * `--offline` - `OfflineModeOption`
 * `--userRules` - `UserRulesDirectoryOption`
+* `--userIgnoreFiles` - `UserIgnoreFilesOption`
 
 ==== Custom parameters for rules
 The other parameters are made available to Windup rules, based on their definition using a special API - check link:./Rules:-Configuration[Rules: Configuration] for more info.
