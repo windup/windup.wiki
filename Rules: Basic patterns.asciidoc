@@ -1,5 +1,7 @@
 = Rule Execution Flow Patterns
 
+SGILDA: Needs some links to github to the respective example files.
+
 == operation();  - single operation
 
 When no iteration or condition is needed.
