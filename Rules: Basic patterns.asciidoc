@@ -1,8 +1,8 @@
 = Rule Execution Flow Patterns
 
-_TODO:_ OZIZKA - Can we go through this one? The first example looks like it doesn't even have a condition. So it's basically an 'if(true)'. Should we add another heading for just plain 'perform'?
+== operation();  - single operation
 
-== if( ... ){ operation(); }  - single conditional operation
+When no iteration or condition is needed.
 
 Example: [CopyJavaConfigToGraphRuleProvider](rules-java/src/main/java/org/jboss/windup/rules/apps/java/config/CopyJavaConfigToGraphRuleProvider.java)
 
@@ -10,6 +10,23 @@ Example: [CopyJavaConfigToGraphRuleProvider](rules-java/src/main/java/org/jboss/
 --------
 return ConfigurationBuilder.begin()
     .addRule()
+    .perform(new GraphOperation(){
+        @Override
+        public void perform(GraphRewrite event, EvaluationContext context){
+            ...
+        }
+    });
+--------
+
+
+== if( ... ){ operation(); }  - single conditional operation
+
+
+[source,java]
+--------
+return ConfigurationBuilder.begin()
+    .addRule()
+    .when( ... )
     .perform(new GraphOperation(){
         @Override
         public void perform(GraphRewrite event, EvaluationContext context){
