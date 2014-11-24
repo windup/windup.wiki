@@ -12,7 +12,7 @@ Purpose of this ruleset.
 
 _A definition list (dl/dt/dd) of RuleProviders of given Ruleset with brief descriptions._
 
-_Template hint: Subclasses of `link:http://windup.github.io/windup/docs/javadoc/latest/index.html?org/jboss/windup/graph/model/WindupVertexFrame.html[WindupRuleProvider]`._
+_Template hint: Subclasses of link:http://windup.github.io/windup/docs/javadoc/latest/index.html?org/jboss/windup/graph/model/WindupVertexFrame.html[`WindupRuleProvider`]._
 
 * **JDKconfigRuleProvider** - Targetted towards the classes distributed with JDK, like `java.lang.*`, `java.security.*`, `org.xml.*`, etc.
 * **AnalyzeJavaFilesRuleProvider** - 
