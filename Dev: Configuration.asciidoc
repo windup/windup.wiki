@@ -12,7 +12,7 @@ There are these groups of arguments for Windup:
 ==== Forge related parameters
 Forge related parameters are those which treat addons and affect Forge execution mode:
 
---install
+* --install
 --remove
 --list
 --addonDir
@@ -41,6 +41,8 @@ Each option is an implementations of http://windup.github.io/windup/docs/javadoc
   
 Examples:
 * `org.jboss.windup.rules.apps.java.config.ScanPackagesOption`
+* `org.jboss.windup.rules.apps.java.config.ExcludePackagesOption`
+* `org.jboss.windup.rules.apps.java.config.SourceModeOption`
 
 === The sequence of arguments processing
 
