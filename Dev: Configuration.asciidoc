@@ -1,3 +1,5 @@
+TODO: Needs some editation - repeating the same info twice.
+
 = How Windup configuration is processed
 
 There are three groups of arguments for Windup.
@@ -6,10 +8,17 @@ There are three groups of arguments for Windup.
 * Windup core parameters,
 * Rule parameters
 
+==== Forge parameters
 Forge parameters are those which treat addons, like, `addon-install` and `addon-remove`. TODO: Link
 
-There are only few core args: `--input`, `--output`, `--offline`. TODO: Link.
+==== Core parameters
+There are only few core parameters:
+* `--input` - InputPathOption
+* `--output` - OutputPathOption
+* `--offline` - `OfflineModeOption`
+* `--userRules` - `UserRulesDirectoryOption`
 
+==== Custom parameters for rules
 The other parameters are made available to Windup rules, based on their definition link:https://github.com/windup/windup/wiki/Rules:-Configuration[using a special API].
 
 === The sequence of arguments processing
