@@ -140,7 +140,7 @@ _Subclasses of `WindupVertexFrame`.
 
 ## Configuration
 
-_Subclasses of link:http://windup.github.io/windup/docs/javadoc/2.0.0.Beta2/org/jboss/windup/config/WindupConfigurationOption.html[`WindupConfigurationOption`]
+_Subclasses of [`WindupConfigurationOption`](http://windup.github.io/windup/docs/javadoc/2.0.0.Beta2/org/jboss/windup/config/WindupConfigurationOption.html)
 
 ## Reports
 
