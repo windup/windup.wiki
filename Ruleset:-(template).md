@@ -5,8 +5,8 @@ _This is an example page. Content serves for design decision. These pages could 
 Purpose of this ruleset.
 
 ## Metadata
-*ID:* myRuleset  
-*Graph prefix:* myRuleset
+**ID:** myRuleset  
+**Graph prefix:** myRuleset
 
 ## Rule providers
 
