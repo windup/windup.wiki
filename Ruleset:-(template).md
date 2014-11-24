@@ -2,6 +2,12 @@
 
 _This is an example page. Content serves for design decision._
 
+Purpose of this ruleset.
+
+## Metadata
+*ID:* myRuleset
+*Graph prefix:* myRuleset
+
 ## Rule providers
 
 _A definition list (dl/dt/dd) of RuleProviders of given Ruleset._
