@@ -27,7 +27,7 @@ Some Forge-related parameters are handled in `Bootstrap`, like `--install` and `
 == Windup options
 Other options are implementations of http://windup.github.io/windup/docs/javadoc/2.0.0.Beta2/org/jboss/windup/config/WindupConfigurationOption.html[WindupConfigurationOption].
   
-Check link:Rules:-Configuration[Rules: Configuration] for more info.
+Check link:./Rules:-Configuration[Rules: Configuration] for more info.
 
 ==  Windup core parameters
 
