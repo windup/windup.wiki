@@ -2,9 +2,15 @@
 
 _This is an example page. Content serves for design decision._
 
+Purpose of this ruleset.
+
+## Metadata
+*ID:* myRuleset
+*Graph prefix:* myRuleset
+
 ## Rule providers
 
-A definition list (dl/dt/dd) of RuleProviders of given Ruleset.
+_A definition list (dl/dt/dd) of RuleProviders of given Ruleset._
 
 * **JDKconfigRuleProvider** - Targetted towards the classes distributed with JDK, like `java.lang.*`, `java.security.*`, `org.xml.*`, etc.
 * **FooRuleProvider** - blah
@@ -14,9 +20,69 @@ A definition list (dl/dt/dd) of RuleProviders of given Ruleset.
 
 ## Models
 
+* JavaClassModel
+* AmbiguousJavaClassModel
+* AmbiguousReferenceModel<REFERENCETYPE>
+* ApplicationArchiveModel
+* ApplicationModel
+* ApplicationReportIndexModel
+* ApplicationReportModel
+* ArchiveModel
+* ClassificationModel
+* DoctypeMetaModel
+* EarArchiveModel
+* EjbBeanBaseModel
+* EjbDeploymentDescriptorModel
+* EjbEntityBeanModel
+* EjbMessageDrivenModel
+* EjbSessionBeanModel
+* EnvironmentReferenceModel
+* FileLocationModel
+* FileModel
+* FileReferenceModel
+* FreeMarkerSourceReportModel
+* HibernateConfigurationFileModel
+* HibernateEntityModel
+* HibernateMappingFileModel
+* HibernateSessionFactoryModel
+* InlineHintModel
+* JarArchiveModel
+* JarManifestModel
+* JavaClassFileModel
+* JavaClassModel
+* JavaMethodModel
+* JavaParameterModel
+* JavaSourceFileModel
+* JavaTypeReferenceModel
+* LinkModel
+* MavenProjectModel
+* NamespaceMetaModel
+* PackageModel
+* ProjectDependencyModel
+* ProjectModel
+* PropertiesModel
+* ReportFileModel
+* ReportModel
+* ResourceModel
+* RulePhaseExecutionStatisticsModel
+* RuleProviderExecutionStatisticsModel
+* SourceFileModel
+* SourceReportModel
+* SpringBeanModel
+* SpringConfigurationFileModel
+* TechnologyTagModel
+* WarArchiveModel
+* WebXmlModel
+* WindupConfigurationModel
+* WindupJavaConfigurationModel
+* WindupVertexListModel
+* XmlFileModel
+* XmlTypeReferenceModel
+* XsltTransformationModel
+
 ## Configuration
 
-
+* **--packages** - Which packages to scan.
 
 ## Reports
 
