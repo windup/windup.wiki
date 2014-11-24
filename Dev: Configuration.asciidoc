@@ -45,8 +45,6 @@ Examples:
 
 === The sequence of arguments processing
 
-TODO: Links to classes.
-
 When the user runs ./windup, the `Bootstrap` class catches those args which are for forge, and processes it.
 The other arguments are passed to Windup. Then Windup core process all the parameters, and "distributes them to the right place". And when it comes to executing some rule, it asks for that argument at that place.
 
