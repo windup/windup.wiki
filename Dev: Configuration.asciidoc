@@ -14,8 +14,8 @@ Forge parameters are those which treat addons, like, `addon-install` and `addon-
 ==== Core parameters
 There are only few core parameters:
 
-* `--input` - InputPathOption
-* `--output` - OutputPathOption
+* `--input` - `InputPathOption`
+* `--output` - `OutputPathOption`
 * `--offline` - `OfflineModeOption`
 * `--userRules` - `UserRulesDirectoryOption`
 
