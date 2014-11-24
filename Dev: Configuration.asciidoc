@@ -2,16 +2,31 @@ TODO: Needs some editation - repeating the same info twice.
 
 = How Windup configuration is processed
 
-There are three groups of arguments for Windup.
+There are these groups of arguments for Windup:
 
-* Forge parameters,
-* Windup core parameters,
-* Rule parameters
+* Forge related parameters
+* Windup parameters
+    * Windup Core parameters
+    * Windup Rules parameters
 
-==== Forge parameters
-Forge parameters are those which treat addons, like, `addon-install` and `addon-remove`. TODO: Link
+==== Forge related parameters
+Forge related parameters are those which treat addons and affect Forge execution mode:
 
-==== Core parameters
+--install
+--remove
+--list
+--addonDir
+--immutableAddonDir
+--batchMode
+--evaluate
+--debug
+--version
+
+They are handled in `Bootstrap` class.
+
+TODO: Link (to some Forge page?)
+
+==== Windup Core parameters
 There are only few core parameters:
 
 * `--input` - `InputPathOption`
@@ -20,7 +35,12 @@ There are only few core parameters:
 * `--userRules` - `UserRulesDirectoryOption`
 
 ==== Custom parameters for rules
-The other parameters are made available to Windup rules, based on their definition link:https://github.com/windup/windup/wiki/Rules:-Configuration[using a special API].
+The other parameters are made available to Windup rules, based on their definition using a special API - check link:./Rules:-Configuration[Rules: Configuration] for more info.
+
+Each option is an implementations of http://windup.github.io/windup/docs/javadoc/2.0.0.Beta2/org/jboss/windup/config/WindupConfigurationOption.html[WindupConfigurationOption].
+  
+Examples:
+* `org.jboss.windup.rules.apps.java.config.ScanPackagesOption`
 
 === The sequence of arguments processing
 
@@ -30,21 +50,4 @@ When the user runs ./windup, the `Bootstrap` class catches those args which are 
 The other arguments are passed to Windup. Then Windup core process all the parameters, and "distributes them to the right place". And when it comes to executing some rule, it asks for that argument at that place.
 
 
-== Forge commands and options
-Some Forge-related parameters are handled in `Bootstrap`, like `--install` and `--remove`.
 
-
-== Windup options
-Other options are implementations of http://windup.github.io/windup/docs/javadoc/2.0.0.Beta2/org/jboss/windup/config/WindupConfigurationOption.html[WindupConfigurationOption].
-  
-Check link:./Rules:-Configuration[Rules: Configuration] for more info.
-
-==  Windup core parameters
-
-* `org.jboss.windup.exec.configuration.options.InputPathOption`
-* `org.jboss.windup.exec.configuration.options.OutputPathOption`
-
-== Custom Windup rulesets parameters
-
-Examples:
-* `org.jboss.windup.rules.apps.java.config.ScanPackagesOption`
