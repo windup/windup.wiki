@@ -1,3 +1,5 @@
+=== What is Windup?
+
 image:images/windup-logo-wiki-header.jpg[Windup Logo] 
 
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
@@ -8,13 +10,13 @@ JAR deployments (or a project source directory) and produces an HTML report deta
 the Java application to simplify migration efforts. It seeks to make
 migrating from other containers to JBoss EAP a piece of cake.
 
-== Windup 2.0 vs. Windup 0.7.x
+==== Windup 2.0 vs. Windup 0.7.x
 
 Windup 2.0 aims to deliver the same functionality as legacy Windup. The
 internal architecture, however, link:Architecture[is very different],
 and so are link:Rules%20Authoring[the rules].
 
-== How Does Windup Simplify Migration?
+==== How Does Windup Simplify Migration?
 
 Windup looks for common resources and highlight technologies and known “trouble
 spots” in migrating applications. The goal of Windup is to provide a
@@ -40,6 +42,6 @@ profile the resource
 |Reads XML files into a DOM objects and continues to profile the resource.
 |===
 
-== Follow Windup on Twitter!
+==== Follow Windup on Twitter!
 
 Follow Windup on Twitter https://twitter.com/jbosswindup[@JBossWindup] for updates and more!
