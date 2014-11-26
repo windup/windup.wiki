@@ -73,7 +73,7 @@ The XML rule consists of the following level elements:
 ** **<rule>**: This element is a child of the **rules** element. One or more rules can be defined for a ruleset. Each `rule` contains the following elements.
 *** **<when>**: This element defines the condition to match on.
 **** **<javaclass references="CLASS_NAME">**
-***** **<location>**: The location where the reference was found in a Java source file. See the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/rules/apps/java/scan/ast/JavaTypeReferenceModel.html[JavaTypeReferenceModel] Javadoc for valid values.
+***** **<location>**: The location where the reference was found in a Java source file. See the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/rules/apps/java/scan/ast/TypeReferenceLocation.html[Enum TypeReferenceLocation] Javadoc for valid values.
 *** **<perform>**: This element is invoked when the condition is met.
 **** **<hint>**: This child element of **perform** is used to create a `hint`
 ***** **<message>**: 
