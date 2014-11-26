@@ -35,7 +35,7 @@ The following is an example of a Windup Application Report.
 
 image:images/report-javaee-ear-summary.png[Report Summary Page, 500]
 
-====== Archive Analysis Sections
+===== Archive Analysis Sections
 
 Each archive summary begins with a total of the story points assigned to its migration, followed by a table detailing the changes required for each file in the archive. The report contains the following columns.
 
