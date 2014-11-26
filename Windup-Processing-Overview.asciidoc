@@ -14,7 +14,7 @@ For more information about the graph database components, see link:Dev:-Windup-A
 
 The next step in the process is the execution of the migration rules. In this phase, the rules typically do not execute against the application input files. Instead, they execute against the graph database model. Windup rules are independent and decoupled and they communicate with each other using the graph database model. Rules query the graph database to obtain information needed to test the rule condition. They also update the data model with information based on the result of the rule execution. This allows rules to easily interact with other rules and enables the creation of very complex rules.
 
-The Windup distribution contains a large number of migration rules, but in some cases, you may need to create additional custom rules for your specific implementation. Windup's architecture allows you to create Java-based rule addons or XML rules and add easily add them to Windup. Custom rule creation is covered in the following sections:
+The Windup distribution contains a large number of migration rules, but in some cases, you may need to create additional custom rules for your specific implementation. Windup's architecture allows you to create Java-based rule addons or XML rules and add easily add them to Windup. Custom rule creation is covered in the following sections of the Rules Development Guide:
 
 * link:Rules-Development-Guide#create-and-test-java-rule-addons[Create and Test Java Rule Addons]
 * link:Rules-Development-Guide#create-and-test-xml-rules[Create and Test XML Rules]
