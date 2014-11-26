@@ -1,6 +1,6 @@
-= Review the Report
+=== Review the Report
 
-== About the Report
+==== About the Report
 
 When you execute Windup, the report is generated in the `OUTPUT_REPORT_DIRECTORY` you specify for the `--output` argument in the command line. This output directory contains the following files and subdirectories:
 
@@ -14,7 +14,7 @@ The examples below use the https://github.com/windup/windup/blob/master/test-fil
 
         windup-migrate-app --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --packages com.acme org.apache
 
-== Open the Report
+==== Open the Report
 
 Use your favorite browser to open the `index.html` file located in the output report directory. You should see something like the following:
 
@@ -22,9 +22,9 @@ image:images/report-index-page.png[Report Index Page, 500]
 
 Click on the link under the *Name* column to view the Win
 
-== Review the Report
+==== Review the Report
 
-=== Application Report Page
+===== Application Report Page
 
 The first section of the application report page summarizes the migration effort. It provides the total _Story Points_ and a graphically displays the effort by technology. A _Story Point_ is a term commonly used in Scrum Agile software development methodology to estimate the level of effort needed to implement a feature or change. It does not necessarily translate to man-hours, but the value should be consistent across tasks.
 
@@ -35,7 +35,7 @@ The following is an example of a Windup Application Report.
 
 image:images/report-javaee-ear-summary.png[Report Summary Page, 500]
 
-==== Archive Analysis Sections
+====== Archive Analysis Sections
 
 Each archive summary begins with a total of the story points assigned to its migration, followed by a table detailing the changes required for each file in the archive. The report contains the following columns.
 
@@ -62,7 +62,7 @@ The following is an example of the archive analysis summary section of a Windup 
 
 image:images/report-javaee-ear-03-services-jar.png[Report Archive Page, 500]
 
-=== File Analysis Pages
+===== File Analysis Pages
 
 The analysis of the `jee-example-services.jar` lists the files in the JAR and the warnings and story points assigned to each one. Notice the `com.acme.anvil.listener.AnvilWebLifecycleListener` file has 5 warnings and is assigned 7 story points. Click on the file to see the detail. 
 
@@ -78,21 +78,21 @@ Later in the code, warnings appear for the creation of the InitialContext and fo
 
 image:images/report-javaee-ear-file-detail-part2.png[File Detail - Part 2, 500]
 
-== Additional Reports
+==== Additional Reports
 
 Explore the Windup `OUTPUT_REPORT_DIRECTORY/reports` folder to find additional reporting information.
 
-=== Rule Provider Execution Report
+===== Rule Provider Execution Report
 
 The `OUTPUT_REPORT_DIRECTORY/reports/ruleproviders.html` page provides the list of rule providers that executed when running the Windup migration command against the application.
 
 image:images/report-javaee-ear-ruleprovider.png[RuleProvider Report, 500]
 
-=== Rule Provider Execution Report
+===== Rule Provider Execution Report
 
 The `OUTPUT_REPORT_DIRECTORY/reports/ruleproviders.html` page provides the list of rule providers that executed when running the Windup migration command against the application.
 
-=== Individual File Analysis Reports
+===== Individual File Analysis Reports
 
 You can directly access the the link:Review-the-Report#file-analysis-pages[file analysis report pages] described above by browsing for them by name in the `OUTPUT_REPORT_DIRECTORY/reports/` directory. Because the same common file names can exist in multiple archives, for example "manifest.mf" or "web.xml", Windup adds a unique numeric suffix to each report file name.
 
