@@ -6,9 +6,11 @@ These instructions are for users who run Windup using the tool extracted from th
 
 Before you begin, you must gather the following information.
 
-1. Windup requires that you specify the fully qualified path of the application archive or folder you plan to migrate. This is passed using the `--input` argument on the command line.
-2. You must also specify the fully qualified path to a folder that will contain the resulting report information. If the folder does not exist, it is created by Windup. This path is passed using the `--output` argument on the command line.
-3. You must also provide a list of the application packages to be evaluated. 
+. Windup requires that you specify the fully qualified path of the application archive or folder you plan to migrate. This is passed using the `--input` argument on the command line.
+
+. You must also specify the fully qualified path to a folder that will contain the resulting report information. If the folder does not exist, it is created by Windup. This path is passed using the `--output` argument on the command line.
+
+. You must also provide a list of the application packages to be evaluated. 
 
 * In most cases, you are interested only in evaluating the custom application class packages and not the standard Java EE or 3rd party packages. For example, if the _MyCustomApp_ application uses the package `com.mycustomapp`, you provide that package using the `--packages` argument on the command line. It is not necessary to provide the standard Java EE packages, like `java.util` or `javax.ejb`. 
 * While you can provide package names for standard Java EE 3rd party software like `org.apache`, it is usually best not to include them as they should not impact the migration effort.
@@ -18,15 +20,16 @@ IMPORTANT: There is currently a bug in the parser that does not resolve the tild
 
 ==== Run Windup
 
-1. Open a terminal and navigate to the `WINDUP_HOME/bin` directory
+. Open a terminal and navigate to the `WINDUP_HOME/bin` directory
 
-2. Type the following command to start Windup:
+. Type the following command to start Windup:
 +
 ---------------------------------------------------------------------------
 For Linux:    WINDUP_HOME/bin $ ./windup
 For Windows:  C:\WINDUP_HOME\bin> windup
 ---------------------------------------------------------------------------
-3. You are presented with the following prompt.
+
+. You are presented with the following prompt.
 +
 ---------------------------------------------------------------------------
 Using Windup at /home/username/windup-distribution-2.0.0.Beta4
@@ -43,7 +46,7 @@ JBoss Windup, version [ 2.0.0.Beta4 ] - JBoss, by Red Hat, Inc. [ http://windup.
 [windup-distribution-2.0.0.Beta4]$ 
 ---------------------------------------------------------------------------
 
-4. The syntax to evaluate an application using the Windup tool requires that you specify the location of the input archive or source code folder, the location of a folder to contain the output reporting information, and the application packages to evaluate. To evaluate an application archive, use the following syntax:
+. The syntax to evaluate an application using the Windup tool requires that you specify the location of the input archive or source code folder, the location of a folder to contain the output reporting information, and the application packages to evaluate. To evaluate an application archive, use the following syntax:
 +
 ---------------------------------------------------------------------------
 windup-migrate-app --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
@@ -70,19 +73,19 @@ NOTE: If the *OUTPUT_REPORT_DIRECTORY* directory exists, it is deleted and recre
 +
 See <<windup-command-examples>> below for concrete examples of Windup commands using source code directories and archives located in the Windup GitHub repository.
 
-5. You should see the following result upon completion of the command:
+. You should see the following result upon completion of the command:
 +
 --------
 ***SUCCESS*** Windup execution successful!
 --------
 
-6. To exit Windup, type:
+. To exit Windup, type:
 +
 --------
 exit
 --------
 
-7.  Open the `OUTPUT_REPORT_DIRECTORY/index.html` file in a browser to access the report.
+.  Open the `OUTPUT_REPORT_DIRECTORY/index.html` file in a browser to access the report.
 The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the supporting information for the report:
 
         OUTPUT_REPORT_DIRECTORY/
