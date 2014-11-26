@@ -1,6 +1,6 @@
-= Get Involved
+=== Get Involved
 
-== How can you help?
+==== How can you help?
 
 To help us make Windup cover most application constructs and server configurations, including yours, you can help with any of the following items. Some items require only a few minutes of your time!
 
@@ -17,7 +17,7 @@ To help us make Windup cover most application constructs and server configuratio
 
 Any level of involvement is greatly appreciated.
 
-== Contribute Windup Rules
+==== Contribute Windup Rules
 
 Check back later for details about how to contribute rules to the Windup
 project. 
@@ -25,7 +25,7 @@ project.
 For more information about how to contribute rules to the Windup
 project, see the link:Rules-Development-Guide[Rules Development Guide].
 
-== Contribute to the Project Source Code
+==== Contribute to the Project Source Code
 
 The Windup project source code is located in this GitHub repository:
 https://github.com/windup/windup.
