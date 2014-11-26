@@ -13,8 +13,7 @@ migrating from other containers to JBoss EAP a piece of cake.
 ==== Windup 2.0 vs. Windup 0.7.x
 
 Windup 2.0 aims to deliver the same functionality as legacy Windup. The
-internal architecture, however, link:Architecture[is very different],
-and so are link:Rules%20Authoring[the rules].
+internal architecture, however, the architecture and rules are very different.
 
 ==== How Does Windup Simplify Migration?
 
