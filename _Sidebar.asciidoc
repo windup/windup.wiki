@@ -1,4 +1,4 @@
-link:./User-Guide[User Guide]+ 
-link:./Rules-Development-Guide[Rules Development Guide]+ 
-link:./Core-Development-Guide[Core Development Guide]+ 
-link:./Migration-Planning-Guide[Migration Planning Guide]+ 
+link:./User-Guide[User Guide] +
+link:./Rules-Development-Guide[Rules Development Guide] +
+link:./Core-Development-Guide[Core Development Guide] +
+link:./Migration-Planning-Guide[Migration Planning Guide] +
