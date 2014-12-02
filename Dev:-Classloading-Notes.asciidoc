@@ -102,6 +102,6 @@ LincolnBaxter lincolnthree
 
 https://github.com/forge/furnace/blob/master/proxy/src/main/java/org/jboss/forge/furnace/proxy/Proxies.java#L15
 
-== What classloader is used in Freemarker?
+== What classloader is used by Freemarker to load resources?
 `org.jboss.windup.reporting.freemarker.FurnaceFreeMarkerTemplateLoader`
 
