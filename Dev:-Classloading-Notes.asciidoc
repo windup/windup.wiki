@@ -31,9 +31,6 @@ addon (not your current addon) and was not instantiated with new Blah(),
 you are in a furnace service. So if it was `@Inject`ed or retrieved via
 `addonRegistry.getServices(...)`
 
-== What classloader is used in Freemarker?
-`org.jboss.windup.reporting.freemarker.FurnaceFreeMarkerTemplateLoader`
-
 ```
 (16:32:40) jsightler: ozizka: I do like a Resource.open(...) type API -- that sounds like a good idea.
 (16:32:57) LincolnBaxter: ozizka: unless you use the TCCL (which you shouldn't in a modular environment), then using the class's own classloader is the best solution for that situation
@@ -104,3 +101,7 @@ LincolnBaxter lincolnthree
 === Furnace Proxies:
 
 https://github.com/forge/furnace/blob/master/proxy/src/main/java/org/jboss/forge/furnace/proxy/Proxies.java#L15
+
+== What classloader is used in Freemarker?
+`org.jboss.windup.reporting.freemarker.FurnaceFreeMarkerTemplateLoader`
+
