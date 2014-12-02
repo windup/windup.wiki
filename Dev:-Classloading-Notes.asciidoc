@@ -21,7 +21,6 @@ If you want something from the current addon, you need to @Inject its ServiceReg
 
 == Which classloader is used? Always the one of the current code?
 
-
 Depends, if you are in a Furnace Service, then yes, it will use the
 current code's addon's classloader.
 
@@ -32,6 +31,8 @@ addon (not your current addon) and was not instantiated with new Blah(),
 you are in a furnace service. So if it was `@Inject`ed or retrieved via
 `addonRegistry.getServices(...)`
 
+== What classloader is used in Freemarker?
+`org.jboss.windup.reporting.freemarker.FurnaceFreeMarkerTemplateLoader`
 
 ```
 (16:32:40) jsightler: ozizka: I do like a Resource.open(...) type API -- that sounds like a good idea.
