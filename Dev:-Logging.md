@@ -2,11 +2,15 @@
 
 _This page shows how to log from the Java-based rules._
 
+## Textual logging
+
+Windup uses `java.util.logging`. Convenient way to get the logger is:
 ```java
 private static final Logger LOG = Logging.get(MyClass.class);
 ```
 
 
+## Displaying Progress
 IterationProgress
 
 ```java
