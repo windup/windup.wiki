@@ -5,7 +5,7 @@ Debugging a test using NetBeans
 `Menu > Debug > Debug Test File`.
 
 Debugging Windup distribution run
-~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 There are two options.
 * Either `bin/windup --debug`
