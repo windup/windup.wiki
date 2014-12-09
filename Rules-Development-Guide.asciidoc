@@ -39,6 +39,11 @@ If you plan to create Java-based rule addons, you must also do the following:
 
 * link:Review-the-Windup-Quickstarts[Review the Windup Quickstarts]
 
+== Debugging and Troubleshooting
+
+* link:./Dev:-Debugging-and-Profiling[Debugging and Profiling]
+* link:./Dev:-Troubleshooting[Troubleshooting]
+
 == Additional Help
 
 * link:Report-Issues-with-Windup[Report Issues with Windup] 
