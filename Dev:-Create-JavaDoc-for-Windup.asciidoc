@@ -1,5 +1,4 @@
-Create JavaDoc for Windup
-~~~~~~~~~~~~~~~~~~~~~~~~~
+= Create JavaDoc for Windup
 
 Use the following procedure to create JavaDoc for Windup.
 
