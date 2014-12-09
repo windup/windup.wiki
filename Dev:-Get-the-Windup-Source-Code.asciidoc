@@ -1,8 +1,6 @@
 = Get the Windup Source Code
 
-To contribute to the Windup 2.0 project source code, you must fork the
-Windup repository to your own Git, clone your fork, commit your work on
-topic branches, and make pull requests back to the Windup repository.
+To contribute to the Windup 2.0 project source code, you must fork the Windup repository to your own Git, clone your fork, commit your work on topic branches, and make pull requests back to the Windup repository.
 
 == Install the Git Client
 
