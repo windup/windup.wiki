@@ -4,7 +4,7 @@ Debugging a test using NetBeans
 * Click the `Debug Test File` button, or
 `Menu > Debug > Debug Test File`.
 
-Debugging Windup dist run
+Debugging Windup distribution run
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
 There are two options.
