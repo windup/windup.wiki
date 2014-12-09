@@ -8,6 +8,7 @@ Debugging Windup distribution run
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 There are two options.
+
 * Either `bin/windup --debug`
 * Or set `FORGE_OPTS`:
 -------------------------------------------------------------------------------------------------------------
