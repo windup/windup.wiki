@@ -1,4 +1,4 @@
-= Execute Windup (Built from Windup Source)
+=== Execute Windup (Built from Windup Source)
 
 _These instructions are for Windup core developers who are new to the project and unfamiliar with the procedures to execute Windup._
 
@@ -7,12 +7,12 @@ Experienced users may jump to <<quick-refresher-for-experienced-windup-users>>.
 NOTE: If you used previous versions of Windup, delete the `${user.home}/.forge/addons/` directory. Otherwise you may see errors like the following when you execute Windup:  
            _Command: windup-migrate-app was not found_
 
-== Unzip the Windup Distribution
+==== Unzip the Windup Distribution
 
 1. Follow the procedures to link:./Dev:-Build-Windup-from-Source[build Windup from source]. This creates a `windup-distribution-2.0.0-SNAPSHOT-offline.zip` file in the Windup source `dist/target` directory. Note, the version may be different than the one used in these instructions.
 2. Unzip the `dist/target/windup-distribution-2.0.0-SNAPSHOT-offline.zip` ZIP file.
 
-== Run Windup
+==== Run Windup
 
 1. Open a terminal and navigate to the unzipped `windup-distribution-2.0.0-SNAPSHOT/` directory. 
 2. Type the following command to start Windup:
@@ -76,7 +76,7 @@ The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the suppor
 
 8. For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
 
-== Run Windup in Batch Mode (for a shell script)
+==== Run Windup in Batch Mode (for a shell script)
 
 1. Open a terminal and navigate to the unzipped `windup-distribution-2.0.0-SNAPSHOT/` directory. 
 2. Type the following command to run Windup in batch mode:
@@ -86,31 +86,31 @@ For Linux:     $ bin/windup --evaluate "windup-migrate-app --input INPUT_ARCHIVE
 For Windows:   > bin\windup.bat --evaluate "windup-migrate-app --input INPUT_ARCHIVE --output OUTPUT_REPORT --packages PACKAGE_1 PACKAGE_2 PACKAGE_N"
 ---------------------------------------------------------------------------
 
-== Windup Help
+==== Windup Help
 
 To see the list of available parameters for the `windup-migrate-app` command, execute the following command in the Windup prompt:
 
     man windup-migrate-app
 
 
-== Windup Command Examples
+==== Windup Command Examples
 
 The following Windup command examples report against applications located in the https://github.com/windup/windup/tree/master/test-files[Windup source test-files] directory.
 
-=== Source Code Example
+===== Source Code Example
 
 The following command runs against the https://github.com/windup/windup/tree/master/test-files/seam-booking-5.2[seam-booking-5.2] application source code. It evaluates all `org.jboss.seam` packages and creates a folder named 'seam-booking-report' in the `/home/username/windup-reports/` directory to contain the reporting output.
 
    windup-migrate-app --input /home/username/windup-source/test-files/seam-booking-5.2/ --output /home/username/windup-reports/seam-booking-report --packages org.jboss.seam
 
-=== Archive Example
+===== Archive Example
 
 The following command runs against the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[jee-example-app-1.0.0.ear] EAR archive. It evaluates all `com.acme` and `org.apache` packages and creates a folder named 'jee-example-app-1.0.0.ear-report' in the `/home/username/windup-reports/` directory to contain the reporting output.
 
     windup-migrate-app --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --packages com.acme org.apache
 
 
-== Quick Refresher for Experienced Windup Users
+==== Quick Refresher for Experienced Windup Users
 ------------------
 mkdir tmp
 cd tmp
@@ -129,7 +129,7 @@ $ exit
 firefox Report/index.html
 ------------------
 
-== Executing as installed Forge addons
+==== Execute Windup as an Installed Forge Add-on
 
 ------------------
 ## Install Forge
