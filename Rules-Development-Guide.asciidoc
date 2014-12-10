@@ -9,7 +9,7 @@ rules for Windup 2.0.
 * link:Get-Involved[Get Involved] - We need your feedback!
 * link:Install-Windup[Install Windup]
 
-If you plan to create Java-based rule addons, you must also do the following:
+If you plan to create Java-based rule addons, you must also do the following.
 
 * link:Install-and-Configure-Maven[Install and Configure Maven]
 * link:http://windup.github.io/windup/docs/javadoc/latest/[Windup API JavaDoc reference]: The JavaDoc can serve as a reference for creating Java-based rule addons.
@@ -24,12 +24,12 @@ If you plan to create Java-based rule addons, you must also do the following:
 
 * link:Rules-Java-based-Rule-Structure[Java-based Rule Structure]
 * link:Rules-Basic-Rule-Execution-Flow-Patterns[Basic Rule Execution Flow Patterns]
-* link:./Rules:-Create-a-Basic-Java-based-Rule-Addon[Create a Basic Java-based Rule Addon]
-* link:./Rules:-Create-an-Advanced-Ruleset[Create an Advanced Ruleset]
+* link:Rules-Create-a-Basic-Java-based-Rule-Addon[Create a Basic Java-based Rule Addon]
+* link:Rules-Create-an-Advanced-Ruleset[Create an Advanced Ruleset]
 
 == Create and Test XML Rules
 
-* link:./Rules:-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
+* link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
 
 == Review the Report
 
@@ -42,8 +42,8 @@ If you plan to create Java-based rule addons, you must also do the following:
 
 == Debugging and Troubleshooting
 
-* link:./Dev-Debugging-and-Profiling[Debugging and Profiling]
-* link:./Dev-Troubleshoot-Windup-Issues[Troubleshoot Windup Issues]
+* link:Dev-Debugging-and-Profiling[Debugging and Profiling]
+* link:Dev-Troubleshoot-Windup-Issues[Troubleshoot Windup Issues]
 
 == Additional Help
 
