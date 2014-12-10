@@ -37,6 +37,6 @@ link:Dev-Build-Windup-from-Source[Build Windup from Source]
 
 For more information about how to develop code for the Windup
 project, see the
-link:Windup-Development-Guide[Windup Development Guide].
+link:Core-Development-Guide[Windup Core Development Guide].
 
 
