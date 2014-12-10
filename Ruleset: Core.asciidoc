@@ -1,14 +1,16 @@
+=== Core
+
 .DRAFT
 
 _This is an example page. Content serves for design decision. These pages could be generated automatically in the future._
 
 Purpose of this ruleset.
 
-## Metadata
+==== Metadata
 **ID:** N/A  
 **Graph prefix:** w:
 
-## Rule providers
+ Rule providers
 
 _A definition list (dl/dt/dd) of RuleProviders of given Ruleset with brief descriptions._
 
@@ -33,7 +35,7 @@ _Template hint: Subclasses of [`WindupRuleProvider`](http://windup.github.io/win
 * **WindupRuleProviderBuilder** - 
 
 
-## Models
+==== Models
 
 _Subclasses of `WindupVertexFrame`.
 
@@ -96,10 +98,10 @@ _Subclasses of `WindupVertexFrame`.
 * XmlTypeReferenceModel
 * XsltTransformationModel
 
-## Configuration
+==== Configuration
 
 _Subclasses of `TODO`
 
-## Reports
+==== Reports
 
 _Report files or report parts created by this ruleset._
