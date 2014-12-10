@@ -3,7 +3,6 @@
 :toc:
 :toclevels: 4
 
-
 == Overview
 
 This guide is for engineers, consultants, or others who plan to use 
@@ -11,25 +10,25 @@ Windup 2.0 to migrate Java applications or other components.
 
 include::What-is-Windup[tabsize=4]
 
-include::Windup-Processing-Overview.asciidoc[tabsize=4]
+include::Windup-Processing-Overview[tabsize=4]
 
-include::About-the-WINDUP_HOME-Variable.asciidoc[tabsize=4]
+include::About-the-WINDUP_HOME-Variable[tabsize=4]
 
 == Run Windup
 
-include::Install-Windup.asciidoc[tabsize=4]
+include::Install-Windup[tabsize=4]
 
-include::Execute-Windup.asciidoc[tabsize=4]
+include::Execute-Windup[tabsize=4]
 
-include::Review-the-Report.asciidoc[tabsize=4]
+include::Review-the-Report[tabsize=4]
 
 == Additional Resources
 
-include::Review-the-Windup-Quickstarts.asciidoc[tabsize=4]
+include::Review-the-Windup-Quickstarts[tabsize=4]
 
-include::Report-Issues-with-Windup.asciidoc[tabsize=4]
+include::Report-Issues-with-Windup[tabsize=4]
 
-include::Glossary.asciidoc[tabsize=4]
+include::Glossary[tabsize=4]
 
 
 
