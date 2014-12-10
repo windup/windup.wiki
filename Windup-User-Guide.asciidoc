@@ -21,15 +21,15 @@ include::Install-Windup.asciidoc[tabsize=4]
 
 include::Execute-Windup.asciidoc[tabsize=4]
 
-include::Review-the-Report[tabsize=4]
+include::Review-the-Report.asciidoc[tabsize=4]
 
 == Additional Resources
 
-include::Review-the-Windup-Quickstarts.adoc[tabsize=4]
+include::Review-the-Windup-Quickstarts.asciidoc[tabsize=4]
 
-include::Report-Issues-with-Windup.adoc[tabsize=4]
+include::Report-Issues-with-Windup.asciidoc[tabsize=4]
 
-include::Glossary[tabsize=4]
+include::Glossary.asciidoc[tabsize=4]
 
 
 
