@@ -8,7 +8,7 @@ See the
 link:./Dev:-Developer-Guide[Developer Guide] for details on how to 
 link:./Dev:-Get-the-Windup-Source-Code[Get the Windup Source Code], how to
 link:./Dev:-Build-Windup-from-Source[Build Windup from Source], and how to
-link:./Dev:-Create-JavaDoc-for-Windup[Create JavaDoc for Windup].
+link:./Dev-Create-JavaDoc-for-Windup[Create JavaDoc for Windup].
 
 
 ==== Documentation
