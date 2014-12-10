@@ -4,7 +4,7 @@
 
 You can debug the Windup distribution using one of the following approaches.
 
-. Debug Windup by passing the `--debug` argument on the command line.
+. Pass the `--debug` argument on the command line when you execute Windup.
 +
 --------
 For Linux:    WINDUP_HOME/bin $ ./windup --debug
