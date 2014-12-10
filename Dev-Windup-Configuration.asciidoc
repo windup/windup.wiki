@@ -1,11 +1,11 @@
-= How Windup configuration is processed
+=== Windup Configuration
 
-There are these groups of arguments for Windup:
+This section describes how Windup configuration is processed. There are these groups of arguments for Windup:
 
 * Forge related parameters
 * Windup parameters
-    * Windup Core parameters
-    * Windup Rules parameters
+* Windup Core parameters
+* Windup Rules parameters
 
 ==== Forge related parameters
 Forge related parameters are those which treat addons and affect Forge execution mode:
@@ -25,6 +25,7 @@ They are handled in `Bootstrap` class.
 TODO: Link (to some Forge page?)
 
 ==== Windup Core parameters
+
 There are only few core parameters:
 
 * `--input` - `InputPathOption`
@@ -33,8 +34,9 @@ There are only few core parameters:
 * `--userRules` - `UserRulesDirectoryOption`
 * `--userIgnoreFiles` - `UserIgnoreFilesOption`
 
-==== Custom parameters for rules
-The other parameters are made available to Windup rules, based on their definition using a special API - check link:./Rules:-Configuration[Rules: Configuration] for more info.
+==== Custom Parameters for Rules
+
+The other parameters are made available to Windup rules, based on their definition using a special API - check link:Rules-Configuration[Rules Configuration] for more information.
 
 Each option is an implementations of http://windup.github.io/windup/docs/javadoc/2.0.0.Beta2/org/jboss/windup/config/WindupConfigurationOption.html[WindupConfigurationOption].
   
@@ -44,10 +46,9 @@ Examples:
 * `org.jboss.windup.rules.apps.java.config.ExcludePackagesOption`
 * `org.jboss.windup.rules.apps.java.config.SourceModeOption`
 
-=== The sequence of arguments processing
+===== Processing Argument Sequence
 
-When the user runs ./windup, the `Bootstrap` class catches those args which are for forge, and processes it.
-The other arguments are passed to Windup. Then Windup core process all the parameters, and "distributes them to the right place". And when it comes to executing some rule, it asks for that argument at that place.
+When the user runs ./windup, the `Bootstrap` class intercepts the Forge arguments and processes them. The other arguments are passed to Windup, which processes them and "distributes them to the right place". During rule execution, the appropriate arguments are accessed and evaluated/
 
 
 
