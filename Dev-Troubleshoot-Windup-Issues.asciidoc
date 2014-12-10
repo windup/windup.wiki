@@ -2,9 +2,10 @@
 
 ==== Logging
 
-Logging is currently broken and will not be fixed any time soon. If you do not
-see any log messages, resort to `System.out.println()` for logging. You may also see too
-much logging, especially from Forge. This is to be expected. 
+Logging is currently broken and will not be fixed any time soon. 
+
+. If you do not see expected log messages, resort to `System.out.println()` for logging. 
+. You may see too much logging, especially from Forge. This is to be expected. 
 
 For more information about logging, see https://issues.jboss.org/browse/WINDUP-73[WINDUP-73].
 
