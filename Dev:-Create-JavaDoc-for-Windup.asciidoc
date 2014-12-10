@@ -8,3 +8,9 @@ Use the following procedure to create JavaDoc for Windup.
 mvn validate -PjavadocDist
 -----------------------------------
 . The JavaDoc is created in the Windup `target/site/apidocs` subdirectory.
+
+== Configuration
+
+To have some 3rd-party library cross-linked, follow
+WINDUP-422 and 
+http://stackoverflow.com/questions/27392535/javadoc-how-to-make-it-link-the-dependencies-maven-project
