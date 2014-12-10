@@ -19,13 +19,13 @@ repository, IRC, Mailing lists, ...
 
 == Developer Contributing Information
 
-* link:./Dev:-Development-Guidelines[Developer Guidelines]
-* link:./Dev:-Submit-Code-Updates-to-the-Windup-Project[Submit Code Updates to the Windup Project]
+* link:./Dev-Development-Guidelines[Developer Guidelines]
+* link:./Dev-Submit-Code-Updates-to-the-Windup-Project[Submit Code Updates to the Windup Project]
 
 == Understand the Windup Architecture and Structure
 
-* link:./Dev:-Windup-Architectural-Components[Windup Architectural Components]
-* link:./Dev:-Windup-Project-Structure[Windup Project Structure]
+* link:./Dev-Windup-Architectural-Components[Windup Architectural Components]
+* link:./Dev-Windup-Project-Structure[Windup Project Structure]
 
 == Rules and Rulesets
 
@@ -33,16 +33,16 @@ repository, IRC, Mailing lists, ...
 
 == Debugging and Troubleshooting
 
-* link:./Dev:-Debugging-and-Profiling[Debugging and Profiling]
-* link:./Dev:-Troubleshooting[Troubleshooting]
+* link:./Dev-Debugging-and-Profiling[Debugging and Profiling]
+* link:./Dev-Troubleshooting[Troubleshooting]
 
 == Miscellaneous Pages
 
 === Developer topics
 
-* link:./Dev:-Bootstrap[Bootstrap]
-* link:./Dev:-Classloading-Notes[Classloading Notes]
-* link:./Dev:-Connecting-to-the-graph-via-Rexster[Connecting to the graph via Rexster]
+* link:./Dev-Windup-Bootstrap[Bootstrap]
+* link:./Dev-Classloading-Notes[Classloading Notes]
+* link:./Dev-Connect-to-the-Graph-via-Rexster[Connect to the Graph via Rexster]
 * link:./Dev:-Decompiling[Decompiling]
 * link:./Dev:-Dependencies[Dependencies]
 * link:./Dev:-Frames-extensions[Frames extensions]
