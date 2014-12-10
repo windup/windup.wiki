@@ -4,7 +4,7 @@
 
 Story points are an abstract metric used in Scrum methodology to estimate the level of effort for various tasks. They are based on a http://scrummethodology.com/scrum-effort-estimation-and-story-points/[modified Fibonacci sequence]. In a similar manner, Windup uses story points to express the level of effort needed to migrate particular application constructs, and in a sum, the application as a whole.
 
-==== How to Estimate Story Points in Your Rule
+==== How to Estimate Story Points in a Rule
 
 TODO: TBD.
 
