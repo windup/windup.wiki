@@ -1,6 +1,6 @@
-= Rule Execution Lifecycle
+=== Rule Execution Lifecycle
 
-== Rule Lifecycle
+==== Rule Lifecycle
 
 Windup executes each rule in a single threaded mode. The following
 sections describe the phases of rule execution and how rules may specify
@@ -11,7 +11,7 @@ For graphical overview of rule processing, see
 https://docs.google.com/drawings/d/1IMnds3Qu8Wwcf7_mr7NJ9a3YgtcGJ7dejl09EhWl7Vc/edit[this
 diagram].
 
-== Rule Phases
+==== Rule Phases
 
 By default, a rule runs during the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/RulePhase.html#MIGRATION_RULES[MIGRATION_RULES] phase. However, a
 rule may require certain processing or actions to occur before the it
@@ -66,7 +66,7 @@ This phase is called to clean up resources and close streams.
 
 For more information about rule phases, see the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/RulePhase.html[RulePhase Javadoc].
 
-== Execute Before and Execute After
+==== Execute Before and Execute After
 
 A rule may specify that one or more rules must be executed before it is
 run. In this case, all named rules will be fired in the order specified
