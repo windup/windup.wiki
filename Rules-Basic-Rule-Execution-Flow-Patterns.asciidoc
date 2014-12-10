@@ -1,8 +1,8 @@
-= Rule Execution Flow Patterns
+=== Basic Rule Execution Flow Patterns
 
-SGILDA: Needs some links to github to the respective example files.
+SGILDA: TODO - Need some links to github to the respective example files.
 
-== operation();  - single operation
+==== operation();  - single operation
 
 When no iteration or condition is needed.
 
@@ -21,7 +21,7 @@ return ConfigurationBuilder.begin()
 --------
 
 
-== if( ... ){ operation(); }  - single conditional operation
+==== if( ... ){ operation(); }  - single conditional operation
 
 
 [source,java]
@@ -38,7 +38,7 @@ return ConfigurationBuilder.begin()
 --------
 
 
-== for( FooModel.class ){ ... } - Single iteration
+==== for( FooModel.class ){ ... } - Single iteration
 
 For simple iterations, `IteratingRuleProvider` can be used, which makes the `perform` a bit less verbose:
 
@@ -68,7 +68,7 @@ public class ComputeArchivesSHA512 extends IteratingRuleProvider<ArchiveModel>
 --------
 
 
-== if( ... ){ for( ... ) } - conditional iteration
+==== if( ... ){ for( ... ) } - conditional iteration
 
 [source,java]
 --------
@@ -84,7 +84,7 @@ return ConfigurationBuilder.begin()
 
 
 
-== for( ... ){ if( ... ){ ... } } - iteration with a condition
+==== for( ... ){ if( ... ){ ... } } - iteration with a condition
 
 [source,java]
 --------
@@ -112,7 +112,7 @@ return ConfigurationBuilder.begin()
 
 
 
-== for( ... ){ for( ... ) { ... } } - nested iterations
+==== for( ... ){ for( ... ) { ... } } - nested iterations
 
 [source,java]
 --------
