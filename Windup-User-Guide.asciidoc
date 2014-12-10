@@ -9,7 +9,7 @@
 This guide is for engineers, consultants, or others who plan to use 
 Windup 2.0 to migrate Java applications or other components.
 
-include::What-is-Windup.asciidoc[tabsize=4]
+include::What-is-Windup[tabsize=4]
 
 include::Windup-Processing-Overview.asciidoc[tabsize=4]
 
