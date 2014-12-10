@@ -31,12 +31,12 @@ The Windup project source code is located in this GitHub repository:
 https://github.com/windup/windup.
 
 * For instructions on how to fork and clone the Windup source code, see
-link:./Dev:-Get-the-Windup-Source-Code[Get the Windup Source Code].
+link:Dev-Get-the-Windup-Source-Code[Get the Windup Source Code].
 * For instructions on how to build Windup, see
-link:./Dev:-Build-Windup-from-Source[Build Windup from Source]
+link:Dev-Build-Windup-from-Source[Build Windup from Source]
 
 For more information about how to develop code for the Windup
 project, see the
-link:Dev:-Windup-Development-Guide[Windup Development Guide].
+link:Windup-Development-Guide[Windup Development Guide].
 
 
