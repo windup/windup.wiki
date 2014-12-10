@@ -1,8 +1,8 @@
-= Internal API Features
+=== Internal API Features
 
-== How to know what `RuleProvider` provided a `Rule`
+==== Find the RuleProvider that provided a Rule
 
-`Rule` implements `Context` which can keep metadata.
+A `Rule` implements `Context`, which stores metadata. The following example gets the RuleProvider from the context.
 
 [source,java]
 --------
@@ -11,8 +11,9 @@ WindupRuleProvider ruleProvider =
 [source,java]
 --------
 
+For more information about the metadata stored in the context, see link:./Rules:-Metadata[Rules Metadata]
 
-== In-memory Frames
+==== In-memory Frames
 
 [source,java]
 --------
@@ -21,7 +22,7 @@ FooModel inMemoryModel = fooModelService.create();
 --------
 
 
-== Performance measurement
+==== Performance measurement
 
 [source,java]
 --------
