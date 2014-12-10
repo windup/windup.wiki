@@ -1,8 +1,8 @@
-= Create a Basic Java-based Rule Addon
+=== Create a Basic Java-based Rule Addon
 
 You can create a rule addon using Java or XML. This topic describes how to create a rule addon using Java.
 
-== Prerequisites
+==== Prerequisites
 
 * You should have already link:Install-Windup[installed Windup]. 
 * Be sure you have link:./Install-and-Configure-Maven[installed and configured Maven].
@@ -13,10 +13,10 @@ link:Install-Windup[Install Windup]
 
 NOTE:  Working examples of Java-based rules can be found in the Windup quickstarts GitHub repository located here: https://github.com/windup/windup-quickstarts
 
-== Create a Rule addon
+==== Create a Rule addon
 
 
-=== Create a Maven Project
+===== Create a Maven Project
 
 Create a new Maven Java Project. These instructions will refer to the project folder location with the *replaceable* variable 'RULE_PROJECT_HOME'. Modify the project `pom.xml` file as follows
 
@@ -170,7 +170,7 @@ The following are examples of some dependencies you may need for your rule addon
 </plugins>
 ----
 
-=== Create the Java RuleProvider
+===== Create the Java RuleProvider
 
 1. Within your Maven project, create a Java class that extends the `WindupRuleProvider` class. It is suggested that you end the name of the class with `RuleProvider`. For example:
 +
@@ -258,7 +258,7 @@ Windup building elements.
 * Mid-level Conditions and Operations
 
 
-== Install the Java-based Rule addon
+==== Install the Java-based Rule addon
 
 The easiest and fastest way to build the rule addon, install it into the local Maven repository, and install it into Windup as a rule addon is to use the Windup `addon-build-and-install` command.
 
@@ -271,7 +271,7 @@ The easiest and fastest way to build the rule addon, install it into the local M
 
         ***SUCCESS*** Addon MyCustomRuleProvider:::2.0.0.VERSION was installed successfully.
 
-== Test the Java-based Rule addon
+==== Test the Java-based Rule addon
 
 Test the Java-based rule addon against your application file by running the `windup-migrate-app` command in the Windup console prompt.
 
@@ -285,7 +285,7 @@ You should see the following result:
 
 For more information and examples of how to run Windup, see: link:-Execute-Windup[Execute Windup] 
 
-== Review the Output Report
+==== Review the Output Report
 
 1. Open OUTPUT_REPORT_DIRECTORY /index.html file in a browser.
 2. You are presented with an Overview page containing the application profiles.
