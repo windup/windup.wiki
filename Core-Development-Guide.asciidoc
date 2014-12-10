@@ -13,7 +13,7 @@ repository, IRC, Mailing lists, ...
 * link:./Dev:-Get-the-Windup-Source-Code[Get the Windup Source Code]
 * link:./Dev:-Build-Windup-from-Source[Build Windup from Source]
 * link:./Dev:-Execute-Windup-Built-from-Source[Execute Windup Built from Source]
-* link:./Dev:-Create-JavaDoc-for-Windup[Create JavaDoc for Windup]
+* link:./Dev-Create-JavaDoc-for-Windup[Create JavaDoc for Windup]
 * link:Review-the-Report[Review the Report]
 * link:./Glossary[Glossary of Terms]
 
