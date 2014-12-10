@@ -1,4 +1,4 @@
-= Add Images to the Windup Wiki
+=== Add Images to the Windup Wiki
 
 * Fork https://github.com/windup/windup/wiki
 * Clone the Windup Wiki into a `windup.wiki/` directory using the SSH clone URL: 
