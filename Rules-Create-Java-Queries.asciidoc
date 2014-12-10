@@ -1,19 +1,14 @@
-[[java-creating-options]]
-Java: Creating Queries
-~~~~~~~~~~~~~~~~~~~~~~
+=== Create Java Queries
 
-[[query-for-all-frames-of-some-model]]
-Query for all frames of some Model
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+==== Query for all frames of some Model
 
 [source,java]
 ----
 Query.find(FileModel.class).as("result")
 ----
 
-[[query-by-property]]
-Query by property
-^^^^^^^^^^^^^^^^^
+==== Query by property
 
 [source,java]
 ----
@@ -22,9 +17,7 @@ Query.find(FileModel.class)
     .as("res")
 ----
 
-[[gremlin-query]]
-Gremlin query
-^^^^^^^^^^^^^
+==== Gremlin query
 
 [source,java]
 ----
@@ -38,9 +31,7 @@ Query.find(FileModel.class).piped(new QueryGremlinCriterion() {
 .as("res")
 ----
 
-[[custom-query]]
-Custom query
-^^^^^^^^^^^^
+==== Custom query
 
 The `Query` API is just a convenience implementation. For a custom
 query, implement your own `GraphCondition`:
