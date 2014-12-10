@@ -2,7 +2,7 @@
 
 ==== Find the RuleProvider that provided a Rule
 
-A `Rule` implements `Context`, which stores metadata. The following example gets the RuleProvider from the context.
+A `Rule` implements `Context`, which stores metadata. The following example gets the RuleProvider from the Rule context.
 
 [source,java]
 --------
