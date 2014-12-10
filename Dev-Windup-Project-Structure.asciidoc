@@ -4,13 +4,12 @@ The Windup 2.0 project consists of the following subprojects.
 
 config/::
 
-This project is for the engine that runs the rules and abstracts the
-graph operations.
+This project is for the engine that runs the rules and abstracts the graph operations.
 
 decompiler/::
 
 This subproject contains an API that wraps calls to the decompiler. 
-There is currently only one decompiler: _Procyon_
+Windup currently uses only one decompiler: _Procyon_
 
 exec/::
 
