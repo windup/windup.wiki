@@ -1,14 +1,16 @@
+=== Rules Configuration
+
 _How to pass configuration from user input to the rules._
 
 
-== Configuration of Custom Rules 
+==== Configuration of Custom Rules 
 
 The rules can be parametrized by user input (e.g. from a command line argument, like `--packages`).
 When creating a custom rule, you might need to allow the user to change the rule's behavior, or need some input from the user, like, a path to some directory, or address of some online service. This page shows how.
 
 For more information about how configuration is processed, see link:https://github.com/windup/windup/wiki/Dev:-Configuration[Dev: Configuration].
 
-=== Getting the options from the options map:
+===== Getting the options from the options map:
 
 [source,java]
 --------
