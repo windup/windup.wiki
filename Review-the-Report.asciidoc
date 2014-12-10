@@ -20,7 +20,7 @@ Use your favorite browser to open the `index.html` file located in the output re
 
 image:images/report-index-page.png[Report Index Page, 500]
 
-Click on the link under the *Name* column to view the Win
+Click on the link under the *Name* column to view the Windup application report page.
 
 ==== Review the Report
 
