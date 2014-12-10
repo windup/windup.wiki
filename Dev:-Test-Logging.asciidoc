@@ -1,10 +1,10 @@
-= Test Logging
+=== Test Logging
 
-The following procedure describes how to control Windup logging during unit/integration test execution and how to limit or increase the logging levels.
+This section describes how to configure different logging utilities to control logging during unit and integration test execution. It also describes how to limit or increase the logging levels.
 
-== JUL (java.util.logging)
+==== JUL (java.util.logging)
 
-1. First, find your JRE using the command for your operating system.
+. Find your JRE using the command for your operating system.
 +
 --------
 For Linux: 
@@ -13,7 +13,7 @@ For Linux:
 For Windows: C:> echo %JAVA_HOME%.
    Example result: C:\Program Files\Java\jre7\
 --------
-2. Add the following to the `JAVA_HOME/lib/logging.properties` file:
+. Add the following to the `JAVA_HOME/lib/logging.properties` file:
 +
 --------
 # Valid levels are SEVERE, WARNING, INFO, FINE, FINER, FINEST, CONFIG
@@ -33,16 +33,16 @@ org.jboss.weld.interceptor.util.InterceptionTypeRegistry.level = SEVERE
 com.thinkaurelius.titan.level = SEVERE
 --------
 
-== Slf4j (Weld, ...):
+==== Slf4j (Weld, ...):
 
 --------
 -Dorg.slf4j.simpleLogger.defaultLogLevel=ERROR
 -Dorg.slf4j.simpleLogger.log.org.jboss.weld.event.ExtensionObserverMethodImpl=ERROR
 --------
 
-See http://www.slf4j.org/apidocs/org/slf4j/impl/SimpleLogger.html    
+For details, see http://www.slf4j.org/apidocs/org/slf4j/impl/SimpleLogger.html. 
 
-Add these sys props to Surefire config:
+Add the following system properties to the http://maven.apache.org/surefire/maven-surefire-plugin/examples/system-properties.html[Maven Surefire] configuration:
 
 [source,xml]
 --------
