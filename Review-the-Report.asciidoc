@@ -22,7 +22,7 @@ image:images/report-index-page.png[Report Index Page, 500]
 
 Click on the link under the *Name* column to view the Windup application report page.
 
-==== Review the Report
+==== Report Sections
 
 ===== Application Report Page
 
