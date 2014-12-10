@@ -1,8 +1,8 @@
-= Create a Basic XML Rule
+=== Create a Basic XML Rule
 
 You can create a rule addon using Java or a rule using XML or Groovy. This topic describes how to create a rule using XML.
 
-== Prerequisites
+==== Prerequisites
 
 * You should have already link:Install-Windup[installed Windup]. 
 * Before you begin, you may also want to be familiar with the following documentation:
@@ -11,7 +11,7 @@ You can create a rule addon using Java or a rule using XML or Groovy. This topic
 
 NOTE:  Working examples of XML-based rules can be found in the Windup quickstarts GitHub repository located here: https://github.com/windup/windup-quickstarts
 
-== Create a Rule
+==== Create a Rule
 
 The following is an example of an XML rule.
 
@@ -61,7 +61,7 @@ The following is an example of an XML rule.
           </rules>
         </ruleset>
 
-=== Create the XML Rule
+===== Create the XML Rule
 
 **Note:** Windup only analyzes XML files with names ending in `.windup.xml`. Be sure to name XML-based rules using this naming convention!
 
@@ -82,7 +82,7 @@ The XML rule consists of the following level elements:
 **** **<log>**: This child element of **perform** is used to log a message. It takes the attribute **message** to define the text message.
 *** The **<otherwise>** element is invoked when the condition is not met.
 
-== Add the Rule to Windup
+==== Add the Rule to Windup
 
 A Windup rule is installed simply by copying the rule to the appropriate Windup folder. Windup scans for rules in the following locations:
 
@@ -96,7 +96,7 @@ For Linux or Mac:   ~/.windup/rules/
 For Windows: "\Documents and Settings\USER_NAME\.windup\rules\"  -or-  "\Users\USER_NAME\.windup\rules\"
 --------
 
-== Test the XML Rule
+==== Test the XML Rule
 
 NOTE: If you have not started Windup, follow the instructions to link:-Start-Windup[start Windup].
 
