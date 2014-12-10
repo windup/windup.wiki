@@ -1,6 +1,6 @@
 === Frames Extensions
 
-We have several Frames extensions to satisfy our needs.
+Windup has several Frames extensions to satisfy its needs.
 
 ==== Multiple Types in a Vertex
 
