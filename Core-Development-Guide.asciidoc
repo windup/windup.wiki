@@ -75,5 +75,5 @@ repository, IRC, Mailing lists, ...
 * link:./Rules:-Phases[Phases]
 * link:./Rules:-Rules-Execution-Lifecycle[Rules Execution Lifecyle]
 * link:./Rules:-Rule-Structure[Rule Structure]
-* link:./Rules:-Story-Points[Story Points]
+* link:./Rule-Story-Points[Rule Story Points]
 * link:./Rules:-Tutorial[Tutorial]
