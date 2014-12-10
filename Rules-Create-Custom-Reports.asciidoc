@@ -1,4 +1,4 @@
-= Create Custom Reports
+=== Create Custom Reports
 
 .DRAFT
 
@@ -10,9 +10,9 @@ When implemeting a brand new rule with your own conditions and operations, you a
 This page describes how to do both.
 
 
-== Add Information to an Existing Report
+==== Add Information to an Existing Report
 
-== Create a New Custom Report
+==== Create a New Custom Report
 
 Something like `rules-java/src/main/resources/reports/templates/ignored_files.ftl` might be a good example.
 The report itself is created in CreateJavaIgnoredFilesReportRuleProvider.
