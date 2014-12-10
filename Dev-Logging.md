@@ -1,8 +1,10 @@
+=== Logging
+
 .DRAFT
 
-_This page shows how to log from the Java-based rules._
+_This page describes how to log from the Java-based rules._
 
-## Textual logging
+==== Textual logging
 
 Windup uses `java.util.logging`. Convenient way to get the logger is:
 ```java
@@ -10,7 +12,7 @@ private static final Logger LOG = Logging.get(MyClass.class);
 ```
 
 
-## Displaying Progress
+==== Displaying Progress
 IterationProgress
 
 ```java
