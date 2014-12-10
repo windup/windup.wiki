@@ -9,7 +9,7 @@ familiar with them.
 
 Forge is an open source, extendable, rapid application development tool
 for creating Java EE applications using Maven. For more information
-about Forge, see: http://forge.jboss.org/[JBoss Forge].
+about Forge 2, see: http://forge.jboss.org/[JBoss Forge].
 
 ==== Forge Furnace
 
