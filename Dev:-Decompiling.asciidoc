@@ -1,25 +1,29 @@
-= Decompiling
+=== Decompiling
 
-Draft
+DRAFT
 
-== *Decompiler* API in general
+==== The *Decompiler* API
 
-3 main use cases: dir, .class, .jar
+* The 3 main use cases for the decompiler API are to process: 
 
-* `DecompilerConfig` should also contain `Filter<String>` (or maybe `Filter<TypeReference>`) to decide whether to decompile the class or not.
+. Directories
+. JARS or Archives
+. Class files
+
+* The  `DecompilerConfig` should also contain `Filter<String>` (or maybe `Filter<TypeReference>`) to decide whether to decompile the class or not.
 * `windup.ProcyonConfiguration` should extend abstract windup.DecompilerConfig<T>, which would contain the configurables common to all decompilers. In case of Procyon, `outputDir` would be delegated to `procyon.DecompilerSettings`.
 
-== Procyon
+==== Procyon
 
-=== Config
+===== Config
 
 * `windup.ProcyonConfiguration` contains `procyon.DecompilerSettings`.
 * `procyon.DecompilerSettings` contains `outputDir` (the others are not much important). TODO: Make that a parameter to method call?
 
-=== TypeReference
+===== TypeReference
 TODO: Check how we get info about Java files; perhaps cache the `TypeReference` results - if worth it?
 
-=== `ITypeLoader`s
+===== ITypeLoader
 
 * `JarTypeLoader` - iterates a `JarFile`, expects a .jar `File` as input.
 * `ClasspathTypeLoader` - loads classes from a list of classes.
