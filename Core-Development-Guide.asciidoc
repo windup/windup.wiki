@@ -10,7 +10,7 @@ or core rule add-ons to the Windup 2.0 project.
 repository, IRC, Mailing lists, ...
 * link:Get-Involved[Get Involved] - We need your feedback!
 * link:./Install-and-Configure-Maven[Install and Configure Maven]
-* link:./Dev:-Get-the-Windup-Source-Code[Get the Windup Source Code]
+* link:./Dev-Get-the-Windup-Source-Code[Get the Windup Source Code]
 * link:./Dev:-Build-Windup-from-Source[Build Windup from Source]
 * link:./Dev:Execute-Windup-Built-from-Source[Execute Windup Built from Source]
 * link:./Dev-Create-JavaDoc-for-Windup[Create JavaDoc for Windup]
