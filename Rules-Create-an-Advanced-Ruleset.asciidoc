@@ -1,6 +1,5 @@
-= Create an Advanced Ruleset
-
-(draft)
+=== Create an Advanced Ruleset
+DRAFT
 
 1. Create the Forge addon
 
