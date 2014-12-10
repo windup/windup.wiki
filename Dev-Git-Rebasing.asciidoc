@@ -1,6 +1,6 @@
 === Git Rebasing
 
-NOTE: Ondra Zizka wrote this simple script to bring down a series of pull requests into a
+Ondra Zizka wrote this simple script to bring down a series of pull requests into a
 single branch. He then pushes that branch to upstream master-ignore.
 
 ----
