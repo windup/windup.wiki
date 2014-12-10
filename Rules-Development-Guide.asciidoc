@@ -41,8 +41,8 @@ If you plan to create Java-based rule addons, you must also do the following:
 
 == Debugging and Troubleshooting
 
-* link:./Dev:-Debugging-and-Profiling[Debugging and Profiling]
-* link:./Dev:-Troubleshooting[Troubleshooting]
+* link:./Dev-Debugging-and-Profiling[Debugging and Profiling]
+* link:./Dev-Troubleshoot-Windup-Issues[Troubleshoot Windup Issues]
 
 == Additional Help
 
