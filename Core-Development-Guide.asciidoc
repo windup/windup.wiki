@@ -54,7 +54,7 @@ repository, IRC, Mailing lists, ...
 === Rules topics
 
 * link:./Rules:-Available-Utilities[Available Utilities]
-* link:./Rules:-Concepts-&-Philosophy[Concepts & Philosophy]
+* link:./Dev-Concepts-and-Philosophy[Concepts and Philosophy]
 * link:./Rules:-Creating-Operations[Creating Operations]
 * link:./Rulesets[Rulesets]
 ** link:./Ruleset:-Java-Basic[Java Basic]
