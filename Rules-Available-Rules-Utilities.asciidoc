@@ -1,4 +1,6 @@
-= Programmatically Access the Graph
+=== Available Rule Utilities
+
+==== Programmatically Access the Graph
 
 _Note: Needs update. This is out of date!_
 
@@ -7,16 +9,12 @@ _Note: Needs update. This is out of date!_
 
 This topic describes how to to programmatically access or update graph data when you create a Java-based rule addon.
 
-[[querying-the-graph]]
-Querying the graph
-~~~~~~~~~~~~~~~~~~
+===== Query the graph
 
 There are several ways - including Query API, Gremlin support, or
 GraphService methods.
 
-[[querying-inside-the-when-method-of-the-rule]]
-Querying inside the .when() method of the rule
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+====== Query the Graph Within the .when() method
 
 Building a rule contains the method when(), which is used to create a
 *condition*. Vertices that fulfill the condition, are passed to the
@@ -46,9 +44,7 @@ Query.find(ApplicationReportModel.class).as(VAR_APPLICATION_REPORTS)
 ----
 
 
-[[iteration]]
-Iteration
-^^^^^^^^^
+====== Iteration
 
 [source,java]
 ----
@@ -62,9 +58,7 @@ ConfigurationBuilder.begin().addRule()
         Iteration.over("javaFiles").var("javaFile").perform(
 ----
 
-[[nested-iteration]]
-Nested Iteration
-^^^^^^^^^^^^^^^^
+====== Nested Iteration
 
 [source,java]
 ----
@@ -89,8 +83,7 @@ Iteration.over("javaFiles").var("javaFile").perform(
 )
 ----
 
-[[modifying-graph-data]]
-Modifying Graph Data
+==== Modify Graph Data
 ^^^^^^^^^^^^^^^^^^^^
 
 For more custom operations dealing with Graph data that are not covered by the `Query` mechanism, use the GraphService.
