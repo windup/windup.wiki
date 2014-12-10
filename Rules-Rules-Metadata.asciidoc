@@ -1,12 +1,11 @@
-= Rules Metadata
+=== Rules Metadata
 
 Draft
 
-== The purpose of rules metadata
-
+==== Overview
 Rules metadata are used for ordering, filtering, debugging and performance reasons.
 
-== Metadata used by Windup
+==== Metadata used by Windup
 
 To control ordering, override `getExecuteAfter()` and `getExecuteBefore()`.
 
@@ -33,7 +32,7 @@ To specify the rule ID, use `.withId("...")`.
 For other metadata, either use `.withMetadata()` or override `enhanceMetadata()`.
 To provide categorization for filtering, use `CATEGORY`.
 
-For it's metadata, Windup uses the keys defined in `RuleMetadata`:
+For its metadata, Windup uses the keys defined in `RuleMetadata`:
 
 * http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/metadata/RuleMetadata.html#CATEGORY[CATEGORY] (String): Define which category the rule belongs to, which can be then used to filter the rules to execute (plus all those they depend on). Not implemented yet.
 
@@ -48,7 +47,7 @@ For it's metadata, Windup uses the keys defined in `RuleMetadata`:
 You can find out more information about rule metadata here: http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/metadata/RuleMetadata.html[RuleMetadata] Javadoc. 
 
 
-== How to define rule metadata
+==== How to define rule metadata
 
 The `RuleMetadata` is defined using the `.withMetadata(Object key, Object value)`.
 
@@ -77,14 +76,14 @@ public class MyRules extends WindupRuleProvider
     }
 --------
 
-=== Why a Map?
+===== Why a Map?
 
 For the rules definition, Windup uses the OCPsoft Rewrite library. Whenever there is something Windup specific which can't be pulled to the upstream implementation, Windup resorts to putting data into a metadata map.
 
 This map is typically not used by rule authors, unless they use a custom Windup extension (don't confuse that with custom Ruleset).
 
 
-= Ruleset metadata
+==== Ruleset metadata
 
 Ruleset metadata cover the whole Ruleset, not individual rules.
 For ruleset metadata, unlike rules, Windup uses a type-safe interface `WindupRulesetMetadata`
