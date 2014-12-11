@@ -8,7 +8,7 @@
 This guide is for engineers, consultants, and others who plan to use 
 Windup 2.0 to migrate Java applications or other components.
 
-* link:What-is-Windup.asciidoc[What is Windup?]
+* link:What-is-Windup[What is Windup?]
 * link:Features-of-Windup-2.0[Features of Windup 2.0]
 * link:Windup-Processing-Overview[Windup Processing Overview]
 * link:Get-Involved[Get Involved]
