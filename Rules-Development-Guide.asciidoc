@@ -24,7 +24,7 @@ If you plan to create Java-based rule addons, you must also do the following.
 
 * link:Rules-Java-based-Rule-Structure[Java-based Rule Structure]
 * link:Rules-Basic-Rule-Execution-Flow-Patterns[Basic Rule Execution Flow Patterns]
-* link:Rules-Create-a-Basic-Java-based-Rule-Addon[Create a Basic Java-based Rule Addon]
+* link:Rules-Create-a-Basic-Java-based-Rule-Add-on[Create a Basic Java-based Rule Add-on]
 * link:Rules-Create-an-Advanced-Ruleset[Create an Advanced Ruleset]
 
 == Create and Test XML Rules
