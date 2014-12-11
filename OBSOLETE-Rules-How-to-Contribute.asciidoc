@@ -1,14 +1,14 @@
-= How to Contribute
+=== How to Contribute
 
 _OBSOLETE: I believe this page is obsolete and has been replaced by link:Get-Involved[Get Involved]_
 
-== Contribute Rules
+==== Contribute Rules
 
 * link:./Rules:-Create-a-Java-based-Rule-Addon[Create a Java-based Rule Addon]
 * link:./Rules:-Create-a-Groovy-Rule-Addon[Create a Groovy Rule Addon]
 * link:./Rules:-Create-an-XML-Rule[Create an XML Rule]
 
-== Contribute Code - Git Workflow
+==== Contribute Code - Git Workflow
 
 To contribute to the Windup code base, link:https://github.com/windup/windup/fork[fork the "windup/windup" repository] to your own Git, clone your fork, commit your work on topic branches, and make pull requests.
 
