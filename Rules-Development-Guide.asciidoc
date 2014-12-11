@@ -3,11 +3,22 @@
 This guide is for engineers, consultants, or others who plan to create
 rules for Windup 2.0.
 
+== Overview
+
+* link:What-is-Windup[What is Windup?]
+* link:Features-of-Windup-2.0[Features of Windup 2.0]
+* link:Windup-Processing-Overview[Windup Processing Overview]
+* link:Get-Involved[Get Involved]
+* link:Report-Issues-with-Windup[Report Issues with Windup]
+* link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable]
+
 == Get Started
 
-* link:What-is-Windup[What is Windup]?
-* link:Get-Involved[Get Involved] - We need your feedback!
 * link:Install-Windup[Install Windup]
+* link:Execute-Windup[Execute Windup]
+* link:Review-the-Report[Review the Report]
+
+== Configure Your System for Java-based Rules 
 
 If you plan to create Java-based rule addons, you must also do the following.
 
@@ -35,7 +46,6 @@ If you plan to create Java-based rule addons, you must also do the following.
 
 * link:Review-the-Report[Review the Report]
 
-
 == External Rule Examples
 
 * link:Review-the-Windup-Quickstarts[Review the Windup Quickstarts]
@@ -49,3 +59,8 @@ If you plan to create Java-based rule addons, you must also do the following.
 
 * link:Report-Issues-with-Windup[Report Issues with Windup] 
 * link:Glossary[Glossary of Terms]
+
+== Appendix
+
+* link:Dev-Windup-Architectural-Components[Windup Architectural Components]
+
