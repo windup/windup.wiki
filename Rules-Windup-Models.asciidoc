@@ -1,31 +1,25 @@
+=== Windup Models
+
 Windup models are the classes extending WindupVertexFrame.
 They are used to model the data in the graph database to Java objects.
 
 This is an overview of the most important models.
 The complete and up-to-date list of models is in link:http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/graph/model/WindupVertexFrame.html[Javadoc].
 
-image:img/WindupModels-NbScreenshot.png[Models]
+image:img/WindupModels-NbScreenshot.png[Windup Models Graphic]
 
-
-[[meta-models]]
-Meta models
-~~~~~~~~~~~
+==== Meta Models
 
 * User input
 * Rules and Rule Providers metadata
 
-[[core-models]]
-Core models
-~~~~~~~~~~~
+==== Core Models
 
 FileModel ArchiveModel
 
-[[reporting-models]]
-Reporting models
-~~~~~~~~~~~~~~~~
+==== Reporting Models
 
-[[custom-models-coming-from-addons]]
-Custom models (coming from Addons)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+==== Custom Models (coming from Addons)
 
 See respective ruleset's documentation.
