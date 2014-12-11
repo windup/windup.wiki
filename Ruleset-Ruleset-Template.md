@@ -1,14 +1,16 @@
-.DRAFT
+=== Ruleset Template
+
+DRAFT - I'm not clear what this is??
 
 _This is an example page. Content serves for design decision. These pages could be generated automatically in the future._
 
 Purpose of this ruleset.
 
-## Metadata
+==== Metadata
 **ID:** myRuleset  
 **Graph prefix:** myRuleset
 
-## Rule providers
+==== Rule providers
 
 _A definition list (dl/dt/dd) of RuleProviders of given Ruleset with brief descriptions._
 
@@ -75,7 +77,7 @@ _Template hint: Subclasses of [`WindupRuleProvider`](http://windup.github.io/win
 * **XmlWebsphereConfig** -
 
 
-## Models
+==== Models
 
 _Subclasses of `WindupVertexFrame`.
 
@@ -127,10 +129,10 @@ _Subclasses of `WindupVertexFrame`.
 * org.jboss.windup.rules.apps.xml.model.XsltTransformationModel
 
 
-## Configuration
+==== Configuration
 
 _Subclasses of [`WindupConfigurationOption`](http://windup.github.io/windup/docs/javadoc/2.0.0.Beta2/org/jboss/windup/config/WindupConfigurationOption.html)
 
-## Reports
+==== Reports
 
 _Report files or report parts created by this ruleset._
