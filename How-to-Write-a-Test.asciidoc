@@ -1,9 +1,15 @@
+=== How to Write a Test
+
+==== Follow These Steps to Create a Test
+
 1.  Create an Arquillian test with a `@Deployment` method
 1.  Add the test classes to the archive
 2.  `@Inject GraphContext`
 3.  Add all windup addons you'll need
 
 For rules testing, we will have a special harness in the future.
+
+==== Test Examples
 
 [source,java]
 ----
@@ -124,14 +130,12 @@ Query.find(FileModel.class).piped( new QueryGremlinCriterion() {
 })
 ----
 
-Testing a subset of rules:
+Test a subset of Rules
 
 See
 https://github.com/lincolnthree/windup/tree/WINDUP-133/rules/app/java/src/test/java/org/jboss/windup/rules/java
 (TBD)
 
-[[what-is-the-module-default-what-does-its-classloader-see]]
-What is the Module _DEFAULT_? What does it's classloader see?
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+==== What is the Module _DEFAULT_? What does it's classloader see?
 
 That is the module of the current Forge Test Case.
