@@ -1,6 +1,7 @@
-[[download-and-install-maven]]
-Download and Install Maven
-~~~~~~~~~~~~~~~~~~~~~~~~~~
+[[Install-and-Configure-Maven]]
+=== Install and Configure Maven
+
+==== Download and Install Maven
 
 If you plan to use Eclipse Luna (4.4) to build Windup, you can skip this
 step. This version of Eclipse embeds Maven 3.2.1 so you do not need to
@@ -17,9 +18,7 @@ system.
 . See the Maven documentation for information on how to download and
 install Apache Maven for your operating system.
 
-[[configure-the-maven-installation-in-your-ide]]
-Configure the Maven Installation in Your IDE
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+==== Configure the Maven Installation in Your IDE
 
 JBoss Developer Studio 7.1.1 is built upon Eclipse Kepler (4.3), which
 embeds Maven 3.0.4. If you plan to use JBoss Developer Studio 7.1.1 or
@@ -37,9 +36,7 @@ and click `OK`.
 _Note: If you use another IDE, refer to the product documentation to
 update the Maven installation._
 
-[[configure-maven-to-build-windup]]
-Configure Maven to Build Windup
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+==== Configure Maven to Build Windup
 
 Windup uses artifacts located in the
 http://repository.jboss.org/nexus/content/groups/public/[JBoss Nexus]
