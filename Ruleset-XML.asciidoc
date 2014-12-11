@@ -1,6 +1,6 @@
 === XML Ruleset
 
-DRAFT
+DRAFT: 
 
 * XPathMatch
 * XsltTransformation
@@ -9,6 +9,7 @@ DRAFT
 A core ruleset to provide support for XML files.
 
 ==== Metadata
+
 **ID:** xml  
 **Graph prefix:** xml
 
