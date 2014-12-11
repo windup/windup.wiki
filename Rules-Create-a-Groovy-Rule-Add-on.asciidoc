@@ -1,8 +1,8 @@
-= Create a Groovy Rule
+=== Create a Groovy Rule Add-on
 
-You can create a rule addon using Java or a rule using XML or Groovy. This topic describes how to create a rule using Groovy.
+You can create a rule add-on using Java or a rule using XML or Groovy. This topic describes how to create a rule add-on using Groovy.
 
-== Prerequisites
+==== Prerequisites
 
 * You should have already link:Install-Windup[installed Windup]. 
 * Before you begin, you may also want to be familiar with the following documentation:
@@ -11,9 +11,9 @@ You can create a rule addon using Java or a rule using XML or Groovy. This topic
 
 NOTE:  Working examples of Groovy-based rules can be found in the Windup quickstarts GitHub repository located here: https://github.com/windup/windup-quickstarts
 
-== Create a Rule
+==== Groovy Rule Add-on Example
 
-The following is an example of a Groovy rule.
+The following is an example of a Groovy rule add-on.
 
 --------
 ruleSet("ExampleBlacklistRule").setPhase(RulePhase.MIGRATION_RULES)
@@ -34,8 +34,5 @@ ruleSet("ExampleBlacklistRule").setPhase(RulePhase.MIGRATION_RULES)
     .withMetadata(RuleMetadata.CATEGORY, "Java")
 --------    
 
-
-=== Create the Groovy Rule
-
-**Note:** Windup only analyzes Groovy rule files with names ending in `.windup.groovy`. Be sure to name Groovy-based rules using this naming convention!
+NOTE: Windup only analyzes Groovy rule files with names ending in `.windup.groovy`. Be sure to name Groovy-based rules using this naming convention!
 
