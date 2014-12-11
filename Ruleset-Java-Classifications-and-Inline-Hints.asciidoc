@@ -2,7 +2,7 @@
 
 Some of the most important rules are *classifications* and *inline hints*.
 
-=== Classifications
+==== Classifications
 
 Classifications are important because they tell developers very quickly
 *_what_* the resource is, so that they can quickly identify resources of
