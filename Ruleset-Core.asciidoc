@@ -1,6 +1,6 @@
 === Core
 
-.DRAFT
+DRAFT
 
 _This is an example page. Content serves for design decision. These pages could be generated automatically in the future._
 
