@@ -1,8 +1,8 @@
+=== Ruleset Java Classifications and Inline Hints
+
 Some of the most important rules are *classifications* and *inline hints*.
 
-[[classifications]]
-Classifications
-^^^^^^^^^^^^^^^
+=== Classifications
 
 Classifications are important because they tell developers very quickly
 *_what_* the resource is, so that they can quickly identify resources of
@@ -18,9 +18,7 @@ and also at the resource report level.
 * link:...[Java Classifications] TODO
 * link:...[XML Classifications] TODO
 
-[[inline-hints]]
-Inline Hints
-^^^^^^^^^^^^
+==== Inline Hints
 
 Windup takes the approach of profiling resources and providing
 syntactically highlighted resource reports. The resource report will
