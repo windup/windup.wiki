@@ -2,4 +2,3 @@
 
 The following is a list of currently known issues.
 
-* https://issues.jboss.org/browse/WINDUP-305[WINDUP-305]: There is currently a bug in the parser that does not resolve the tilde (~) in a path name correctly. For now, you must fully spell out the complete path name when it is passed as an argument in the Windup command line. For example, you must use `/home/username/path-to-file` rather than `~/path-to-file`.
