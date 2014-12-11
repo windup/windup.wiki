@@ -1,3 +1,4 @@
+[[About-the-WINDUP_HOME-Variable]]
 === About the WINDUP_HOME Variable
 
 This documentation uses the `WINDUP_HOME` *replaceable* value to denote the path to the Windup distribution. When you encounter this value in the documentation, be sure to replace it with the actual path to your Windup installation.
