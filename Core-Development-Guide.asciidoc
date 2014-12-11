@@ -63,7 +63,7 @@ repository, IRC, Mailing lists, ...
 ** link:./Ruleset:-Java-EE-Servers[Java EE Servers]
 ** link:./Ruleset:-Reporting[Reporting]
 * link:./Ruleset:-XML[XML]
-* link:./Rules:-Existing-Models[Existing Models]
+* link:Rules-Windup-Models[Windup Models]
 * link:./Rules:-How-to-Contribute[How to Contribute]
 * link:./Rules:-Java:-Creating-Queries[Java: Creating Queries]
 * link:./Rules:-Metadata[Metadata]
