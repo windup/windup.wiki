@@ -15,9 +15,8 @@ https://github.com/windup/windup-legacy[windup-legacy] GitHub repository.
 * link:What-is-Windup[What is Windup?]
 * link:Features-of-Windup-2.0[Features of Windup 2.0]
 * link:Get-Involved[Get Involved] - We need your feedback!
+* link:Known-Issues[Known Issues] - Review the known issues to find out how to work around problems.
 * link:Report-Issues-with-Windup[Report Issues] - If you run into any problems executing Windup or understanding the instructions, please report it so we can make it better.
-
-IMPORTANT:: There is currently a bug in the parser that does not resolve the tilde (~) in a path name correctly. For now, you must fully spell out the complete path name when it is passed as an argument in the Windup command line. For example, use `/home/username/path-to-file` rather than `~/path-to-file`. For details, see https://issues.jboss.org/browse/WINDUP-305.
 
 == Windup Guides
 
