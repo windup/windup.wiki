@@ -1,14 +1,17 @@
+=== Java Basic Ruleset
+
 .DRAFT
 
 _This is an example page. Content serves for design decision._
 
 Purpose of this ruleset.
 
-## Metadata
+==== Metadata
+
 *ID:* myRuleset
 *Graph prefix:* myRuleset
 
-## Rule providers
+==== Rule providers
 
 _A definition list (dl/dt/dd) of RuleProviders of given Ruleset._
 
@@ -18,7 +21,7 @@ _A definition list (dl/dt/dd) of RuleProviders of given Ruleset._
 * **Maven Project analysis**
 * **Seam 2.0 to CDI**
 
-## Models
+==== Models
 
 * JavaClassModel
 * AmbiguousJavaClassModel
@@ -53,9 +56,9 @@ _A definition list (dl/dt/dd) of RuleProviders of given Ruleset._
 * WarArchiveModel
 * WebXmlModel
 
-## Configuration
+==== Configuration
 
 * **--packages** - Which packages to scan.
 
-## Reports
+==== Reports
 
