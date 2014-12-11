@@ -7,7 +7,6 @@ rules for Windup 2.0.
 
 * link:What-is-Windup[What is Windup?]
 * link:Features-of-Windup-2.0[Features of Windup 2.0]
-* link:Windup-Processing-Overview[Windup Processing Overview]
 * link:Get-Involved[Get Involved]
 * link:Report-Issues-with-Windup[Report Issues with Windup]
 * link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable]
