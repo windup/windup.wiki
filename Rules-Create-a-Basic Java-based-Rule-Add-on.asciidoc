@@ -1,6 +1,6 @@
-=== Create a Basic Java-based Rule Addon
+=== Create a Basic Java-based Rule Add-on
 
-You can create a rule addon using Java or XML. This topic describes how to create a rule addon using Java.
+You can create a rule add-on using Java or XML. This topic describes how to create a rule add-on using Java.
 
 ==== Prerequisites
 
@@ -13,7 +13,7 @@ link:Install-Windup[Install Windup]
 
 NOTE:  Working examples of Java-based rules can be found in the Windup quickstarts GitHub repository located here: https://github.com/windup/windup-quickstarts
 
-==== Create a Rule addon
+==== Create a Rule Add-on
 
 
 ===== Create a Maven Project
@@ -51,9 +51,9 @@ Create a new Maven Java Project. These instructions will refer to the project fo
 </dependencyManagement>
 ----
 
-3. Add a `<dependencies>` section to include Windup, rulesets, and test dependencies required by your rule addon. Windup is a Forge/Furnace based application and has a modular design, so the dependencies will vary depending on the Windup APIs used by the rule. For more information on Windup dependencies, see link:Dev-Dependencies[Windup Dependencies]. 
+3. Add a `<dependencies>` section to include Windup, rulesets, and test dependencies required by your rule add-on. Windup is a Forge/Furnace based application and has a modular design, so the dependencies will vary depending on the Windup APIs used by the rule. For more information on Windup dependencies, see link:Dev-Dependencies[Windup Dependencies]. 
 +
-The following are examples of some dependencies you may need for your rule addon.
+The following are examples of some dependencies you may need for your rule add-on.
 +
 [source,xml]
 ----
@@ -135,12 +135,12 @@ The following are examples of some dependencies you may need for your rule addon
 
 ----
 
-4. Add the `<plugins>` section to make it a Forge addon.
+4. Add the `<plugins>` section to make it a Forge add-on.
 +
 [source,xml]
 ----
 <plugins>
-    <!-- The following plugins make this artifact a Forge addon. -->
+    <!-- The following plugins make this artifact a Forge add-on. -->
     <plugin>
         <groupId>org.jboss.forge.furnace</groupId>
         <artifactId>furnace-maven-plugin</artifactId>
@@ -258,9 +258,9 @@ Windup building elements.
 * Mid-level Conditions and Operations
 
 
-==== Install the Java-based Rule addon
+==== Install the Java-based Rule Add-on
 
-The easiest and fastest way to build the rule addon, install it into the local Maven repository, and install it into Windup as a rule addon is to use the Windup `addon-build-and-install` command.
+The easiest and fastest way to build the rule add-on, install it into the local Maven repository, and install it into Windup as a rule add-on is to use the Windup `addon-build-and-install` command.
 
 * If you have not started Windup, follow the instructions to link:-Start-Windup[start Windup].
 * At the Windup console prompt, enter the `addon-build-and-install` command:
@@ -271,9 +271,9 @@ The easiest and fastest way to build the rule addon, install it into the local M
 
         ***SUCCESS*** Addon MyCustomRuleProvider:::2.0.0.VERSION was installed successfully.
 
-==== Test the Java-based Rule addon
+==== Test the Java-based Rule Add-on
 
-Test the Java-based rule addon against your application file by running the `windup-migrate-app` command in the Windup console prompt.
+Test the Java-based rule add-on against your application file by running the `windup-migrate-app` command in the Windup console prompt.
 
 The command uses this syntax:
 
@@ -304,5 +304,3 @@ TBD.
 ** Inter-rule action
 ** link:./Rules:-Rules-Execution-Lifecycle[Inter-rule dependency]
 *** Short IDs - https://issues.jboss.org/browse/WINDUP-217[WINDUP-216]
-** link:./Rules:-Rules-Execution-Lifecycle[Phases]
-* link:./Rulesets[Existing Addons / Rulesets]
