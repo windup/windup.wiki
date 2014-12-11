@@ -19,8 +19,7 @@ Any level of involvement is greatly appreciated.
 
 ==== Contribute Windup Rules
 
-Check back later for details about how to contribute rules to the Windup
-project. 
+Check back later for details about how to contribute rules to the Windup project. 
 
 For more information about how to contribute rules to the Windup
 project, see the link:Rules-Development-Guide[Rules Development Guide].
