@@ -33,4 +33,4 @@ Property constants
 
 ====== Tests
 
-All tests should be prefixed with 'Test'.
+All test names should be prefixed with 'Test'.
