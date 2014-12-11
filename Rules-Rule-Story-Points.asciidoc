@@ -1,3 +1,4 @@
+[[Rules-Rule-Story-Points]]
 === Rule Story Points
 
 ==== What are Story Points?
