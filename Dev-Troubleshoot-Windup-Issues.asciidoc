@@ -1,13 +1,11 @@
+[Dev-Troubleshoot-Windup-Issues]
 === Troubleshoot Windup Issues
 
 ==== Logging
 
 Logging is currently broken and will not be fixed any time soon. 
 
-. If you do not see expected log messages, resort to `System.out.println()` for logging. 
-. You may see too much logging, especially from Forge. This is to be expected. 
-
-For more information about logging, see https://issues.jboss.org/browse/WINDUP-73[WINDUP-73].
+See https://issues.jboss.org/browse/WINDUP-73[WINDUP-73] link::Known-Issues[Known Issues] for the current status.
 
 ==== Debugging Exceptions
 
@@ -15,7 +13,7 @@ Exceptions in Surefire reports are broken due to the way Forge wraps
 exceptions and the way Surefire handles them. You need to
 debug or rewrap exceptions using `TestUtil.rewrap(ex)`. 
 
-For more information about exceptions, see https://issues.jboss.org/browse/WINDUP-197[WINDUP-197].
+See https://issues.jboss.org/browse/WINDUP-197[WINDUP-197] link::Known-Issues[Known Issues] for the current status..
 
 ==== Classloading Problems
 
