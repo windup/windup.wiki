@@ -1,15 +1,18 @@
+=== XML Ruleset
+
+DRAFT
+
 * XPathMatch
 * XsltTransformation
 
-.DRAFT
 
 A core ruleset to provide support for XML files.
 
-## Metadata
+==== Metadata
 **ID:** xml  
 **Graph prefix:** xml
 
-## Rule providers
+==== Rule providers
 
 _A definition list (dl/dt/dd) of RuleProviders of given Ruleset with brief descriptions._
 
@@ -35,7 +38,7 @@ TODO: Not sure if all the `Xml*` really belong here - maybe rather to Java or Ja
 * **XmlWebsphereConfig** -
 
 
-## Models
+==== Models
 
 _Subclasses of `WindupVertexFrame`.
 
@@ -44,10 +47,10 @@ _Subclasses of `WindupVertexFrame`.
 * XmlTypeReferenceModel
 * XsltTransformationModel
 
-## Configuration
+==== Configuration
 
 _Subclasses of `TODO`
 
-## Reports
+==== Reports
 
 _Report files or report parts created by this ruleset._
