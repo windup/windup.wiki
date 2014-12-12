@@ -5,7 +5,7 @@
 
 To help us make Windup cover most application constructs and server configurations, including yours, you can help with any of the following items. Some items require only a few minutes of your time!
 
-* link:mailto:windup-users@redhat.com[Let us know] what Windup migration rules should cover.
+* mailto:windup-users@redhat.com[Let us know] what Windup migration rules should cover.
 * Provide example applications to test migration rules.
 * Identify application components and problem areas that may be difficult to migrate.
 ** Write a short description of these problem migration areas.
