@@ -1,7 +1,8 @@
+[[Dev-Build-Windup-from-Source]]
 === Build Windup from Source
 
 This information is provided for new developers who plan to contribute code
-to the Windup open source project. If you use Linux and are an experienced Windup developer looking for a quick refresher, jump to: <<quick-refresher-for-experienced-windup-developers>>
+to the Windup open source project. If you use Linux and are an experienced Windup developer looking for a quick refresher, jump to: xref:quick-refresher-for-experienced-windup-developers[Quick Refresher for Experienced Windup Developers].
 
 ==== System Requirements to Build Windup
 
@@ -103,6 +104,7 @@ _Incomplete Maven Goal Execution_, ignore it and click `OK` to continue.
 . In the Project Explorer tab, find the `windup_parent` project in the
 list, right-mouse, and choose `Run As` --> `Maven install`.
 
+[quick-refresher-for-experienced-windup-developers]
 ==== Quick Refresher for Experienced Windup Developers
 
 ---------------
