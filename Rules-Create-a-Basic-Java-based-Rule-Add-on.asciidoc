@@ -263,7 +263,7 @@ Windup building elements.
 
 The easiest and fastest way to build the rule add-on, install it into the local Maven repository, and install it into Windup as a rule add-on is to use the Windup `addon-build-and-install` command.
 
-* If you have not started Windup, follow the instructions to link:-Start-Windup[start Windup].
+* If you have not started Windup, follow the instructions to link:Execute-Windup[Execute Windup].
 * At the Windup console prompt, enter the `addon-build-and-install` command:
 
         addon-build-and-install --projectRoot RULE_PROJECT_HOME
@@ -284,7 +284,7 @@ You should see the following result:
 
     ***SUCCESS*** Windup report created: QUICKSTART_HOME/windup-reports-java/index.html
 
-For more information and examples of how to run Windup, see: link:-Execute-Windup[Execute Windup] 
+For more information and examples of how to run Windup, see: link:Execute-Windup[Execute Windup] 
 
 ==== Review the Output Report
 
