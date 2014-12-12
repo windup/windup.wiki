@@ -302,5 +302,5 @@ TBD.
 ** Conditions, Operations
 *** Variables
 ** Inter-rule action
-** link:./Rules:-Rules-Execution-Lifecycle[Inter-rule dependency]
+** link:Rules:-Rules-Execution-Lifecycle[Inter-rule dependency]
 *** Short IDs - https://issues.jboss.org/browse/WINDUP-217[WINDUP-216]
