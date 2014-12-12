@@ -5,7 +5,7 @@
 
 Logging is currently broken and will not be fixed any time soon. 
 
-See https://issues.jboss.org/browse/WINDUP-73[WINDUP-73] link::Known-Issues[Known Issues] for the current status.
+See link:Known-Issues[Known Issues] and https://issues.jboss.org/browse/WINDUP-73[WINDUP-73] for the current status.
 
 ==== Debugging Exceptions
 
