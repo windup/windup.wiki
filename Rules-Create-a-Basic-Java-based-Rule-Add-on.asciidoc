@@ -190,7 +190,7 @@ public class MyCustomRuleProvider extends WindupRuleProvider
         return RulePhase.DISCOVERY;
     }
 ----
-For more information about rule phases, see link:Rules:-Rules-Execution-Lifecycle#rule-phases[Rules Execution Lifecycles].
+For more information about rule phases, see link:Rules-Rules-Execution-Lifecycle#rule-phases[Rules Execution Lifecycles].
 
 3. To control the order in which the rule is executed, implement the `getExecuteBefore()` or `getExecuteAfter()` method.
 +
