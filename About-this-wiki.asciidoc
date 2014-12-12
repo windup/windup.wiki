@@ -1,8 +1,11 @@
 === About this Wiki
 
 ==== Purpose
+
 This wiki is a place to create Windup documentation in a collaborative manner, a bit wildly, on the fly.
 It is intended to reflect the state of the Windup source code master branch, however pages may get obsolete as the master changes quickly.
+
+Please see the https://github.com/windup/windup-documentation/blob/master/CONTRIBUTING.adoc[Contributing Guidelines] for details about the use of the correct AsciiDoc syntax to make the transition to the final documentation go more smoothly.
 
 ==== Areas of Interest
 
