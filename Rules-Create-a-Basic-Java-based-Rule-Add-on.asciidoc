@@ -5,9 +5,8 @@ You can create a rule using Java or XML. This topic describes how to create a ru
 
 ==== Prerequisites
 
-* You should have already link:Install-Windup[installed Windup]. 
-* Be sure you have link:./Install-and-Configure-Maven[installed and configured Maven].
-link:Install-Windup[Install Windup]
+* You must link:Install-Windup[Install Windup]. 
+* Be sure you link:Install-and-Configure-Maven[Install and Configure Maven].
 * Before you begin, may want also want to be familiar with the following documentation:
 ** Windup rules are based on the ocpsoft *rewrite* project. You can find more information about ocpsoft *rewrite* here: http://ocpsoft.org/rewrite/
 ** The JavaDoc for the Windup API is located here: http://windup.github.io/windup/docs/javadoc/latest/
