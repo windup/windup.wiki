@@ -51,7 +51,7 @@ Where:
 * `OUTPUT_REPORT_DIRECTORY` is the fully qualified path to the folder that will contain the the report information produced by Windup.
 * `PACKAGE_1`, `PACKAGE_2`, `PACKAGE_N` are the packages to be evaluated by Windup.
 +
-See <<windup-command-examples>> below for concrete examples of Windup commands using source code directories and archives located in the Windup GitHub repository.
+See xref:windup-command-examples[Windup Command Examples] below for concrete examples of Windup commands using source code directories and archives located in the Windup GitHub repository.
 
 5. You should see the following result upon completion of the command:
 +
@@ -93,7 +93,7 @@ To see the list of available parameters for the `windup-migrate-app` command, ex
 
     man windup-migrate-app
 
-
+[windup-command-examples]
 ==== Windup Command Examples
 
 The following Windup command examples report against applications located in the https://github.com/windup/windup/tree/master/test-files[Windup source test-files] directory.
