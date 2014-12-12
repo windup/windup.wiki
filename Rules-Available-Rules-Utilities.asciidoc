@@ -85,7 +85,6 @@ Iteration.over("javaFiles").var("javaFile").perform(
 ----
 
 ==== Modify Graph Data
-^^^^^^^^^^^^^^^^^^^^
 
 For more custom operations dealing with Graph data that are not covered by the `Query` mechanism, use the GraphService.
 
