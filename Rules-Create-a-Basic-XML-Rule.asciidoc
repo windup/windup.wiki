@@ -99,7 +99,7 @@ For Windows: "\Documents and Settings\USER_NAME\.windup\rules\"  -or-  "\Users\U
 
 ==== Test the XML Rule
 
-NOTE: If you have not started Windup, follow the instructions to link:-Start-Windup[start Windup].
+NOTE: If you have not started Windup, follow the instructions to link:Execute-Windup[Execute Windup].
 
 Test the XML rule against your application file by running the `windup-migrate-app` command in the Windup console prompt. 
 
