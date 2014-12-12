@@ -13,7 +13,7 @@ Exceptions in Surefire reports are broken due to the way Forge wraps
 exceptions and the way Surefire handles them. You need to
 debug or rewrap exceptions using `TestUtil.rewrap(ex)`. 
 
-See https://issues.jboss.org/browse/WINDUP-197[WINDUP-197] link::Known-Issues[Known Issues] for the current status..
+See link:Known-Issues[Known Issues] and https://issues.jboss.org/browse/WINDUP-197[WINDUP-197] for the current status..
 
 ==== Classloading Problems
 
