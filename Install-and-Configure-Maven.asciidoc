@@ -35,7 +35,7 @@ and click `OK`.
 _Note: If you use another IDE, refer to the product documentation to
 update the Maven installation._
 
-[_configure_maven_to_build_windup]
+[[configure-maven-to-build-windup]]
 ==== Configure Maven to Build Windup
 
 Windup uses artifacts located in the
