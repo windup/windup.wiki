@@ -18,13 +18,13 @@ To help us make Windup cover most application constructs and server configuratio
 
 Any level of involvement is greatly appreciated.
 
-[contribute-windup-rules]
+[_contribute_windup_rules]
 ==== Contribute Windup Rules
 
 For more information about how to contribute rules to the Windup
 project, see the _Windup Rules Development Guide_.
 
-[contribute-to-the-project-source-code]
+[_contribute_to_the_project_source_code]
 ==== Contribute to the Project Source Code
 
 The Windup project source code is located in this GitHub repository:
