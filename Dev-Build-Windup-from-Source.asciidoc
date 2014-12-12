@@ -104,7 +104,7 @@ _Incomplete Maven Goal Execution_, ignore it and click `OK` to continue.
 . In the Project Explorer tab, find the `windup_parent` project in the
 list, right-mouse, and choose `Run As` --> `Maven install`.
 
-[quick-refresher-for-experienced-windup-developers]
+[[quick-refresher-for-experienced-windup-developers]]
 ==== Quick Refresher for Experienced Windup Developers
 
 ---------------
