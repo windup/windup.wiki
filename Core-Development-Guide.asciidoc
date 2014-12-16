@@ -3,18 +3,22 @@
 This guide is for developers who plan to contribute source code updates
 or core rule add-ons to the Windup 2.0 project.
 
-== Get Started
+== Overview
 
 * link:What-is-Windup[What is Windup]?
 * link:Features-of-Windup-2.0[Features of Windup 2.0]
 * link:Get-Involved[Get Involved] - We need your feedback!
 * link:Dev-Windup-Project-Information[Windup Project Information] - Github
 repository, IRC, Mailing lists, ...
+* link:Dev-Create-JavaDoc-for-Windup[Create JavaDoc for Windup]
+* link:Report-Issues-with-Windup[Report Issues with Windup
+* link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable]
+
+== Get Started
 * link:Install-and-Configure-Maven[Install and Configure Maven]
 * link:Dev-Get-the-Windup-Source-Code[Get the Windup Source Code]
 * link:Dev-Build-Windup-from-Source[Build Windup from Source]
 * link:Dev-Execute-Windup-Built-from-Source[Execute Windup Built from Source]
-* link:Dev-Create-JavaDoc-for-Windup[Create JavaDoc for Windup]
 * link:Review-the-Report[Review the Report]
 * link:Glossary[Glossary of Terms]
 
