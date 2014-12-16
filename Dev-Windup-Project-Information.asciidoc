@@ -4,7 +4,7 @@
 
 The Windup project github repository is located at https://github.com/windup/windup/.
 
-See the link:./Core-Developer-Guide[Core Developer Guide] for details on how to contribute to the Windup project source code. 
+See the _Core-Developer-Guide_ for details on how to contribute to the Windup project source code. 
 
 ==== Documentation
 
