@@ -6,9 +6,10 @@ or core rule add-ons to the Windup 2.0 project.
 == Get Started
 
 * link:What-is-Windup[What is Windup]?
+* link:Features-of-Windup-2.0[Features of Windup 2.0]
+* link:Get-Involved[Get Involved] - We need your feedback!
 * link:Dev-Windup-Project-Information[Windup Project Information] - Github
 repository, IRC, Mailing lists, ...
-* link:Get-Involved[Get Involved] - We need your feedback!
 * link:Install-and-Configure-Maven[Install and Configure Maven]
 * link:Dev-Get-the-Windup-Source-Code[Get the Windup Source Code]
 * link:Dev-Build-Windup-from-Source[Build Windup from Source]
