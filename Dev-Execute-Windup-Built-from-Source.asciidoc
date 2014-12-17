@@ -93,7 +93,7 @@ To see the list of available parameters for the `windup-migrate-app` command, ex
 
     man windup-migrate-app
 
-[_windup_command_examples]
+[[windup-command-examples]]
 ==== Windup Command Examples
 
 The following Windup command examples report against applications located in the https://github.com/windup/windup/tree/master/test-files[Windup source test-files] directory.
