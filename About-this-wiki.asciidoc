@@ -19,3 +19,27 @@ The Wiki pages are divided into the following main areas of interest, which may 
 ==== Markdown, AsciiDoc, or...?
 
 This Wiki uses AsciiDoc because it is capable of handling the publishing requirements and structural elements needed to draft articles and technical books. If you would like to contribute to the documentation, feel free to use your favorite Wiki language, however, it will ultimately be converted to AsciiDoc.
+
+==== Contributor Guidelines
+
+* Be sure to add a level 3 page heading at the top of each page. When compiled in a book, the Guide name is the top level, chapters are level 2, and the page is level  3.
+
+        [[Dev-Build-Windup-from-Source]]
+        === Build Windup from Source
+
+* At the beginning of each new Wiki page, add an anchor with the exact page name, including the dashes. This generates the correct anchors that are needed when the pages are combined into a book.
+
+        [[Dev-Build-Windup-from-Source]]
+        === Build Windup from Source
+
+*   Wiki generates anchors using dashes for spaces. AsciiDoctor generates a leading underscore and underscores for spaces.When referring to another section within the same page, do not use the `<<section-title-anchor>>` syntax. Instead, create an anchor and use the 'xref:' syntax to provide the link. Replace spaces in the section title with dashes.
+
+    Create the anchor at the top of the section using double brackets to force the generation of dashes instead of underscores:
+
+        [[windup-command-examples]]
+        ==== Windup Command Examples
+
+    Then use the `xref` to create the link.
+
+        See xref:windup-command-examples[Windup Command Examples] for more information.
+    
