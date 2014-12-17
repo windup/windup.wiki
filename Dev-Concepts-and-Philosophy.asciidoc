@@ -1,4 +1,4 @@
-_TODO - OZIZKA: Can this topic be marked obsolete and be replaced by this one: link:./Windup-Processing-Overview[Windup Processing Overview] ?_
+_TODO - OZIZKA: Can this topic be marked obsolete and be replaced by this one: link:Windup-Processing-Overview[Windup Processing Overview] ?_
 
 === Concepts & Philosophy
 
