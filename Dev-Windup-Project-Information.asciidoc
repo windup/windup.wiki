@@ -1,6 +1,6 @@
 === Windup Project Information
 
-===== Github Repository
+==== Github Repository
 
 The Windup project github repository is located at https://github.com/windup/windup/.
 
