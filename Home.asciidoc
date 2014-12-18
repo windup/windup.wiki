@@ -17,7 +17,7 @@ https://github.com/windup/windup-legacy[windup-legacy] GitHub repository.
 * link:Features-of-Windup-2.0[Features of Windup 2.0]
 * link:Get-Involved[Get Involved] - We need your feedback!
 * link:Known-Issues[Known Issues] - Review the known issues to find out how to work around problems.
-* link:Report-Issues-with-Windup[Report Issues] - If you run into any problems executing Windup or understanding the instructions, please report it so we can make it better.
+* link:Report-Issues-with-Windup[Report Issues] - If you run into any problems executing Windup or understanding the instructions, please report it so we can make it better. (https://issues.jboss.org/browse/WINDUP[Quick link to Jira])
 
 == Windup Guides
 
