@@ -1,0 +1,33 @@
+=== Windup Documentation Process
+
+==== Windup Wiki Documentation
+
+* Name wiki pages using only letters, numbers and dashes. Do not include spaces, colons, or other special characters in page names.
+* Use AsciiDoc rather than Markdown for the syntax.
+
+==== Windup Product Documentation  
+
+Windup product documentation is stored here: https://github.com/windup/windup-documentation
+
+The https://github.com/windup/windup-documentation/tree/master/scripts/windupDocUpdate.sh script copies the pages from the Windup wiki to that repository, makes minor modifications, and publishes the pages in single HTML page book format.
+
+See the https://github.com/windup/windup-documentation/blob/master/CONTRIBUTING.adoc[CONTRIBUTING guide] for AsciiDoc syntax rules regarding headers and links to make this process easier.
+
+
+==== Publish the HTML docs to online docs (at GitHub IO)
+
+-----------------------------------
+git clone https://github.com/windup/windup-documentation.git
+git clone https://github.com/windup/windup.git Vindup
+cd Vindup
+git checkout gh-pages
+mkdir -p docs/2.0.0.Beta6/html
+cd ../windup-documentation
+cp *.html *.css images/* ../Vindup/docs/2.0.0.Beta6/html
+cd -
+git add docs
+git commit -m "HTML docs"
+git push upstream gh-pages
+firefox
+http://windup.github.io/windup/docs/2.0.0.Beta6/html/WindupUserGuide.html
+-----------------------------------
