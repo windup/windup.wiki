@@ -9,7 +9,7 @@ mvn validate -PjavadocDist
 -----------------------------------
 . The JavaDoc is created in the Windup `target/site/apidocs` subdirectory.
 
-NOTE: To cross-link with 3rd-party libraries, see https://issues.jboss.org/browse/WINDUP-422[WINDUP-422} and http://stackoverflow.com/questions/27392535/javadoc-how-to-make-it-link-the-dependencies-maven-project.
+NOTE: To cross-link with 3rd-party libraries, see https://issues.jboss.org/browse/WINDUP-422[WINDUP-422] and http://stackoverflow.com/questions/27392535/javadoc-how-to-make-it-link-the-dependencies-maven-project.
 
 === Single page HTML creating scripts
 Located at link:https://github.com/windup/windup-documentation/tree/master/scripts[in /scripts at windup-documentation].
