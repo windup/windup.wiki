@@ -1,3 +1,4 @@
+[[Core-Development-Guide]]
 = Windup Core Development Guide
 
 This guide is for developers who plan to contribute source code updates
