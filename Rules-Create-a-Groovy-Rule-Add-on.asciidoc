@@ -1,3 +1,4 @@
+[[Rules-Create-a-Groovy-Rule-Add-on]]
 === Create a Groovy Rule Add-on
 
 You can create a rule add-on using Java or a rule using XML or Groovy. This topic describes how to create a rule add-on using Groovy.
