@@ -28,6 +28,3 @@ Windup 2.0 to migrate Java applications or other components.
 * link:Known-Issues[Known Issues] 
 * link:Glossary[Glossary of Terms]
 
-==== Appendix
-
-* link:Dev-Windup-Architectural-Components[Windup Architectural Components]
