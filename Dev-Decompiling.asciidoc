@@ -1,6 +1,7 @@
+[[Dev-Decompiling]]
 === Decompiling
 
-DRAFT: 
+_DRAFT_ 
 
 ==== The *Decompiler* API
 
