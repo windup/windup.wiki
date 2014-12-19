@@ -1,3 +1,4 @@
+[[How-to-Write-a-Test]]
 === How to Write a Test
 
 ==== Follow These Steps to Create a Test
