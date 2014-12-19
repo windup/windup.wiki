@@ -1,3 +1,4 @@
+[[Dev-Test-Logging]]
 === Test Logging
 
 This section describes how to configure different logging utilities to control logging during unit and integration test execution. It also describes how to limit or increase the logging levels.
