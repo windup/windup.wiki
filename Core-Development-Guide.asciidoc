@@ -11,7 +11,6 @@ or core rule add-ons to the Windup 2.0 project.
 * link:Get-Involved[Get Involved] - We need your feedback!
 * link:Dev-Windup-Project-Information[Windup Project Information] - Github
 repository, IRC, Mailing lists, ...
-* link:Dev-Create-JavaDoc-for-Windup[Create JavaDoc for Windup]
 * link:Report-Issues-with-Windup[Report Issues with Windup
 * link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable]
 
@@ -83,6 +82,6 @@ repository, IRC, Mailing lists, ...
 
 * link:About-the-Windup-Wiki[About the Windup Wiki]
 * link:Dev-Add-Images-to-the-Windup-Wiki[Add Images to the Windup Wiki]
-* link:Dev-Create-JavaDoc-for-Windup[Create JavaDoc for Windup]
+* link:Dev-Create-Windup-JavaDoc[Create Windup JavaDoc]
 * link:Dev-Windup-Documentation-Process[Windup Documentation Process]
 
