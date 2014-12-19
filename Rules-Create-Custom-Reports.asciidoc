@@ -1,6 +1,7 @@
+[[Rules-Create-Custom-Reports]]
 === Create Custom Reports
 
-.DRAFT
+_DRAFT_
 
 Most custom rules use high-level operations distributed with Windup, such as `Hint`.
 Their results will appear in the report automatically - or better said, the respective rule will add it.
