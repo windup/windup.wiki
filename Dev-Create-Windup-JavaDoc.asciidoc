@@ -1,5 +1,5 @@
-[[Dev-Create-JavaDoc-for-Windup]]
-=== Create JavaDoc for Windup
+[[Dev-Create-Windup-JavaDoc]]
+=== Create Windup JavaDoc
 
 The most recent Windup JavaDoc build is located here: http://windup.github.io/windup/docs/javadoc/latest/index.html
 
