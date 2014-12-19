@@ -81,7 +81,7 @@ repository, IRC, Mailing lists, ...
 
 ==== Wiki and Product Documentation
 
-* link:About-this-wiki[About this wiki]
+* link:About-the-Windup-Wiki[About the Windup Wiki]
 * link:Dev-Add-Images-to-the-Windup-Wiki[Add Images to the Windup Wiki]
 * link:Dev-Create-JavaDoc-for-Windup[Create JavaDoc for Windup]
 * link:Dev-Windup-Documentation-Process[Windup Documentation Process]
