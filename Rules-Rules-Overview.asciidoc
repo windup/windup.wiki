@@ -1,7 +1,9 @@
 [[Rules-Rules-Overview]]
 === Rules Overview
 
-DRAFT: _This page is under construction_
+.DRAFT
+
+_This page is under construction_
 
 Ruleset:: A ruleset is a Forge add-on that contains one or more RuleProviders. The following Windup projects are rulesets.
 
