@@ -1,3 +1,4 @@
+[[Dev-Add-Images-to-the-Windup-Wiki]]
 === Add Images to the Windup Wiki
 
 * Fork https://github.com/windup/windup/wiki
