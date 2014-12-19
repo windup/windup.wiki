@@ -1,4 +1,5 @@
-= Start Windup
+[[Start-Windup]]
+=== Start Windup
 
 For information about the use of WINDUP_HOME in the instructions below, see link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable].
 
