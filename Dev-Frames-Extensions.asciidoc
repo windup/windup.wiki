@@ -1,4 +1,4 @@
-Dev-Frames-Extensions
+[[Dev-Frames-Extensions]]
 === Frames Extensions
 
 Windup has several Frames extensions to satisfy its needs.
