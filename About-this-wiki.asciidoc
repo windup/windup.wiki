@@ -1,4 +1,5 @@
-=== About this Wiki
+[[About-This-Wiki]]
+=== About This Wiki
 
 ==== Purpose
 
