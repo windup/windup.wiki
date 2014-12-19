@@ -16,7 +16,7 @@ The Wiki pages are divided into the following main areas of interest, which may 
 
 ==== Markdown, AsciiDoc, or...?
 
-This Wiki uses AsciiDoc because it is capable of handling the publishing requirements and structural elements needed to draft articles and technical books. If you would like to contribute to the documentation, feel free to use your favorite Wiki language, however, it will ultimately be converted to AsciiDoc.
+This Wiki uses AsciiDoc because it is capable of handling the publishing requirements and structural elements needed to create technical books. If you would like to contribute to the documentation, feel free to use your favorite Wiki language, however, it will ultimately be converted to AsciiDoc.
 
 ==== Contributor Guidelines
 
