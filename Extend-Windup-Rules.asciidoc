@@ -1,6 +1,6 @@
 [[Extend-Windup-Rules]]
 === Extend Windup Rules
 
-_DRAFT_
+.DRAFT
 
 This page is under construction. Check back later!
