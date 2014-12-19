@@ -1,19 +1,18 @@
 [[Dev-Windup-Documentation-Process]]
 === Windup Documentation Process
 
-==== Windup Wiki Documentation
+==== Wiki Documentation
 
 * Name wiki pages using only letters, numbers and dashes. Do not include spaces, colons, or other special characters in page names.
 * Use AsciiDoc rather than Markdown for the syntax.
 
-==== Windup Product Documentation  
+==== Product Documentation  
 
 Windup product documentation is stored here: https://github.com/windup/windup-documentation
 
-The https://github.com/windup/windup-documentation/tree/master/scripts/windupDocUpdate.sh script copies the pages from the Windup wiki to the windup-documentation repository, makes minor modifications, and generates each guide in a single HTML page book format.
-
 See the https://github.com/windup/windup-documentation/blob/master/CONTRIBUTING.adoc[CONTRIBUTING guide] for AsciiDoc syntax rules regarding headers and links to make this process easier.
 
+The https://github.com/windup/windup-documentation/tree/master/scripts/windupDocUpdate.sh script copies the pages from the Windup wiki to the windup-documentation repository, makes minor modifications, and generates each guide in a single HTML page book format. The resulting guides are created in the `html/` directory.
 
 ==== Publish the HTML docs to online docs (at GitHub IO)
 
