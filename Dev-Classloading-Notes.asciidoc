@@ -1,7 +1,7 @@
 [[Dev-Classloading-Notes]]
 === Classloading Notes
 
-_DRAFT_
+.DRAFT
 
 _Page contains temporary notes, to be edited._
 
