@@ -19,6 +19,8 @@ Before you begin, you must gather the following information.
 
 ==== Start Windup
 
+For information about the use of WINDUP_HOME in the instructions below, see link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable].
+
 . Open a terminal and navigate to the `WINDUP_HOME/bin` directory
 
 . Type the following command to start Windup:
