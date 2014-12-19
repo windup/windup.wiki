@@ -1,3 +1,4 @@
+[[OBSOLETE-Rules-How-to-Contribute]]
 === How to Contribute
 
 _OBSOLETE: I believe this page is obsolete and has been replaced by link:Get-Involved[Get Involved]_
