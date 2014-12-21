@@ -6,6 +6,8 @@ want to contribute or participate in developer discussions, join us on
 the irc.freenode.net #windup channel or subscribe to the windup-dev
 mailing list at https://lists.jboss.org/mailman/listinfo/windup-dev._
 
+include::News.asciidoc[]
+
 == About Windup
 
 Windup 2.0 is a tool used to simplify Java application migrations. It is the 
