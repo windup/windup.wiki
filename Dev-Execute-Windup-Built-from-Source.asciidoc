@@ -5,21 +5,8 @@ These instructions are for Windup core developers who plan to build Windup from 
 
 * If you are new to the project and not familiar with the procedures to execute Windup, see link:Execute-Windup[Execute Windup]. It contains complete step-by-step instructions to execute Windup and also provides command line examples.
 
-* Experienced users who just need a refresher of the command sequence may want to jump to xref:quick-execute-review-for-experienced-windup-users[Quick Execute Review for Experienced Windup Users].
-
-==== Run Windup in Batch Mode (for a shell script)
-
-. Open a terminal and navigate to the unzipped `windup-distribution-2.0.0-SNAPSHOT/` directory. 
-. Type the following command to run Windup in batch mode:
+* Experienced users who need a refresher can follow the steps below.
 +
----------------------------------------------------------------------------
-For Linux:     $ bin/windup --evaluate "windup-migrate-app --input INPUT_ARCHIVE --output OUTPUT_REPORT --packages PACKAGE_1 PACKAGE_2 PACKAGE_N"
-For Windows:   > bin\windup.bat --evaluate "windup-migrate-app --input INPUT_ARCHIVE --output OUTPUT_REPORT --packages PACKAGE_1 PACKAGE_2 PACKAGE_N"
----------------------------------------------------------------------------
-
-
-[[quick-execute-review-for-experienced-windup-users]]
-==== Quick Execute Review for Experienced Windup Users
 ------------------
 mkdir tmp
 cd tmp
