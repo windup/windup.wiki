@@ -2,7 +2,7 @@
 === Build Windup from Source
 
 This information is provided for new developers who plan to contribute code
-to the Windup open source project. The instructions describe how to build Windup and how to extract the Windup distribution resulting from the build process.
+to the Windup open source project. This section describes how to build Windup from source and how to extract the Windup distribution that is created during the build process.
 
 If you use Linux and are an experienced Windup developer looking for a quick refresher, jump to: xref:quick-build-review-for-experienced-windup-developers[Quick Build Review for Experienced Windup Developers].
 
