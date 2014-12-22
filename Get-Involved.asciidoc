@@ -26,7 +26,7 @@ Any level of involvement is greatly appreciated!
 ==== Helpful links
 
 * Windup Wiki: https://github.com/windup/windup/wiki
-* Windup documentation (generated from above wiki): 
+* Windup documentation (generated from the Wiki documentation at the link above): 
 ** http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html
 ** http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
 ** http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html
