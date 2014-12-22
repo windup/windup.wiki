@@ -1,11 +1,11 @@
 [[Dev-Execute-Windup-Built-from-Source]]
 === Execute Windup (Built from Windup Source)
 
-_These instructions are for Windup core developers who are new to the project and unfamiliar with the procedures to execute Windup._
+These instructions are for Windup core developers who plan to build Windup from source to test code updates. 
 
-For complete step-by-step instructions to execute Windup and command line examples, see: link:Execute-Windup[Execute Windup]
+* If you are new to the project and not familiar with the procedures to execute Windup, see link:Execute-Windup[Execute Windup]. It contains complete step-by-step instructions to execute Windup and also provides command line examples.
 
-Experienced users may want to jump to xref:quick-execute-review-for-experienced-windup-users[Quick Execute Review for Experienced Windup Users].
+* Experienced users who just need a refresher of the command sequence may want to jump to xref:quick-execute-review-for-experienced-windup-users[Quick Execute Review for Experienced Windup Users].
 
 ==== Run Windup in Batch Mode (for a shell script)
 
@@ -31,13 +31,15 @@ bin/windup.sh
 ## Execute Windup
 $ windup-migrate-app --input /home/username/work/Migration/TestApps/_apps/BradApp --output Report --packages org com net
 
-## Exit forge
+## Exit Windup
 $ exit
 
 ## View the Report
 firefox Report/index.html
 ------------------
 
+////
+I believe the following is obsolete
 ==== Execute Windup as an Installed Forge Add-on
 
 ------------------
@@ -66,4 +68,4 @@ $ exit
 ## View the Report
 firefox Report/index.html
 ------------------
-
+////
