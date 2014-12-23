@@ -51,7 +51,7 @@ mkdir -p docs/2.0.0.VERSION/html (if it doesn't exist!)
 * Copy any new images, stylesheets, and html files from windup-documentation:
 +
 ----
-cp ../windup-documentation/html/*.html ../windup-documentation/*.css ../windup-documentation/images/* docs/2.0.0.Beta6/html
+cp ../windup-documentation/html/*.html ../windup-documentation/*.css ../windup-documentation/images/* docs/2.0.0.VERSION/html
 ----
  
 * Add the updated files to GitHub.
