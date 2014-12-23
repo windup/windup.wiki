@@ -1,15 +1,15 @@
 [[Dev-Windup-Configuration]]
 === Windup Configuration
 
-This section describes how Windup configuration is processed. There are these groups of arguments for Windup:
+This section describes the how Windup processes configuration arguments. Windup configuration handles of the following types of arguments.
 
-* Forge related parameters
-* Windup parameters
-* Windup Core parameters
-* Windup Rules parameters
+* Forge related arguments
+* Windup Core arguments
+* Windup Rules arguments
 
-==== Forge related parameters
-Forge related parameters are those which treat addons and affect Forge execution mode:
+==== Forge related arguments
+
+Forge related arguments are those that process add-ons and affect Forge execution mode.
 
 * --install
 * --remove
@@ -21,13 +21,13 @@ Forge related parameters are those which treat addons and affect Forge execution
 * --debug
 * --version
 
-They are handled in `Bootstrap` class.
+These arguments are handled in the Windup `Bootstrap` class.
 
 TODO: Link (to some Forge page?)
 
-==== Windup Core parameters
+==== Windup Core arguments
 
-There are only few core parameters:
+The following are Windup core arguments:
 
 * `--input` - `InputPathOption`
 * `--output` - `OutputPathOption`
@@ -35,11 +35,11 @@ There are only few core parameters:
 * `--userRules` - `UserRulesDirectoryOption`
 * `--userIgnoreFiles` - `UserIgnoreFilesOption`
 
-==== Custom Parameters for Rules
+==== Custom Arguments for Rules
 
-The other parameters are made available to Windup rules, based on their definition using a special API - check link:Rules-Configuration[Rules Configuration] for more information.
+Additional arguments are made available to Windup rules using a special API. For more information about  Windup rules arguments, see link:Rules-Configuration[Rules Configuration].
 
-Each option is an implementations of http://windup.github.io/windup/docs/javadoc/2.0.0.Beta2/org/jboss/windup/config/WindupConfigurationOption.html[WindupConfigurationOption].
+Each option is an implementation of http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/WindupConfigurationOption.html[WindupConfigurationOption].
   
 Examples:
 
@@ -49,7 +49,7 @@ Examples:
 
 ===== Processing Argument Sequence
 
-When the user runs ./windup, the `Bootstrap` class intercepts the Forge arguments and processes them. The other arguments are passed to Windup, which processes them and "distributes them to the right place". During rule execution, the appropriate arguments are accessed and evaluated/
+When the user runs ./windup, the `Bootstrap` class intercepts the Forge arguments and processes them. The other arguments are passed to Windup, which processes them and then distributes them to the right place. During rule execution, the Windup rule arguments are accessed and evaluated.
 
 
 
