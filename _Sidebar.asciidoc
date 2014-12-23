@@ -1,5 +1,5 @@
 === Downloads
-https://repository.jboss.org/nexus/content/repositories/releases/org/jboss/windup/windup-distribution/2.0.0.Beta6/windup-distribution-2.0.0.Beta6-offline.zip[Windup - latest release]
+https://repository.jboss.org/nexus/service/local/repositories/releases/content/org/jboss/windup/windup-distribution/2.0.0.Beta7/windup-distribution-2.0.0.Beta7-offline.zip[Windup - latest release]
 
 === Wiki Guides:
 
