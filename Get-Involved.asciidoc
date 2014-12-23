@@ -14,11 +14,11 @@ To help us make Windup cover most application constructs and server configuratio
 * You can contribute Windup rules. 
 ** Write a Windup rule add-on to automate a migration process.
 ** Create a test for the new rule.
-** For details, see the http://windup.github.io/windup/docs/2.0.0.Beta6/html/WindupRulesDevelopmentGuide.html[Windup Rules Development Guide].
+** For details, see the _Windup Rules Development Guide_.
 * You can also contribute to the project source code. 
 ** Create a core rule.
 ** Improve performance or efficiency.
-** See the http://windup.github.io/windup/docs/2.0.0.Beta6/html/WindupCoreDevelopmentGuide.html[Windup Core Development Guide] for information about how to configure your environment and set up the project.
+** See the_Windup Core Development Guide_ for information about how to configure your environment and set up the project.
 
 Any level of involvement is greatly appreciated!
 
