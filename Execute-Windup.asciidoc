@@ -35,7 +35,7 @@ For Windows:  C:\WINDUP_HOME\bin> windup
 . You are presented with the following prompt.
 +
 ---------------------------------------------------------------------------
-Using Windup at WINDUP_HOME/windup-distribution-2.0.0-VERSION
+Using Windup at WINDUP_HOME
 
  _       ___           __          
 | |     / (_)___  ____/ /_  ______ 
@@ -104,7 +104,7 @@ The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the suppor
 
 Windup can be also executed in batch mode within a shell or batch script using the `--evaluate` argument as follows.
 
-. Open a terminal and navigate to the unzipped `windup-distribution-2.0.0-SNAPSHOT/` directory. 
+. Open a terminal and navigate to the WINDUP_HOME directory. 
 . Type the following command to run Windup in batch mode:
 +
 ---------------------------------------------------------------------------
