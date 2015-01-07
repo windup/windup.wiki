@@ -25,7 +25,7 @@ ant.*
 You can use this same approach to ignore files of any type, not just archives. For example, we can also use this same technique to ignore Java source files matching a certain pattern.
 
 [source,text]
-.java.windup-ignore.txt
+.~/.windup/ignore/java.windup-ignore.txt
 ----
 .*/org/example/.*/Example.*\.java
 .*DTO\.java
