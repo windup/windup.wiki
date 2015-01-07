@@ -7,9 +7,14 @@ _Actually, this page should rather link to the Rulesets pages, namely their conf
 ### General
 
 #### Ignore Files
-Search pattern: `*windup-ignore.txt`.
-Default paths specified for the ignore files are in `~/.windup/ignore` and inside the `WINDUP_HOME/ignore` folder.
-For specifying other files, use the option `--userIgnorePath` .  
+You can select file regexes that you want to ignore during the report. They have to be listed in a text file with the name convention `*windup-ignore.txt`.
+Windup looks for these files in multiple locations:
+  * `~/.windup/ignore` folder
+  * `$WINDUP_HOME/ignore` folder
+  * the folder/file specified by the --userIgnorePath option
+
+Example use case: Imagine you want to ignore the library "ant.jar" everytime you run windup regardless of when, then you would simply put a file "ignore-ant-windup-ignore.txt" having a line "ant.jar" in the `~/.windup/ignore` folder. In case you would restrict this to only ignore when runing the given windup installation, put it in the `$WINDUP_HOME/ignore` etc.
+
 _(Developers: see also `UserIgnorePathOption` and `GatherIgnoredFileNamesRuleProvider`.)_
 
 
