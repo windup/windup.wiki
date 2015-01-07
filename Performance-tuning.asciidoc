@@ -8,6 +8,7 @@ TODO: This page should link to the Rulesets pages, namely their configuration se
 Windup may be configured to ignore files during scanning and report generation. Ignored files may be configured via a text file with the naming convention `*.windup-ignore.txt`.
 
 Windup looks for these files in multiple locations:
+
   * `~/.windup/ignore/` folder
   * `$WINDUP_HOME/ignore/` folder
   * The folder/file specified by the `--userIgnorePath "/custom/ignore/folder/"` option
