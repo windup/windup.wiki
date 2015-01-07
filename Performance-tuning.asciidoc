@@ -12,7 +12,7 @@ Windup looks for these files in multiple locations:
   * `$WINDUP_HOME/ignore/` folder
   * The folder/file specified by the `--userIgnorePath "/custom/ignore/folder/"` option
 
-**Example use case:** Imagine you want to ignore the library "ant.jar". If you want to ignore this file globally (for example: every time you run windup regardless of where exactly is your windup installation is located), then you would simply create a file in the `~/.windup/ignore` folder (this folder is shared for all the local windup instances). The file would be named "ant.windup-ignore.txt", and should contain a single line: "ant.jar" (or "ant.*"). To ignore for only a single windup installation located in `$WINDUP_HOME`, the file should be created in the `$WINDUP_HOME/ignore/` directory. 
+**Example use case:** Imagine you want to ignore the library "ant.jar". If you want to ignore this file globally (for example: every time you run windup regardless of where exactly is your windup installation is located), then you would simply create a file in the `~/.windup/ignore/` folder (this folder is shared for all the local windup instances). The file would be named "ant.windup-ignore.txt", and should contain a single line: "ant.jar" (or "ant.*"). To ignore for only a single windup installation located in `$WINDUP_HOME`, the file should be created in the `$WINDUP_HOME/ignore/` directory. 
 
 [source,text]
 .~/.windup/ignore/ant.windup-ignore.txt
