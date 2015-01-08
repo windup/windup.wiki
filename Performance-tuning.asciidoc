@@ -18,7 +18,7 @@ Windup looks for these files in multiple locations:
 [source,text]
 .~/.windup/ignore/ant.windup-ignore.txt
 ----
-ant.*
+.*ant.jar
 ----
 
 [TIP]
