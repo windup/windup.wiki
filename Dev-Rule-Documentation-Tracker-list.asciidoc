@@ -1,0 +1,79 @@
+=== Rule Documentation Tracker
+
+This page tracks Windup rules, lists the rule locations (if any), and maps them to existing documentation, articles or other URLs that provide appropriate migration information.
+
+
+// Quickstart rule for WebLogic Servlet annotations
+WebLogic Servlet Annotations::
+* Location: Windup quickstarts: weblogic-javaee-servlet
+* Available Documentation:
+** JavaDoc: link:http://docs.oracle.com/javaee/6/api/javax/servlet/annotation/package-summary.html[Oracle Servlet Annotation]
+** KBase Article: link:https://access.redhat.com/articles/1249423[Migrate WebLogic Proprietary Servlet Annotations]
+
+// Quickstart rule for detecting BeanUtils AsynchronousMethod
+BeanUtils AsynchronousMethod:: 
+* Location: Windup quickstarts: ejb-beanutils-async
+* Available Documentation: 
+** Java EE 6 Tutorial : http://docs.oracle.com/javaee/6/tutorial/doc/gkkqg.html[Asynchronous Method Invocation]
+
+// Map WebLogic Configuration Files and Descriptors to the JBoss Equivalent
+Migrate WebLogic Configuration Files and Descriptors::
+* Location: n/a
+* Available Documentation: 
+** WebLogic Migration Guide (unpublished): Map WebLogic Configuration Files and Descriptors to the JBoss Equivalent
+
+// Map weblogic-ejb-jar.xml Deployment Descriptor rule
+Migrate the weblogic-ejb-jar.xml Deployment Descriptor::
+* Location: n/a
+* Available Documentation: 
+** WebLogic Migration Guide (unpublished): Replace the weblogic-ejb-jar.xml Deployment Descriptor
+
+// Replace weblogic.xml rule
+Migrate the weblogic.xml Descriptor File Configuration::
+* Location: n/a
+* Available Documentation: 
+** WebLogic Migration Guide (unpublished): Migrate weblogic.xml Descriptor File Configuration
+
+// WebSphere Web Application Server Extentions Rule
+WebSphere Web Application Server Extensions::
+* Location: n/a
+* Available Documentation: 
+** WebSphere Migration Guide (unpublished): Migrate WebSphere Web Application Server Extensions
+
+// Replace WebLogic Oracle Wallets Rule
+Replace WebLogic Oracle Wallets::
+* Location: n/a
+* Available Documentation: 
+** WebSphere Migration Guide (unpublished): Replace WebLogic Oracle Wallets
+
+// Replace the WebLogic CommonJ Framework or WebLogic Work Manager API rule
+WebLogic CommonJ Framework or WebLogic Work Manager API::
+* Location: n/a
+* Available Documentation: 
+** Replace the WebLogic CommonJ Framework or WebLogic Work Manager API
+
+// Add additional rules here
+<Rule Description>::
+* Location: <Rule location>
+* Available Documentation: 
+** <Where to find migration information>
+
+// Add additional rules here
+<Rule Description>::
+* Location: <Rule location>
+* Available Documentation: 
+** <Where to find migration information>
+
+// Add additional rules here
+<Rule Description>::
+* Location: <Rule location>
+* Available Documentation: 
+** <Where to find migration information>
+
+// Add additional rules here
+<Rule Description>::
+* Location: <Rule location>
+* Available Documentation: 
+** <Where to find migration information>
+
+
