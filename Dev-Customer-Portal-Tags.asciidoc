@@ -16,6 +16,8 @@ websphere:: Migration material related to WebLogic.
 
 Questions:
 
-. Do we need version specific tags? For example, jboss-eap-5, jboss-eap-6, websphere-8, weblogic-10. If so, do we go into point releases?
+. Do we need version specific tags? For example, 'jboss-eap-5', 'jboss-eap-6', 'websphere-8', 'weblogic-10'. 
+.. If so, do we go into point releases like 'jboss-eap-6.2', 'websphere-8.5' or 'weblogic-12cR2'?
+.. Would it be better just to add a bunch of release numbers like '6', '6.1', '6.2', '8', etc. and use them with a product tag to create more flexibility?
 
 . Do we want to create or use tags for rule metadata categories or type references? There are already tags in place for 'java', 'jbossweb', 'jboss-security', 'jboss-transactions', but none for things like 'servlet' or 'annotation'. 
