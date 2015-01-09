@@ -20,6 +20,46 @@ KBase Article: link:https://access.redhat.com/articles/1249423[Migrate WebLogic 
 |Windup quickstarts: ejb-beanutils-async
 |Java EE 6 Tutorial : http://docs.oracle.com/javaee/6/tutorial/doc/gkkqg.html[Asynchronous Method Invocation]
 
+// Map WebLogic Configuration Files and Descriptors to the JBoss Equivalent
+|Migrate WebLogic Configuration Files and Descriptors
+|n/a
+|WebLogic Migration Guide (unpublished): Map WebLogic Configuration Files and Descriptors to the JBoss Equivalent
+
+// Map weblogic-ejb-jar.xml Deployment Descriptor rule
+|Migrate the weblogic-ejb-jar.xml Deployment Descriptor
+|n/a
+|WebLogic Migration Guide (unpublished): Replace the weblogic-ejb-jar.xml Deployment Descriptor
+
+// Replace weblogic.xml rule
+|Migrate the weblogic.xml Descriptor File Configuration
+|n/a
+|WebLogic Migration Guide (unpublished): Migrate weblogic.xml Descriptor File Configuration
+
+// WebSphere Web Application Server Extentions Rule
+|WebSphere Web Application Server Extensions
+|n/a
+|WebSphere Migration Guide (unpublished): Migrate WebSphere Web Application Server Extensions
+
+// Replace WebLogic Oracle Wallets Rule
+|Replace WebLogic Oracle Wallets
+|n/a
+|WebSphere Migration Guide (unpublished): Replace WebLogic Oracle Wallets
+
+// Replace the WebLogic CommonJ Framework or WebLogic Work Manager API rule
+|WebLogic CommonJ Framework or WebLogic Work Manager API
+|n/a
+|Replace the WebLogic CommonJ Framework or WebLogic Work Manager API
+
+// Add additional rules here
+|<Rule Description>
+|<Rule location>
+|<Where to find migration information>
+
+// Add additional rules here
+|<Rule Description>
+|<Rule location>
+|<Where to find migration information>
+
 // Add additional rules here
 |<Rule Description>
 |<Rule location>
