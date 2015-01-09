@@ -1,0 +1,30 @@
+=== Rule Documentation Tracker
+
+This page tracks Windup rules and maps them to existing documentation, articles or other URLs that provide appropriate migration information.
+
+[cols="30,30,40", options="header"] 
+|===
+|Rule Description
+|Rule Source
+|Available Documentation
+
+// Quickstart rule for WebLogic Servlet annotations
+|WebLogic Servlet Annotations
+|Windup quickstarts: weblogic-javaee-servlet
+|JavaDoc: link:http://docs.oracle.com/javaee/6/api/javax/servlet/annotation/package-summary.html[Oracle Servlet Annotation]
+
+KBase Article: link:https://access.redhat.com/articles/1249423[Migrate WebLogic Proprietary Servlet Annotations]
+
+// Quickstart rule for detecting BeanUtils AsynchronousMethod
+|BeanUtils AsynchronousMethod
+|Windup quickstarts: ejb-beanutils-async
+|Java EE 6 Tutorial : http://docs.oracle.com/javaee/6/tutorial/doc/gkkqg.html[Asynchronous Method Invocation]
+
+// Add additional rules here
+|<Rule Description>
+|<Rule location>
+|<Where to find migration information>
+
+
+
+
