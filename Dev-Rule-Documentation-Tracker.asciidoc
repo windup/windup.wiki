@@ -2,121 +2,104 @@
 
 This page tracks Windup rules and maps them to existing documentation, articles or other URLs that provide appropriate migration information.
 
-[cols="5,5,10,10,30,30,10", options="header"] 
+[cols="5,5,15,15,40,20", options="header"] 
 |===
 |Status
 |Rule ID
 |Rule Source
 |Rule Description
 |Available Documentation
-|KBase Article
 |Comments
 
 // Quickstart rule for WebLogic Servlet annotations
 |INCOMPLETE
-|n/a
+|TBD
 |Windup quickstarts: weblogic-javaee-servlet
 |WebLogic Servlet Annotations
 |JavaDoc: link:http://docs.oracle.com/javaee/6/api/javax/servlet/annotation/package-summary.html[Oracle Servlet Annotation]
-|KBase Article: link:https://access.redhat.com/articles/1249423[Migrate WebLogic Proprietary Servlet Annotations]
+
+KBase Article: link:https://access.redhat.com/articles/1249423[Migrate WebLogic Proprietary Servlet Annotations]
 |Need to copy this to Windup core and generate a rule ID.
 
 // Quickstart rule for detecting BeanUtils AsynchronousMethod
 |INCOMPLETE
-|n/a
+|TBD
 |Windup quickstarts: ejb-beanutils-async
 |BeanUtils AsynchronousMethod
 |Java EE 6 Tutorial : http://docs.oracle.com/javaee/6/tutorial/doc/gkkqg.html[Asynchronous Method Invocation]
-|n/a
 |Need to copy this to Windup core, generate a rule ID, and create a KBase article.
 
 // Map WebLogic Configuration Files and Descriptors to the JBoss Equivalent
 |INCOMPLETE
-|n/a
+|TBD
 |n/a
 |Migrate WebLogic Configuration Files and Descriptors
 |WebLogic Migration Guide (unpublished): Map WebLogic Configuration Files and Descriptors to the JBoss Equivalent
-|n/a
 |Need to copy this to Windup core, generate a rule ID, and create a KBase article.
 
 // Map weblogic-ejb-jar.xml Deployment Descriptor rule
 |INCOMPLETE
-|n/a
+|TBD
 |n/a
 |Migrate the weblogic-ejb-jar.xml Deployment Descriptor
 |WebLogic Migration Guide (unpublished): Replace the weblogic-ejb-jar.xml Deployment Descriptor
-|n/a
 |Need to copy this to Windup core, generate a rule ID, and create a KBase article.
 
 // Replace weblogic.xml rule
 |INCOMPLETE
-|n/a
+|TBD
 |n/a
 |Migrate the weblogic.xml Descriptor File Configuration
 |WebLogic Migration Guide (unpublished): Migrate weblogic.xml Descriptor File Configuration
-|n/a
 |Need to copy this to Windup core, generate a rule ID, and create a KBase article.
 
 // WebSphere Web Application Server Extentions Rule
 |INCOMPLETE
-|n/a
+|TBD
 |n/a
 |WebSphere Web Application Server Extensions
 |WebSphere Migration Guide (unpublished): Migrate WebSphere Web Application Server Extensions
-|n/a
 |Need to copy this to Windup core, generate a rule ID, and create a KBase article.
 
 // Replace WebLogic Oracle Wallets Rule
 |INCOMPLETE
-|n/a
+|TBD
 |n/a
 |Replace WebLogic Oracle Wallets
 |WebSphere Migration Guide (unpublished): Replace WebLogic Oracle Wallets
-|n/a
 |Need to copy this to Windup core, generate a rule ID, and create a KBase article.
 
 // Replace the WebLogic CommonJ Framework or WebLogic Work Manager API rule
 |INCOMPLETE
-|n/a
+|TBD
 |n/a
 |WebLogic CommonJ Framework or WebLogic Work Manager API
 |Replace the WebLogic CommonJ Framework or WebLogic Work Manager API
-|n/a
 |Need to copy this to Windup core, generate a rule ID, and create a KBase article.
 
 // Add additional rules here
-|INCOMPLETE
+|<Rule Status>
 |<Rule ID>
 |<Rule source>
 |<Rule Description>
 |<Available Docs>
-|<KBase Article>
 |<Comments>
 
-// Add additional rules here
-|INCOMPLETE
-|<Rule ID>
-|<Rule source>
-|<Rule Description>
-|<Available Docs>
-|<KBase Article>
-|<Comments>
 
 // Add additional rules here
-|INCOMPLETE
+|<Rule Status>
 |<Rule ID>
 |<Rule source>
 |<Rule Description>
 |<Available Docs>
-|<KBase Article>
 |<Comments>
 
+
 // Add additional rules here
-|INCOMPLETE
+|<Rule Status>
 |<Rule ID>
 |<Rule source>
 |<Rule Description>
 |<Available Docs>
-|<KBase Article>
 |<Comments>
 
