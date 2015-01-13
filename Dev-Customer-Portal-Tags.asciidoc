@@ -18,7 +18,7 @@ java:: Java related issues
 
 Questions:
 
-. What other tags do we need?
+. What other tags do we need? Do we need 'ejb', 'servlet', or other JavaEE specific tags?
 . Do we need version specific tags? For example, 'jboss-eap-5', 'jboss-eap-6', 'websphere-8', 'weblogic-10'. 
 .. If so, do we go into point releases like 'jboss-eap-6.2', 'websphere-8.5' or 'weblogic-12cR2'?
 .. Would it be better just to add a bunch of release numbers like '6', '6.1', '6.2', '8', etc. and use them with a product tag to create more flexibility?
