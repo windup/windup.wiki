@@ -1,8 +1,8 @@
 === Customer Portal Tags
 
-The following is a list and description of tags to use when writing Windup migration articles for the Customer Portal. 
-
 _This is a work in progress, so please feel free to update this page with new tag suggestions!_
+
+The following is a list and description of tags that currently exist on the Customer Portal that we can use when writing Windup migration articles for the Customer Portal. 
 
 windup:: All Windup articles should use this tag so we can quickly find all the Windup articles.
 
@@ -14,8 +14,11 @@ weblogic:: Migration material related to WebLogic.
 
 websphere:: Migration material related to WebLogic.
 
+java:: Java related issues
+
 Questions:
 
+. What other tags do we need?
 . Do we need version specific tags? For example, 'jboss-eap-5', 'jboss-eap-6', 'websphere-8', 'weblogic-10'. 
 .. If so, do we go into point releases like 'jboss-eap-6.2', 'websphere-8.5' or 'weblogic-12cR2'?
 .. Would it be better just to add a bunch of release numbers like '6', '6.1', '6.2', '8', etc. and use them with a product tag to create more flexibility?
