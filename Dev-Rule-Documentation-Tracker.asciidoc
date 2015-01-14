@@ -15,6 +15,22 @@ This page tracks Windup rules and maps them to existing documentation, articles 
 
 **Comments:** Need to copy this to Windup core and generate a rule ID. +
 
+
+=== Quickstart rule for detecting BeanUtils AsynchronousMethod
+**Status:** incomplete +
+**Rule ID:** +
+**Rule Source:** Windup quickstarts: ejb-beanutils-async +
+**Rule Description:** BeanUtils AsynchronousMethod +
+**Available Documentation:**
+
+  * Java EE 6 Tutorial : http://docs.oracle.com/javaee/6/tutorial/doc/gkkqg.html[Asynchronous Method Invocation]
+
+**Comments:** Need to copy this to Windup core, generate a rule ID, and create a KBase article. +
+
+
+
+
+
 [cols="5,5,15,15,40,20", options="header"] 
 |===
 |Status
