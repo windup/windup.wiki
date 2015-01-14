@@ -103,3 +103,13 @@ KBase Article: link:https://access.redhat.com/articles/1249423[Migrate WebLogic 
 |<Available Docs>
 |<Comments>
 
+
+=== Quickstart rule for WebLogic Servlet annotations
+**Status:** incomplete
+**Rule ID:**
+**Rule Source:** Windup quickstarts: weblogic-javaee-servlet
+**Rule Description:** WebLogic Servlet Annotations
+**Available Documentation:**
+  * JavaDoc: link:http://docs.oracle.com/javaee/6/api/javax/servlet/annotation/package-summary.html[Oracle Servlet Annotation]
+  * KBase Article: link:https://access.redhat.com/articles/1249423[Migrate WebLogic Proprietary Servlet Annotations]
+**Comments:** Need to copy this to Windup core and generate a rule ID.
