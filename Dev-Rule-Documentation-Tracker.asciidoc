@@ -102,7 +102,7 @@ KBase Article: link:https://access.redhat.com/articles/1249423[Migrate WebLogic 
 |<Rule Description>
 |<Available Docs>
 |<Comments>
-
+|===
 
 === Quickstart rule for WebLogic Servlet annotations
 **Status:** incomplete
