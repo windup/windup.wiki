@@ -7,10 +7,12 @@ This page tracks Windup rules and maps them to existing documentation, articles 
 **Status:** incomplete +
 **Rule ID:** +
 **Rule Source:** Windup quickstarts: weblogic-javaee-servlet +
-**Rule Description:** WebLogic Servlet Annotations
-**Available Documentation:** +
+**Rule Description:** WebLogic Servlet Annotations +
+**Available Documentation:**
+
   * JavaDoc: link:http://docs.oracle.com/javaee/6/api/javax/servlet/annotation/package-summary.html[Oracle Servlet Annotation]
   * KBase Article: link:https://access.redhat.com/articles/1249423[Migrate WebLogic Proprietary Servlet Annotations]
+
 **Comments:** Need to copy this to Windup core and generate a rule ID. +
 
 [cols="5,5,15,15,40,20", options="header"] 
