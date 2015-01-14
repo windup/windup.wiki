@@ -3,7 +3,7 @@
 This page tracks Windup rules and maps them to existing documentation, articles or other URLs that provide appropriate migration information.
 
 
-=== Quickstart rule for WebLogic Servlet annotations
+==== Quickstart rule for WebLogic Servlet annotations
 **Status:** incomplete +
 **Rule ID:** +
 **Rule Source:** Windup quickstarts: weblogic-javaee-servlet +
@@ -16,7 +16,7 @@ This page tracks Windup rules and maps them to existing documentation, articles 
 **Comments:** Need to copy this to Windup core and generate a rule ID. +
 
 
-=== Quickstart rule for detecting BeanUtils AsynchronousMethod
+==== Quickstart rule for detecting BeanUtils AsynchronousMethod
 **Status:** incomplete +
 **Rule ID:** +
 **Rule Source:** Windup quickstarts: ejb-beanutils-async +
