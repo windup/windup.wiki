@@ -1,9 +1,6 @@
 [[Execute-Windup]]
 === Execute Windup
 
-NOTE: If you used previous versions of Windup, delete the `${user.home}/.forge/addons/` directory. Otherwise you may see errors like the following when you execute Windup:  
-           _Command: windup-migrate-app was not found_
-
 ==== Prerequisites
 
 Before you begin, you must gather the following information.
