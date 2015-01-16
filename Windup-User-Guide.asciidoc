@@ -33,6 +33,6 @@ include::Glossary.asciidoc[tabsize=4]
 
 == Appendix
 
-include::Dev-Windup-Architectural-Components.asciidoc[tabsize=4]
+include::Windup-Architectural-Components.asciidoc[tabsize=4]
 
 
