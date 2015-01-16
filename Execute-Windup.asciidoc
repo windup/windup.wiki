@@ -9,8 +9,12 @@ Before you begin, you must gather the following information.
 
 . You also specify the fully qualified path to a folder that will contain the resulting report information. This path is passed using the `--output` argument on the command line.
 * If the folder does not exist, it is created by Windup. 
-* If the folder exists, you are prompted with the message "Overwrite all contents of <OUTPUT_DIRECTORY> (anything already in the directory will be deleted)? [y/N]". Choose "y" if you want Windup to delete and recreate the directory. 
-* You can also specify `--overwrite` on the command line to automatically delete and recreate the directory. 
+* If the folder exists, you are prompted with the message:
+
+       Overwrite all contents of <OUTPUT_DIRECTORY> (anything already in the directory will be deleted)? [y/N] 
++
+Choose "y" if you want Windup to delete and recreate the directory. 
+* If you are confident you want to overwrite the output directory, you can specify `--overwrite` on the command line to automatically delete and recreate the directory. 
 +
 NOTE: Be careful not to specify a directory that contains important information!
 
