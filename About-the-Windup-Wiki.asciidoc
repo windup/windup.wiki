@@ -37,12 +37,12 @@ The following is a brief overview.
 
 *   Wiki generates anchors using dashes for spaces. AsciiDoctor generates a leading underscore and underscores for spaces.When referring to another section within the same page, do not use the `<<section-title-anchor>>` syntax. Instead, create an anchor and use the 'xref:' syntax to provide the link. Replace spaces in the section title with dashes.
 
-    Create the anchor at the top of the section using double brackets to force the generation of dashes instead of underscores.
+** Create the anchor at the top of the section using double brackets to force the generation of dashes instead of underscores.
 
         [[section-header]]
         ==== Section Header
 
-    Then use the `xref` to create the link.
+** Then use the `xref` to create the link.
 
-        See xref:windup-command-examples[Windup Command Examples] for more information.
+        See xref:section-header[Section Header] for more information.
     
