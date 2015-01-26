@@ -4,7 +4,7 @@ TODO: This page should link to the Rulesets pages, namely their configuration se
 
 
 #### Ignore Maven artifacts
-Maven artifacts can be excluded from unzipping and decompilation, using SkipArchives ruleset, by declaring ignored artifacts coordinates in a file `~/.windup/ignore-artifacts.txt`, using the following syntax:
+Maven artifacts can be excluded from unzipping and decompilation, using SkipArchives ruleset, by declaring ignored artifacts coordinates in a file `~/.windup/conf/ignore/ignore-artifacts.txt`, using the following syntax:
 
 ----
 <groupId>:<artifactId>:<version>[:<classifier>]
