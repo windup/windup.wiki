@@ -1,5 +1,5 @@
 === Downloads
-https://repository.jboss.org/nexus/service/local/repositories/releases/content/org/jboss/windup/windup-distribution/2.0.0.Beta7/windup-distribution-2.0.0.Beta7-offline.zip[Windup - latest release]
+https://repository.jboss.org/nexus/service/local/artifact/maven/redirect?r=releases&g=org.jboss.windup&a=windup-distribution&v=LATEST&e=zip&c=offline[Latest Windup ZIP distribution]
 
 === Wiki Guides:
 
@@ -10,6 +10,6 @@ link:./Migration-Planning-Guide[Migration Planning Guide] +
 
 === Single page HTML versions:
 
-link:http://windup.github.io/windup/docs/2.0.0.Beta7/html/WindupUserGuide.html[Windup User Guide] +
-link:http://windup.github.io/windup/docs/2.0.0.Beta7/html/WindupRulesDevelopmentGuide.html[Windup Rules Development Guide] +
-link:http://windup.github.io/windup/docs/2.0.0.Beta7/html/WindupCoreDevelopmentGuide.html[Windup Core Development Guide] +
+link:http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html[Windup User Guide] +
+link:http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html[Windup Rules Development Guide] +
+link:http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[Windup Core Development Guide] +
