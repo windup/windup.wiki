@@ -14,7 +14,7 @@ diagram].
 
 ==== Rule Phases
 
-Note: Rule phases were reworked, now phases act like special rules which can be used in getExecuteAfter()` and `getExecuteBefore()`.
+Note: Rule phases were reworked, now phases act like special rules which can be used in `getExecuteAfter()` and `getExecuteBefore()`.
 
 -------------
 INFO: Loaded [67] org.jboss.windup.config.WindupRuleProvider [
