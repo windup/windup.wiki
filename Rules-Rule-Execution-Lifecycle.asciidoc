@@ -14,6 +14,50 @@ diagram].
 
 ==== Rule Phases
 
+Note: Rule phases were reworked, now phases act like special rules which can be used in getExecuteAfter()` and `getExecuteBefore()`.
+
+-------------
+INFO: Loaded [67] org.jboss.windup.config.WindupRuleProvider [
+org.jboss.windup.config.phase.Implicit
+org.jboss.windup.config.phase.Initialization
+org.jboss.windup.config.phase.Discovery
+org.jboss.windup.config.phase.ArchiveExtraction
+org.jboss.windup.config.phase.ArchiveMetadataExtraction
+org.jboss.windup.config.phase.ClassifyFileTypes
+org.jboss.windup.config.phase.DiscoverProjectStructure
+org.jboss.windup.config.phase.Decompilation
+org.jboss.windup.config.phase.InitialAnalysis
+org.jboss.windup.config.phase.MigrationRules
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.builder.WindupRuleProviderBuilder
+org.jboss.windup.config.phase.PostMigrationRules
+org.jboss.windup.config.phase.PreReportGeneration
+org.jboss.windup.config.phase.ReportGeneration
+org.jboss.windup.config.phase.PostReportGeneration
+org.jboss.windup.config.phase.ReportRendering
+org.jboss.windup.config.phase.PostReportRendering
+org.jboss.windup.config.phase.Finalize
+org.jboss.windup.config.phase.PostFinalize
+]
+-------------
+
+
 By default, a rule runs during the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/RulePhase.html#MIGRATION_RULES[MIGRATION_RULES] phase. However, a
 rule may require certain processing or actions to occur before the it
 executes, such as the extraction of archives and scanning of java or XML
