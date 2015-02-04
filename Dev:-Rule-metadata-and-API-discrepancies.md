@@ -10,6 +10,10 @@ API
 Why do we need both event and evaluation context? I think we don't, they could be merged.
 What is an "event"? The name doesn't fit.
 
+    GraphContext#setOptions()
+
+What is this? Is it really related to graph?
+
 
 Metadata
 ========
