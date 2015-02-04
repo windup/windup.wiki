@@ -7,7 +7,7 @@ This section describes the how Windup processes configuration arguments. Windup 
 * Windup Core arguments
 * Windup Rules arguments
 
-==== Forge related arguments
+== Forge related arguments
 
 Forge related arguments are those that process add-ons and affect Forge execution mode.
 
@@ -25,7 +25,7 @@ These arguments are handled in the Windup `Bootstrap` class.
 
 TODO: Link (to some Forge page?)
 
-==== Windup Core arguments
+== Windup Core arguments
 
 The following are Windup core arguments:
 
@@ -35,7 +35,20 @@ The following are Windup core arguments:
 * `--userRules` - `UserRulesDirectoryOption`
 * `--userIgnoreFiles` - `UserIgnoreFilesOption`
 
-==== Custom Arguments for Rules
+==== Getting the arguments value
+You can either get a specific option
+
+-------
+WindupConfiguration.getOptionValue(OfflineModeOption.NAME)
+-------
+
+or iterate over all options:
+
+-------
+WindupConfiguration.getWindupConfigurationOptions()
+-------
+
+== Custom Arguments for Rules
 
 Additional arguments are made available to Windup rules using a special API. For more information about  Windup rules arguments, see link:Rules-Configuration[Rules Configuration].
 
