@@ -8,7 +8,7 @@ Rules metadata are used for ordering, filtering, debugging and performance reaso
 
 ==== Metadata used by Windup
 
-To control ordering, override `getExecuteAfter()` and `getExecuteBefore()`.
+To control *ordering*, override `getExecuteAfter()` and `getExecuteBefore()`.
 
 [source,java]
 --------
@@ -19,8 +19,10 @@ public class MyRules extends WindupRuleProvider
     }
 --------
 
+NOTE: The order is set for whole `RuleProvider`. There's no way to set it for individual rules.
 
-To specify the rule ID, use `.withId("...")`.
+
+To specify the *rule ID*, use `.withId("...")`.
 
 [source,java]
 --------
@@ -30,7 +32,7 @@ To specify the rule ID, use `.withId("...")`.
 --------
 
 
-For other metadata, either use `.withMetadata()` or override `enhanceMetadata()`.
+For *other metadata*, either use `.withMetadata()` or override `enhanceMetadata()`.
 To provide categorization for filtering, use `CATEGORY`.
 
 For its metadata, Windup uses the keys defined in `RuleMetadata`:
