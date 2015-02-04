@@ -1,4 +1,3 @@
-[[Rules-Rules-Metadata]]
 === Rules Metadata
 
 .Draft
@@ -7,6 +6,13 @@
 Rules metadata are used for ordering, filtering, debugging and performance reasons.
 
 ==== Metadata used by Windup
+
+NOTE: The ruleset metadata will be set using annotations in the future.
+[source,java]
+---------------
+@Rules(id="", after=[...], ...)
+---------------
+
 
 To control *ordering*, override `getExecuteAfter()` and `getExecuteBefore()`.
 
