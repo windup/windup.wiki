@@ -11,10 +11,53 @@ Examples of both are below.
 
 ==== Follow These Steps to Create a Test
 
-1.  Create an Arquillian test with a `@Deployment` method
-2.  Add the test classes to the archive
-3.  `@Inject GraphContext`
-4.  Add all windup addons you'll need.
+====== 1. Create an Arquillian test with a `@Deployment` method
+====== 2. Add all windup addons you'll need.
+
+Failing to add all necessary dependencies will lead to WARNINGs from Furnace.
+Transitive dependencies declared by addon's POM are loaded automatically.
+So you should be safe by adding those addons you use in your code.
+Also remember to add the dependencies to pom.xml, otherwise Furnace will throw
+a misleading error "Could not find a version for `org.foo:bar`".
+
+[source,java]
+---------
+    @Dependencies({
+        @AddonDependency(name = "org.jboss.windup.graph:windup-graph"),
+        ...
+    })
+    ...
+        ForgeArchive archive = ShrinkWrap.create(ForgeArchive.class)
+            ...
+            .addAsAddonDependencies(
+                AddonDependencyEntry.create("org.jboss.windup.graph:windup-graph"),
+                ...
+            );
+---------
+
+====== 3. Add the test classes to the archive
+
+This is often a tricky part. Failing to add all test classes often leads to cryptic errors from JBoss Modules, which unfortunatelly doesn't tell you what class was not found.
+
+To avoid problems, here are few tips:
+
+* Do not use ShrinkWrap's `.addPackage(...)`. That may lead to duplicated classes since test classes sometimes use the same package name as the tested classes. Also, during refactoring, classes move around but package stays the same. Prefer adding specific classes using `addClasses(...)`.
+* Do not reuse helper classes between tests - a test should be independent. If you use e.g. some rules from implementation, even just when you really need any class, and that is moved, your test starts failing. Also, do not use other test's classes. We recommend to create a package for your test and have everything in it.
+* Test isolated features instead of few big test aiming many features at once.
+
+[source,java]
+---------
+        ForgeArchive archive = ShrinkWrap.create(ForgeArchive.class)
+            ...
+            .addClasses(FooModel.class, TestRuleProvider)
+            //.addPackage(MyRuleTest.class.getPackage())
+            .addAsAddonDependencies(
+                AddonDependencyEntry.create("org.jboss.windup.graph:windup-graph"),
+                ...
+            );
+---------
+
+4.  `@Inject GraphContext`
 
 For rules testing, we will have a special harness in the future.
 
