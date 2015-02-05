@@ -22,3 +22,15 @@ Metadata
 
 What does it do in `RewriteContext`? That should be bound to `Rule(Provider)`, not a context.
 More, this metadata needs the executor to run, wheares other like `getExecuteAfter()` don't.
+
+Data stored to `RewriteContext` e.g. in `enhanceMetadatadata()` go to rules, not to `RuleProvider`s.
+This leads to every rule having a `contextMap` where identical values are referenced.
+
+They are under:
+
+    context.map[WindupRuleMetadata].providersToRules[?RuleProvider][?].contextMap
+      [CATEGORY] = "java,security"
+      [RULE_PROVIDER] = ...
+      [ORIGIN] = ...
+
+Why does `enhanceMetadata(Context rewriteCtx)` get a `rewrite.Context`? Why not some `RuleProvider`-related object?
