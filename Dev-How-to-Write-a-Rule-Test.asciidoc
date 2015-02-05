@@ -3,8 +3,8 @@
 === How to Write a Test
 
 In general, you may test a rule just by
-a) calling it's `perform()` on a given `GraphContext`,
-b) running a full-blown Windup run using `WindupExecutor`.
+a. calling it's `perform()` on a given `GraphContext`,
+b. running a full-blown Windup run using `WindupExecutor`.
 Examples of both are below.
 
 ==== Follow These Steps to Create a Test
