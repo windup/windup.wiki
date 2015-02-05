@@ -29,10 +29,10 @@ public class MyTest extends AbstractTestCase
 
 ====== 2. Add all windup addons you'll need.
 
-Failing to add all necessary dependencies will lead to WARNINGs from Furnace.
-Transitive dependencies declared by addon's POM are loaded automatically.
+* Failing to add all necessary dependencies will lead to WARNINGs from Furnace.
+* Transitive dependencies declared by addon's POM are loaded automatically.
 So you should be safe by adding those addons you use in your code.
-Also remember to add the dependencies to pom.xml, otherwise Furnace will throw
+* Also remember to add the dependencies to pom.xml, otherwise Furnace will throw
 a misleading error "Could not find a version for `org.foo:bar`".
 
 [source,java]
