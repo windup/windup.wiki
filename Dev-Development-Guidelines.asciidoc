@@ -13,7 +13,7 @@ All project source code contributed to Windup should be formatted using the sett
 ===== Eclipse IDE
 
 . In Eclipse, choose Windows -> Preferences.
-. Expand Java -> Code Style -> Formatter (Ctrl+Shift+F by default)
+. Expand Java -> Code Style -> Formatter
 . Click Import
 . Browse to the `Eclipse_Code_Format_Profile.xml` located in the root of the Windup project directory, then click 'OK'.
 
