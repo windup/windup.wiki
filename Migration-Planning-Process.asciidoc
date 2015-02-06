@@ -22,7 +22,7 @@ Examine the existing application server and platform, including the operating sy
 
 Examine and understand the existing application::
 
-Thoroughly examine the existing application. Be totally familiar with its architecture, functions, features and components. In particular, note the proprietary APIs and features and determine the JBoss EAP or Java EE 6 equivalents.
+Thoroughly examine the existing application. Be totally familiar with its architecture, functions, features and components. Inventory the technologies used by the application for database access, security, caching, clustering, and failover. Identify any dependencies on 3rd party software. In particular, note the proprietary APIs and features and determine the JBoss EAP or Java EE 6 equivalents.
 
 Review monitoring and administration procedures and tools::
 
