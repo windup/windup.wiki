@@ -50,6 +50,8 @@ Use this file to format Windup source code:
 
 ===== Maven Module Names
 
+The following are not really accurate at this time. This is still TBD! 
+
 * Lowercase with dashes. Start with `windup-`.
 * Ruleset addons start with `windup-rules-`.
 
