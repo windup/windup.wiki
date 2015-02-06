@@ -1,5 +1,7 @@
 .DRAFT
 
+TODO - OZIZKA:  I believe this is a duplicate of this page: https://github.com/windup/windup/wiki/Dev-Development-Guidelines
+
 == Project Conventions
 
 === Maven module names
