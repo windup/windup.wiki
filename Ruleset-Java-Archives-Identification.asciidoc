@@ -13,3 +13,8 @@ ArtifactId: rules-java-archives
 
 ==== Models:
 * IgnoredArchiveModel
+
+TODO:
+
+* Since this reacts to write to ARCHIVE_NAME property, there's no guarantee that the ArchiveModel will be complete, and SHA1 already computed. This is overcome by a workaround - `setArchiveHashes()`.
+* All identified archives are ignored. This is not how this archive should work. Identification and ignoring should be separated, because we will definitely add identification of other archives than just the Maven Central Repo (e.g. JDBC drivers).
