@@ -10,6 +10,7 @@ link:./Migration-Planning-Guide[Migration Planning Guide] +
 
 === Single page HTML versions:
 
+link:http://windup.github.io/windup/docs/javadoc/latest/[Windup JavaDoc] +
 link:http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html[Windup User Guide] +
 link:http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html[Windup Rules Development Guide] +
 link:http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[Windup Core Development Guide] +
