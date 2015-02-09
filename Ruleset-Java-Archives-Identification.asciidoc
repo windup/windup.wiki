@@ -3,13 +3,13 @@
 ArtifactId: rules-java-archives
 
 ==== Rules:
-* ArchiveIdentificationConfigLoadingRuleProvider
+* `ArchiveIdentificationConfigLoadingRuleProvider` loads identification data from `*.archive-metadata.txt` in `$USER/cache` and `$WINDUP/cache` (??? Where is the bundle?).
 * IgnoredArchivesConfigLoadingRuleProvider
 
 ==== Listeners:
-* ArchiveIdentificationGraphChangedListener 
+* `ArchiveIdentificationGraphChangedListener`
   When `ArchiveModel.ARCHIVE_NAME` changes, searches the library for it's SHA1. If found, adds `IdentifiedArchiveModel` type and appends `ArchiveCoordinateModel`.
-*  
+*  `ArchiveIdentificationLifecycleListener` registers `ArchiveIdentificationGraphChangedListener`.
 
 ==== Models:
 * IgnoredArchiveModel
