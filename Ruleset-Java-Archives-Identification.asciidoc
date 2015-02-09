@@ -3,8 +3,9 @@
 ArtifactId: rules-java-archives
 
 ==== Rules:
-* `ArchiveIdentificationConfigLoadingRuleProvider` loads identification data from `*.archive-metadata.txt` in `$USER/cache` and `$WINDUP/cache` (??? Where is the bundle?).
-* IgnoredArchivesConfigLoadingRuleProvider
+* `ArchiveIdentificationConfigLoadingRuleProvider` loads identification data from `*.archive-metadata.txt` in `$USER/cache` and `$WINDUP/cache`. The data are added to the distribution in https://github.com/windup/windup/blob/master/dist/src/main/assembly/assembly-offline.xml#L38[`dist/src/main/assembly/assembly-offline.xml`.
+* `IgnoredArchivesConfigLoadingRuleProvider`].
+
 
 ==== Listeners:
 * `ArchiveIdentificationGraphChangedListener`
@@ -14,7 +15,9 @@ ArtifactId: rules-java-archives
 ==== Models:
 * IgnoredArchiveModel
 
-TODO:
+=== TODO:
 
+* 
 * Since this reacts to write to ARCHIVE_NAME property, there's no guarantee that the ArchiveModel will be complete, and SHA1 already computed. This is overcome by a workaround - `setArchiveHashes()`.
 * All identified archives are ignored. This is not how this archive should work. Identification and ignoring should be separated, because we will definitely add identification of other archives than just the Maven Central Repo (e.g. JDBC drivers).
+*
