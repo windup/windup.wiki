@@ -12,6 +12,9 @@ This covers the specific situations when the Windup core developer needs to look
 [source,java]
 --------
 AddonRegistry.getServices(MyServiceInterface.class)
+
+// To get the AddonRegistry, use Windup's FurnaceHolder:
+FurnaceHolder.getFurnace().getAddonRegistry().getServices(MyServiceInterface.class);
 --------
 or
 [source,java]
