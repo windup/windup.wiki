@@ -1,0 +1,15 @@
+.DRAFT
+.SGILDA This page will contain rule snippets for Java code matching, AND the java code they are supposed to match.
+
+== Ruleset: Java Basic: Code Matching Examples
+
+==== Example snippets
+[source,java]
+-------------------
+
+-------------------
+
+[source,xml]
+-------------------
+-------------------
+
