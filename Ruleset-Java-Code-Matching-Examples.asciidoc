@@ -3,13 +3,143 @@
 
 == Ruleset: Java Basic: Code Matching Examples
 
-==== Example snippets
+=== Example XML snippets
+
+==== Import
+
 [source,java]
 -------------------
+package com.mycompany.app;
 
+import org.jbpm.graph.def.ActionHandler;
+import org.jbpm.graph.def.ProcessDefinition;
+...
 -------------------
 
 [source,xml]
 -------------------
+        <rule>
+            <when>
+                <javaclass references="org.jbpm.graph.def.ActionHandler" as="default">
+                    <location>INHERITANCE</location>
+                </javaclass>
+            </when>
+            <perform>
+                <iteration>
+                    <hint message="Migrate to jBPM 5 org.drools.runtime.process.WorkItemHandler." effort="2">
+                    </hint>
+                </iteration>
+            </perform>
+        </rule>
+-------------------
+(See `rules-java-ee/src/main/resources/legacy/org.jboss.windup.rules.apps.legacy.java.JBossConfig.windup.xml`)
+
+
+==== Method call
+
+[source,java]
+-------------------
+import org.jbpm.graph.exe.ExecutionContext;
+...
+    public void myMethod( ExecutionContext exCtx){
+        exCtx.setVariable("foo", "bar");
+    }
+...
+-------------------
+
+[source,xml]
+-------------------
+        <rule>
+            <when>
+                <javaclass references="org.jbpm.graph.exe.ExecutionContext.setVariable" as="default">
+                    <location>METHOD</location>
+                </javaclass>
+            </when>
+            <perform>
+                <iteration>
+                    <hint effort="0">...</hint>
+                </iteration>
+            </perform>
+        </rule>
+-------------------
+
+
+
+==== <What is matched>
+
+[source,java]
+-------------------
+<Matched java code example>
+...
+-------------------
+
+[source,xml]
+-------------------
+<rule that matches that construct>
+-------------------
+
+
+
+
+
+==== <What is matched>
+
+[source,java]
+-------------------
+<Matched java code example>
+...
+-------------------
+
+[source,xml]
+-------------------
+<rule that matches that construct>
+-------------------
+
+
+
+
+==== <What is matched>
+
+[source,java]
+-------------------
+<Matched java code example>
+...
+-------------------
+
+[source,xml]
+-------------------
+<rule that matches that construct>
+-------------------
+
+
+
+
+==== <What is matched>
+
+[source,java]
+-------------------
+<Matched java code example>
+...
+-------------------
+
+[source,xml]
+-------------------
+<rule that matches that construct>
+-------------------
+
+
+
+
+==== <What is matched>
+
+[source,java]
+-------------------
+<Matched java code example>
+...
+-------------------
+
+[source,xml]
+-------------------
+<rule that matches that construct>
 -------------------
 
