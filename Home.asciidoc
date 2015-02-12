@@ -44,4 +44,4 @@ interpret the Windup reports and develop a project plan.
 * Windup Users Mailing List: windup-users@lists.jboss.org
 * Windup Developers Mailing List: windup-dev@lists.jboss.org
 * Windup Commits Mailing List: windup-commits@lists.jboss.org
-* Windup on Twitter: https://twitter.com/jbosswindup[@JBossWindup]
+* Windup on Twitter: https://twitter.com/jbosswindup[@JBossWindup], https://twitter.com/search?q=%23windup%20OR%20%23jboss%20AND%20%23migration&src=typd[#windup OR #jboss AND #migration]
