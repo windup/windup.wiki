@@ -36,9 +36,10 @@ interpret the Windup reports and develop a project plan.
 == Additional Resources
 
 * Windup documentation (generated from the Wiki documentation at the link above): 
-** http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html
-** http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
-** http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html
+** http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html[Windup User Guide]
+** http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html[Windup Rules Development Guide]
+** http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[Windup Core Development Guide]
+* Windup Javadoc: link:http://windup.github.io/windup/docs/latest/javadoc[Windup JavaDoc]
 * Windup Forums: https://community.jboss.org/en/windup
 * Windup Issue Tracker: https://issues.jboss.org/browse/WINDUP
 * Windup Users Mailing List: windup-users@lists.jboss.org
