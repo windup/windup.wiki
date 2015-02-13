@@ -64,8 +64,77 @@ import org.jbpm.graph.exe.ExecutionContext;
 -------------------
 
 
+==== Annotation
 
-==== <What is matched>
+[source,java]
+-------------------
+import org.jboss.ejb3.annotation.Management;
+...
+@Service( name = "DeliveryManager" )
+@Local( DeliveryManagerLocal.class )
+@Management( DeliveryManagerManagement.class )
+public class DeliveryManager implements DeliveryManagerManagement
+{
+    @Resource( mappedName = "Delivery/remote" )
+    DeliveryRemote delivery;
+-------------------
+
+[source,xml]
+-------------------
+            <when>
+                <javaclass references="org.jboss.ejb3.annotation.Management" as="default">
+                    <location>ANNOTATION</location>
+                </javaclass>
+            </when>
+-------------------
+
+
+
+
+==== Inheritance (Foo extends Bar)
+
+[source,java]
+-------------------
+public interface StockHome extends javax.ejb.EJBHome
+{
+    Stock create() throws java.rmi.RemoteException, javax.ejb.CreateException;
+}
+...
+-------------------
+
+[source,xml]
+-------------------
+            <when>
+                <javaclass references="javax.ejb.EJBHome" as="default">
+                    <location>INHERITANCE</location>
+                </javaclass>
+            </when>
+-------------------
+
+
+
+
+==== Constructor call
+
+[source,java]
+-------------------
+<Matched java code example>
+...
+-------------------
+
+[source,xml]
+-------------------
+            <when>
+                <javaclass references="javax.management.remote.JMXServiceURL({*})" as="default">
+                    <location>CONSTRUCTOR_CALL</location>
+                </javaclass>
+            </when>
+-------------------
+
+
+
+
+==== Type (classes, interfaces, ...) references (anywhere, e.g. as method parameter)
 
 [source,java]
 -------------------
@@ -82,53 +151,14 @@ import org.jbpm.graph.exe.ExecutionContext;
 
 
 
-==== <What is matched>
-
-[source,java]
--------------------
-<Matched java code example>
-...
--------------------
-
-[source,xml]
--------------------
-<rule that matches that construct>
--------------------
 
 
 
 
-==== <What is matched>
-
-[source,java]
--------------------
-<Matched java code example>
-...
--------------------
-
-[source,xml]
--------------------
-<rule that matches that construct>
--------------------
 
 
 
-
-==== <What is matched>
-
-[source,java]
--------------------
-<Matched java code example>
-...
--------------------
-
-[source,xml]
--------------------
-<rule that matches that construct>
--------------------
-
-
-
+Template:
 
 ==== <What is matched>
 
