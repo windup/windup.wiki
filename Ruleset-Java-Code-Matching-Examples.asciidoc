@@ -1,5 +1,5 @@
-.DRAFT
-.SGILDA This page will contain rule snippets for Java code matching, AND the java code they are supposed to match.
+.DRAFT This page will contain rule snippets for Java code matching, AND the java code they are supposed to match. Try `git grep '<when>'` if you want to add.
+.SGILDA 
 
 == Ruleset: Java Basic: Code Matching Examples
 
@@ -118,8 +118,7 @@ public interface StockHome extends javax.ejb.EJBHome
 
 [source,java]
 -------------------
-<Matched java code example>
-...
+JMXServiceURL url = new JMXServiceURL("service:jmx:rmi://localhost:1099");
 -------------------
 
 [source,xml]
@@ -138,13 +137,17 @@ public interface StockHome extends javax.ejb.EJBHome
 
 [source,java]
 -------------------
-<Matched java code example>
+
 ...
 -------------------
 
 [source,xml]
 -------------------
-<rule that matches that construct>
+        <when>
+            <javaclass references="java.awt.Frame.E_RESIZE_CURSOR" as="default">
+                <location>TYPE</location>
+            </javaclass>
+        </when>
 -------------------
 
 
