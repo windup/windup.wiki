@@ -34,3 +34,19 @@ They are under:
       [ORIGIN] = ...
 
 Why does `enhanceMetadata(Context rewriteCtx)` get a `rewrite.Context`? Why not some `RuleProvider`-related object?
+
+GraphRewrite event
+==================
+
+The event object is actually not an event. It does not bear any aspects of any event. It is a context. As such, it would be practical to have it injected by CDI, from appropriate scope - in this case, application scope.
+
+[source,java]
+------------------
+    @Override
+    public void beforeExecution(GraphRewrite event)
+    {
+        LOG.info("Registered " + ArchiveIdentificationGraphChangedListener.class.getSimpleName()
+                    + "- Archives will be identified automatically.");
+        event.getGraphContext().getGraph().addListener(new ArchiveIdentificationGraphChangedListener(event));
+    }
+------------------
