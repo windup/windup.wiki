@@ -2,8 +2,11 @@ TODO: This page should link to the Rulesets pages, namely their configuration se
 
 # Performance tweaks
 
+#### All artifacts from Maven Central repository are ignored.
+Any jar that comes from Maven Central is omitted from unzipping and decompiling.
+The identity is verified by the archive's SHA1 hash.
 
-#### Ignore Maven artifacts
+#### Ignore custom Maven artifacts
 Maven artifacts can be excluded from unzipping and decompilation, using SkipArchives ruleset, by declaring ignored artifacts coordinates in a file `~/.windup/conf/ignore/example.archive-ignore.txt`, using the following syntax:
 
 ----
