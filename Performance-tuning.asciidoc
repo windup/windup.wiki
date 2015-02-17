@@ -8,7 +8,7 @@ The identity is verified by the archive's SHA1 hash.
 This functionality is provided by the link:Ruleset-Java-Archives-Identification[_Java Archives Identification Ruleset_].
 
 #### Ignore custom Maven artifacts
-Maven artifacts can be excluded from unzipping and decompilation, using SkipArchives ruleset, by declaring ignored artifacts coordinates in a file `~/.windup/conf/ignore/example.archive-ignore.txt`, using the following syntax:
+Maven artifacts can be excluded from unzipping and decompilation by declaring ignored artifacts coordinates in a file `~/.windup/conf/ignore/example.archive-ignore.txt`, using the following syntax:
 
 ----
 <groupId>:<artifactId>:<version or version range>[:<classifier>]
@@ -18,6 +18,22 @@ All values can use wildcards at the end. For example, `org.jboss.wildfly.*:*:*` 
 Each line in the file is one pattern. All artifacts matched by these patterns will be ignored.
 
 
+#### Ignore Java Packages (and sub-packages)
+Windup may be configured to ignore packages during decompilation and analysis. Ignored packages may be configured via a text file with the naming convention `*.package-ignore.txt`.
+
+Windup looks for these files in multiple locations:
+
+  * `~/.windup/ignore/` folder
+  * `$WINDUP_HOME/ignore/` folder
+  * The folder/file specified by the `--userIgnorePath "/custom/ignore/folder/"` option
+
+**Example use case:** Imagine you want to ignore the packages com.acme, com.acme.roadrunner, etc. All you would need to do is create the following file in one of the ignore directories:
+
+[source,text]
+.~/.windup/ignore/example.package-ignore.txt
+----
+com.acme
+----
 
 #### Ignore Files
 Windup may be configured to ignore files during scanning and report generation. Ignored files may be configured via a text file with the naming convention `*.windup-ignore.txt`.
@@ -28,10 +44,10 @@ Windup looks for these files in multiple locations:
   * `$WINDUP_HOME/ignore/` folder
   * The folder/file specified by the `--userIgnorePath "/custom/ignore/folder/"` option
 
-**Example use case:** Imagine you want to ignore the library "ant.jar". If you want to ignore this file globally (for example: every time you run windup regardless of where exactly is your windup installation is located), then you would simply create a file in the `~/.windup/ignore/` folder (this folder is shared for all the local windup instances). The file would be named "ant.windup-ignore.txt", and should contain a single line: ".*ant.jar". To ignore for only a single windup installation located in `$WINDUP_HOME`, the file should be created in the `$WINDUP_HOME/ignore/` directory. 
+**Example use case:** Imagine you want to ignore the library "ant.jar". If you want to ignore this file globally (for example: every time you run windup regardless of where exactly is your windup installation is located), then you would simply create a file in the `~/.windup/ignore/` folder (this folder is shared for all the local windup instances). The file would be named "example.windup-ignore.txt", and should contain a single line: ".*ant.jar". To ignore for only a single windup installation located in `$WINDUP_HOME`, the file should be created in the `$WINDUP_HOME/ignore/` directory. 
 
 [source,text]
-.~/.windup/ignore/ant.windup-ignore.txt
+.~/.windup/ignore/example.windup-ignore.txt
 ----
 .*ant.jar
 ----
