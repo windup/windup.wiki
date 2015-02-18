@@ -1,5 +1,6 @@
 ## When and Where?
 Wednesday at #windup @ Freenode.org
+Eventually with a videochat session.
 
 ## IRC bot meeting commands
 ```
