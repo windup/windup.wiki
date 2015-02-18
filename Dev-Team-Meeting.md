@@ -1,9 +1,5 @@
-=== Next Meeting Agenda
-
-OBSOLETE??
-
-Moved to
-https://docs.google.com/document/d/1MXB4GrCG__Vi0HKMYUiuKaOj9HZIp2Ge7Ml7aGXh0C0/edit
+## When and Where?
+Wednesday at #windup @ Freenode.org
 
 ## IRC bot meeting commands
 ```
