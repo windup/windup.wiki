@@ -1,5 +1,5 @@
-[[Dev-Development-Guidelines]]
-=== Development Guidelines
+[[Dev-Development-Guidelines-and-Conventions]]
+=== Development Guidelines and Conventions
 
 * xref:project-source-code-formatting[Project Source Code Formatting]
 * xref:source-code-naming-conventions[Source Code Naming Conventions]
