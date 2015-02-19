@@ -14,17 +14,21 @@ NOTE:  Working examples of XML-based rules can be found in the Windup quickstart
 
 ==== Basic XML Rule Template
 
-Rules consist of conditions and actions. The following is the basic starting point for any XML rule.
+Rules consist of conditions and actions. The following are basic starting points for XML rules.
 
-        <rule>
-          <when>
-            <!-- Test a condition... -->
-          </when>
-          <perform>
-            <!-- Take an action  -->
-          </perform>
-        </rule>
-
+        <?xml version="1.0"?>
+        <ruleset xmlns="http://windup.jboss.org/v1/xml" id="XmlFileMappings">
+          <rules>
+            <rule>
+              <when>
+                <!-- Test a condition... -->
+              </when>
+              <perform>
+                <!-- Take an action  -->
+              </perform>
+            </rule>
+          <rules>
+        </ruleset>
 
 ==== Create a Rule
 
@@ -96,6 +100,33 @@ The XML rule consists of the following level elements:
 **** **<xslt>**: This specifies how to transform the the specified XML file
 **** **<log>**: This child element of **perform** is used to log a message. It takes the attribute **message** to define the text message.
 *** The **<otherwise>** element is invoked when the condition is not met.
+
+A file-mapping is a predefined rule. For example:
+
+        <?xml version="1.0"?>
+        <ruleset xmlns="http://windup.jboss.org/v1/xml" id="XmlFileMappings">
+          <rules>
+            <file-mapping from=".*\.tld$" to="XmlFileModel"/>
+            <file-mapping from=".*\.bpel$" to="XmlFileModel"/>
+            <file-mapping from=".*\.wsdl$" to="XmlFileModel"/>
+            <file-mapping from=".*\.wsdd$" to="XmlFileModel"/>
+            <file-mapping from=".*\.bpelex$" to="XmlFileModel"/>
+            <file-mapping from=".*\.mon$" to="XmlFileModel"/>
+            <file-mapping from=".*\.xmi$" to="XmlFileModel"/>
+            <file-mapping from=".*\.export$" to="XmlFileModel"/>
+            <file-mapping from=".*\.import$" to="XmlFileModel"/>
+            <file-mapping from=".*\.bcfg$" to="XmlFileModel"/>
+            <file-mapping from=".*\.map$" to="XmlFileModel"/>
+            <file-mapping from=".*\.brg$" to="XmlFileModel"/>
+            <file-mapping from=".*\.brgt$" to="XmlFileModel"/>
+            <file-mapping from=".*\.ruleset$" to="XmlFileModel"/>
+            <file-mapping from=".*\.module$" to="XmlFileModel"/>
+            <file-mapping from=".*\.modulex$" to="XmlFileModel"/>
+            <file-mapping from=".*\.composite$" to="XmlFileModel"/>
+            <file-mapping from=".*\.requirements$" to="XmlFileModel"/>
+          </rules>
+        </ruleset>
+
 
 ==== Add the Rule to Windup
 
