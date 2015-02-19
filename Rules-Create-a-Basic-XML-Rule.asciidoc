@@ -12,6 +12,20 @@ You can create a rule addon using Java or a rule using XML or Groovy. This topic
 
 NOTE:  Working examples of XML-based rules can be found in the Windup quickstarts GitHub repository located here: https://github.com/windup/windup-quickstarts
 
+==== Basic XML Rule Template
+
+Rules consist of conditions and actions. The following is the basic starting point for any XML rule.
+
+        <rule>
+          <when>
+            <!-- Test a condition... -->
+          </when>
+          <perform>
+            <!-- Take an action  -->
+          </perform>
+        </rule>
+
+
 ==== Create a Rule
 
 The following is an example of an XML rule.
