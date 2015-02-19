@@ -1,9 +1,10 @@
 .DRAFT
 
-TODO - OZIZKA:  I believe this is a duplicate of this page: https://github.com/windup/windup/wiki/Dev-Development-Guidelines
+TODO - OZIZKA:  I believe this is a duplicate of this page: https://github.com/windup/windup/wiki/Dev-Development-Guidelines-and-Conventions
 
 - Ah, right... I could not find it under that name. Could we add the word "Conventions" to the name?
-sgilda: Done! Marking this page obsolete
+
+- OZIZKA: Done! Marking this page obsolete
 
 == Project Conventions
 
