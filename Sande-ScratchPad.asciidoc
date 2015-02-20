@@ -2,34 +2,56 @@
 
 ==== Element Handlers:
 
+===== **<phase>** Ruleset Phase handler
+
+* PhaseHandler implements ElementHandler<Void>
+
+=====  **<when>** rule when handler
+
+* WhenHandler implements ElementHandler<And>
+ 
+===== **<when>** conditional handlers
+
+* JavaClassHandler implements ElementHandler<JavaClassBuilderAt>
+* ProjectHandler implements ElementHandler<Project>
+* XmlFileHandler implements ElementHandler<XmlFile>
+
+=====  **<perform>** handler
+
+* PerformHandler implements ElementHandler<Operation>
+
+=====  **<perform>** action handlers
+
+* HintHandler implements ElementHandler<Hint>
+* IterationHandler implements ElementHandler<Iteration>
+
+===== **<otherwise>** action handler
+
+* OtherwiseHandler implements ElementHandler<Operation>
+
+===== Other Handlers
+
 * ArtifactHandler implements ElementHandler<Artifact>
 * ClassificationHandler implements ElementHandler<Classification>
 * FileMappingHandler implements ElementHandler<Void>
 * FileContentHandler implements ElementHandler<FileContent>
-* HintHandler implements ElementHandler<Hint>
-* IterationHandler implements ElementHandler<Iteration>
-* JavaClassHandler implements ElementHandler<JavaClassBuilderAt>
-* LineItemHandler.java:public class LineItemHandler implements ElementHandler<LineItem>
+* LineItemHandler implements ElementHandler<LineItem>
 * LinkHandler implements ElementHandler<Link>
-* LogHandler implements ElementHandler<Operation>
 * MatchesHandler implements ElementHandler<Void>
 * MessageHandler implements ElementHandler<String>
 * NamespaceHandler implements ElementHandler<NamespaceEntry>
-* OtherwiseHandler implements ElementHandler<Operation>
+* LogHandler implements ElementHandler<Operation>
 * PackageNameMappingHandler implements ElementHandler<Void>
 * ParamHandler implements ElementHandler<Condition>
-* PerformHandler implements ElementHandler<Operation>
-* PhaseHandler implements ElementHandler<Void>
-* ProjectHandler implements ElementHandler<Project>
 * RuleHandler implements ElementHandler<Void>
 * RuleProviderHandler implements ElementHandler<Void>
 * RulesHandler implements ElementHandler<Void>
 * TypeReferenceLocationHandler implements ElementHandler<TypeReferenceLocation>
-* XmlFileHandler implements ElementHandler<XmlFile>
-* WhenHandler implements ElementHandler<And>
 * WhereHandler implements ElementHandler<Void>
 * XSLTParameterHandler implements ElementHandler<XSLTParameter>
 * XSLTTransformationHandler implements ElementHandler<XSLTTransformation>
+
+===== Logical Conditions
 
 * AndHandler implements ElementHandler<And>
 * OrHandler implements ElementHandler<Or>
