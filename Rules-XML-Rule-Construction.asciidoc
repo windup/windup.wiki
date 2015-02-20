@@ -1,0 +1,107 @@
+[[Rules-XML-Rule-Construction]]
+=== XML-Rule-Construction
+
+DRAFT!
+
+==== Common XML Rule Constructs
+
+The XML rule consists of the following level elements:
+
+* **<ruleset>**: This element defines this as a Windup rule.
+
+**   **<phase>**: This element specifies when the ruleset should execute. See link:Rules-Rule-Execution-Lifecycle[Rule Execution Lifecyle] for more information about rule phases.
+
+** **<rules>**: This element contains the individual rules.
+
+*** **<rule>**: This element is a child of the **rules** element. One or more rules can be defined for a ruleset. Each `rule` contains the following elements.
+
+**** **<when>**: This element defines the condition or conditions to match on.
+
+***** **<javaclass>**: Match on a Java class. 
++
+This element can have the following attributes:
++
+[cols="2*", options="header"] 
+|===
+|Attribute
+|Description
+|references="CLASS_NAME"
+|Match on the fully qualified class name. Wildcards can be specified using `{*}` syntax. For example: "org.apache.commons.{*}"
+|in="FILE_NAME"
+|The file name
+|as="VARIABLE_NAME"
+|An optional variable name that can be used in later processing.
+|===
++
+This element can contain the following elements:
++
+[cols="2*", options="header"] 
+|===
+|Element
+|Description
+|<location>
+|The location where the reference was found in a Java source file, for example, in the IMPORT, ANNOTATION, METHOD, VARIABLE_DECLARATION, See the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/rules/apps/java/scan/ast/TypeReferenceLocation.html[TypeReferenceLocation] Javadoc for the full list of valid values.
+|===
++
+For more information, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] JavaDoc.
+
+***** **<xmlfile>**: Match on an XML file. The following table lists some of the most commonly used attributes and elements. For more information, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] JavaDoc.
+
+***** **<project>**: Match on a project. The following table lists some of the most commonly used attributes and elements. For more information, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] JavaDoc.
+
+*** **<perform>**: This element is invoked when the condition is met.
+**** **<hint>**: This child element of **perform** is used to create a `hint`
+***** **<message>**: 
+***** **<link>**:
+**** **<xslt>**: This specifies how to transform the the specified XML file
+**** **<log>**: This child element of **perform** is used to log a message. It takes the attribute **message** to define the text message.
+*** The **<otherwise>** element is invoked when the condition is not met.
+
+==== Predefined Rules
+
+A file-mapping is a predefined rule. For example:
+
+        <?xml version="1.0"?>
+        <ruleset xmlns="http://windup.jboss.org/v1/xml" id="XmlFileMappings">
+          <rules>
+            <file-mapping from=".*\.tld$" to="XmlFileModel"/>
+            <file-mapping from=".*\.bpel$" to="XmlFileModel"/>
+            <file-mapping from=".*\.wsdl$" to="XmlFileModel"/>
+            <file-mapping from=".*\.wsdd$" to="XmlFileModel"/>
+            <file-mapping from=".*\.bpelex$" to="XmlFileModel"/>
+            <file-mapping from=".*\.mon$" to="XmlFileModel"/>
+            <file-mapping from=".*\.xmi$" to="XmlFileModel"/>
+            <file-mapping from=".*\.export$" to="XmlFileModel"/>
+            <file-mapping from=".*\.import$" to="XmlFileModel"/>
+            <file-mapping from=".*\.bcfg$" to="XmlFileModel"/>
+            <file-mapping from=".*\.map$" to="XmlFileModel"/>
+            <file-mapping from=".*\.brg$" to="XmlFileModel"/>
+            <file-mapping from=".*\.brgt$" to="XmlFileModel"/>
+            <file-mapping from=".*\.ruleset$" to="XmlFileModel"/>
+            <file-mapping from=".*\.module$" to="XmlFileModel"/>
+            <file-mapping from=".*\.modulex$" to="XmlFileModel"/>
+            <file-mapping from=".*\.composite$" to="XmlFileModel"/>
+            <file-mapping from=".*\.requirements$" to="XmlFileModel"/>
+          </rules>
+        </ruleset>
+
+
+==== Add the Rule to Windup
+
+A Windup rule is installed simply by copying the rule to the appropriate Windup folder. Windup scans for rules in the following locations:
+
+
+WINDUP_HOME/rules/:: This is the Windup folder where you run the Windup executable. See link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable] for details.
+
+${user.home}/.windup/rules/:: This folder is created by Windup the first time you execute Windup.
++
+--------
+For Linux or Mac:   ~/.windup/rules/
+For Windows: "\Documents and Settings\USER_NAME\.windup\rules\"  -or-  "\Users\USER_NAME\.windup\rules\"
+--------
+
+==== Test the XML Rule
+
+NOTE: If you have not started Windup, follow the instructions to link:Execute-Windup[Execute Windup].
+
+Test the XML rule against your application file by running the `windup-migrate-app` command in the Windup console prompt. 
