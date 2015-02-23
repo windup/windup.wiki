@@ -1,5 +1,6 @@
 .DRAFT This page will contain rule snippets for Java code matching, AND the java code they are supposed to match. Try `git grep '<when>'` if you want to add.
 .SGILDA 
+.OZIZKA: These are basically 'JavaClass' examples, correct? Would it be okay to change the title to reflect this? For example 'XML Rule JavaClass Condition Examples'?
 
 == Ruleset: Java Basic: Code Matching Examples
 
