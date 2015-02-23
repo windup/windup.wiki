@@ -10,15 +10,15 @@ This section describes the basic construction of XML rules. All XML rules are de
 A  ruleset is a group of one or more rules that targets a specific area of migration. This is the basic construct for the `<ruleset>` element.
 
 * **<ruleset>**: This element defines this as a Windup ruleset.
-** **<phase></phase>**: This element specifies when the ruleset should execute.
+** **<phase/>**: This element specifies when the ruleset should execute.
 + 
 See link:Rules-Rule-Execution-Lifecycle[Rule Execution Lifecyle] for more information about rule phases.
 ** **<rules>**: This element contains the individual rules.
-*** **<rule></rule>**: This element is defines the rule.
+*** **<rule/>**: This element is defines the rule.
 + 
 One or more rules can be defined for a ruleset. 
 See xref:rule-elements[Rule Elements] in the following section for details on how to define `<rule>` elements.
-*** **<rule><rule>**
+*** **<rule/>**
 ** **</rules>**
 * **</ruleset>**: 
 
@@ -36,7 +36,7 @@ Rule elements follow the familiar construct:
 The following section describes the more commonly used elements in a `<rule.`.
 
 * **<when>**: This element defines the condition or conditions to match on.
-** **<javaclass></javaclass>**: Match on a Java class. 
+** **<javaclass/>**: Match on a Java class. 
 +
 This element can have the following attributes:
 +
@@ -64,7 +64,7 @@ This element can contain the following elements:
 +
 For more information, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] JavaDoc.
 
-** **<xmlfile></xmlfile>**: Match on an XML file. The following table lists some of the most commonly used attributes and elements. 
+** **<xmlfile/>**: Match on an XML file. The following table lists some of the most commonly used attributes and elements. 
 +
 This element can have the following attributes:
 +
@@ -74,6 +74,10 @@ This element can have the following attributes:
 |Description
 |matches="XPATH_PATH"
 |Match on the XPath, for example: "/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']". Wildcards can be specified using `{*}` syntax.
+|in="FILE_NAME"
+|The file name
+|as="VARIABLE_NAME"
+|An optional variable name that can be used in later processing.
 |===
 +
 This element can contain the following elements:
@@ -88,7 +92,7 @@ This element can contain the following elements:
 +
 For more information, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/xml/condition/XmlFile.html[XmlFile] JavaDoc.
 
-** **<project></project>**: Match on a project. The following table lists some of the most commonly used attributes and elements. For more information, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/condition/Project.html[Project] JavaDoc.
+** **<project/>**: Match on a project. The following table lists some of the most commonly used attributes and elements. For more information, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/condition/Project.html[Project] JavaDoc.
 
 * **</when>**
 
@@ -129,7 +133,7 @@ This element can contain the following elements:
 
 * **</perform>**
 
-* The **<otherwise></otherwise>** element is invoked when the condition is not met.
+* The **<otherwise/>** element is invoked when the condition is not met.
 
 ==== Predefined Rules
 
