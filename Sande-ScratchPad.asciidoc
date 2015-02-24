@@ -1,11 +1,17 @@
 === Sande ScratchPad
 
-===== When Conditions
+==== Conditions (<when>)
 
 * JavaClass class extends ParameterizedGraphCondition 
 * XmlFile class extends ParameterizedGraphCondition
 * FileContent class extends ParameterizedGraphCondition
 * Project Interface extends NamedObject
+
+==== Operations
+
+* LineItem extends AbstractIterationOperation<ProjectModel>
+* Classification extends ParameterizedIterationOperation<FileModel>
+* Hint extends ParameterizedIterationOperation<FileLocationModel>
 
 ==== Element Handlers:
 
