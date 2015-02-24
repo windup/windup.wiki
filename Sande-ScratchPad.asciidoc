@@ -2,67 +2,71 @@
 
 ==== Conditions (<when>)
 
-* JavaClass class extends ParameterizedGraphCondition 
-* XmlFile class extends ParameterizedGraphCondition
-* FileContent class extends ParameterizedGraphCondition
-* Project Interface extends NamedObject
+* **javaclass**: JavaClass class extends ParameterizedGraphCondition 
+* **xmlfile**: XmlFile class extends ParameterizedGraphCondition
+* **project**: Project Interface extends NamedObject ??
+* **filecontent**: FileContent class extends ParameterizedGraphCondition
 
 ==== Operations
 
-* LineItem extends AbstractIterationOperation<ProjectModel>
-* Classification extends ParameterizedIterationOperation<FileModel>
-* Hint extends ParameterizedIterationOperation<FileLocationModel>
+* **lineitem**: LineItem extends AbstractIterationOperation<ProjectModel>
+* **classification**: Classification extends ParameterizedIterationOperation<FileModel>
+* **hint**: Hint extends ParameterizedIterationOperation<FileLocationModel>
+* **xslt**: XSLTTransformation extends AbstractIterationOperation<XmlFileModel> ??
 
 ==== Element Handlers:
 
-===== **<phase>** Ruleset Phase handler
+===== **<ruleset>** handlers
 
-* PhaseHandler implements ElementHandler<Void>
+* **phase**: PhaseHandler implements ElementHandler<Void>
+* **rules**: RulesHandler implements ElementHandler<Void>
+* **rule**: RuleHandler implements ElementHandler<Void>
 
-=====  **<when>** rule when handler
+===== **<rule>** handlers
 
-* WhenHandler implements ElementHandler<And>
+* **when**: WhenHandler implements ElementHandler<And>
+* **perform**: PerformHandler implements ElementHandler<Operation>
+* **otherwise**: OtherwiseHandler implements ElementHandler<Operation>
  
 ===== **<when>** conditional handlers
 
-* JavaClassHandler implements ElementHandler<JavaClassBuilderAt>
-* ProjectHandler implements ElementHandler<Project>
-* XmlFileHandler implements ElementHandler<XmlFile>
+* **javaclass**: JavaClassHandler implements ElementHandler<JavaClassBuilderAt>
+* **project**: ProjectHandler implements ElementHandler<Project>
+* **xmlfile**: XmlFileHandler implements ElementHandler<XmlFile>
 
-=====  **<perform>** handler
-
-* PerformHandler implements ElementHandler<Operation>
-
-=====  **<perform>** action handlers
+=====  **<perform>** and **<otherwise>** action handlers
 
 * HintHandler implements ElementHandler<Hint>
 * IterationHandler implements ElementHandler<Iteration>
 
-===== **<otherwise>** action handler
 
-* OtherwiseHandler implements ElementHandler<Operation>
+===== Operation Handlers
+
+* **xslt**: XSLTTransformationHandler implements ElementHandler<XSLTTransformation>
 
 ===== Other Handlers
 
-* ArtifactHandler implements ElementHandler<Artifact>
-* ClassificationHandler implements ElementHandler<Classification>
-* FileMappingHandler implements ElementHandler<Void>
-* FileContentHandler implements ElementHandler<FileContent>
-* LineItemHandler implements ElementHandler<LineItem>
-* LinkHandler implements ElementHandler<Link>
-* MatchesHandler implements ElementHandler<Void>
-* MessageHandler implements ElementHandler<String>
-* NamespaceHandler implements ElementHandler<NamespaceEntry>
-* LogHandler implements ElementHandler<Operation>
-* PackageNameMappingHandler implements ElementHandler<Void>
-* ParamHandler implements ElementHandler<Condition>
+* **artifactId**: ArtifactHandler implements ElementHandler<Artifact>
+* **classification**: ClassificationHandler implements ElementHandler<Classification>
+* **file-mapping**:FileMappingHandler implements ElementHandler<Void>
+* **filecontent**:FileContentHandler implements ElementHandler<FileContent>
+* **lineitem**:LineItemHandler implements ElementHandler<LineItem>
+* **link**: LinkHandler implements ElementHandler<Link>
+* **matches**: MatchesHandler implements ElementHandler<Void>
+* **message**: MessageHandler implements ElementHandler<String>
+* **namespace**: NamespaceHandler implements ElementHandler<NamespaceEntry>
+* **log**: LogHandler implements ElementHandler<Operation>
+* **package-mapping**: PackageNameMappingHandler implements ElementHandler<Void>
+* **param**: ParamHandler implements ElementHandler<Condition>
+
+===== Windup Core Handlers
+
 * RuleHandler implements ElementHandler<Void>
 * RuleProviderHandler implements ElementHandler<Void>
 * RulesHandler implements ElementHandler<Void>
 * TypeReferenceLocationHandler implements ElementHandler<TypeReferenceLocation>
 * WhereHandler implements ElementHandler<Void>
 * XSLTParameterHandler implements ElementHandler<XSLTParameter>
-* XSLTTransformationHandler implements ElementHandler<XSLTTransformation>
 
 ===== Logical Conditions
 
