@@ -1,5 +1,12 @@
 === Sande ScratchPad
 
+===== When Conditions
+
+* JavaClass class extends ParameterizedGraphCondition 
+* XmlFile class extends ParameterizedGraphCondition
+* FileContent class extends ParameterizedGraphCondition
+* Project Interface extends NamedObject
+
 ==== Element Handlers:
 
 ===== **<phase>** Ruleset Phase handler
@@ -57,6 +64,4 @@
 * OrHandler implements ElementHandler<Or>
 * NotHandler implements ElementHandler<Not>
 * TrueHandler implements ElementHandler<True>
-
-
 
