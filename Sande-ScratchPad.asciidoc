@@ -4,7 +4,7 @@
 
 * **javaclass**: JavaClass class extends ParameterizedGraphCondition 
 * **xmlfile**: XmlFile class extends ParameterizedGraphCondition
-* **project**: Project Interface extends NamedObject ??
+* **project**: Project class extends GraphCondition
 * **filecontent**: FileContent class extends ParameterizedGraphCondition
 
 ==== Operations
