@@ -64,7 +64,7 @@
 * RuleHandler implements ElementHandler<Void>
 * RuleProviderHandler implements ElementHandler<Void>
 * RulesHandler implements ElementHandler<Void>
-* TypeReferenceLocationHandler implements ElementHandler<TypeReferenceLocation>
+* TypeReferenceLocationHandler implements ElementHandler<TypeReferenceLocation>; see http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/scan/ast/TypeReferenceLocation.html[enum TypeReferenceLocation]
 * WhereHandler implements ElementHandler<Void>
 * XSLTParameterHandler implements ElementHandler<XSLTParameter>
 
