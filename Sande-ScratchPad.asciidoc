@@ -123,3 +123,47 @@
             </rule>
           </rules>
         </ruleset>
+==== XML Rule Element Description
+
+* **<ruleset>**: This element defines this as a Windup rule.
+* **<phase>**: This element specifies when the ruleset should execute. See link:Rules-Rule-Execution-Lifecycle[Rule Execution Lifecyle] for more information about rule phases.
+* **<rules>**: element contains the individual rules.
+** **<rule>**: This element is a child of the **rules** element. One or more rules can be defined for a ruleset. Each `rule` contains the following elements.
+*** **<when>**: This element defines the condition to match on.
+**** **<javaclass references="CLASS_NAME">**
+***** **<location>**: The location where the reference was found in a Java source file. See the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/rules/apps/java/scan/ast/TypeReferenceLocation.html[Enum TypeReferenceLocation] Javadoc for valid values.
+*** **<perform>**: This element is invoked when the condition is met.
+**** **<hint>**: This child element of **perform** is used to create a `hint`
+***** **<message>**: 
+***** **<link>**:
+**** **<xslt>**: This specifies how to transform the the specified XML file
+**** **<log>**: This child element of **perform** is used to log a message. It takes the attribute **message** to define the text message.
+*** The **<otherwise>** element is invoked when the condition is not met.
+
+A file-mapping is a predefined rule. For example:
+
+        <?xml version="1.0"?>
+        <ruleset xmlns="http://windup.jboss.org/v1/xml" id="XmlFileMappings">
+          <rules>
+            <file-mapping from=".*\.tld$" to="XmlFileModel"/>
+            <file-mapping from=".*\.bpel$" to="XmlFileModel"/>
+            <file-mapping from=".*\.wsdl$" to="XmlFileModel"/>
+            <file-mapping from=".*\.wsdd$" to="XmlFileModel"/>
+            <file-mapping from=".*\.bpelex$" to="XmlFileModel"/>
+            <file-mapping from=".*\.mon$" to="XmlFileModel"/>
+            <file-mapping from=".*\.xmi$" to="XmlFileModel"/>
+            <file-mapping from=".*\.export$" to="XmlFileModel"/>
+            <file-mapping from=".*\.import$" to="XmlFileModel"/>
+            <file-mapping from=".*\.bcfg$" to="XmlFileModel"/>
+            <file-mapping from=".*\.map$" to="XmlFileModel"/>
+            <file-mapping from=".*\.brg$" to="XmlFileModel"/>
+            <file-mapping from=".*\.brgt$" to="XmlFileModel"/>
+            <file-mapping from=".*\.ruleset$" to="XmlFileModel"/>
+            <file-mapping from=".*\.module$" to="XmlFileModel"/>
+            <file-mapping from=".*\.modulex$" to="XmlFileModel"/>
+            <file-mapping from=".*\.composite$" to="XmlFileModel"/>
+            <file-mapping from=".*\.requirements$" to="XmlFileModel"/>
+          </rules>
+        </ruleset>
+
+
