@@ -10,132 +10,60 @@ You can create a rule addon using Java or a rule using XML or Groovy. This topic
 ** Windup rules are based on the ocpsoft *rewrite* project. You can find more information about ocpsoft *rewrite* here: http://ocpsoft.org/rewrite/
 ** The JavaDoc for the Windup API is located here: http://windup.github.io/windup/docs/javadoc/latest/
 
-NOTE:  Working examples of XML-based rules can be found on GitHub in the https://github.com/windup/windup/[Windup source code] GitHub repository and the Windup quickstarts https://github.com/windup/windup-quickstarts/[GitHub repository] or https://github.com/windup/windup-quickstarts/releases[latest release ZIP download].
+==== File Naming Convention for XML Rules
+
+You must name the file containing an XML rule with the `.windup.xml` extension. Windup identifies files with this extension as XML-base rules, so be sure to use this naming convention, otherwise the rule will not be evaluated!
 
 ==== Basic XML Rule Template
 
-Rules consist of conditions and actions. The following are basic starting points for XML rules.
+XML rules consist of conditions and actions and follow the familiar "if/then/else" construct:
 
-        <?xml version="1.0"?>
-        <ruleset xmlns="http://windup.jboss.org/v1/xml" id="XmlFileMappings">
-          <rules>
+    when(condition)
+        perform(action)
+    otherwise
+        perform(action)
+
+The following is the basic syntax for XML rules.
+
+    <?xml version="1.0"?>
+    <ruleset xmlns="http://windup.jboss.org/v1/xml" id="XmlFileMappings">
+        <phase>
+            <!-- The phase in which to run the rules -->
+        </phase>
+        <rules>
             <rule>
-              <when>
-                <!-- Test a condition... -->
-              </when>
-              <perform>
-                <!-- Take an action  -->
-              </perform>
+                <when>
+                    <!-- Test a condition... -->
+                </when>
+                <perform>
+                    <!-- Perform this action when condition is satisfied -->
+                </perform>
+                <otherwise>
+                    <!-- Perform this action when condition is not satisfied -->
+                </otherwise>
             </rule>
           <rules>
         </ruleset>
 
-==== Create a Rule
+==== Create the XML Rule
 
-The following is an example of an XML rule.
+The syntax for the XML rule is dependent on whether you are creating a rule for a Java class, an XML file, or a project.
 
-        <?xml version="1.0"?>
-        <ruleset xmlns="http://windup.jboss.org/v1/xml"
-          id="customruleprovider">
-          <!-- This defaults to MIGRATION_RULES -->
-          <phase>
-            DISCOVERY
-          </phase>
-          <rules>
-            <rule>
-              <when>
-                <javaclass references="javax.servlet.http.HttpServletRequest">
-                  <location>METHOD_PARAMETER</location>
-                </javaclass>
-              </when>
-              <perform>
-                <hint>
-        	  <message>Message from XML Rule</message>
-                  <link href="http://example.com" description="Description from XML Hint Link" />
-                </hint>
-                <log message="test log message"/>
-              </perform>
-              <otherwise>
-                <!--  -->
-              </otherwise>
-            </rule>
-            <rule>
-              <when>
-                <xmlfile xpath="/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']">
-                  <namespace prefix="w" uri="http://java.sun.com/xml/ns/javaee"/>
-                </xmlfile>
-              </when>
-              <perform>
-                <hint>
-        	  <message>Container Auth</message>
-                </hint>
-                <xslt description="Example XSLT Conversion" extension="-converted-example.xml" 
-                         xsltFile="/exampleconversion.xsl"/>
-                <log message="test log message"/>
-              </perform>
-              <otherwise>
-                <!--  -->
-              </otherwise>
-            </rule>
-          </rules>
-        </ruleset>
-
-===== Create the XML Rule
-
-**Note:** Windup only analyzes XML files with names ending in `.windup.xml`. Be sure to name XML-based rules using this naming convention!
-
-The XML rule consists of the following level elements:
-
-* **<ruleset>**: This element defines this as a Windup rule.
-* **<phase>**: This element specifies when the ruleset should execute. See link:Rules-Rule-Execution-Lifecycle[Rule Execution Lifecyle] for more information about rule phases.
-* **<rules>**: element contains the individual rules.
-** **<rule>**: This element is a child of the **rules** element. One or more rules can be defined for a ruleset. Each `rule` contains the following elements.
-*** **<when>**: This element defines the condition to match on.
-**** **<javaclass references="CLASS_NAME">**
-***** **<location>**: The location where the reference was found in a Java source file. See the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/rules/apps/java/scan/ast/TypeReferenceLocation.html[Enum TypeReferenceLocation] Javadoc for valid values.
-*** **<perform>**: This element is invoked when the condition is met.
-**** **<hint>**: This child element of **perform** is used to create a `hint`
-***** **<message>**: 
-***** **<link>**:
-**** **<xslt>**: This specifies how to transform the the specified XML file
-**** **<log>**: This child element of **perform** is used to log a message. It takes the attribute **message** to define the text message.
-*** The **<otherwise>** element is invoked when the condition is not met.
-
-A file-mapping is a predefined rule. For example:
-
-        <?xml version="1.0"?>
-        <ruleset xmlns="http://windup.jboss.org/v1/xml" id="XmlFileMappings">
-          <rules>
-            <file-mapping from=".*\.tld$" to="XmlFileModel"/>
-            <file-mapping from=".*\.bpel$" to="XmlFileModel"/>
-            <file-mapping from=".*\.wsdl$" to="XmlFileModel"/>
-            <file-mapping from=".*\.wsdd$" to="XmlFileModel"/>
-            <file-mapping from=".*\.bpelex$" to="XmlFileModel"/>
-            <file-mapping from=".*\.mon$" to="XmlFileModel"/>
-            <file-mapping from=".*\.xmi$" to="XmlFileModel"/>
-            <file-mapping from=".*\.export$" to="XmlFileModel"/>
-            <file-mapping from=".*\.import$" to="XmlFileModel"/>
-            <file-mapping from=".*\.bcfg$" to="XmlFileModel"/>
-            <file-mapping from=".*\.map$" to="XmlFileModel"/>
-            <file-mapping from=".*\.brg$" to="XmlFileModel"/>
-            <file-mapping from=".*\.brgt$" to="XmlFileModel"/>
-            <file-mapping from=".*\.ruleset$" to="XmlFileModel"/>
-            <file-mapping from=".*\.module$" to="XmlFileModel"/>
-            <file-mapping from=".*\.modulex$" to="XmlFileModel"/>
-            <file-mapping from=".*\.composite$" to="XmlFileModel"/>
-            <file-mapping from=".*\.requirements$" to="XmlFileModel"/>
-          </rules>
-        </ruleset>
-
+* Create a "javaclass" rule.
+* Create an "xmlfile" rule.
+* Create a "project" rule.
 
 ==== Add the Rule to Windup
 
 A Windup rule is installed simply by copying the rule to the appropriate Windup folder. Windup scans for rules in the following locations:
 
+* The `WINDUP_HOME/rules/` folder. 
++
+This is the folder where you run the Windup executable. See link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable] for details.
 
-WINDUP_HOME/rules/:: This is the Windup folder where you run the Windup executable. See link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable] for details.
-
-${user.home}/.windup/rules/:: This folder is created by Windup the first time you execute Windup.
+* The `${user.home}/.windup/rules/` folder. 
++
+This folder is created by Windup the first time you execute Windup. It used to track rules and addons and to contains the Windup log.
 +
 --------
 For Linux or Mac:   ~/.windup/rules/
@@ -144,21 +72,24 @@ For Windows: "\Documents and Settings\USER_NAME\.windup\rules\"  -or-  "\Users\U
 
 ==== Test the XML Rule
 
-NOTE: If you have not started Windup, follow the instructions to link:Execute-Windup[Execute Windup].
+. If you have not started Windup, follow the instructions to link:Execute-Windup[Execute Windup].
 
-Test the XML rule against your application file by running the `windup-migrate-app` command in the Windup console prompt. 
-
+. Test the XML rule against your application file by running the `windup-migrate-app` command in the Windup console prompt. 
++
 The command uses this syntax:
-
++
 --------
 windup-migrate-app [--sourceMode true] --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
 --------
-
++
 You should see the following result:
-
++
 --------
-***SUCCESS*** Windup report created: QUICKSTART_HOME/windup-reports-java/index.html
+***SUCCESS*** Windup report created: OUTPUT_REPORT_DIRECTORY/index.html
 --------
-For more information and examples of how to run Windup, see: link:Execute-Windup[Execute Windup] 
 
+==== Additional Resources
+
+* For more information and examples of how to run Windup, see: link:Execute-Windup[Execute Windup] 
+* Working examples of XML-based rules can be found on GitHub in the https://github.com/windup/windup/[Windup source code] GitHub repository and the Windup quickstarts https://github.com/windup/windup-quickstarts/[GitHub repository] or https://github.com/windup/windup-quickstarts/releases[latest release ZIP download].
  
