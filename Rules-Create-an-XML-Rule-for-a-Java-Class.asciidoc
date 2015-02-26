@@ -1,3 +1,36 @@
 [[Rules-Create-an-XML-Rule-for-a-Java-Class]]
 === Create an XML Rule for a Java Class
 
+==== Summary 
+
+Use the `javaclass` element to find imports, methods, variable declarations, annotations, class implementations, and other items related to Java classes. The following is an example of a `when` clause that tests for `javaclass`.
+
+      <when>
+        <javaclass references="javax.servlet.http.HttpServletRequest">
+          <location>METHOD_PARAMETER</location>
+        </javaclass>
+      </when>
+
+Before you begin, be sure to review the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] JavaDoc. 
+
+==== JavaClass Element Attributes
+
+* references="CLASS_NAME"
+** The package or class name to match on.
+** Wildcard characters can be used, for example, 
+
+    references="org.apache.commons.{*}"
+    
+* in="PATH_FILTER"
+** Java type pattern pattern for the inputs files on which this condition should match.
+** Wildcard characters can be used, for example:
+
+    in="{*}File1"
+
+* as="VARIABLE_NAME"
+** A variable name assigned to this rule that can be used as a reference in later processing.
+** Example:
+
+    as="MyEjbRule"
+
+==== JavaClass Element Child Elements
