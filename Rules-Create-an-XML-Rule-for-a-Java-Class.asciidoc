@@ -11,7 +11,7 @@ Use the `javaclass` element to find imports, methods, variable declarations, ann
         </javaclass>
       </when>
 
-Before you begin, be sure to review the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] JavaDoc. 
+The XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
 ==== JavaClass Element Attributes
 
