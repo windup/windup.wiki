@@ -9,6 +9,7 @@ You can create a rule addon using Java or a rule using XML or Groovy. This topic
 * Before you begin, you may also want to be familiar with the following documentation:
 ** Windup rules are based on the ocpsoft *rewrite* project. You can find more information about ocpsoft *rewrite* here: http://ocpsoft.org/rewrite/
 ** The JavaDoc for the Windup API is located here: http://windup.github.io/windup/docs/javadoc/latest/
+** The XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
 ==== File Naming Convention for XML Rules
 
