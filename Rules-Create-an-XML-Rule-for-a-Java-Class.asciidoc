@@ -34,3 +34,5 @@ Before you begin, be sure to review the http://windup.github.io/windup/docs/late
     as="MyEjbRule"
 
 ==== JavaClass Element Child Elements
+
+* location
