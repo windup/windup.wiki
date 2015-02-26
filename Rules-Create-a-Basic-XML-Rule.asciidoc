@@ -49,10 +49,10 @@ The following is the basic syntax for XML rules.
 
 The syntax for the XML rule is dependent on whether you are creating a rule for a Java class, an XML file, or a project.
 
-* link:Rules-Create-an-XML-Rule-for-an-JavaClass-File[Create a "javaclass" rule]
-* link:Rules-Create-an-XML-Rule-for-an-XML-File[Create an "xmlfile" rule]
-* link:Rules-Create-an-XML-Rule-for-a-Project-File[Create a "project" rule]
-* Create a "filecontent" rule
+* link:Rules-Create-an-XML-Rule-for-an-JavaClass-File[Create an XML rule for a Java Class]
+* link:Rules-Create-an-XML-Rule-for-an-XML-File[Create an XML rule for an XML file]
+* link:Rules-Create-an-XML-Rule-for-a-Project-File[Create an XML rule for a Project]
+* link:Rules-Create-an-XML-Rule-for-FileContent[Create an XML rule for File Content]
 
 ==== Add the Rule to Windup
 
