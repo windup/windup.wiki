@@ -45,6 +45,15 @@ The following is the basic syntax for XML rules.
           <rules>
         </ruleset>
 
+==== Rule When Conditions
+
+Conditions allowed in the `when` portion of a rule must extend http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/operation/GraphOperation.html[GraphOperaton]. Valid test conditions currently include the following.
+
+* http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] or `<javaclass>` element
+* http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/xml/condition/XmlFile.html[XmlFile] or <xmlfile> element
+* http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/condition/Project.html[Project] or <project> element
+* http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[FileContent] or <filecontent> element
+
 ==== Create the XML Rule
 
 The syntax for the XML rule is dependent on whether you are creating a rule for a Java class, an XML file, or a project.
