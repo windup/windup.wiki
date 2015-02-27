@@ -15,24 +15,24 @@ The XML rule schema is located here: https://github.com/windup/windup/blob/maste
 
 ==== JavaClass Element Attributes
 
-* references="CLASS_NAME"
-** The package or class name to match on.
-** Wildcard characters can be used, for example, 
+references="CLASS_NAME":: The package or class name to match on. Wildcard characters can be used.
 
-    references="org.apache.commons.{*}"
+    Example: references="org.apache.commons.{*}"
     
-* in="PATH_FILTER"
-** Java type pattern pattern for the inputs files on which this condition should match.
-** Wildcard characters can be used, for example:
+as="VARIABLE_NAME":: A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
 
-    in="{*}File1"
+    Example: as="MyEjbRule"
 
-* as="VARIABLE_NAME"
-** A variable name assigned to this rule that can be used as a reference in later processing.
-** Example:
+in="PATH_FILTER":: Used to filter input files matching this regex (regular expression) naming pattern. Wildcard characters can be used.
 
-    as="MyEjbRule"
+    Example: in="{*}File1"
+
+from="VARIABLE_NAME_FILTER":: Begin the JavaClass search query with the filtered result from a previous `javaclass` search. Refer to the previous condition by `as` variable name. 
+
+    Example: from="MyEjbRule"
 
 ==== JavaClass Element Child Elements
 
-* location
+location:: The location where the reference was found in a Java class. Location can refer to annotations, field and variable declarations, imports, and methods. For the complete list of valid values, see the JavaDoc for http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/rules/apps/java/scan/ast/TypeReferenceLocation.html[TypeReferenceLocation].
+
+    Example: <location>IMPORT</location>
