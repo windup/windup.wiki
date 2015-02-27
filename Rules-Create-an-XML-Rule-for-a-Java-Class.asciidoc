@@ -3,17 +3,25 @@
 
 ==== Summary 
 
-Use the `javaclass` element to find imports, methods, variable declarations, annotations, class implementations, and other items related to Java classes. The following is an example of a `when` clause that tests for `javaclass`.
+Use the `javaclass` element to find imports, methods, variable declarations, annotations, class implementations, and other items related to Java classes. The following is an example of a rule that tests for a `javaclass`.
 
-      <when>
-        <javaclass references="javax.servlet.http.HttpServletRequest">
-          <location>METHOD_PARAMETER</location>
-        </javaclass>
-      </when>
+    <rule>
+        <when>
+            <javaclass references="org.jboss.ws.api.annotation.WebContext" in="org/jboss/{*}" as="webcontextclasses">
+                <location>IMPORT</location>
+                <location>TYPE</location>
+            </javaclass>
+        </when>
+        <perform>
+            <hint message="WebContext is deprecated." effort="0"/>
+        </perform>
+    </rule>
+
+==== Construct a JavaClass Element
 
 The XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
-==== JavaClass Element Attributes
+===== JavaClass Element Attributes
 
 references="CLASS_NAME":: The package or class name to match on. Wildcard characters can be used.
 
@@ -31,7 +39,7 @@ from="VARIABLE_NAME_FILTER":: Begin the JavaClass search query with the filtered
 
     Example: from="MyEjbRule"
 
-==== JavaClass Element Child Elements
+===== JavaClass Element Child Elements
 
 location:: The location where the reference was found in a Java class. Location can refer to annotations, field and variable declarations, imports, and methods. For the complete list of valid values, see the JavaDoc for http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/rules/apps/java/scan/ast/TypeReferenceLocation.html[TypeReferenceLocation].
 
