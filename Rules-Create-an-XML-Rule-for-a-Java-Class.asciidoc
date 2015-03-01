@@ -35,7 +35,7 @@ in="PATH_FILTER":: Used to filter input files matching this regex (regular expre
 
     Example: in="{*}File1"
 
-from="VARIABLE_NAME_FILTER":: Begin the JavaClass search query with the filtered result from a previous `javaclass` search. Refer to the previous condition by `as` variable name. 
+from="VARIABLE_NAME":: Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
 
     Example: from="MyEjbRule"
 
