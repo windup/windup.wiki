@@ -26,11 +26,13 @@ The XML rule schema is located here: https://github.com/windup/windup/blob/maste
 
 ===== XmlFile Element Attributes
 
-matches="XPATH":: The XPath to match on. Wildcard characters can be used.
+matches="XPATH":: Create a new XmlFile Condition.
 
     Example: matches="/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']"
     
-xpathResultMatch="XPATH_RESuLT_STRING":: Optional 
+xpathResultMatch="XPATH_RESULT_STRING":: Only return results that match the given regex. 
+
+    Example: xpathResultMatch=""
 
 as="VARIABLE_NAME":: A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
 
@@ -44,7 +46,7 @@ from="VARIABLE_NAME":: Begin the search query with the filtered result from a pr
 
     Example: from="MyEjbRule"
 
-public-id="PUBLIC_ID":: Public ID
+public-id="PUBLIC_ID":: The DTD public-id regex.
 
     Example: public-id="public"
 
