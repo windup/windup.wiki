@@ -26,11 +26,11 @@ The XML rule schema is located here: https://github.com/windup/windup/blob/maste
 
 ===== XmlFile Element Attributes
 
-matches="XPATH":: Create a new XmlFile Condition.
+matches="XPATH":: Match on an XML file condition.
 
     Example: matches="/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']"
     
-xpathResultMatch="XPATH_RESULT_STRING":: Only return results that match the given regex. 
+xpathResultMatch="XPATH_RESULT_STRING":: Return results that match the given regex. 
 
     Example: xpathResultMatch=""
 
