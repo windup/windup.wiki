@@ -1,5 +1,5 @@
-[[Rules-Create-an-XML-Rule-for-a-Project-File]]
-=== Create an XML Rule for a Project File
+[[Rules-XML-Rule-Condition-for-a-Project-File]]
+=== XML Rule Condition for a Project File
 
 ==== Summary 
 
