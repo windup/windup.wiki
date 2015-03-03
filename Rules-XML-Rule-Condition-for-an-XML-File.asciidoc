@@ -1,5 +1,5 @@
-[[Rules-Create-an-XML-Rule-for-an-XML-File]]
-=== Create an XML Rule for an XML File
+[[Rules-XML-Rule-Condition-for-an-XML-File]]
+=== XML Rule Condition for an XML File
 
 ==== Summary 
 
