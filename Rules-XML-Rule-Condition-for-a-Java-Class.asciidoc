@@ -1,5 +1,5 @@
-[[Rules-Create-an-XML-Rule-for-a-Java-Class]]
-=== Create an XML Rule for a Java Class
+[[Rules-XML-Rule-Condition-for-a-Java-Class]]
+=== XML Rule Condition for a Java Class
 
 ==== Summary 
 
