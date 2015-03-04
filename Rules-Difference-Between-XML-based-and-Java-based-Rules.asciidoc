@@ -14,9 +14,9 @@ See the examples below.
 
 The XML rules basically provide a short cut for creating rules for Java and XML files.  
 
-* If you need to create a new report, you will need to write in Java.
+* If you need to create a new custom report, you will need to write reporting rules in Java.
 * If you need to extend functionality beyond what the XML rules provide, you will need to write in Java.
-* But, if you are trying to just highlight a specific area of a Java code or XML files and provide hints, fall back to leveraging the XML rules.
+* But, if you are trying to just highlight a specific area of a Java code or XML files and provide hints, writing XML rules is the recommended approach.
 
 ==== Pros and cons - XML
 Pros:
