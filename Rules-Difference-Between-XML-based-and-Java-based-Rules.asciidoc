@@ -31,10 +31,13 @@ Cons:
 
 ==== Pros and Cons - Java
 Pros:
+
 * Allows pretty much anything
 * Easier debugging
 * IDE code completion for Windup API
+
 Cons:
+
 * Needs to be an full Forge addon (if not added to Windup core codebase)
 * Needs more code (some of it boilerplate)
 * A bit more complex - author needs to know more of Windup internals
