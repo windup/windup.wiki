@@ -4,7 +4,7 @@
 
 ==== First of all, to prevent confusion: 
 
-1. Rules can be _written_ using XML or Java API. We call XML-based and Java-based Rules.
+1. Rules can be _written_ using XML or the Java API. We call them XML-based and Java-based Rules.
 2. Independent of the syntax, the rules may _inspect_ (classify) XML or Java code.
 
 See the examples below.
