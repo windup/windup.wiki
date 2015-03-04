@@ -18,10 +18,13 @@ The XML rules basically provide a short cut for creating rules for Java and XML 
 
 ==== Pros and cons - XML
 Pros:
+
 * Should be easy and shorter
 * No need for recompilation
 * Picked up automatically from a known paths
+
 Cons:
+
 * Only supports a subset of conditions and operations (simpler ones)
 * Does not allow direct custom graph data manipulation
 * Does not allow custom reports
