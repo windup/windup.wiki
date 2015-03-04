@@ -23,7 +23,7 @@ Pros:
 
 * Should be easy and shorter
 * No need for recompilation
-* Picked up automatically from a known paths
+* Picked up automatically from known paths
 
 Cons:
 
