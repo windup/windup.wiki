@@ -1,4 +1,6 @@
-== Rules: Difference Between XML-based and Java-based Rules
+[[Rules-Difference-Between-XML-based-and-Java-based-Rules]]
+
+=== Difference Between XML-based and Java-based Rules
 
 ==== First of all, to prevent confusion: 
 
