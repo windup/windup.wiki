@@ -1,0 +1,37 @@
+== Rules: Difference Between XML-based and Java-based Rules
+
+First of all, to prevent confusion: 
+
+1. Rules can be _written_ using XML or Java API. We call XML-based and Java-based Rules.
+2. Independent of the syntax, the rules may _inspect_ (classify) XML or Java code.
+
+Example of a rule written in Java classifying XML code:
+
+[source,java]
+----------
+
+----------
+
+
+Example of a rule written in XML classifying Java code:
+
+[source,xml]
+----------
+<?xml version="1.0"?>
+<ruleset xmlns="http://windup.jboss.org/v1/xml" id="EjbRules">
+    <rules>
+        <rule id="EjbRules_2fmb">
+            <when>
+                <javaclass references="javax.persistence.Entity" as="default">
+                    <location>TYPE</location>
+                </javaclass>
+            </when>
+            <perform>
+                <iteration>
+                    <classification classification="JPA Entity" effort="0"/>
+                </iteration>
+            </perform>
+        </rule>
+    </rules>
+</ruleset>
+----------
