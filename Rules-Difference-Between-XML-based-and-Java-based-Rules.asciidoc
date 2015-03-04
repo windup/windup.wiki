@@ -40,14 +40,14 @@ Pros:
 
 Cons:
 
-* Needs to be an full Forge addon (if not added to Windup core codebase)
+* Needs to be a full Forge addon (if not added to Windup core codebase)
 * Needs more code (some of it boilerplate)
 * A bit more complex - author needs to know more of Windup internals
 
 
 ==== Examples
 
-Example of a rule written in Java classifying XML code:
+Example of a rule written in XML classifying Java code:
 
 [source,xml]
 ----------
@@ -71,7 +71,7 @@ Example of a rule written in Java classifying XML code:
 ----------
 
 
-Example of a rule written in XML classifying Java code:
+Example of a rule written in Java classifying Java code:
 
 [source,java]
 ----------
