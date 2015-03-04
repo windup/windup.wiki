@@ -1,2 +1,0 @@
-[[Rules-Create-an-XML-Rule-for-FileContent]]
-=== Create an XML Rule for FileContent

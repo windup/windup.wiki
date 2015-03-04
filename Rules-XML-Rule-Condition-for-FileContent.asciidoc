@@ -1,0 +1,3 @@
+[[Rules-XML-Rule-Condition-for-FileContent]]
+=== XML Rule Condition for FileContent
+
