@@ -1,9 +1,43 @@
 == Rules: Difference Between XML-based and Java-based Rules
 
-First of all, to prevent confusion: 
+==== First of all, to prevent confusion: 
 
 1. Rules can be _written_ using XML or Java API. We call XML-based and Java-based Rules.
 2. Independent of the syntax, the rules may _inspect_ (classify) XML or Java code.
+
+See the examples below.
+
+
+==== Which one to choose?
+
+The XML rules basically provide a short cut for creating rules for Java and XML files.  
+
+* If you need to create a new report, you will need to write in Java.
+* If you need to extend functionality beyond what the XML rules provide, you will need to write in Java.
+* But, if you are trying to just highlight a specific area of a Java code or XML files and provide hints, fall back to leveraging the XML rules.
+
+==== Pros and cons - XML
+Pros:
+* Should be easy and shorter
+* No need for recompilation
+* Picked up automatically from a known paths
+Cons:
+* Only supports a subset of conditions and operations (simpler ones)
+* Does not allow direct custom graph data manipulation
+* Does not allow custom reports
+
+==== Pros and Cons - Java
+Pros:
+* Allows pretty much anything
+* Easier debugging
+* IDE code completion for Windup API
+Cons:
+* Needs to be an full Forge addon (if not added to Windup core codebase)
+* Needs more code (some of it boilerplate)
+* A bit more complex - author needs to know more of Windup internals
+
+
+==== Examples
 
 Example of a rule written in Java classifying XML code:
 
