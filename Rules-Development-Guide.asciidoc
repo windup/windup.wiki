@@ -41,10 +41,10 @@ If you plan to create Java-based rule addons, you must also do the following.
 ==== Create and Test XML Rules
 
 * link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
-** link:Rules-XML-Rule-Condition-for-a-Java-Class[Create an XML Rule for a Java Class]
-** link:Rules-XML-Rule-Condition-for-an-XML-File[Create an XML Rule for an XML File]
-** link:Rules-XML-Rule-Condition-for-a-Project[Create an XML Rule for a Project]
-** link:Rules-XML-Rule-Condition-for-File-Content[Create an XML Rule for File Content]
+** link:Rules-XML-Rule-Condition-Java-Class-Syntax[XML Rule Condition - Java Class Syntax]
+** link:Rules-XML-Rule-Condition-XML-File-Syntax[XML Rule Condition - XML File Syntax]
+** link:Rules-XML-Rule-Condition-for-a-Project-File[XML Rule Condition - Project Syntax]
+** link:Rules-XML-Rule-Condition-FileContent-Syntax[XML Rule Condition - File Content Syntax]
 
 ==== Review the Report
 
