@@ -3,4 +3,4 @@
 
 TBD : .Draft
 
-Use the `filecontent` element to test for content in files. The following is an example of a rule that tests for `filecontent`.
+Use the `filecontent` element to test for content within files. The following is an example of a rule that tests for `filecontent`.
