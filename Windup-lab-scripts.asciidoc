@@ -19,7 +19,6 @@ chmod +x netbeans-8.0.2-javase-linux.sh
 ./netbeans-8.0.2-javase-linux.sh --silent & echo $! > nb.pid
 
 ##  Maven 3.2.5+
-mvn -v > /dev/null
 if [ ! $HAS_MVN ] ; then
   unzip apache-maven-3.2.5-bin.zip  & echo $! > mvn.pid
   MVN=$PWD/apache-maven-3.2.5/bin/mvn
