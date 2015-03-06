@@ -1,5 +1,5 @@
-[[Rules-XML-Rule-Condition-for-a-Project-File]]
-=== XML Rule Condition for a Project File
+[[Rules-XML-Rule-Condition-Project-Syntax]]
+=== XML Rule Condition - Project Syntax
 
 ==== Summary 
 
