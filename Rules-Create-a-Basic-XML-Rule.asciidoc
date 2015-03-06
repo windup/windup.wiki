@@ -17,7 +17,7 @@ You must name the file containing an XML rule with the `.windup.xml` extension. 
 
 ==== Basic XML Rule Template
 
-XML rules consist of conditions and actions and follow the familiar "if/then/else" construct:
+XML rules consist of _conditions_ and _actions_ and follow the familiar "if/then/else" construct:
 
     when(condition)
         perform(action)
