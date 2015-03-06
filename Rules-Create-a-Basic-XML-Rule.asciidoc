@@ -46,23 +46,17 @@ The following is the basic syntax for XML rules.
           <rules>
         </ruleset>
 
-==== Rule When Conditions
+==== Create the Rule When Condition
 
-Conditions allowed in the `when` portion of a rule must extend http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/operation/GraphOperation.html[GraphOperaton]. Valid test conditions currently include the following.
+Conditions allowed in the `when` portion of a rule must extend http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/operation/GraphOperation.html[GraphOperaton] and currently include evaluation of Java classes, XML files, projects, and file content.
 
-* http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] or `<javaclass>` element
-* http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/xml/condition/XmlFile.html[XmlFile] or <xmlfile> element
-* http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/condition/Project.html[Project] or <project> element
-* http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[FileContent] or <filecontent> element
+The syntax for the XML rule `when` condition is dependent on whether you are creating a rule for a Java class, an XML file, a project, or file content. 
 
-==== Create the When Condition
+* Syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] or `<javaclass>` element is described here: link:Rules-XML-Rule-Condition-for-a-Java Class[XML rule condition for a Java Class]
+* Syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/xml/condition/XmlFile.html[XmlFile] or `<xmlfile>` element is described here: link:Rules-XML-Rule-Condition-for-an-XML-File[XML rule condition for an XML file]
+*  Syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/condition/Project.html[Project] or `<project>` element  is described here: link:Rules-XML-Rule-Condition-for-a-Project-File[XML rule condition for a Project]
+* Syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[FileContent] or `<filecontent>` element is described here: link:Rules-XML-Rule-Condition-for-FileContent[XML rule condition for File Content]
 
-The syntax for the XML rule `when` condition is dependent on whether you are creating a rule for a Java class, an XML file, a project, or file content.
-
-* link:Rules-XML-Rule-Condition-for-a-Java Class[XML rule condition for a Java Class]
-* link:Rules-XML-Rule-Condition-for-an-XML-File[XML rule condition for an XML file]
-* link:Rules-XML-Rule-Condition-for-a-Project-File[XML rule condition for a Project]
-* link:Rules-XML-Rule-Condition-for-FileContent[XML rule condition for File Content]
 
 ==== Create the Perform Action
 
