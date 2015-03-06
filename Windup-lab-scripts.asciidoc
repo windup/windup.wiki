@@ -1,6 +1,6 @@
 Semi-automated installation script (for Linux)
 
-[source:sh]
+[source,bash]
 --------------------------------------------------------------------------------------------
 ## Check if installed
 HAS_MVN=$(echo $((`mvn -v > /dev/null ; echo $?` == 0)) )
@@ -44,7 +44,7 @@ wait $(<nb.pid) $(<mvn.pid) $(<windup.pid) $(<windup-qs.pid)
 == Bash snipptes
 
 
-[source:bash]
+[source,bash]
 --------------------------------------------------------------------------------------------
 ##  Java 8 download
 firefox http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html &
