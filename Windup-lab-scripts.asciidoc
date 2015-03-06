@@ -1,6 +1,6 @@
 Semi-automated installation script (for Linux)
 
-[source:bash]
+[source:sh]
 --------------------------------------------------------------------------------------------
 ## Check if installed
 HAS_MVN=$(echo $((`mvn -v > /dev/null ; echo $?` == 0)) )
