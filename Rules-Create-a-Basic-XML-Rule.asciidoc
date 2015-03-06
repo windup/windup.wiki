@@ -58,7 +58,7 @@ The syntax for the XML rule `when` condition is dependent on whether you are cre
 * Syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[FileContent] or `<filecontent>` element is described here: link:Rules-XML-Rule-Condition-for-FileContent[XML rule condition for File Content]
 
 
-==== Create the Perform Action
+==== Create the Rule Perform Action
 
 ==== Add the Rule to Windup
 
