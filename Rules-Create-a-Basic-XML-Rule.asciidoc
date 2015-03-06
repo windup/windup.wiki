@@ -60,6 +60,16 @@ The syntax for the XML rule `when` condition is dependent on whether you are cre
 
 ==== Create the Rule Perform Action
 
+Operations allowed in the `perform` section of the rule include the following.
+
+* classification
+* link
+* hint
+* xslt (xml-file)
+* lineitem (project)
+* iteration
+
+
 ==== Add the Rule to Windup
 
 A Windup rule is installed simply by copying the rule to the appropriate Windup folder. Windup scans for rules in the following locations:
