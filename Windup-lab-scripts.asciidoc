@@ -4,6 +4,7 @@ Semi-automated installation script (for Linux)
 --------------------------------------------------------------------------------------------
 ## Check if installed
 HAS_MVN=$(echo $((`mvn -v > /dev/null ; echo $?` == 0)) )
+MVN='mvn'
 
 ##  Download
 wget -bc http://download.netbeans.org/netbeans/8.0.2/final/bundles/netbeans-8.0.2-javase-linux.sh & echo $! > nb.pid
