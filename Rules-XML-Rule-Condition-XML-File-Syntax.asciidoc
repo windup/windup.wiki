@@ -1,5 +1,5 @@
-[[Rules-XML-Rule-Condition-for-an-XML-File]]
-=== XML Rule Condition for an XML File
+[[Rules-XML-Rule-Condition-XML-File-Syntax]]
+=== XML Rule Condition - XML File Syntax
 
 ==== Summary 
 
