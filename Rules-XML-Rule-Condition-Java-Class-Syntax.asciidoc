@@ -1,5 +1,5 @@
-[[Rules-XML-Rule-Condition-for-a-Java-Class]]
-=== XML Rule Condition for a Java Class
+[[Rules-XML-Rule-Condition-Java-Class-Syntax]]
+=== XML Rule Condition - Java Class Syntax
 
 ==== Summary 
 
