@@ -1,5 +1,4 @@
 [[Rules-Difference-Between-XML-based-and-Java-based-Rules]]
-
 === Difference Between XML-based and Java-based Rules
 
 ==== First of all, to prevent confusion: 
@@ -12,37 +11,39 @@ See the examples below.
 
 ==== Which one to choose?
 
-The XML rules basically provide a short cut for creating rules for Java and XML files.  
+The XML rules provide a quick, simple way to create rules to analyze Java and XML files. Java rules provide the ability to create very complex rules. 
 
-* If you need to create a new custom report, you will need to write reporting rules in Java.
-* If you need to extend functionality beyond what the XML rules provide, you will need to write in Java.
-* But, if you are trying to just highlight a specific area of a Java code or XML files and provide hints, writing XML rules is the recommended approach.
+* If you simply need to highlight a specific section of Java code or XML file content and provide hints for it, it is recommended that you create the rule using XML.
+* If you need to create a new custom report, you need to create the reporting rules using Java.
+* If you need to extend functionality beyond what the XML rules provide, you need to create the rule using Java.
 
 ==== Pros and cons - XML
 Pros:
 
-* Should be easy and shorter
-* No need for recompilation
-* Picked up automatically from known paths
+* XML rules are fairly easy to write and require less code.
+* You do not need to configure Maven to build from source because there is no need for compilation of 
+XML rules.
+* Deployment is simple. You simply drop the XML rule into the appropriate path  and Windup automatically scans the new rule.
 
 Cons:
 
-* Only supports a subset of conditions and operations (simpler ones)
-* Does not allow direct custom graph data manipulation
-* Does not allow custom reports
+* XML rules only support a simple subset of conditions and operations.
+* XML rules do not provide for direct custom graph data manipulation.
+* XML rules do not support the ability to create custom reports.
 
 ==== Pros and Cons - Java
 Pros:
 
-* Allows pretty much anything
-* Easier debugging
-* IDE code completion for Windup API
+* Java rule addons allow you to write custom rules and provide a lot of flexibility.
+* You can set breakpoints and test Java rule addons using a debugger.
+* IDEs provide code completion for the Windup API.
 
 Cons:
 
-* Needs to be a full Forge addon (if not added to Windup core codebase)
-* Needs more code (some of it boilerplate)
-* A bit more complex - author needs to know more of Windup internals
+* You must configure Maven to compile the Windup Java rule addons.
+* Java rule addons that are not included in the Windup core code base must be a full Forge addon.
+* Java rule addons require writing a lot of Java code/
+* Writing Java rule addons are complex and required knowledge of Windup internals.
 
 
 ==== Examples
@@ -117,3 +118,15 @@ public class DiscoverEjbAnnotationsRuleProvider extends WindupRuleProvider
 }
 ----------
 
+The following is a draft... it may go.
+
+[cols="3*", options="header"] 
+|===
+|Feature
+|Rule Type to Use
+|Why
+
+|Ease of coding
+|XML Rule
+|Simpler format, shorter and easier to write.
+|===
