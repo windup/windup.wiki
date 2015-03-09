@@ -123,10 +123,14 @@ The following is a draft... it may go.
 [cols="3*", options="header"] 
 |===
 |Feature
-|Rule Type to Use
-|Why
-
-|Ease of coding
 |XML Rule
-|Simpler format, shorter and easier to write.
+|Java Rule Addon
+
+|Easy to write
+|Yes
+|Depends on the complexity of the rule
+
+|Supports custom reports
+|No
+|Yes
 |===
