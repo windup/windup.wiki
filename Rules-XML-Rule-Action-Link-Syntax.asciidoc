@@ -15,7 +15,7 @@ _Example:_
 
 The XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
-===== Link Element Attributes
+===== Link Element: Attributes
 
 href="URI":: The URI for the referenced link/.
 +
