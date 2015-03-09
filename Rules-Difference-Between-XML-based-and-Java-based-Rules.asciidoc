@@ -118,6 +118,7 @@ public class DiscoverEjbAnnotationsRuleProvider extends WindupRuleProvider
 }
 ----------
 
+==== Summary
 The following is a draft... it may go.
 
 [cols="3*", options="header"] 
@@ -129,6 +130,10 @@ The following is a draft... it may go.
 |Easy to write
 |Yes
 |Depends on the complexity of the rule
+
+|Requires that you configure Maven
+|No
+|Yes
 
 |Supports custom reports
 |No
