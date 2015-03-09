@@ -24,12 +24,9 @@ _Example:_
         </perform>
     </rule>
 
-
-
+NOTE: The XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
 ==== Construct a Hint Element
-
-The XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
 ===== Hint Element:  Attributes
 
