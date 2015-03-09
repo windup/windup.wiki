@@ -45,4 +45,4 @@ _Example:_
 
 ===== Iteration Element: Child Elements
 
-Iteration child elements include `iteration`, `when`, `classification`, `hint`, `xslt`, `lineitem`, and otherwise.
+Iteration child elements include `iteration`, `when`, `classification`, `hint`, `xslt`, `lineitem`, and `otherwise`.
