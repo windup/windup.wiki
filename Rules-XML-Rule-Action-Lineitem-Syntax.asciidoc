@@ -1,0 +1,37 @@
+[[Rules-XML-Rule-Action-Lineitem-Syntax]]
+=== XML Rule Action - Lineitem Syntax
+
+==== Summary 
+
+The `lineitem` element is used to provide a ??
+
+The following is an example of a rule that creates a lineitem.
+
+_Example:_
+
+    <rule id="foo">
+        <when>
+            <!-- -->
+        </when>
+        <perform>
+            <iteration>
+                <hint message="Replace proprietary web-service authentication with JAX-WS standards." effort="0">
+                    <lineitem="Some message"/>
+                    <link href="http://java-x.blogspot.com/2009/03/invoking-web-services-through-proxy.html" description="JAX-WS Proxy Password Example"/>
+                </hint>
+            </iteration>
+        </perform>
+    </rule>
+
+NOTE: The XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
+
+==== Construct a Lineitem Element
+
+===== Hint Element:  Attributes
+
+message="MESSAGE":: A lineitem message
++
+_Example:_
+
+    message="some message"
+    
