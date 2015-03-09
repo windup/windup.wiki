@@ -66,8 +66,9 @@ Operations allowed in the `perform` section of the rule include the classificati
 * The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/config/Link.html[Link] or `<link>` element is described here: link:Rules-XML-Rule-Action-Link-Syntax[XML Rule Action - Link Syntax]
 * The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/config/Hint.html[Hint] or `<hint>` element is described here: link:Rules-XML-Rule-Action-Hint-Syntax[XML Rule Action - Hint Syntax]
 * The syntax for an http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/xml/operation/xslt/XSLTTransformation.html[XSLT transformation] or `<xslt>` element is described here: link:Rules-XML-Rule-Action-XSLT-Syntax[XML Rule Action - XSLT Syntax]
-* lineitem (project)
-* iteration
+* The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/operation/LineItem.html[Lineitem] or `<lineitem>` element is described here: link:Rules-XML-Rule-Action-Lineitem-Syntax[XML Rule Action - Lineitem Syntax]
+* The syntax for an http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/operation/LineItem.html[Iteration] or `<iteration>` element is described here: link:Rules-XML-Rule-Action-Iteration-Syntax[XML Rule Action - Iteration Syntax]
+
 
 
 ==== Add the Rule to Windup
