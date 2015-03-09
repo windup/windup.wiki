@@ -25,10 +25,9 @@ _Example:_
         </perform>
     </rule>
 
+NOTE: The XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
 ==== Construct a Link Element
-
-The XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
 ===== Link Element: Attributes
 
@@ -43,4 +42,6 @@ description="URI_DESCRIPTION":: A description for the link.
 _Example:_
 
     description="Migrate WebLogic Proprietary Servlet Annotations"
+
+
 
