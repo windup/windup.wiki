@@ -65,7 +65,7 @@ Operations allowed in the `perform` section of the rule include the classificati
 * The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/config/classification/Classification.html[Classification] or `<classification>` element is described here: link:Rules-XML-Rule-Action-Classification-Syntax[XML Rule Action - Classification Syntax]
 * The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/config/Link.html[Link] or `<link>` element is described here: link:Rules-XML-Rule-Action-Link-Syntax[XML Rule Action - Link Syntax]
 * The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/config/Hint.html[Hint] or `<hint>` element is described here: link:Rules-XML-Rule-Action-Hint-Syntax[XML Rule Action - Hint Syntax]
-* xslt (xml-file)  The syntax for an http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/xml/operation/xslt/XSLTTransformation.html[XSLT transformation] or `<xslt>` element is described here: link:Rules-XML-Rule-Action-XSLT-Syntax[XML Rule Action - XSLT Syntax]
+* The syntax for an http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/xml/operation/xslt/XSLTTransformation.html[XSLT transformation] or `<xslt>` element is described here: link:Rules-XML-Rule-Action-XSLT-Syntax[XML Rule Action - XSLT Syntax]
 * lineitem (project)
 * iteration
 
