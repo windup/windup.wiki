@@ -45,6 +45,12 @@ If you plan to create Java-based rule addons, you must also do the following.
 ** link:Rules-XML-Rule-Condition-XML-File-Syntax[XML Rule Condition - XML File Syntax]
 ** link:Rules-XML-Rule-Condition-for-a-Project[XML Rule Condition - Project Syntax]
 ** link:Rules-XML-Rule-Condition-FileContent-Syntax[XML Rule Condition - File Content Syntax]
+** link:Rules-XML-Rule-Action-Classification-Syntax[XML Rule Action - Classification Syntax]
+** link:Rules-XML-Rule-Action-Link-Syntax[XML Rule Action - Link Syntax]
+** link:Rules-XML-Rule-Action-Hint-Syntax[XML Rule Action - Hint Syntax]
+** link:Rules-XML-Rule-Action-XSLT-Syntax[XML Rule Action - XSLT Syntax]
+** link:Rules-XML-Rule-Action-Lineitem-Syntax[XML Rule Action - Lineitem Syntax]
+** link:Rules-XML-Rule-Action-Iteration-Syntax[XML Rule Action - Iteration Syntax]
 
 ==== Review the Report
 
