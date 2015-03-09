@@ -24,7 +24,7 @@ Use the `xmlfile` element to find information in XML files. The following is an 
 
 The XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
-===== XmlFile Element Attributes
+===== XmlFile Element: Attributes
 
 matches="XPATH":: Match on an XML file condition.
 
@@ -51,7 +51,7 @@ public-id="PUBLIC_ID":: The DTD public-id regex.
     Example: public-id="public"
 
 
-===== XmlFile Element Child Elements
+===== XmlFile Element: Child Elements
 
 namespace:: The namespace to referenced in XML files. This element contains 2 attributes: The `prefix` and the `uri`.
 
