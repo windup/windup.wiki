@@ -1,5 +1,4 @@
-= Welcome to Windup 2.0
-
+= Welcome to Windup 2.0, JBoss Migration tool
 
 _NOTE: The Windup 2.0 project is currently under development. If you
 want to contribute or participate in developer discussions, join us on
