@@ -1,6 +1,6 @@
 = Welcome to Windup, JBoss Migration tool
 
-_NOTE: The Windup 2.0 project is currently under development. If you
+_NOTE: The Windup 2.x project is still under development. If you
 want to contribute or participate in developer discussions, join us on
 the irc.freenode.net #windup channel or subscribe to the windup-dev
 mailing list at https://lists.jboss.org/mailman/listinfo/windup-dev._
