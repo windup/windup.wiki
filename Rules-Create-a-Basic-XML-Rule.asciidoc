@@ -54,7 +54,7 @@ The syntax for the XML rule `when` condition is dependent on whether you are cre
 
 * The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] or `<javaclass>` element is described here: link:Rules-XML-Rule-Condition-Java-Class-Syntax[XML Rule Condition - Java Class Syntax]
 * The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/xml/condition/XmlFile.html[XmlFile] or `<xmlfile>` element is described here: link:Rules-XML-Rule-Condition-XML-File-Syntax[XML Rule Condition - XML File Syntax]
-* The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/condition/Project.html[Project] or `<project>` element  is described here: link:Rules-XML-Rule-Condition-for-a-Project[XML Rule Condition - Project Syntax]
+* The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/condition/Project.html[Project] or `<project>` element  is described here: link:Rules-XML-Rule-Condition-Project-Syntax[XML Rule Condition - Project Syntax]
 * The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[FileContent] or `<filecontent>` element is described here: link:Rules-XML-Rule-Condition-FileContent-Syntax[XML Rule Condition - File Content Syntax]
 
 
