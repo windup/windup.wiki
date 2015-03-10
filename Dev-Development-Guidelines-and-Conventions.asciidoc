@@ -21,13 +21,13 @@ All project source code contributed to Windup should be formatted using the sett
 
 Use this file to format Windup source code: 
 
-        http://plugins.netbeans.org/plugin/50877/eclipse-code-formatter-for-java 
+        http://plugins.netbeans.org/plugin/50877/eclipse-code-formatter-for-java[http://plugins.netbeans.org/plugin/50877/eclipse-code-formatter-for-java] 
 
 ===== IntelliJ IDEA
 
 Use this file to format Windup source code: 
 
-        http://plugins.jetbrains.com/plugin/?id=6546
+        http://plugins.jetbrains.com/plugin/?id=6546[http://plugins.jetbrains.com/plugin/?id=6546]
 
 [[source-code-naming-conventions]]
 ==== Source Code Naming Conventions
