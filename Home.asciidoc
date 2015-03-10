@@ -13,7 +13,7 @@ Windup 2.0 is a tool used to simplify Java application migrations. It is the
 sequel to the original Windup 0.7.x, which has moved to the 
 https://github.com/windup/windup-legacy[windup-legacy] GitHub repository.
 
-* link:What-is-Windup[What is Windup?]
+* link:What-is-Windup[What is Windup?]  (also, Windup 2.0 vs. Windup 0.7.x)
 * link:https://repository.jboss.org/nexus/service/local/artifact/maven/redirect?r=releases&g=org.jboss.windup&a=windup-distribution&v=LATEST&e=zip&c=offline[Download Latest Windup Release]
 * link:Features-of-Windup-2.0[Features of Windup 2.0]
 * link:Get-Involved[Get Involved] - We need your feedback!
