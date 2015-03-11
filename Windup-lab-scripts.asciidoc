@@ -23,7 +23,7 @@ chmod +x netbeans-8.0.2-javase-linux.sh
 
 ##  Maven 3.2.5+
 if [ ! $HAS_MVN ] ; then
-  unzip apache-maven-3.2.5-bin.zip  & echo $! > mvn.pid
+  unzip -q apache-maven-3.2.5-bin.zip
   MVN=$PWD/apache-maven-3.2.5/bin/mvn
 fi
 
@@ -54,7 +54,7 @@ cd windup-quickstarts/
 $MVN install -DskipTests  & echo $! > windup-qs.pid
 cd ..
 
-wait $(<nb.pid) $(<mvn.pid) $(<windup.pid) $(<windup-qs.pid)
+wait $(<nb.pid) $(<windup.pid) $(<windup-qs.pid)
 --------------------------------------------------------------------------------------------
 
 
