@@ -9,12 +9,13 @@ MVN='mvn'
 ##  Download
 wget -bc http://download.netbeans.org/netbeans/8.0.2/final/bundles/netbeans-8.0.2-javase-linux.sh & echo $! > nb.pid
 wget ftp://mirror.reverse.net/pub/apache/maven/maven-3/3.2.5/binaries/apache-maven-3.2.5-bin.zip  & echo $! > mvn.pid
+git clone git@github.com:windup/windup-rulesets.git windup-rulesets  & echo $! > windup-rs.pid
 git clone git@github.com:windup/windup.git windup  & echo $! > windup.pid
 git clone git@github.com:windup/windup-quickstarts.git  & echo $! > windup-qs.pid
 git clone git@github.com:windup/maven-indexer.git  & echo $! > maven-indexer.pid
 git clone git@github.com:windup/nexus-repository-indexer.git  & echo $! > nexus-ri.pid
-wait $(<nb.pid) $(<mvn.pid) $(<windup.pid) $(<windup-qs.pid)  $(<maven-indexer.pid)  $(<nexus-ri.pid) 
-rm nb.pid mvn.pid windup.pid
+wait $(<nb.pid) $(<mvn.pid) $(<windup.pid) $(<windup-qs.pid)  $(<maven-indexer.pid)  $(<nexus-ri.pid) $(<windup-rs.pid)
+rm nb.pid mvn.pid windup.pid windup-rs.pid windup-qs.pid maven-indexer.pid nexus-ri.pid
 
 ##  Install
 chmod +x netbeans-8.0.2-javase-linux.sh
@@ -35,6 +36,11 @@ cd ..
 cd nexus-repository-indexer/
 $MVN install -DskipTests
 cd ..
+
+cd windup-rulesets/
+$MVN install -DskipTests
+cd ..
+
 
 ##  Windup
 #firefox https://github.com/windup/windup
