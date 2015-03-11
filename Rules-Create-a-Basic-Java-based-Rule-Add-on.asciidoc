@@ -132,7 +132,6 @@ The following are examples of some dependencies you may need for your rule add-o
     <classifier>forge-addon</classifier>
     <scope>test</scope>
 </dependency>
-
 ----
 
 4. Add the `<plugins>` section to make it a Forge add-on.
@@ -171,6 +170,8 @@ The following are examples of some dependencies you may need for your rule add-o
 ----
 
 ===== Create the Java RuleProvider
+
+0. Add `beans.xml` file to `META-INF/` dir in resources - typically, `$project-dir/src/main/resources/META-INF/beans.xml`. This file can be empty. It tells CDI to scan your addon for CDI beans.
 
 1. Within your Maven project, create a Java class that extends the `WindupRuleProvider` class. It is suggested that you end the name of the class with `RuleProvider`. For example:
 +
