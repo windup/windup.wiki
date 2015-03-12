@@ -5,10 +5,12 @@ Conditions allowed in the `when` portion of a rule must extend http://windup.git
 
 The following sections describe the more common XML `when` rule conditions. XML rules are fashioned after The complete XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
-:toc:
-:toclevels: 4
+* xref:javaclass-syntax[javaclass Syntax]
+* xref:xmlfile-syntax[xmlfile Syntax]
+* xref:project-syntax[project Syntax]
+* xref:filecontent-syntax[filecontent Syntax]
 
-[[javaclass-Syntax]]
+[[javaclass-syntax]]
 ==== javaclass Syntax
 
 ===== Summary 
@@ -56,7 +58,7 @@ location:: The location where the reference was found in a Java class. Location 
     Example: <location>IMPORT</location>
 
 
-[[xmlfile-Syntax]]
+[[xmlfile-syntax]]
 ==== xmlfile Syntax
 
 ===== Summary 
@@ -116,7 +118,7 @@ namespace:: The namespace to referenced in XML files. This element contains 2 at
 
     Example: <namespace prefix="abc" uri="http://maven.apache.org/POM/4.0.0"/>
 
-[[project-Syntax]]
+[[project-syntax]]
 ==== project Syntax
 
 ===== Summary 
@@ -162,7 +164,7 @@ Begin the search query with the filtered result from a previous search identifie
 * to = "???"
 
 
-[[filecontent-Syntax]]
+[[filecontent-syntax]]
 ==== filecontent Syntax
 
 Use the `filecontent` element to find information in file content.For a better understanding of the `filecontent` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[FileContent] class.
