@@ -252,11 +252,9 @@ _Example:_
 [[Rules-XML-Rule-Action-Iteration-Syntax]]
 ==== XML Rule Action - Iteration Syntax
 
-The `iteration` element ...  For a better understanding of the `iteration` action, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/operation/Iteration.html[Iteration] class.
-
 ===== Summary 
 
-The `iteration` element specifies to iterate over all options.
+The `iteration` element specifies to iterate over an implicit or explicit variable defined within the rule. For a better understanding of the `iteration` action, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/operation/Iteration.html[Iteration] class.
 
 The following is an example of a rule that preforms an iteration.
 
