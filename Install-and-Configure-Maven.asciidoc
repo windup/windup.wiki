@@ -84,3 +84,6 @@ element to make the profile active.
 ----------------------------------------------------------
 <activeProfile>jboss-nexus-repository</activeProfile> 
 ----------------------------------------------------------
+
+You are now configured to build Windup.
+ 
