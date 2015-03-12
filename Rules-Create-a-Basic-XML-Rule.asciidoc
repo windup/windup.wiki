@@ -48,19 +48,11 @@ The following is the basic syntax for XML rules.
 
 ==== Create the Rule When Condition
 
-Conditions allowed in the `when` portion of a rule must extend http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/operation/GraphOperation.html[GraphOperaton] and currently include evaluation of Java classes, XML files, projects, and file content. The syntax is dependent on whether you are creating a rule to evaluate Java class, an XML file, a project, or file content and is described in more detail here: link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax]
+The syntax is dependent on whether you are creating a rule to evaluate Java class, an XML file, a project, or file content and is described in more detail here: link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax]
 
 ==== Create the Rule Perform Action
 
-Operations allowed in the `perform` section of the rule include the classification of application resources, in-line hints for migration steps, links to migration information, and project lineitem reporting.
-
-* The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/config/classification/Classification.html[Classification] or `<classification>` element is described here: link:Rules-XML-Rule-Action-Classification-Syntax[XML Rule Action - Classification Syntax]
-* The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/config/Link.html[Link] or `<link>` element is described here: link:Rules-XML-Rule-Action-Link-Syntax[XML Rule Action - Link Syntax]
-* The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/config/Hint.html[Hint] or `<hint>` element is described here: link:Rules-XML-Rule-Action-Hint-Syntax[XML Rule Action - Hint Syntax]
-* The syntax for an http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/xml/operation/xslt/XSLTTransformation.html[XSLT transformation] or `<xslt>` element is described here: link:Rules-XML-Rule-Action-XSLT-Syntax[XML Rule Action - XSLT Syntax]
-* The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/operation/LineItem.html[Lineitem] or `<lineitem>` element is described here: link:Rules-XML-Rule-Action-Lineitem-Syntax[XML Rule Action - Lineitem Syntax]
-* The syntax for an http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/operation/LineItem.html[Iteration] or `<iteration>` element is described here: link:Rules-XML-Rule-Action-Iteration-Syntax[XML Rule Action - Iteration Syntax]
-
+Operations allowed in the `perform` section of the rule include the classification of application resources, in-line hints for migration steps, links to migration information, and project lineitem reporting. The syntax is described in detail here: link:Rules-XML-Rule-Perform-Action-Syntax[XML Rule - Perform Action Syntax].
 
 
 ==== Add the Rule to Windup
