@@ -43,16 +43,9 @@ Difference Between XML-based and Java-based Rules]
 ==== Create and Test XML Rules
 
 * link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
-** link:Rules-XML-Rule-Condition-Java-Class-Syntax[XML Rule Condition - Java Class Syntax]
-** link:Rules-XML-Rule-Condition-XML-File-Syntax[XML Rule Condition - XML File Syntax]
-** link:Rules-XML-Rule-Condition-Project-Syntax[XML Rule Condition - Project Syntax]
-** link:Rules-XML-Rule-Condition-FileContent-Syntax[XML Rule Condition - File Content Syntax]
-** link:Rules-XML-Rule-Action-Classification-Syntax[XML Rule Action - Classification Syntax]
-** link:Rules-XML-Rule-Action-Link-Syntax[XML Rule Action - Link Syntax]
-** link:Rules-XML-Rule-Action-Hint-Syntax[XML Rule Action - Hint Syntax]
-** link:Rules-XML-Rule-Action-XSLT-Syntax[XML Rule Action - XSLT Syntax]
-** link:Rules-XML-Rule-Action-Lineitem-Syntax[XML Rule Action - Lineitem Syntax]
-** link:Rules-XML-Rule-Action-Iteration-Syntax[XML Rule Action - Iteration Syntax]
+* link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition]
+* link:Rules-XML-Rule-Perform-Action-Syntax[XML Rule - Perform Action Syntax]
+* link:Rules-Test-a-Basic-XML-Rule-in-Windup[Test an XML Rule in Windup]
 
 ==== Review the Report
 
