@@ -9,7 +9,7 @@ The following sections describe the more common XML rule perform actions. The co
 :toclevels: 4
 
 
-[[classification-Syntax]]
+[[classification-syntax]]
 ==== classification Syntax
 
 ===== Summary 
@@ -60,7 +60,7 @@ _Example:_
        <link href="http://docs.oracle.com/javaee/6/api/javax/ejb/Startup.html" description="EJB3.1 Startup Bean"/>
     </classification>
 
-[[link-Syntax]]
+[[link-syntax]]
 ==== link Syntax
 
 ===== Summary 
@@ -89,7 +89,7 @@ _Example:_
 
 ===== Construct a link Element
 
-======= link Element: Attributes
+====== link Element: Attributes
 
 href="URI":: The URI for the referenced link/.
 +
@@ -103,7 +103,7 @@ _Example:_
 
     description="Migrate WebLogic Proprietary Servlet Annotations"
 
-[[hint-Syntax]]
+[[hint-syntax]]
 ==== hint Syntax
 
 ===== Summary 
@@ -129,7 +129,7 @@ _Example:_
         </perform>
     </rule>
 
-===== Construct a hnt Element
+===== Construct a hint Element
 
 ====== hint Element:  Attributes
 
@@ -147,14 +147,14 @@ _Example:_
 
 ====== hint Element: Child Elements
 
-link:: Identify or classify links to informational content. See the section on xref:link-Syntax[link Syntax] for details.
+link:: Identify or classify links to informational content. See the section on xref:link-syntax[link Syntax] for details.
 
 +
 _Example:_
 
     link href="http://java-x.blogspot.com/2009/03/invoking-web-services-through-proxy.html" description="JAX-WS Proxy Password Example"/>
 
-[[xslt-Syntax]]
+[[xslt-syntax]]
 ==== xslt Syntax
 
 ===== Summary 
@@ -214,7 +214,7 @@ _Example:_
 
     <xslt-parameter property="title" value="EJB Transformation"/>
 
-[[lineitem-Syntax]]
+[[lineitem-syntax]]
 ==== lineitem Syntax
 
 ===== Summary 
@@ -249,7 +249,7 @@ _Example:_
 
     message="Proprietary code found."
     
-[[iteration-Syntax]]
+[[iteration-syntax]]
 ==== iteration Syntax
 
 ===== Summary 
