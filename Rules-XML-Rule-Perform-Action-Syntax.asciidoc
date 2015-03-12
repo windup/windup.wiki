@@ -9,8 +9,8 @@ The following sections describe the more common XML rule perform actions. The co
 :toclevels: 4
 
 
-[[Rules-XML-Rule-Perform-Action-Classification]]
-==== XML Rule Perform Action - Classification Syntax
+[[Classification-Syntax]]
+==== Classification Syntax
 
 ===== Summary 
 
@@ -60,8 +60,8 @@ _Example:_
        <link href="http://docs.oracle.com/javaee/6/api/javax/ejb/Startup.html" description="EJB3.1 Startup Bean"/>
     </classification>
 
-[[Rules-XML-Rule-Action-Link-Syntax]]
-==== XML Rule Perform Action - Link Syntax
+[[Link-Syntax]]
+==== Link Syntax
 
 ===== Summary 
 
@@ -103,8 +103,8 @@ _Example:_
 
     description="Migrate WebLogic Proprietary Servlet Annotations"
 
-[[Rules-XML-Rule-Action-Hint-Syntax]]
-==== XML Rule Action - Hint Syntax
+[[Hint-Syntax]]
+==== Hint Syntax
 
 ===== Summary 
 
@@ -154,8 +154,8 @@ _Example:_
 
     link href="http://java-x.blogspot.com/2009/03/invoking-web-services-through-proxy.html" description="JAX-WS Proxy Password Example"/>
 
-[[Rules-XML-Rule-Action-XSLT-Syntax]]
-==== XML Rule Action - XSLT Syntax
+[[XSLT-Syntax]]
+==== XSLT Syntax
 
 ===== Summary 
 
@@ -214,8 +214,8 @@ _Example:_
 
     <xslt-parameter property="title" value="EJB Transformation"/>
 
-[[Rules-XML-Rule-Action-Lineitem-Syntax]]
-==== XML Rule Action - Lineitem Syntax
+[[Lineitem-Syntax]]
+==== Lineitem Syntax
 
 ===== Summary 
 
@@ -249,8 +249,8 @@ _Example:_
 
     message="Proprietary code found."
     
-[[Rules-XML-Rule-Action-Iteration-Syntax]]
-==== XML Rule Action - Iteration Syntax
+[[Iteration-Syntax]]
+==== Iteration Syntax
 
 ===== Summary 
 
@@ -291,7 +291,6 @@ _Example:_
 
     over="2"
     
-
 ====== Iteration Element: Child Elements
 
 Iteration child elements include `iteration`, `when`, `classification`, `hint`, `xslt`, `lineitem`, and `otherwise`.
