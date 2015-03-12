@@ -9,8 +9,8 @@ The following sections describe the more common XML rule perform actions. The co
 :toclevels: 4
 
 
-[[Classification-Syntax]]
-==== Classification Syntax
+[[classification-Syntax]]
+==== classification Syntax
 
 ===== Summary 
 
@@ -33,9 +33,9 @@ _Example:_
     </rule>
 
 
-===== Construct a Classification Element
+===== Construct a classification Element
 
-====== Classification Element Attributes
+====== classification Element Attributes
 
 classification="STRING":: Classify the resource as the specified string.
 +
@@ -49,7 +49,7 @@ _Example:_
 
     effort="2"
 
-====== Classification Element Child Elements
+====== classification Element Child Elements
 
 link:: Provides a link URI and text description for additional information.
 +
@@ -60,8 +60,8 @@ _Example:_
        <link href="http://docs.oracle.com/javaee/6/api/javax/ejb/Startup.html" description="EJB3.1 Startup Bean"/>
     </classification>
 
-[[Link-Syntax]]
-==== Link Syntax
+[[link-Syntax]]
+==== link Syntax
 
 ===== Summary 
 
@@ -87,9 +87,9 @@ _Example:_
         </perform>
     </rule>
 
-===== Construct a Link Element
+===== Construct a link Element
 
-======= Link Element: Attributes
+======= link Element: Attributes
 
 href="URI":: The URI for the referenced link/.
 +
@@ -103,8 +103,8 @@ _Example:_
 
     description="Migrate WebLogic Proprietary Servlet Annotations"
 
-[[Hint-Syntax]]
-==== Hint Syntax
+[[hint-Syntax]]
+==== hint Syntax
 
 ===== Summary 
 
@@ -129,9 +129,9 @@ _Example:_
         </perform>
     </rule>
 
-===== Construct a Hint Element
+===== Construct a hnt Element
 
-====== Hint Element:  Attributes
+====== hint Element:  Attributes
 
 message="MESSAGE":: A message describing the migration hint
 +
@@ -145,17 +145,17 @@ _Example:_
 
     effort="2"
 
-====== Hint Element: Child Elements
+====== hint Element: Child Elements
 
-link:: Identify or classify links to informational content. See See link:Rules-XML-Rule-Action-Link-Syntax
-[XML Rule Action - Link Syntax]
+link:: Identify or classify links to informational content. See xref:link-Syntax[Link Syntax]
+
 +
 _Example:_
 
     link href="http://java-x.blogspot.com/2009/03/invoking-web-services-through-proxy.html" description="JAX-WS Proxy Password Example"/>
 
-[[XSLT-Syntax]]
-==== XSLT Syntax
+[[xslt-Syntax]]
+==== xslt Syntax
 
 ===== Summary 
 
@@ -177,9 +177,9 @@ _Example:_
         </perform>
     </rule>
 
-===== Construct an XSLT Element
+===== Construct an xslt Element
 
-====== XSLT Element:  Attributes
+====== xslt Element:  Attributes
 
 of="STRING":: Create a new transformation for the given reference.
 +
@@ -206,7 +206,7 @@ _Example:_
 
     template="simpleXSLT.xsl"
 
-====== XSLT Element: Child Elements
+====== xslt Element: Child Elements
 
 xslt-parameter=Map<String,String> :: Specify XSLTTransformation parameters as property value pairs 
 +
@@ -214,8 +214,8 @@ _Example:_
 
     <xslt-parameter property="title" value="EJB Transformation"/>
 
-[[Lineitem-Syntax]]
-==== Lineitem Syntax
+[[lineitem-Syntax]]
+==== lineitem Syntax
 
 ===== Summary 
 
@@ -239,9 +239,9 @@ _Example:_
         </perform>
     </rule>
 
-===== Construct a Lineitem Element
+===== Construct a lineitem Element
 
-====== Hint Element:  Attributes
+====== lineitem Element:  Attributes
 
 message="MESSAGE":: A lineitem message
 +
@@ -249,8 +249,8 @@ _Example:_
 
     message="Proprietary code found."
     
-[[Iteration-Syntax]]
-==== Iteration Syntax
+[[iteration-Syntax]]
+==== iteration Syntax
 
 ===== Summary 
 
@@ -281,16 +281,16 @@ _Example:_
         </perform>
     </rule>
 
-===== Construct an Iteration Element
+===== Construct an iteration Element
 
-====== Iteration Element:  Attributes
+====== iteration Element:  Attributes
 
-over="NUMBER":: A message describing the migration hint
+over="NUMBER":: ??
 +
 _Example:_
 
     over="2"
     
-====== Iteration Element: Child Elements
+====== iteration Element: Child Elements
 
-Iteration child elements include `iteration`, `when`, `classification`, `hint`, `xslt`, `lineitem`, and `otherwise`.
+iteration child elements include a `when` condition, along with the actions `iteration`, `classification`, `hint`, `xslt`, `lineitem`, and `otherwise`.
