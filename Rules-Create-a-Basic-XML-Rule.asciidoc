@@ -48,15 +48,7 @@ The following is the basic syntax for XML rules.
 
 ==== Create the Rule When Condition
 
-Conditions allowed in the `when` portion of a rule must extend http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/operation/GraphOperation.html[GraphOperaton] and currently include evaluation of Java classes, XML files, projects, and file content.
-
-The syntax for the XML rule `when` condition is dependent on whether you are creating a rule for a Java class, an XML file, a project, or file content. 
-
-* The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] or `<javaclass>` element is described here: link:Rules-XML-Rule-Condition-Java-Class-Syntax[XML Rule Condition - Java Class Syntax]
-* The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/xml/condition/XmlFile.html[XmlFile] or `<xmlfile>` element is described here: link:Rules-XML-Rule-Condition-XML-File-Syntax[XML Rule Condition - XML File Syntax]
-* The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/condition/Project.html[Project] or `<project>` element  is described here: link:Rules-XML-Rule-Condition-Project-Syntax[XML Rule Condition - Project Syntax]
-* The syntax for a http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[FileContent] or `<filecontent>` element is described here: link:Rules-XML-Rule-Condition-FileContent-Syntax[XML Rule Condition - File Content Syntax]
-
+Conditions allowed in the `when` portion of a rule must extend http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/operation/GraphOperation.html[GraphOperaton] and currently include evaluation of Java classes, XML files, projects, and file content. The syntax is dependent on whether you are creating a rule to evaluate Java class, an XML file, a project, or file content and is described in more detail here: link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax]
 
 ==== Create the Rule Perform Action
 
