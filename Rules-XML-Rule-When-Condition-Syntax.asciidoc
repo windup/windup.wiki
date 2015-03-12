@@ -8,8 +8,8 @@ The following sections describe the more common XML `when` rule conditions. The 
 :toc:
 :toclevels: 4
 
-[[Rules-XML-Rule-When-Condition-Java-Class-Syntax]]
-==== XML Rule When Condition - Java Class Syntax
+[[Java-Class-Syntax]]
+==== Java Class Syntax
 
 ===== Summary 
 
@@ -56,8 +56,8 @@ location:: The location where the reference was found in a Java class. Location 
     Example: <location>IMPORT</location>
 
 
-[[Rules-XML-Rule-When-Condition-XML-File-Syntax]]
-==== XML Rule When Condition - XML File Syntax
+[[XML-File-Syntax]]
+==== XML File Syntax
 
 ===== Summary 
 
@@ -116,8 +116,8 @@ namespace:: The namespace to referenced in XML files. This element contains 2 at
 
     Example: <namespace prefix="abc" uri="http://maven.apache.org/POM/4.0.0"/>
 
-[[Rules-XML-Rule-When-Condition-Project-Syntax]]
-==== XML Rule When Condition - Project Syntax
+[[Project-Syntax]]
+==== XProject Syntax
 
 ===== Summary 
 
@@ -162,8 +162,8 @@ Begin the search query with the filtered result from a previous search identifie
 * to = "???"
 
 
-[[Rules-XML-Rule-When-Condition-FileContent-Syntax]]
-==== XML Rule When Condition - FileContent Syntax
+[[FileContent-Syntax]]
+==== FileContent Syntax
 
 Use the `filecontent` element to find information in file content.For a better understanding of the `filecontent` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[FileContent] class.
 TBD : .Draft
