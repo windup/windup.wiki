@@ -1,6 +1,8 @@
 [[Install-and-Configure-Maven]]
 === Install and Configure Maven
 
+If you plan to contribute to the core code base or create Java-based rule addons, you must first install and configure Maven to build Windup from source.
+
 ==== Download and Install Maven
 
 If you plan to use Eclipse Luna (4.4) to build Windup, you can skip this
