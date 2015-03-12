@@ -163,7 +163,7 @@ Begin the search query with the filtered result from a previous search identifie
 [[Rules-XML-Rule-Condition-FileContent-Syntax]]
 ==== XML Rule Condition - FileContent Syntax
 
-Use the `filecontent` element to find information in file content.For a better understanding of the `filecontent` condition, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[[FileContent] JavaDoc.
+Use the `filecontent` element to find information in file content.For a better understanding of the `filecontent` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[FileContent] class.
 TBD : .Draft
 
 Use the `filecontent` element to test for content within files. The following is an example of a rule that tests for `filecontent`.
