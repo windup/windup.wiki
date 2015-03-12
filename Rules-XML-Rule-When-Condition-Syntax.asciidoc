@@ -3,13 +3,13 @@
 
 Conditions allowed in the `when` portion of a rule must extend http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/operation/GraphOperation.html[GraphOperaton] and currently include evaluation of Java classes, XML files, projects, and file content. 
 
-The following sections describe the more common XML `when` rule conditions. The complete XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
+The following sections describe the more common XML `when` rule conditions. XML rules are fashioned after The complete XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
 :toc:
 :toclevels: 4
 
-[[Java-Class-Syntax]]
-==== Java Class Syntax
+[[javaclass-Syntax]]
+==== javaclass Syntax
 
 ===== Summary 
 
@@ -29,9 +29,9 @@ The following is an example of a rule that tests for a `javaclass`.
         </perform>
     </rule>
 
-===== Construct a JavaClass Element
+===== Construct a javaclass Element
 
-====== JavaClass Element Attributes
+====== javaclass Element Attributes
 
 references="CLASS_NAME":: The package or class name to match on. Wildcard characters can be used.
 
@@ -56,8 +56,8 @@ location:: The location where the reference was found in a Java class. Location 
     Example: <location>IMPORT</location>
 
 
-[[XML-File-Syntax]]
-==== XML File Syntax
+[[xmlfile-Syntax]]
+==== xmlfile Syntax
 
 ===== Summary 
 
@@ -80,10 +80,10 @@ The following is an example of a rule that tests for an `xmlfile`.
         </perform>
     </rule>
 
-===== Construct an XmlFile Element
+===== Construct an xmlfile Element
 
 
-====== XmlFile Element: Attributes
+====== xmlfile Element: Attributes
 
 matches="XPATH":: Match on an XML file condition.
 
@@ -110,14 +110,14 @@ public-id="PUBLIC_ID":: The DTD public-id regex.
     Example: public-id="public"
 
 
-====== XmlFile Element: Child Elements
+====== xmlfile Element: Child Elements
 
 namespace:: The namespace to referenced in XML files. This element contains 2 attributes: The `prefix` and the `uri`.
 
     Example: <namespace prefix="abc" uri="http://maven.apache.org/POM/4.0.0"/>
 
-[[Project-Syntax]]
-==== XProject Syntax
+[[project-Syntax]]
+==== project Syntax
 
 ===== Summary 
 
@@ -138,13 +138,13 @@ The following is an example of a rule that tests for an `xmlfile`.
         </perform>
     </rule>
 
-===== Construct a Project Element
+===== Construct a project Element
 
-====== Project Element Attributes
+====== project Element Attributes
 
 The `project` element does not have any attributes.
 
-====== Project Element Child Elements
+====== project Element Child Elements
 
 artifact:: The namespace to referenced in XML files. This element contains the following attributes: 
 
@@ -162,8 +162,8 @@ Begin the search query with the filtered result from a previous search identifie
 * to = "???"
 
 
-[[FileContent-Syntax]]
-==== FileContent Syntax
+[[filecontent-Syntax]]
+==== filecontent Syntax
 
 Use the `filecontent` element to find information in file content.For a better understanding of the `filecontent` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[FileContent] class.
 TBD : .Draft
