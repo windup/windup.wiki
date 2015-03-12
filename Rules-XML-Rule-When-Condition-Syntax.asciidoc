@@ -1,6 +1,8 @@
 [[Rules-XML-Rule-When-Condition-Syntax]]
 === XML Rule - When Condition Syntax
 
+Conditions allowed in the `when` portion of a rule must extend http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/operation/GraphOperation.html[GraphOperaton] and currently include evaluation of Java classes, XML files, projects, and file content. 
+
 The following sections describe the more common XML `when` rule conditions. The complete XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
 :toc:
