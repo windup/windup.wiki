@@ -82,5 +82,5 @@ ending `</profiles>` element.
 element to make the profile active.
 +
 ----------------------------------------------------------
-    <activeProfile>jboss-nexus-repository</activeProfile> 
+<activeProfile>jboss-nexus-repository</activeProfile> 
 ----------------------------------------------------------
