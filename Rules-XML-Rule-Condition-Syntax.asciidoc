@@ -1,6 +1,8 @@
 [[Rules-XML-Rule-Condition-Syntax]]
 === XML Rule - Condition Syntax
 
+The following sections describe the more common XML rule conditions. The complete XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
+
 :toc:
 :toclevels: 4
 
@@ -9,7 +11,9 @@
 
 ===== Summary 
 
-Use the `javaclass` element to find imports, methods, variable declarations, annotations, class implementations, and other items related to Java classes. The following is an example of a rule that tests for a `javaclass`.
+Use the `javaclass` element to find imports, methods, variable declarations, annotations, class implementations, and other items related to Java classes. For a better understanding of the `javaclass` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] class.
+
+The following is an example of a rule that tests for a `javaclass`.
 
     <rule>
         <when>
@@ -24,8 +28,6 @@ Use the `javaclass` element to find imports, methods, variable declarations, ann
     </rule>
 
 ===== Construct a JavaClass Element
-
-The XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
 ====== JavaClass Element Attributes
 
@@ -57,7 +59,9 @@ location:: The location where the reference was found in a Java class. Location 
 
 ===== Summary 
 
-Use the `xmlfile` element to find information in XML files. The following is an example of a rule that tests for an `xmlfile`.
+Use the `xmlfile` element to find information in XML files. For a better understanding of the `xmlfile` condition, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/xml/condition/XmlFile.html[XmlFile] JavaDoc.
+
+The following is an example of a rule that tests for an `xmlfile`.
 
     <rule>
         <when>
@@ -76,7 +80,6 @@ Use the `xmlfile` element to find information in XML files. The following is an 
 
 ===== Construct an XmlFile Element
 
-The XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
 ====== XmlFile Element: Attributes
 
@@ -116,7 +119,9 @@ namespace:: The namespace to referenced in XML files. This element contains 2 at
 
 ===== Summary 
 
-Use the `project` element to find information in project files. The following is an example of a rule that tests for an `xmlfile`.
+Use the `project` element to find information in project files. For a better understanding of the `project` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/condition/Project.html[Project] class.
+
+The following is an example of a rule that tests for an `xmlfile`.
 
     <rule>
         <when>
@@ -132,8 +137,6 @@ Use the `project` element to find information in project files. The following is
     </rule>
 
 ===== Construct a Project Element
-
-The XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
 ====== Project Element Attributes
 
@@ -160,6 +163,7 @@ Begin the search query with the filtered result from a previous search identifie
 [[Rules-XML-Rule-Condition-FileContent-Syntax]]
 ==== XML Rule Condition - FileContent Syntax
 
+Use the `filecontent` element to find information in file content.For a better understanding of the `filecontent` condition, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[[FileContent] JavaDoc.
 TBD : .Draft
 
 Use the `filecontent` element to test for content within files. The following is an example of a rule that tests for `filecontent`.
