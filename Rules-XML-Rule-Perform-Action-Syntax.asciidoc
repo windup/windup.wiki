@@ -147,7 +147,7 @@ _Example:_
 
 ====== hint Element: Child Elements
 
-link:: Identify or classify links to informational content. See xref:link-Syntax[Link Syntax]
+link:: Identify or classify links to informational content. See the section on xref:link-Syntax[link Syntax] for details.
 
 +
 _Example:_
