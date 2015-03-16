@@ -62,6 +62,7 @@ wait $(<nb.pid) $(<windup.pid) $(<windup-qs.pid)
 
 == Bash snipptes
 
+Appropriate for interactive shell session, e.g. for live demos, to have these bits ready for copy and paste.
 
 [source,bash]
 --------------------------------------------------------------------------------------------
