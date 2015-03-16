@@ -1,4 +1,5 @@
-Semi-automated installation script (for Linux)
+Semi-automated installation script (for Linux).
+This is a basis for a script that will automatically install everything in one run. Appropriate for multiple machines in a lab.
 
 [source,bash]
 --------------------------------------------------------------------------------------------
