@@ -19,7 +19,11 @@ Each line in the file is one pattern. All artifacts matched by these patterns wi
 
 
 #### Ignore Java Packages (and sub-packages)
-Windup may be configured to ignore packages during decompilation and analysis. Ignored packages may be configured via a text file with the naming convention `*.package-ignore.txt`.
+Windup may be configured to ignore packages during decompilation and analysis. 
+
+When running windup via the command line, you may specify `--excludePackages com.foo` to exclude packages (and all sub-packages.)
+
+Ignored packages may also be configured via a text file with the naming convention `*.package-ignore.txt`.
 
 Windup looks for these files in multiple locations:
 
