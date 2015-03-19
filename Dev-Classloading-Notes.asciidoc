@@ -1,4 +1,3 @@
-[[Dev-Classloading-Notes]]
 === Classloading Notes
 
 .DRAFT
@@ -6,6 +5,23 @@
 _Page contains temporary notes, to be edited._
 
 This covers the specific situations when the Windup core developer needs to look up certain runtime classes. Does not relate to rules authoring.
+
+==== Forge addons transitive dependencies
+
+Let A depend on B depend on C.
+Depending on scope of C in B's POM:
+-------
+<scope>provided</scope>
+-------
+
+`provided` will NOT export C, so A depending on B won't see C's classes.
+Only `compile` scope is exported.
+`compile` will export C, so A depending on B will also see C's classes.
+
+* `provided` == import
+* `compile` == import & export
+* `optional` == export only
+* or rather `runtime` == export only
 
 
 ==== Finding classes
