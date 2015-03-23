@@ -3,7 +3,7 @@
 
 * Java 7
 * At least 4 GB RAM
-* At least 4 GB of disk space
+* At least 4 GB of free disk space
 
 ==== Recommended system
 
