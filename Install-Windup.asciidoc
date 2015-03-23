@@ -1,16 +1,15 @@
 
 === Minimal system requirements
 
-* To run Windup 2.x, you need Java 7, and an operating system on which it is supported.
-* At least 4 GB RAM is necessary.
-* Around 4 GB of disk space.
+* Java 7
+* At least 4 GB RAM
+* At least 4 GB of disk space
 
 ==== Recommended system
 
-* To run Windup 2.x, you need Java 7.
-* At least 8 GB RAM and 4-core CPU is recommended so you can give aroun 3-4 GB of ram to the JVM.
-* Recommended OS is Linux, although it should run fine on other Java 7 compatible OS.
-* A fast disk (especially SSD disk) will make the processing much faster.
+* At least 8 GB RAM and a 4-core CPU is recommended so you can give around 3-4 GB of RAM to the JVM.
+* Windup is tested on Linux (Fedora), Mac OS X, and Windows. Other Operating Systems with Java 7 support should work as well.
+* A fast disk (especially an SSD) will improve performance.
 
 
 === Install Windup
