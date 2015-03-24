@@ -1,3 +1,4 @@
+[[Ruleset-Java-Classifications-and-Inline-Hints]]
 === Ruleset Java Classifications and Inline Hints
 
 .DRAFT
