@@ -1,4 +1,5 @@
-=== Rules Configuration
+[[Rules-Rule-Configuration]]
+=== Rule Configuration
 
 _How to pass configuration from user input to the rules._
 
