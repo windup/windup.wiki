@@ -1,4 +1,5 @@
-== Ruleset: Java Archives Identification
+[[Ruleset-Java-Archives-Identification]]
+=== Ruleset: Java Archives Identification
 
 ArtifactId: rules-java-archives
 
