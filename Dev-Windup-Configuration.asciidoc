@@ -50,7 +50,7 @@ WindupConfiguration.getWindupConfigurationOptions()
 
 == Custom Arguments for Rules
 
-Additional arguments are made available to Windup rules using a special API. For more information about  Windup rules arguments, see link:Rules-Configuration[Rules Configuration].
+Additional arguments are made available to Windup rules using a special API. For more information about  Windup rules arguments, see link:Rules-Rule-Configuration[Rules Configuration].
 
 Each option is an implementation of http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/WindupConfigurationOption.html[WindupConfigurationOption].
   
