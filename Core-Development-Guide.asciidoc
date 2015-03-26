@@ -53,6 +53,7 @@ repository, IRC, Mailing lists, ...
 * link:Dev-Variables-Stack[Variables Stack]
 * link:Dev-Port-WindRide-Functionality-to-Windup[Port WindRide Functionality to Windup]
 * link:Dev-Git-Rebasing[Git Rebasing]
+* link:Dev-Releasing-Windup[Releasing Windup]
 
 ==== Rules topics
 
