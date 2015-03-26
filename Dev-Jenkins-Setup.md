@@ -4,12 +4,12 @@ This is the description of how to set it up.
 Instance size: c3.mxlarge or bigger
 System: RHEL 7 GA Guest
 
-0) Get a RHN account. Your organization should give you one.
-1) Add your keys to OpenStack
-2) Login to the machine - user is `cloud-user`
-3) `subscription-manager register --auto-attach`
-4) `subscription-manager repos` - pick some repo(s) to use.
-5) 
+0. Get a RHN account. Your organization should give you one.
+1. Add your keys to OpenStack
+2. Login to the machine - user is `cloud-user`
+3. `subscription-manager register --auto-attach`
+4. `subscription-manager repos` - pick some repo(s) to use.
+5. 
 ```
 subscription-manager repos --enable=rhel-7-server-htb-rpms
 subscription-manager repos --enable=rhel-7-server-optional-rpms
