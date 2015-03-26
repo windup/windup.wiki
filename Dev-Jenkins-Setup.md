@@ -10,7 +10,7 @@ System: RHEL 7 GA Guest
 3) `subscription-manager register --auto-attach`
 4) `subscription-manager repos` - pick some repo(s) to use.
 5) 
-
+```
 subscription-manager repos --enable=rhel-7-server-htb-rpms
 subscription-manager repos --enable=rhel-7-server-optional-rpms
 subscription-manager repos --enable=rhel-7-server-rpms/7Server
@@ -25,4 +25,4 @@ subscription-manager repos --enable=rhel-rs-for-rhel-7-server-eus-rpms
 subscription-manager repos --enable=rhel-rs-for-rhel-7-server-htb-rpms
 subscription-manager repos --enable=rhel-rs-for-rhel-7-server-rpms
 subscription-manager repos --enable=rhel-sap-for-rhel-7-server-rpms
-
+```
