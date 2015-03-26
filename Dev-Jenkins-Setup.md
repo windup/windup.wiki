@@ -1,8 +1,8 @@
 Windup team has a Jenkins instance on OpenStack.
 This is the description of how to set it up.
 
-Instance size: c3.mxlarge or bigger
-System: RHEL 7 GA Guest
+* Instance size: c3.mxlarge or bigger
+* System: RHEL 7 GA Guest
 
 0. Get a RHN account. Your organization should give you one.
 1. Add your keys to OpenStack
