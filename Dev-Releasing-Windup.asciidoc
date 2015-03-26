@@ -4,4 +4,4 @@
 
 * Release http://github.com/windup/windup _primary reactor_
 * Release http://github.com/windup/windup-rulesets
-* Release http://github.com/windup/windup _dist/_
+* Release http://github.com/windup/windup-distribution
