@@ -16,7 +16,7 @@ ArtifactId: rules-java-archives
 ==== Models:
 * IgnoredArchiveModel
 
-=== TODO:
+=== TO_DO: See the following list 
 
 * Split the static classes `SkippedArchives` and `IdentifiedArchives` to an interface and implementations.
 * Copy the binary search (file-seeking) implementation of `IdentifiedArchives` to prevent OOMEx.
