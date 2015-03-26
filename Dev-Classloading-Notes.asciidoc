@@ -56,7 +56,7 @@ Supposedly, Furnace proxies should also be able to handle such call:
 
     Rules annotation1 = ((FurnaceProxy) proxy).getOriginalClass().getAnnotation(Rules.class);
 
-TODO: Find out how exactly this is done.
+TO_DO: Find out how exactly this is done.
 
 
 ==== How do I know if I am in a Furnace service?
