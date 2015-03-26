@@ -161,16 +161,17 @@ Match on the project `<artifactId>`
 
 * from="VARIABLE_NAME"
 +
-Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. ???
+Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
 
-* to = "???"
+* to = TO_DO: complete the project artifact 'to' element syntax
 
 
 [[filecontent-syntax]]
 ==== filecontent Syntax
 
+TO_DO: complete the filecontent element syntax
+
 Use the `filecontent` element to find information in file content.For a better understanding of the `filecontent` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[FileContent] class.
-TBD : .Draft
 
 Use the `filecontent` element to test for content within files. The following is an example of a rule that tests for `filecontent`.
 
