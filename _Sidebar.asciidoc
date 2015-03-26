@@ -12,9 +12,14 @@ link:./Rules-Development-Guide[Rules Development Guide] +
 link:./Core-Development-Guide[Core Development Guide] +
 link:./Migration-Planning-Guide[Migration Planning Guide] +
 
-=== Single page HTML versions:
+=== Published Guides 
+(Single-page HTML):
 
-link:http://windup.github.io/windup/docs/latest/javadoc[Windup JavaDoc] +
 link:http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html[Windup User Guide] +
 link:http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html[Windup Rules Development Guide] +
 link:http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[Windup Core Development Guide] +
+
+=== Developer Materials
+
+link:http://windup.github.io/windup/docs/latest/javadoc[Windup JavaDoc] +
+link:https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd[Rule Schema]
