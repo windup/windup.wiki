@@ -54,9 +54,11 @@ JBoss Windup, version [ 2.0.0-VERSION ] - JBoss, by Red Hat, Inc. [ http://windu
 [windup-distribution-2.0.0-VERSION]$ 
 ---------------------------------------------------------------------------
 
-==== Run the `windup-migrate-app` Command
+==== Run Windup
 
-. The syntax to evaluate an application using the Windup tool requires that you specify the location of the input archive or source code folder, the location of a folder to contain the output reporting information, and the application packages to evaluate. To evaluate an application archive, use the following syntax:
+. The command to run Windup is `windup-migrate-app`.
+
+. You must specify the location of the input archive or source code folder, the location of a folder to contain the output reporting information, and the application packages to evaluate. To evaluate an application archive, use the following syntax:
 +
 ---------------------------------------------------------------------------
 windup-migrate-app --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
