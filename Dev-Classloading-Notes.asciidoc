@@ -20,8 +20,8 @@ Only `compile` scope is exported.
 
 * `provided` == import
 * `compile` == import & export
-* `optional` == export only
-* or rather `runtime` == export only
+* `optional` == optional, not installed automatically
+* `runtime` == export only
 
 
 ==== Finding classes
@@ -39,12 +39,11 @@ or
 --------
 
 ==== Instantiating
-If you want something from the current addon, you need to @Inject its ServiceRegistry and get services from that.
+If you want something from the current Addon, you can simply @Inject the type you wish to use. Alternately you can @Inject an Imported<T> instance, or also @Inject the AddonRegistry itself.
 
-==== Which classloader is used? Always the one of the current code?
+==== Which ClassLoader is used? Always the one of the current code?
 
-Depends, if you are in a Furnace Service, then yes, it will use the
-current code's addon's classloader.
+Depends, if you are in a Furnace Service, then yes, it will use the current code's addon's ClassLoader.
 
 ==== Reading annotations from classes
 
@@ -139,4 +138,3 @@ https://github.com/forge/furnace/blob/master/proxy/src/main/java/org/jboss/forge
 
 ==== What classloader is used by Freemarker to load resources?
 `org.jboss.windup.reporting.freemarker.FurnaceFreeMarkerTemplateLoader`
-
