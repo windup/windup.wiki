@@ -58,16 +58,22 @@ JBoss Windup, version [ 2.0.0-VERSION ] - JBoss, by Red Hat, Inc. [ http://windu
 
 . The command to run Windup is `windup-migrate-app`.
 
-. You must specify the following arguments on the command line.
+. The following is a list of the most commonly used command line arguments.
 
 +
 --input *INPUT_ARCHIVE_OR_FOLDER*:: This is the fully qualified application archive or source path.
 +
+--source-mode true (optional):: This argument is optional and is only required if the application to be evaluated contains source files rather than compiled binaries. The default value is `false`.
++
 --output *OUTPUT_REPORT_DIRECTORY*:: The fully qualified path to the folder that will contain the the report information produced by Windup.
 +
-NOTE: If the *OUTPUT_REPORT_DIRECTORY* directory exists, you are prompted to overwrite the contents. If you respond "y", it is deleted and recreated by Windup, so be careful not to specify an output directory that contains important information!
+NOTE: If the *OUTPUT_REPORT_DIRECTORY* directory exists and you do not specify the `--overwrite` argument, you are prompted to overwrite the contents. If you respond "y", it is deleted and recreated by Windup, so be careful not to specify an output directory that contains important information!
++
+--overwrite:: Specify this optional argument only if you are certain you want to force Windup to delete the existing *OUTPUT_REPORT_DIRECTORY*. The default value is `false`.
 +
 --packages *PACKAGE_1*, *PACKAGE_2*, *PACKAGE_N*:: This is a comma-delimited list of the packages to be evaluated by Windup.
++
+--excludePackages *PACKAGE_1*, *PACKAGE_2*, *PACKAGE_N*:: This is a comma-delimited list of the packages to be excluded by Windup.
 
 . To evaluate an application archive, use the following syntax:
 +
@@ -121,7 +127,7 @@ For Windows:   > bin\windup.bat --evaluate "windup-migrate-app --input INPUT_ARC
 
 ==== Windup Help
 
-To see the list of available parameters for the `windup-migrate-app` command, execute the following command in the Windup prompt:
+To see the complete list of available arguments for the `windup-migrate-app` command, execute the following command in the Windup prompt:
 
     man windup-migrate-app
 
