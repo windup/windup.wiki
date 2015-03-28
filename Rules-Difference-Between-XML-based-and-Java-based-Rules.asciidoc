@@ -34,16 +34,16 @@ Cons:
 ==== Pros and Cons - Java
 Pros:
 
-* Java rule addons allow you to write custom rules and provide a lot of flexibility.
-* You can set breakpoints and test Java rule addons using a debugger.
+* Java rule add-ons allow you to write custom rules and provide a lot of flexibility.
+* You can set breakpoints and test Java rule add-ons using a debugger.
 * IDEs provide code completion for the Windup API.
 
 Cons:
 
-* You must configure Maven to compile the Windup Java rule addons.
-* Java rule addons that are not included in the Windup core code base must be a full Forge addon.
-* Java rule addons require writing a lot of Java code/
-* Writing Java rule addons are complex and required knowledge of Windup internals.
+* You must configure Maven to compile the Windup Java rule add-ons.
+* Java rule add-ons that are not included in the Windup core code base must be a full Forge add-on.
+* Java rule add-ons require writing a lot of Java code/
+* Writing Java rule add-ons are complex and required knowledge of Windup internals.
 
 
 ==== Examples
@@ -126,7 +126,7 @@ The following is a draft... it may go.
 |===
 |Requirement
 |XML Rule
-|Java Rule Addon
+|Java Rule Add-on
 
 |Easy to write?
 |Yes
