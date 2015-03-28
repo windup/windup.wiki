@@ -25,4 +25,16 @@ subscription-manager repos --enable=rhel-rs-for-rhel-7-server-eus-rpms
 subscription-manager repos --enable=rhel-rs-for-rhel-7-server-htb-rpms
 subscription-manager repos --enable=rhel-rs-for-rhel-7-server-rpms
 subscription-manager repos --enable=rhel-sap-for-rhel-7-server-rpms
+
+yum install java-1.7.0-openjdk  # y,y,y,y, ...
+
+subscription-manager repos \
+--enable  rhel-server-7-ose-beta-rpms \
+--enable jb-eap-6.3-for-rhel-7-server-source-rpms  \
+--enable jb-eap-6-for-rhel-7-server-source-rpms  \
+--enable jb-ews-2-for-rhel-7-server-rpms
+
+yum update -y
+
+yum install jenkins
 ```
