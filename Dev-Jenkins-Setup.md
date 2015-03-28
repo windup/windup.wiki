@@ -37,8 +37,10 @@ subscription-manager repos \
 
 yum update -y
 
-yum install -y wget
+yum install -y wget git
 wget -O /etc/yum.repos.d/jenkins.repo http://pkg.jenkins-ci.org/redhat/jenkins.repo
 rpm --import https://jenkins-ci.org/redhat/jenkins-ci.org.key
 yum install -y jenkins
 ```
+6. `service jenkins start` # or stop or restart
+7. Install Maven 3.2.5
