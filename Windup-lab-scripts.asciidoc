@@ -6,6 +6,7 @@ This is a basis for a script that will automatically install everything in one r
 ## Check if installed
 HAS_MVN=$(echo $((`mvn -v > /dev/null ; echo $?` == 0)) )
 MVN='mvn'
+ROOT_DIR=`pwd`
 
 ##  Download
 wget -bc http://download.netbeans.org/netbeans/8.0.2/final/bundles/netbeans-8.0.2-javase-linux.sh & echo $! > nb.pid
@@ -39,7 +40,6 @@ $MVN install -DskipTests
 cd ..
 
 ##  Windup
-#firefox https://github.com/windup/windup
 cd windup/
 $MVN install -DskipTests
 cd ..
@@ -56,6 +56,7 @@ $MVN install -DskipTests  & echo $! > windup-qs.pid
 cd ..
 
 wait $(<nb.pid) $(<windup-rs.pid) $(<windup-qs.pid)
+rm *.pid
 --------------------------------------------------------------------------------------------
 
 
