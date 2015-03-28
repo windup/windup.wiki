@@ -27,7 +27,7 @@ subscription-manager repos --enable=rhel-rs-for-rhel-7-server-htb-rpms
 subscription-manager repos --enable=rhel-rs-for-rhel-7-server-rpms
 subscription-manager repos --enable=rhel-sap-for-rhel-7-server-rpms
 
-yum install -y java-1.7.0-openjdk
+yum install -y java-1.7.0-openjdk java-1.7.0-openjdk-devel
 yum install -y wget git unzip
 
 subscription-manager repos \
