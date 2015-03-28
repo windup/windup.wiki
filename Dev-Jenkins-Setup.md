@@ -7,6 +7,7 @@ This is the description of how to set it up.
 0. Get a RHN account. Your organization should give you one.
 1. Add your keys to OpenStack
 2. Login to the machine - user is `cloud-user`
+2. `sudo su -`
 3. `subscription-manager register --auto-attach`
 4. `subscription-manager repos` - pick some repo(s) to use.
 5. 
