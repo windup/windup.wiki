@@ -29,6 +29,12 @@ if [ ! $HAS_MVN ] ; then
   MVN=$PWD/apache-maven-3.2.5/bin/mvn
 fi
 
+## settings.xml with JBoss Maven repository
+wget https://raw.github.com/wiki/windup/windup/files/settings.xml
+if [ ! -x ~/.m2/settings.xml] ; then
+  cp settings.xml ~/.m2/settings.xml
+fi
+
 
 ## Necessary dependencies...
 cd maven-indexer/
@@ -87,7 +93,7 @@ firefox https://github.com/windup/windup
 git co git@github.com:windup/windup.git
 git clone git@github.com:windup/windup.git windup
 cd windup/
-mvn install -DskipTests
+mvn install -DskipTests -s ../settings.xml
 cd ..
 
 ##  Windup QuickStarts
