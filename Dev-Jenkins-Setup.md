@@ -27,7 +27,7 @@ subscription-manager repos --enable=rhel-rs-for-rhel-7-server-htb-rpms
 subscription-manager repos --enable=rhel-rs-for-rhel-7-server-rpms
 subscription-manager repos --enable=rhel-sap-for-rhel-7-server-rpms
 
-yum install java-1.7.0-openjdk  # y,y,y,y, ...
+yum install -y java-1.7.0-openjdk  # y,y,y,y, ...
 
 subscription-manager repos \
 --enable  rhel-server-7-ose-beta-rpms \
@@ -37,5 +37,8 @@ subscription-manager repos \
 
 yum update -y
 
-yum install jenkins
+yum install -y wget
+wget -O /etc/yum.repos.d/jenkins.repo http://pkg.jenkins-ci.org/redhat/jenkins.repo
+rpm --import https://jenkins-ci.org/redhat/jenkins-ci.org.key
+yum install -y jenkins
 ```
