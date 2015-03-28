@@ -1,19 +1,21 @@
+[[Dev-How-to-Write-a-Rule-Test]]
+=== How to Write a Rule Test
+
 .DRAFT
 
-=== How to Write a Test
+Generally, you can test a rule in one of the following ways.
 
-In general, you may test a rule just by
-
-a.  calling it's `perform()` on a given `GraphContext`,
-b.  running a full-blown Windup run using `WindupExecutor`.
+. Call `perform()` on the given `GraphContext`,
+. Execute Windup using `WindupExecutor`.
 
 Examples of both are below.
 
 ==== Follow These Steps to Create a Test
 
-====== 1. Create an Arquillian test with a `@Deployment` method
+. Create an Arquillian test with a `@Deployment` method.
++
 [source,java]
----------
+----
 @RunWith(Arquillian.class)
 public class MyTest extends AbstractTestCase
 {
@@ -25,57 +27,50 @@ public class MyTest extends AbstractTestCase
             ...;
     }
 }
----------
-
-====== 2. Add all windup addons you'll need.
-
-* Failing to add all necessary dependencies will lead to WARNINGs from Furnace.
-* Transitive dependencies declared by addon's POM are loaded automatically.
-So you should be safe by adding those addons you use in your code.
-* Also remember to add the dependencies to pom.xml, otherwise Furnace will throw
+----
+. Add all the Windup add-ons needed for the rule.
+* Failure to add all necessary dependencies will lead to WARNINGs from Furnace.
+* Transitive dependencies declared by the add-on POM file are loaded automatically, so you should be safe adding the add-ons you use in your code.
+* Remember to add the dependencies to the `pom.xml` file, otherwise Furnace will throw
 a misleading error "Could not find a version for `org.foo:bar`".
-
++
 [source,java]
----------
-    @Dependencies({
-        @AddonDependency(name = "org.jboss.windup.graph:windup-graph"),
-        ...
-    })
+----
+@Dependencies({
+    @AddonDependency(name = "org.jboss.windup.graph:windup-graph"),
     ...
-        ForgeArchive archive = ShrinkWrap.create(ForgeArchive.class)
+})
+...
+    ForgeArchive archive = ShrinkWrap.create(ForgeArchive.class)
+        ...
+        .addAsAddonDependencies(
+            AddonDependencyEntry.create("org.jboss.windup.graph:windup-graph"),
             ...
-            .addAsAddonDependencies(
-                AddonDependencyEntry.create("org.jboss.windup.graph:windup-graph"),
-                ...
-            );
----------
+        );
+----
+. Add the test classes to the archive.
++
+This can be tricky because failure to add all test classes can lead to cryptic errors from JBoss Modules, which does not tell you which class was not found. To avoid problems, here are few tips:
 
-====== 3. Add the test classes to the archive
-
-This is often a tricky part. Failing to add all test classes often leads to cryptic errors from JBoss Modules, which unfortunatelly doesn't tell you what class was not found.
-
-To avoid problems, here are few tips:
-
-* Do not use ShrinkWrap's `.addPackage(...)`. That may lead to duplicated classes since test classes sometimes use the same package name as the tested classes. Also, during refactoring, classes move around but package stays the same. Prefer adding specific classes using `addClasses(...)`. +
+* Do not use ShrinkWrap's `.addPackage(...)`. That can lead to duplicated classes since test classes sometimes use the same package name as the tested classes. Also, during refactoring, classes move around but the packages stay the same. It is preferable to add specific classes using the `addClasses(...)` method. +
 Duplicated classes cause problems like same class being treated as different (e.g. when using `class.getAnnotation()`).
-* Do not reuse helper classes between tests - a test should be independent. If you use e.g. some rules from implementation, even just when you really need any class, and that is moved, your test starts failing. Also, do not use other test's classes. We recommend to create a package for your test and have everything in it.
+* Do not reuse helper classes between tests. A test should be totally independent. If you use e.g. some rules from implementation, even just when you really need any class, and that is moved, your test starts failing. Also, do not use other test's classes. We recommend to create a package for your test and have everything in it.
 * Test isolated features instead of few big test aiming many features at once.
-
++
 [source,java]
----------
-        ForgeArchive archive = ShrinkWrap.create(ForgeArchive.class)
-            ...
-            .addBeansXML()
-            .addClasses(FooModel.class, TestRuleProvider)
-            //.addPackage(MyRuleTest.class.getPackage())
-            .addAsResource(new File("src/test/resources/reports"))
-            .addAsAddonDependencies(
-                AddonDependencyEntry.create("org.jboss.windup.graph:windup-graph"),
-                ...
-            );
----------
-
-4.  `@Inject GraphContext`
+----
+ForgeArchive archive = ShrinkWrap.create(ForgeArchive.class)
+    ...
+    .addBeansXML()
+    .addClasses(FooModel.class, TestRuleProvider)
+    //.addPackage(MyRuleTest.class.getPackage())
+    .addAsResource(new File("src/test/resources/reports"))
+    .addAsAddonDependencies(
+        AddonDependencyEntry.create("org.jboss.windup.graph:windup-graph"),
+        ...
+    );
+----
+. `@Inject GraphContext`
 
 For rules testing, we will have a special harness in the future.
 
@@ -187,7 +182,7 @@ public class FreeMarkerIterationOperationTest extends AbstractTestCase
 }
 ----
 
-TBD:
+TO_DO: TBD:
 
 [source,java]
 ----
@@ -205,6 +200,6 @@ See
 https://github.com/lincolnthree/windup/tree/WINDUP-133/rules/app/java/src/test/java/org/jboss/windup/rules/java
 (TBD)
 
-==== What is the Module (addon) _DEFAULT_? What does it's classloader see?
+==== What is the Module (add-on) _DEFAULT_? What does it's classloader see?
 
 That is the module of the current Forge Test Case. It is created on-the-fly for the purpose of a test.
