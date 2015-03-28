@@ -12,11 +12,11 @@ discussion._
 The following is the typical structure of Maven `add-on` modules.
 
 -------------------------------------------
-myaddon-parent
-+--- myaddon - jar, classifier: forge-addon
-+--- myaddon-api - jar
-+--- myaddon-impl - jar
-+--- myaddon-tests - jar
+my-add-on-parent
++--- my-add-on - jar, classifier: forge-addon
++--- my-add-on-api - jar
++--- my-add-on-impl - jar
++--- my-add-on-tests - jar
 -------------------------------------------
 
 The `add-on` POM file can declare dependencies on other forge-addons. 
