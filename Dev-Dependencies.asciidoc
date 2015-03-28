@@ -89,14 +89,14 @@ dependencies, and these are treated as normal.
 
 [NOTE]
 ==========================
-Add-on depends on API , scope `compile` > Addon
+Add-on depends on API , scope `compile` > Add-on
 depends on Impl , scope `compile` with `<optional>true</optional>` -
 prevents exporting this dependency to consumers of the add-on.
 ==========================
 
 ==== Test dependencies
 
-For test dependencies on add-ons: Any addon/sub-part requiring an addon
+For test dependencies on add-ons: Any add-on/sub-part requiring an add-on
 for testing purposes should use `<scope>test</scope>`.
 
 [source,xml]
