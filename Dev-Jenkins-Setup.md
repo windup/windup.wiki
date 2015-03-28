@@ -27,7 +27,8 @@ subscription-manager repos --enable=rhel-rs-for-rhel-7-server-htb-rpms
 subscription-manager repos --enable=rhel-rs-for-rhel-7-server-rpms
 subscription-manager repos --enable=rhel-sap-for-rhel-7-server-rpms
 
-yum install -y java-1.7.0-openjdk  # y,y,y,y, ...
+yum install -y java-1.7.0-openjdk
+yum install -y wget git unzip
 
 subscription-manager repos \
 --enable  rhel-server-7-ose-beta-rpms \
@@ -37,10 +38,16 @@ subscription-manager repos \
 
 yum update -y
 
-yum install -y wget git
 wget -O /etc/yum.repos.d/jenkins.repo http://pkg.jenkins-ci.org/redhat/jenkins.repo
 rpm --import https://jenkins-ci.org/redhat/jenkins-ci.org.key
 yum install -y jenkins
 ```
 6. `service jenkins start` # or stop or restart
 7. Install Maven 3.2.5
+```
+wget http://apache.miloslavbrada.cz/maven/maven-3/3.3.1/binaries/apache-maven-3.3.1-bin.zip
+unzip -q apache-maven-3.3.1-bin.zip
+mkdir /sw
+mv apache-maven-3.3.1 /sw/maven-3.3.1
+ln -s /sw/maven-3.3.1/bin/mvn /usr/bin/mvn
+``` 
