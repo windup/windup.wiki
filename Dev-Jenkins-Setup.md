@@ -28,7 +28,7 @@ subscription-manager repos --enable=rhel-rs-for-rhel-7-server-rpms
 subscription-manager repos --enable=rhel-sap-for-rhel-7-server-rpms
 
 yum install -y java-1.7.0-openjdk java-1.7.0-openjdk-devel
-yum install -y wget git unzip mc
+yum install -y wget git unzip mc lsof
 
 subscription-manager repos \
 --enable  rhel-server-7-ose-beta-rpms \
