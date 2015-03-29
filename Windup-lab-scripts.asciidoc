@@ -13,6 +13,7 @@ wget -bc http://download.netbeans.org/netbeans/8.0.2/final/bundles/netbeans-8.0.
 wget ftp://mirror.reverse.net/pub/apache/maven/maven-3/3.2.5/binaries/apache-maven-3.2.5-bin.zip  & echo $! > mvn.pid
 git clone https://github.com/windup/windup-rulesets.git windup-rulesets  & echo $! > windup-rs.pid
 git clone https://github.com/windup/windup.git windup  & echo $! > windup.pid
+git clone https://github.com/windup/windup-distribution.git windup  & echo $! > windup-dist.pid
 git clone https://github.com/windup/windup-quickstarts.git  & echo $! > windup-qs.pid
 git clone https://github.com/windup/maven-indexer.git  & echo $! > maven-indexer.pid
 git clone https://github.com/windup/nexus-repository-indexer.git  & echo $! > nexus-ri.pid
@@ -47,7 +48,12 @@ cd ..
 
 ##  Windup
 cd windup/
-$MVN install -DskipTests
+$MVN install -DskipTests -s settings.xml
+cd ..
+
+##  Windup Dist
+cd windup-distribution/
+$MVN install -DskipTests -s settings.xml
 cd ..
 
 ##  Windup Rulesets
