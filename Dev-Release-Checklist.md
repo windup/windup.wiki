@@ -11,3 +11,4 @@ Dev: Windup Release Checklist
 * Announce to mailing lists (windup-users@lists.jboss.org, jboss-migration@redhat.com)
 * Mark the version as released in Jira
 * Push the unresolved issues to the next version
+* Roll out the barrels & celebrate
