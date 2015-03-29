@@ -1,6 +1,11 @@
-* Release http://github.com/windup/nexus-indexer
+[[Dev-Releasing-Windup]]
+=== Releasing Windup
 
-`mvn release:prepare release:perform -DreleaseVersion=X -Dtag=Y -DdevelopmentVersion=Z`
+* Release http://github.com/windup/nexus-indexer
++
+----
+mvn release:prepare release:perform -DreleaseVersion=X -Dtag=Y -DdevelopmentVersion=Z
+----
 
 * Release http://github.com/windup/windup _primary reactor_
 * Release http://github.com/windup/windup-rulesets
