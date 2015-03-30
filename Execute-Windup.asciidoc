@@ -58,7 +58,7 @@ JBoss Windup, version [ 2.0.0-VERSION ] - JBoss, by Red Hat, Inc. [ http://windu
 
 . The command to run Windup is `windup-migrate-app`.
 
-. The following is a list of the most commonly used command line arguments.
+. This command can take arbitrary options processed by different addons. The list of options in the core Windup distribution can be found in http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/ConfigurationOption.html[Javadoc]. Most commonly used command line arguments are:
 
 +
 --input *INPUT_ARCHIVE_OR_FOLDER*:: This is the fully qualified application archive or source path.
