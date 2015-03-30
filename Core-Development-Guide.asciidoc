@@ -8,13 +8,12 @@ or core rule add-ons to the Windup 2.0 project.
 
 * link:What-is-Windup[What is Windup]?
 * link:Features-of-Windup-2.0[Features of Windup 2.0]
-* link:Get-Involved[Get Involved] - We need your feedback!
-* link:Dev-Windup-Project-Information[Windup Project Information] - Github
-repository, IRC, Mailing lists, ...
-* link:Report-Issues-with-Windup[Report Issues with Windup]
 * link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable]
 
 ==== Get Started
+
+Before you begin to contribute to Windup, take a quick tour to see how to use it.
+
 * link:Install-and-Configure-Maven[Install and Configure Maven]
 * link:Dev-Get-the-Windup-Source-Code[Get the Windup Source Code]
 * link:Dev-Build-Windup-from-Source[Build Windup from Source]
@@ -34,9 +33,23 @@ repository, IRC, Mailing lists, ...
 
 ==== Rules and Rulesets
 
+* link:Windup-Processing-Overview.adoc[Windup Processing Overview]
 * link:Rules-Rule-Execution-Lifecycle[Rules Execution Lifecyle]
 * link:Rules-Rule-Story-Points[Rule Story Points]
+* link:Rules-Difference-Between-XML-based-and-Java-based-Rules[Difference Between XML-based and Java-based Rules]
 
+==== Create and Test Java Rule Add-ons
+
+* link:Rules-Java-based-Rule-Structure[Java-based Rule Structure]
+* link:Rules-Basic-Rule-Execution-Flow-Patterns[Basic Rule Execution Flow Patterns]
+* link:Rules-Create-a-Basic-Java-based-Rule-Add-on[Create a Basic Java-based Rule Add-on]
+* link:Rules-Create-an-Advanced-Ruleset[Create an Advanced Ruleset]
+
+==== Create and Test XML Rules
+
+* link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
+
+* link:Rules-Test-a-Basic-XML-Rule-in-Windup[Test an XML Rule in Windup]
 
 ==== Debugging and Troubleshooting
 
@@ -90,8 +103,13 @@ repository, IRC, Mailing lists, ...
 ==== Additional Resources
 
 * link:Review-the-Windup-Quickstarts[Review the Windup Quickstarts]
+* link:Get-Involved[Get Involved] - We need your feedback!
 * link:Known-Issues[Known Issues] 
-* link:Glossary[Glossary]
+* link:Report-Issues-with-Windup[Report Issues with Windup]
+
+==== Appendix
 
 * link:Glossary[Glossary of Terms]
+* link:Dev-Windup-Project-Information[Windup Project Information] - Github
+repository, IRC, Mailing lists, ...
 
