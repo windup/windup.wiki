@@ -13,4 +13,7 @@ While hosted by Red Hat, the procedure is to send your ssh public key; After add
 
 ```
 ssh windup@filemgmt.jboss.org 'cd www_htdocs/windup'
+## or...
+sftp windup@filemgmt.jboss.org
+cd www_htdocs/windup 
 ```
