@@ -21,6 +21,6 @@ FileModel ArchiveModel
 ==== Reporting Models
 
 
-==== Custom Models (coming from Addons)
+==== Custom Models (coming from add-ons)
 
 See respective ruleset's documentation.
