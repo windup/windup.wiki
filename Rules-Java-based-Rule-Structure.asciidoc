@@ -94,7 +94,7 @@ writes the findings into the graph.
 
 For that, various operations are available. These are subclasses of
 `GraphOperation`. You can also implement your own. See
-Rules-Operations[Rules Operations] for more info. Again, there are
+link:Rules-Rules-Operations[Rules Operations] for more information. Again, there are
 several convenient implementations for constructs like iteration
 (`Iteration`).
 
