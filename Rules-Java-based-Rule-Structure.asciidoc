@@ -122,7 +122,20 @@ several convenient implementations for constructs like iteration
 
 ====== Nested iterations
 
-TO_DO: Provide information about nested iterations
+An iteration is also an operation, so everywhere an operation is expected, you can freely put the Iteration. If the Iteration is put inside the perform method of another Iteration, we speak about nested iterations.
+An example of such nested iteration may be:
+----
+.addRule()
+     .when(...)
+     .perform(
+     Iteration.over("list_variable").as("single_var")
+       .perform(
+         Iteration.over("single_var") //second iteration
+           .perform(...).endIteration()
+     )
+     .endIteration()
+);
+----
 
 ====== otherwise
 
@@ -147,7 +160,16 @@ For more information, see http://ocpsoft.org/rewrite/[OCP Rewrite web].
 
 ===== Where
 
-TO_DO: Provide information about the where clause
+The where clause is used to provide information about used parameters within the rule. So for example if you have used a parameter in some condition like for example `JavaClass.references("{myMatch}")`, you may use the where clause to specify what the `myMatch` is like `.where("myMatch").matches("java.lang.String.toString\(.*\)")`. 
+
+----
+.when(JavaClass.references("{myMatch}").at(TypeReferenceLocation.METHOD))
+.perform(...)
+.where("myMatch").matches("java.lang.String.toString\(.*\)")
+----
+
++
+Please note that within the where clause the regex is used in contrast to JavaClass.references() where a windup specific syntax is expected.
 
 ===== Metadata
 
