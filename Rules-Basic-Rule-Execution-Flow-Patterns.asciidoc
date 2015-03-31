@@ -7,9 +7,6 @@ TO_DO: Need some links to github to the respective example files.
 
 When no iteration or condition is needed.
 
-Example: [CopyJavaConfigToGraphRuleProvider](rules-java/src/main/java/org/jboss/windup/rules/apps/java/config/CopyJavaConfigToGraphRuleProvider.java)
-
-[source,java]
 --------
 return ConfigurationBuilder.begin()
     .addRule()
@@ -21,11 +18,13 @@ return ConfigurationBuilder.begin()
     });
 --------
 
+Example: https://github.com/windup/windup/blob/master/rules-java/impl/src/main/java/org/jboss/windup/rules/apps/java/config/CopyJavaConfigToGraphRuleProvider.java#L99-L101 
++
+(the operation used in the perform is defined before the rule)
+
 
 ==== if( ... ){ operation(); }  - single conditional operation
 
-
-[source,java]
 --------
 return ConfigurationBuilder.begin()
     .addRule()
@@ -37,7 +36,7 @@ return ConfigurationBuilder.begin()
         }
     });
 --------
-
+Example: https://github.com/windup/windup/blob/master/reporting/api/src/main/java/org/jboss/windup/reporting/rules/AttachApplicationReportsToIndexRuleProvider.java#L39-L41
 
 ==== for( FooModel.class ){ ... } - Single iteration
 
@@ -67,7 +66,7 @@ public class ComputeArchivesSHA512 extends IteratingRuleProvider<ArchiveModel>
     @Override public String toStringPerform() { return this.getClass().getSimpleName(); }
 }
 --------
-
+Example: https://github.com/windup/windup/blob/master/rules-java/api/src/main/java/org/jboss/windup/rules/apps/java/scan/provider/DiscoverArchiveManifestFilesRuleProvider.java
 
 ==== if( ... ){ for( ... ) } - conditional iteration
 
@@ -82,12 +81,11 @@ return ConfigurationBuilder.begin()
             .perform( ... )
     )
 --------
-
+Example: https://github.com/windup/windup/blob/master/rules-java-ee/addon/src/main/java/org/jboss/windup/rules/apps/javaee/rules/DiscoverEjbAnnotationsRuleProvider.java#L82-L93
 
 
 ==== for( ... ){ if( ... ){ ... } } - iteration with a condition
 
-[source,java]
 --------
 return ConfigurationBuilder.begin()
 .addRule()
@@ -110,12 +108,22 @@ return ConfigurationBuilder.begin()
             })
             .perform( ... ) 
 --------
-
+Example: https://github.com/windup/windup/blob/master/reporting/impl/src/main/java/org/jboss/windup/reporting/rules/rendering/RenderReportRuleProvider.java#L46-L66
 
 
 ==== for( ... ){ for( ... ) { ... } } - nested iterations
 
-[source,java]
---------
 
 --------
+.addRule()
+     .when(...)
+     .perform(Iteration //first iteration
+     .over("list_variable").as("single_var")
+     .perform(
+         Iteration.over("single_var") //second iteration
+         .perform(...).endIteration()
+     )
+     .endIteration()
+);
+--------
+Example: https://github.com/windup/windup/blob/master/config/tests/src/test/java/org/jboss/windup/config/iteration/payload/IterationPayLoadPassTest.java#L183-L202
