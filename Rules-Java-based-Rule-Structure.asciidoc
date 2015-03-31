@@ -68,10 +68,16 @@ In the `.when()` part, the rule typically queries the graph, using the
 Other way to fill a when part is subclassing the `GraphCondition`.
 Actually, `Query` also implements it, and is only a convenient way to
 create a condition.
+You can also use multiple conditions within one when() call using and().
+Example: 
+----
+.when(Query.fromType(XmlMetaFacetModel.class).and(Query...))
+----
 
 Last noticable but important feature is the ability to use
 https://github.com/tinkerpop/gremlin/wiki[Gremlin] queries. See
 http://gremlindocs.com/[Gremlin docs] for reference manual.
+
 
 ===== perform()
 
@@ -188,3 +194,27 @@ and not actually used, is `RuleMetadata.CATEGORY`.
 
 For a list of what key services and constructs can be used in the rule,
 see link:Rules-Available-Rules-Utilities[Available Rules Utilities].
+
+===== Variable stack
+The communication between the conditions and operations is done using the variable stack that is filled with the output of the condition/s and then given to the Iteration to be processed. 
+Within conditions, you can specify the name of the result iterable that is saved in the stack using `as()` method, the iteration can specify the iterable to iterate over using the `over()` method and even specify the name of for each processed single model of the result being processed.
+Example: 
+----
+.addRule()
+     .when(Query...as("result_list"))
+     .perform(
+     Iteration.over("result_list").as("single_var")
+          ...
+     )
+);
+----
+
+ The varstack may be sent even from one condition to another in case the second condition narrows the result of the first one.
+
+.addRule()
+     .when(Query...as("result_list").and(Query.from("result_list")....as("second_result_list")))
+     .perform(
+     Iteration.over("second_result_list")
+          ...
+     )
+);
