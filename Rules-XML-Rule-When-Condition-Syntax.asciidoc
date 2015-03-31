@@ -161,11 +161,11 @@ Match on the project `<artifactId>` of the dependency
 
 * from=
 +
-Specify the lower version bound of the artifact.
+Specify the lower version bound of the artifact. For example `2.0.0.Final`
 
 * to =
 +
-Specify the upper version bound of the artifact.
+Specify the upper version bound of the artifact. For example `2.2.0.Final`
 
 
 [[filecontent-syntax]]
