@@ -199,7 +199,9 @@ see link:Rules-Available-Rules-Utilities[Available Rules Utilities].
 The communication between the conditions and operations is done using the variable stack that is filled with the output of the condition/s and then given to the Iteration to be processed. 
 Within conditions, you can specify the name of the result iterable that is saved in the stack using `as()` method, the iteration can specify the iterable to iterate over using the `over()` method and even specify the name of for each processed single model of the result being processed.
 Example: 
+
 ----
+
 .addRule()
      .when(Query...as("result_list"))
      .perform(
@@ -207,10 +209,10 @@ Example:
           ...
      )
 );
+
 ----
-
- The varstack may be sent even from one condition to another in case the second condition narrows the result of the first one.
-
+The varstack may be sent even from one condition to another in case the second condition narrows the result of the first one.
+----
 .addRule()
      .when(Query...as("result_list").and(Query.from("result_list")....as("second_result_list")))
      .perform(
@@ -218,3 +220,4 @@ Example:
           ...
      )
 );
+----
