@@ -146,24 +146,26 @@ The following is an example of a rule that tests for an `xmlfile`.
 
 ====== project Element Attributes
 
-The `project` element does not have any attributes.
+The `project` element is used to match against the project as a whole. You can use this condition to query for dependencies of the project. It does not have any attributes itself.
 
 ====== project Element Child Elements
 
-artifact:: The namespace to referenced in XML files. This element contains the following attributes: 
+artifact:: Subcondition used within `project` to query against project dependencies. This element contains the following attributes: 
 
 * groupId="PROJECT_GROUP_ID"
 +
-Match on the project `<groupId>`
+Match on the project `<groupId>` of the dependency
 
 * artifactId="PROJECT_ARTIFACT_ID"
-Match on the project `<artifactId>`
+Match on the project `<artifactId>` of the dependency
 
-* from="VARIABLE_NAME"
+* from=
 +
-Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
+Specify the lower version bound of the artifact.
 
-* to = TO_DO: complete the project artifact 'to' element syntax
+* to =
++
+Specify the upper version bound of the artifact.
 
 
 [[filecontent-syntax]]
