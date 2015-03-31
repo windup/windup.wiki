@@ -1,7 +1,6 @@
 [[Rules-Basic-Rule-Execution-Flow-Patterns]]
 === Basic Rule Execution Flow Patterns
 
-TO_DO: Need some links to github to the respective example files.
 
 ==== operation();  - single operation
 
