@@ -159,21 +159,16 @@ Match on the project `<groupId>` of the dependency
 * artifactId="PROJECT_ARTIFACT_ID"
 Match on the project `<artifactId>` of the dependency
 
-* from=
+* fromVersion="FROM_VERSION"
 +
 Specify the lower version bound of the artifact. For example `2.0.0.Final`
 
-* to =
+* toVersion="TO_VERSION"
 +
 Specify the upper version bound of the artifact. For example `2.2.0.Final`
-
 
 [[filecontent-syntax]]
 ==== filecontent Syntax
 
-TO_DO: complete the filecontent element syntax
-
-Use the `filecontent` element to find information in file content.For a better understanding of the `filecontent` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[FileContent] class.
-
-Use the `filecontent` element to test for content within files. The following is an example of a rule that tests for `filecontent`.
+Use the `filecontent` element to find strings or text within files, for example, a line in a Properties file. For a better understanding of the `filecontent` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[FileContent] class.
 
