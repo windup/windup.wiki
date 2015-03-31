@@ -1,10 +1,9 @@
 [[Rules-Basic-Rule-Execution-Flow-Patterns]]
 === Basic Rule Execution Flow Patterns
 
+==== Single Operation - operation();
 
-==== operation();  - single operation
-
-When no iteration or condition is needed.
+No condition or iteration is needed. The following is an example of a single operation.
 
 --------
 return ConfigurationBuilder.begin()
@@ -17,13 +16,14 @@ return ConfigurationBuilder.begin()
     });
 --------
 
-Example: https://github.com/windup/windup/blob/master/rules-java/impl/src/main/java/org/jboss/windup/rules/apps/java/config/CopyJavaConfigToGraphRuleProvider.java#L99-L101 
-+
-(the operation used in the perform is defined before the rule)
+Windup source code example: https://github.com/windup/windup/blob/master/rules-java/impl/src/main/java/org/jboss/windup/rules/apps/java/config/CopyJavaConfigToGraphRuleProvider.java#L99-L101 
 
+The `copyConfigToGraph` GraphOperation used in the perform() above is defined before the rule.
 
-==== if( ... ){ operation(); }  - single conditional operation
+==== Single Conditional Operation - if( ... ){ operation()}
 
+A single condition must be met. The following is an example of a single conditional operation.
+ 
 --------
 return ConfigurationBuilder.begin()
     .addRule()
@@ -35,11 +35,12 @@ return ConfigurationBuilder.begin()
         }
     });
 --------
-Example: https://github.com/windup/windup/blob/master/reporting/api/src/main/java/org/jboss/windup/reporting/rules/AttachApplicationReportsToIndexRuleProvider.java#L39-L41
 
-==== for( FooModel.class ){ ... } - Single iteration
+Windup source code example: https://github.com/windup/windup/blob/master/reporting/api/src/main/java/org/jboss/windup/reporting/rules/AttachApplicationReportsToIndexRuleProvider.java#L39-L41
 
-For simple iterations, `IteratingRuleProvider` can be used, which makes the `perform` a bit less verbose:
+==== Single Iteration - for( FooModel.class ){ ... }
+
+For simple iterations, you can extend the `IteratingRuleProvider` class to simplify the `perform` code.
 
 [source,java]
 --------
@@ -65,9 +66,9 @@ public class ComputeArchivesSHA512 extends IteratingRuleProvider<ArchiveModel>
     @Override public String toStringPerform() { return this.getClass().getSimpleName(); }
 }
 --------
-Example: https://github.com/windup/windup/blob/master/rules-java/api/src/main/java/org/jboss/windup/rules/apps/java/scan/provider/DiscoverArchiveManifestFilesRuleProvider.java
+Windup source code example: https://github.com/windup/windup/blob/master/rules-java/api/src/main/java/org/jboss/windup/rules/apps/java/scan/provider/DiscoverArchiveManifestFilesRuleProvider.java
 
-==== if( ... ){ for( ... ) } - conditional iteration
+==== Conditional Iteration - if( ... ){ for( ... ) }
 
 [source,java]
 --------
@@ -80,10 +81,10 @@ return ConfigurationBuilder.begin()
             .perform( ... )
     )
 --------
-Example: https://github.com/windup/windup/blob/master/rules-java-ee/addon/src/main/java/org/jboss/windup/rules/apps/javaee/rules/DiscoverEjbAnnotationsRuleProvider.java#L82-L93
+Windup source code example: https://github.com/windup/windup/blob/master/rules-java-ee/addon/src/main/java/org/jboss/windup/rules/apps/javaee/rules/DiscoverEjbAnnotationsRuleProvider.java#L82-L93
 
 
-==== for( ... ){ if( ... ){ ... } } - iteration with a condition
+==== Iteration With a Condition - for( ... ){ if( ... ){ ... } }
 
 --------
 return ConfigurationBuilder.begin()
@@ -107,11 +108,11 @@ return ConfigurationBuilder.begin()
             })
             .perform( ... ) 
 --------
-Example: https://github.com/windup/windup/blob/master/reporting/impl/src/main/java/org/jboss/windup/reporting/rules/rendering/RenderReportRuleProvider.java#L46-L66
+
+Windup source code example: https://github.com/windup/windup/blob/master/reporting/impl/src/main/java/org/jboss/windup/reporting/rules/rendering/RenderReportRuleProvider.java#L46-L66
 
 
-==== for( ... ){ for( ... ) { ... } } - nested iterations
-
+==== Nested Iterations - for( ... ){ for( ... ) { ... } }
 
 --------
 .addRule()
@@ -125,4 +126,4 @@ Example: https://github.com/windup/windup/blob/master/reporting/impl/src/main/ja
      .endIteration()
 );
 --------
-Example: https://github.com/windup/windup/blob/master/config/tests/src/test/java/org/jboss/windup/config/iteration/payload/IterationPayLoadPassTest.java#L183-L202
+Windup source code example: https://github.com/windup/windup/blob/master/config/tests/src/test/java/org/jboss/windup/config/iteration/payload/IterationPayLoadPassTest.java#L183-L202
