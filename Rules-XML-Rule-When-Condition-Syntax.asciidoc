@@ -132,13 +132,11 @@ The following is an example of a rule that tests for an `xmlfile`.
     <rule>
         <when>
             <project>
-                <artifact groupId="junit" artifactId="junit" from="MyEjbRule" to="???"/>
+                <artifact groupId="junit" artifactId="junit" from="2.0.0.Final" to="2.2.0.Final"/>
             </project>
         </when>
         <perform>
-            <hint title="Title for Hint for Project">
-                <message>Descriptive message</message>
-            </hint>
+            <lineitem message="The project uses junit with the version between 2.0.0.Final and 2.2.0.Final"/>
         </perform>
     </rule>
 
