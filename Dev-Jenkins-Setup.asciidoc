@@ -1,17 +1,25 @@
+[[Dev-Jenkins-Setup]]
+=== Jenkins Setup
+
 Windup team has a Jenkins instance on OpenStack.
+
 This is the description of how to set it up.
+
+==== Requirements
 
 * Instance size: c3.mxlarge or bigger
 * System: RHEL 7 GA Guest
 
-0. Get a RHN account. Your organization should give you one.
-1. Add your keys to OpenStack
-2. Login to the machine - user is `cloud-user`
-2. `sudo su -`
-3. `subscription-manager register --auto-attach`
-4. `subscription-manager repos` - pick some repo(s) to use.
-5. 
-```
+==== Procedure To Set It Up
+
+. Get a RHN account. Your organization should give you one.
+. Add your keys to OpenStack
+. Login to the machine - user is `cloud-user`
+. `sudo su -`
+. `subscription-manager register --auto-attach`
+. `subscription-manager repos` - pick some repo(s) to use.
++
+----
 subscription-manager repos --enable=rhel-7-server-htb-rpms
 subscription-manager repos --enable=rhel-7-server-optional-rpms
 subscription-manager repos --enable=rhel-7-server-rpms/7Server
@@ -41,13 +49,15 @@ yum update -y
 wget -O /etc/yum.repos.d/jenkins.repo http://pkg.jenkins-ci.org/redhat/jenkins.repo
 rpm --import https://jenkins-ci.org/redhat/jenkins-ci.org.key
 yum install -y jenkins
-```
-6. `service jenkins start` # or stop or restart
-7. Install Maven 3.2.5
-```
+----
+
+. `service jenkins start` # or stop or restart
+. Install Maven 3.2.5
++
+----
 wget http://apache.miloslavbrada.cz/maven/maven-3/3.3.1/binaries/apache-maven-3.3.1-bin.zip
 unzip -q apache-maven-3.3.1-bin.zip
 mkdir /sw
 mv apache-maven-3.3.1 /sw/maven-3.3.1
 ln -s /sw/maven-3.3.1/bin/mvn /usr/bin/mvn
-``` 
+----
