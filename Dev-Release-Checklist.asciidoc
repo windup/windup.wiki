@@ -1,4 +1,5 @@
-Dev: Windup Release Checklist
+[[Dev-Release-Checklist]]
+=== Windup Release Checklist
 
 * Build & upload artifacts
 * Update `<version.windup>...</version.windup>` in:
