@@ -1,4 +1,8 @@
+[[Windup-Lab-Scripts]]
+=== Windup Lab Scripts
+
 Semi-automated installation script (for Linux).
+
 This is a basis for a script that will automatically install everything in one run. Appropriate for multiple machines in a lab.
 
 [source,bash]
@@ -73,7 +77,7 @@ rm *.pid
 
 
 
-== Bash snipptes
+=== Bash Snippets
 
 Appropriate for interactive shell session, e.g. for live demos, to have these bits ready for copy and paste.
 
