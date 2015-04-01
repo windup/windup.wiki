@@ -13,11 +13,18 @@ link:./Core-Development-Guide[Core Development Guide] +
 link:./Migration-Planning-Guide[Migration Planning Guide] +
 
 === Published Guides 
-(Single-page HTML):
+
+==== Single-page HTML Format
 
 link:http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html[Windup User Guide] +
 link:http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html[Windup Rules Development Guide] +
 link:http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[Windup Core Development Guide] +
+
+==== PDF Format
+
+link:http://windup.github.io/windup/docs/latest/pdf/WindupUserGuide.pdf[Windup User Guide] +
+link:http://windup.github.io/windup/docs/latest/pdf/WindupRulesDevelopmentGuide.pdf[Windup Rules Development Guide] +
+link:http://windup.github.io/windup/docs/latest/pdf/WindupCoreDevelopmentGuide.pdf[Windup Core Development Guide] +
 
 === Developer Materials
 
