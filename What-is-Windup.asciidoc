@@ -1,6 +1,6 @@
 :imagesdir: images
 
-image:windup-logo-wiki-header.jpg[Windup Logo] 
+image:windup-logo-large.png[Windup Logo] 
 
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
