@@ -36,11 +36,10 @@ Pros:
 
 Cons:
 
-* You must configure Maven to compile the Windup Java rule add-ons.
+* You must configure Maven to compile Java rule add-ons.
 * Java rule add-ons that are not included in the Windup core code base must be a full Forge add-on.
 * Java rule add-ons require that you write Java code.
 * Writing Java rule add-ons can be complex and require knowledge of Windup internals.
-
 
 ==== Examples
 
