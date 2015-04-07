@@ -1,5 +1,5 @@
 [[Rules-Difference-Between-XML-based-and-Java-based-Rules]]
-=== Difference Between XML-based Rules and Java-based Rule Add-ons
+=== Difference Between XML-based and Java-based Rules
 
 ==== Summary
 
