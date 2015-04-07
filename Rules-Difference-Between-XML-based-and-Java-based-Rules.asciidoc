@@ -113,9 +113,7 @@ public class DiscoverEjbAnnotationsRuleProvider extends WindupRuleProvider
 }
 ----------
 
-==== Rule Comparison Summary
-
-The following is a draft... it may go.
+==== Quick Comparison Summary
 
 [cols="3*", options="header"] 
 |===
