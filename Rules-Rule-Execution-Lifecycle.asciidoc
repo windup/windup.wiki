@@ -15,7 +15,7 @@ diagram].
 ==== Rule Phases
 
 -------------
-INFO: Loaded [67] org.jboss.windup.config.WindupRuleProvider [
+INFO: Loaded [67] org.jboss.windup.config.RuleProvider [
 org.jboss.windup.config.phase.Implicit
 org.jboss.windup.config.phase.Initialization
 org.jboss.windup.config.phase.Discovery
@@ -45,7 +45,7 @@ files.
 
 Rule phases provide a way for rule authors to specify and control in
 which phase of the rule lifecycle the rule should execute. This is done
-by overriding the `WindupRuleProvider.getPhase()` method. The following
+by overriding the `RuleProvider.getPhase()` method. The following
 example specifies this rule should execute during the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/RulePhase.html#INITIAL_ANALYSIS[INITIAL_ANALYSIS] rule phase.
 
 [source,java]
@@ -105,7 +105,7 @@ before executing the the current rule.
 [source,java]
 ----
 @Override
-public List<Class<? extends WindupRuleProvider>> getExecuteBefore()
+public List<Class<? extends RuleProvider>> getExecuteBefore()
 {
    return asClassList(RuleToFireBefore.class);
 }
@@ -118,7 +118,7 @@ specified after executing the the current rule.
 [source,java]
 ----
 @Override
-public List<Class<? extends WindupRuleProvider>> getExecuteAfter()
+public List<Class<? extends RuleProvider>> getExecuteAfter()
 {
     return asClassList(RuleToFireAfter.class);
 }
