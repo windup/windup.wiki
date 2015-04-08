@@ -74,7 +74,7 @@ The following is an example of a rule written in Java that classifies Java code:
 /**
  * Scans for classes with EJB related annotations, and adds EJB related metadata for these.
  */
-public class DiscoverEjbAnnotationsRuleProvider extends WindupRuleProvider
+public class DiscoverEjbAnnotationsRuleProvider extends AbstractRuleProvider
 {
     @Override
     public Configuration getConfiguration(GraphContext context) {
