@@ -4,7 +4,8 @@
 .Draft
 
 ==== Overview
-Rule metadata is used for ordering, filtering, debugging and performance reasons.
+
+Rule metadata is used to store and track information such as the rule ID, origin, required addons, tags applied to the rule. related to ordering, filtering, debugging and performance reasons.
 
 ==== Metadata used by Windup
 
