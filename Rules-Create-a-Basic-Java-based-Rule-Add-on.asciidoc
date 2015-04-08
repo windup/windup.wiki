@@ -173,11 +173,11 @@ The following are examples of some dependencies you may need for your rule add-o
 
 . Add `beans.xml` file to `META-INF/` dir in resources - typically, `$project-dir/src/main/resources/META-INF/beans.xml`. This file can be empty. It tells CDI to scan your add-on for CDI beans.
 
-. Within your Maven project, create a Java class that extends the `WindupRuleProvider` class. It is suggested that you end the name of the class with `RuleProvider`. For example:
+. Within your Maven project, create a Java class that extends the `RuleProvider` class. It is suggested that you end the name of the class with `RuleProvider`. For example:
 +
 [source,xml]
 ----
-public class MyCustomRuleProvider extends WindupRuleProvider
+public class MyCustomRuleProvider extends RuleProvider
 {
 }
 ----
@@ -197,10 +197,10 @@ For more information about rule phases, see link:Rules-Rule-Execution-Lifecycle[
 +
 [source,java]
 ----
-List<Class<? extends WindupRuleProvider>> executeBeforeList = new ArrayList<>();
+List<Class<? extends RuleProvider>> executeBeforeList = new ArrayList<>();
 
 @Override
-public List<Class<? extends WindupRuleProvider>> getExecuteBefore()
+public List<Class<? extends RuleProvider>> getExecuteBefore()
 {
    return executeBeforeList.add(RuleToFireBefore.class);
 }
@@ -208,10 +208,10 @@ public List<Class<? extends WindupRuleProvider>> getExecuteBefore()
 +
 [source,java]
 ----
-List<Class<? extends WindupRuleProvider>> executeAfterList = new ArrayList<>();
+List<Class<? extends RuleProvider>> executeAfterList = new ArrayList<>();
 
 @Override
-public List<Class<? extends WindupRuleProvider>> getExecuteAfter()
+public List<Class<? extends RuleProvider>> getExecuteAfter()
 {
     return executeAfterList.add(RuleToFireAfter.class);
 }
