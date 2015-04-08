@@ -3,7 +3,7 @@
 
 ==== Summary
 
-As mentioned before, Windup provides a core and a default set of rules to analyze and report on migration of application code. Windup also allows you to write your own custom rules. These rules can be written using either XML, referred to as _XML-based_ rules, or the Java API, referred to as _Java-based_ rule add-ons. Both _XML-based_ and _Java-based_ rule add-ons can be used to inspect (classify) and report on Java source, XML, properties, archives, and other types of files,
+As mentioned before, Windup provides a core and a default set of rules to analyze and report on migration of application code. Windup also allows you to write your own custom rules. These rules can be written using either XML or Java. Rules written using XML are referred to as _XML-based_ rules. Rules written using the Java API are referred to as _Java-based_ rule add-ons. Both _XML-based_ and _Java-based_ rule add-ons can be used to inspect (classify) and report on Java source, XML, properties, archives, and other types of files,
 
 ==== Which one to choose?
 
