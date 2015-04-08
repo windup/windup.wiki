@@ -9,7 +9,7 @@ Windup rule add-ons must extend the http://windup.github.io/windup/docs/javadoc/
 
 * If the rule should run in a phase other than the default http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/RulePhase.html#MIGRATION_PHASE[MIGRATION_PHASE], you must implement the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/WindupRuleProvider.html#getPhase%28%29[getPhase()] method and specify in which Windup lifecycle phase the rule should be executed. For more information about rule phases, see link:Rules-Rule-Execution-Lifecycle[Rule Execution Lifecycle].
 
-* Rules are added in the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/WindupRuleProvider.html[getConfiguration(GraphContext context)] method. This method is inherited from the http://ocpsoft.org/rewrite/[OCPsoft Rewrite] interface org.ocpsoft.rewrite.config.ConfigurationProvider. Rules are discussed in more detail below in the xref:add-rule-code-structure[Add Rule Code Structure]
+* Rules are added in the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/WindupRuleProvider.html[getConfiguration(GraphContext context)] method. This method is inherited from the http://ocpsoft.org/rewrite/[OCPsoft Rewrite] interface org.ocpsoft.rewrite.config.ConfigurationProvider. Rules are discussed in more detail below under xref:add-rule-code-structure[Add Rule Code Structure]
 
 * If other rules must execute after or before the rules in this provider, you must provide the list of WindupRuleProvider classes using the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/WindupRuleProvider.html#getExecuteBefore%28%29[getExecuteBefore()] or http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/WindupRuleProvider.html#getExecuteAfter%28%29getExecuteAfter()* methods. 
 
@@ -44,6 +44,8 @@ public class ExampleRuleProvider extends WindupRuleProvider
 
 [[add-rule-code-structure]]
 ==== Add Rule Code Structure
+
+As mentioned above, individual rules are added to the ruleset in the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/WindupRuleProvider.html[getConfiguration(GraphContext context)] method using the http://ocpsoft.org/rewrite/[OCPsoft Rewrite] ConfigurationBuilder class.
 
 Like most rule-based frameworks, Windup rules consist of the following:
 
