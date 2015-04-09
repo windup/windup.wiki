@@ -7,12 +7,12 @@ The complete XML rule schema is located here: https://github.com/windup/windup/b
 
 The following sections describe the more common XML rule perform actions. 
 
-* xref:classification-action[classification]
-* xref:link-action[link]
-* xref:hint-action[hint]
-* xref:xslt-action[xslt]
-* xref:lineitem-action[lineitem]
-* xref:iteration-action[iteration]
+* xref:classification-action[Classification Action]
+* xref:link-action[Link Action]
+* xref:hint-action[Hint Action]
+* xref:xslt-action[XSLT Action]
+* xref:lineitem-action[Lineitem Action]
+* xref:iteration-action[Iteration Action]
 
 [[classification-action]]
 ==== Classification Action
