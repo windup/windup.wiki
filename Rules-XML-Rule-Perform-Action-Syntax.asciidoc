@@ -90,7 +90,7 @@ _Example:_
         </perform>
     </rule>
 
-===== link Element: Attributes
+===== `link` Element: Attributes
 
 href="URI":: The URI for the referenced link/.
 +
@@ -130,7 +130,7 @@ _Example:_
         </perform>
     </rule>
 
-===== hint Element:  Attributes
+===== `hint` Element:  Attributes
 
 message="MESSAGE":: A message describing the migration hint
 +
@@ -144,7 +144,7 @@ _Example:_
 
     effort="2"
 
-===== hint Element: Child Elements
+===== `hint` Element: Child Elements
 
 link:: Identify or classify links to informational content. See the section on xref:link-syntax[Link Syntax] for details.
 
@@ -176,7 +176,7 @@ _Example:_
         </perform>
     </rule>
 
-===== xslt Element:  Attributes
+===== `xslt` Element:  Attributes
 
 of="STRING":: Create a new transformation for the given reference.
 +
@@ -203,7 +203,7 @@ _Example:_
 
     template="simpleXSLT.xsl"
 
-===== xslt Element: Child Elements
+===== `xslt` Element: Child Elements
 
 xslt-parameter=Map<String,String> :: Specify XSLTTransformation parameters as property value pairs 
 +
@@ -236,7 +236,7 @@ _Example:_
         </perform>
     </rule>
 
-===== lineitem Element:  Attributes
+===== `lineitem` Element:  Attributes
 
 message="MESSAGE":: A lineitem message
 +
@@ -276,7 +276,7 @@ _Example:_
         </perform>
     </rule>
 
-===== iteration Element:  Attributes
+===== `iteration` Element:  Attributes
 
 over="VARIABLE_NAME":: Iterate over the condition identified by this VARIABLE_NAME.
 +
@@ -284,6 +284,6 @@ _Example:_
 
     over="2"
     
-===== iteration Element: Child Elements
+===== `iteration` Element: Child Elements
 
 iteration child elements include a `when` condition, along with the actions `iteration`, `classification`, `hint`, `xslt`, `lineitem`, and `otherwise`.
