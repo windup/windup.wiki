@@ -154,7 +154,7 @@ _Example:_
     link href="http://java-x.blogspot.com/2009/03/invoking-web-services-through-proxy.html" description="JAX-WS Proxy Password Example"/>
 
 [[xslt-action]]
-==== XSLT Syntax
+==== XSLT Action
 
 ===== Summary 
 
