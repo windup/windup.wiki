@@ -1,5 +1,3 @@
-=== Sande ScratchPad
-
 [[Rules-XML-Rule-Perform-Action-Syntax]]
 === XML Rule - Perform Action Syntax
 
@@ -9,15 +7,15 @@ The complete XML rule schema is located here: https://github.com/windup/windup/b
 
 The following sections describe the more common XML rule perform actions. 
 
-* xref:classification[classification]
+* xref:classification-syntax[classification]
 * xref:link-syntax[link]
 * xref:hint-syntax[hint]
 * xref:xslt-syntax[xslt]
 * xref:lineitem-syntax[lineitem]
 * xref:iteration-syntax[iteration]
 
-[[classification]]
-==== classification
+[[classification-action]]
+==== Classification Action
 
 ===== Summary 
 
