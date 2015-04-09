@@ -290,7 +290,7 @@ _Example:_
 
 ====== iteration Element:  Attributes
 
-over="NUMBER":: ??
+over="VARIABLE_NAME":: Iterate over the condition identified by this VARIABLE_NAME.
 +
 _Example:_
 
