@@ -1,7 +1,7 @@
 [[Rules-XML-Rule-Perform-Action-Syntax]]
 === XML Rule - Perform Action Syntax
 
-Operations allowed in the `perform` section of the rule include the classification of application resources, in-line hints for migration steps, links to migration information, and project lineitem reporting. Because XML rules are modeled after the Java-based rule add-ons, links to JavaDocs for the related Java classes are provided for a better understanding of how they behave. 
+Operations available in the `perform` section of the rule include the classification of application resources, in-line hints for migration steps, links to migration information, and project lineitem reporting. Because XML rules are modeled after the Java-based rule add-ons, links to JavaDocs for the related Java classes are provided for a better understanding of how they behave. 
 
 The complete XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
 
@@ -38,7 +38,7 @@ _Example:_
     </rule>
 
 
-===== classification Element: Attributes
+===== `classification` Element: Attributes
 
 classification="STRING":: Classify the resource as the specified string.
 +
@@ -52,7 +52,7 @@ _Example:_
 
     effort="2"
 
-===== classification Element: Child Elements
+===== `classification` Element: Child Elements
 
 link:: Provides a link URI and text description for additional information.
 +
