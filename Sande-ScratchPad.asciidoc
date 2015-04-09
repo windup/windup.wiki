@@ -38,7 +38,7 @@ _Example:_
     </rule>
 
 
-===== classification Element Attributes
+===== classification Element: Attributes
 
 classification="STRING":: Classify the resource as the specified string.
 +
@@ -52,7 +52,7 @@ _Example:_
 
     effort="2"
 
-===== classification Element Child Elements
+===== classification Element: Child Elements
 
 link:: Provides a link URI and text description for additional information.
 +
