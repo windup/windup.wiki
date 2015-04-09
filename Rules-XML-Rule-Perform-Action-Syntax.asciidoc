@@ -7,15 +7,15 @@ The complete XML rule schema is located here: https://github.com/windup/windup/b
 
 The following sections describe the more common XML rule perform actions. 
 
-* xref:classification-action[Classification Action]
-* xref:link-action[Link Action]
-* xref:hint-action[Hint Action]
-* xref:xslt-action[XSLT Action]
-* xref:lineitem-action[Lineitem Action]
-* xref:iteration-action[Iteration Action]
+* xref:classification-syntax[Classification Syntax]
+* xref:link-syntax[Link Syntax]
+* xref:hint-syntax[Hint Syntax]
+* xref:xslt-syntax[XSLT Syntax]
+* xref:lineitem-syntax[Lineitem Syntax]
+* xref:iteration-syntax[Iteration Syntax]
 
-[[classification-action]]
-==== Classification Action
+[[classification-syntax]]
+==== Classification Syntax
 
 ===== Summary 
 
@@ -38,7 +38,7 @@ _Example:_
     </rule>
 
 
-===== classification Element: Attributes
+===== `classification` Element: Attributes
 
 classification="STRING":: Classify the resource as the specified string.
 +
@@ -52,7 +52,7 @@ _Example:_
 
     effort="2"
 
-===== classification Element: Child Elements
+===== `classification` Element: Child Elements
 
 link:: Provides a link URI and text description for additional information.
 +
@@ -63,8 +63,8 @@ _Example:_
        <link href="http://docs.oracle.com/javaee/6/api/javax/ejb/Startup.html" description="EJB3.1 Startup Bean"/>
     </classification>
 
-[[link-action]]
-==== Link Action
+[[link-syntax]]
+==== Link Syntax
 
 ===== Summary 
 
@@ -104,8 +104,8 @@ _Example:_
 
     description="Migrate WebLogic Proprietary Servlet Annotations"
 
-[[hint-action]]
-==== Hint Action
+[[hint-syntax]]
+==== Hint Syntax
 
 ===== Summary 
 
@@ -146,7 +146,7 @@ _Example:_
 
 ===== hint Element: Child Elements
 
-link:: Identify or classify links to informational content. See the section on xref:link-action[Link Action] for details.
+link:: Identify or classify links to informational content. See the section on xref:link-syntax[Link Syntax] for details.
 
 +
 _Example:_
@@ -154,7 +154,7 @@ _Example:_
     link href="http://java-x.blogspot.com/2009/03/invoking-web-services-through-proxy.html" description="JAX-WS Proxy Password Example"/>
 
 [[xslt-action]]
-==== XSLT Action
+==== XSLT Syntax
 
 ===== Summary 
 
@@ -212,7 +212,7 @@ _Example:_
     <xslt-parameter property="title" value="EJB Transformation"/>
 
 [[lineitem-action]]
-==== Lineitem Action
+==== Lineitem Syntax
 
 ===== Summary 
 
@@ -245,7 +245,7 @@ _Example:_
     message="Proprietary code found."
     
 [[iteration-action]]
-==== Iteration Action
+==== Iteration Syntax
 
 ===== Summary 
 
