@@ -11,8 +11,7 @@ You can create a rule using Java or XML. This topic describes how to create a ru
 ** Windup rules are based on the ocpsoft *rewrite* project. You can find more information about ocpsoft *rewrite* here: http://ocpsoft.org/rewrite/
 ** The JavaDoc for the Windup API is located here: http://windup.github.io/windup/docs/javadoc/latest/
 
-Working examples of Java-based rules can be found in the https://github.com/windup/windup-quickstarts
-[Windup quickstarts] and https://github.com/windup/windup[Windup source code] repositories.
+Working examples of Java-based rules can be found in the https://github.com/windup/windup-quickstarts[Windup quickstarts] and https://github.com/windup/windup[Windup source code] repositories.
  
 ==== Create the Maven Project
 
@@ -151,19 +150,6 @@ The following are examples of some dependencies you may need for your rule add-o
     <plugins>
         <!-- This plugin makes this artifact a Forge add-on. -->
         <plugin>
-            <groupId>org.jboss.forge.furnace</groupId>
-            <artifactId>furnace-maven-plugin</artifactId>
-            <version>${version.forge}</version>
-            <executions>
-                <execution>
-                    <id>generate-dot</id>
-                    <phase>prepare-package</phase>
-                    <goals> <goal>generate-dot</goal> </goals>
-                    <configuration> <attach>true</attach> </configuration>
-                </execution>
-            </executions>
-        </plugin>
-        <plugin>
             <artifactId>maven-jar-plugin</artifactId>
             <executions>
                 <execution>
@@ -182,27 +168,9 @@ The following are examples of some dependencies you may need for your rule add-o
 <build>
 ----
 
-==== Create the Java RuleProvider
+==== Create the Java RuleProvider Class
 
-. Add a `beans.xml` file to the `META-INF/` directory, for example:
-+
-----
-PROJECT_DIRECTORY/src/main/resources/META-INF/beans.xml`. 
-----
-+
-This file tells CDI to scan your add-on for CDI beans. The file can be empty, but it is good practice to include the basic schema information.
-+
-----
-<!-- Marker file indicating CDI 1.0 should be enabled -->
-<beans xmlns="http://java.sun.com/xml/ns/javaee"
-   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-   xsi:schemaLocation="
-      http://java.sun.com/xml/ns/javaee 
-      http://java.sun.com/xml/ns/javaee/beans_1_0.xsd">
-</beans>
-----
-
-. Within your Maven project, create a Java class.
+. Within your Maven project, create the Java RuleProvider class.
 
 * This class can extend http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/AbstractRuleProvider.html[AbstractRuleProvider] or one of the following helper classes: http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/SingleRuleProvider.html[SingleRuleProvider] or  http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/IteratingRuleProvider.html[IteratingRuleProvider]. 
 * If you prefer not to extend one of these classes, you can implement the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/RuleProvider.html[RuleProvider] interface.
@@ -215,15 +183,20 @@ public class MyCustomRuleProvider extends AbstractRuleProvider
 }
 ----
 
-. If the rule provider must run in a phase other than the default `MIGRATION_RULES` phase, override the phase using the `getPhase()` method. For example, you may want the rule provider to perform a task during the initial *DISCOVERY* phase, for example, to ignore files with a specific name or extension.
+. Provide a constructor for your rule class. In the constructor, you can create a new http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/metadata/RuleProviderMetadata.html[RuleProviderMetadata] builder instance for thisn RuleProvider type, using the provided parameters and http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/metadata/RulesetMetadata.html[RulesetMetadata]. By default, rules run in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/MigrationRulesPhase.html[MigrationRulesPhase]. If your rule should run earlier in the initial http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DiscoveryPhase.html[DiscoveryPhase], this can be overridden in the constructor using the `setPhase()` method.
+
 +
 [source,java]
 ----
-    @Override
-    public RulePhase getPhase() {
-        return RulePhase.DISCOVERY;
-    }
+public MyCustomRuleProvider()
+{
+    super(MetadataBuilder.forProvider(MyCustomRuleProvider.class)
+                .setPhase(DiscoveryPhase.class)
+                .addExecuteBefore(MyOtherRuleProvider.class));
+}
 ----
+
+
 For more information about rule phases, see link:Rules-Rule-Execution-Lifecycle[Rules Execution Lifecycles].
 
 . To control the order in which the rule is executed, implement the `getExecuteBefore()` or `getExecuteAfter()` method.
@@ -290,6 +263,24 @@ These high-level elements provided by rulesets may cover majority of
 cases, but not all. Then, you will need to dive into the mid-level
 Windup building elements.
 * Mid-level Conditions and Operations
+
+. Create a `beans.xml` file in the project `META-INF/` directory, for example:
++
+----
+PROJECT_DIRECTORY/src/main/resources/META-INF/beans.xml
+----
++
+This file tells CDI to scan your add-on for CDI beans. The file can be empty, but it is a good practice to include the basic schema information.
++
+----
+<!-- Marker file indicating CDI 1.0 should be enabled -->
+<beans xmlns="http://java.sun.com/xml/ns/javaee"
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+   xsi:schemaLocation="
+      http://java.sun.com/xml/ns/javaee 
+      http://java.sun.com/xml/ns/javaee/beans_1_0.xsd">
+</beans>
+----
 
 ==== Install the Java-based Rule Add-on
 
