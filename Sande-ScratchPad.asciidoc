@@ -201,7 +201,7 @@ public MyCustomRuleProvider()
 +
 For more information about rule phases, see link:Rules-Rule-Execution-Lifecycle[Rules Execution Lifecycles].
 . Finally, add rules to the rule provider. Rules are added in the `getConfiguration()` method using the `ConfigurationBuilder.begin().addRule()` code construct. 
-** Java rules consist of _conditions_ and _actions_ and follow the familiar "if/then/else" construct:
+* Java rules consist of _conditions_ and _actions_ and follow the familiar "if/then/else" construct:
 
     when(condition)
         perform(action)
@@ -221,7 +221,7 @@ public Configuration getConfiguration(GraphContext context)
 {
     return ConfigurationBuilder.begin()
         .addRule()
-       .when(JavaClass.references("weblogic.servlet.annotation.WLServlet").at(TypeReferenceLocation.ANNOTATION)
+        .when(JavaClass.references("weblogic.servlet.annotation.WLServlet").at(TypeReferenceLocation.ANNOTATION)
         )
         .perform(
             Classification.as("WebLogic @WLServlet")
