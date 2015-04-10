@@ -11,7 +11,7 @@ You can create a rule using Java or XML. This topic describes how to create a ru
 ** Windup rules are based on the ocpsoft *rewrite* project. You can find more information about ocpsoft *rewrite* here: http://ocpsoft.org/rewrite/
 ** The JavaDoc for the Windup API is located here: http://windup.github.io/windup/docs/javadoc/latest/
 
-NOTE:  Working examples of Java-based rules can be found in the Windup quickstarts GitHub repository located here: https://github.com/windup/windup-quickstarts
+Working examples of Java-based rules can be found in the Windup quickstarts GitHub repository located here: https://github.com/windup/windup-quickstarts
 
 ==== Create the Maven Project
 
@@ -191,6 +191,7 @@ PROJECT_DIRECTORY/src/main/resources/META-INF/beans.xml
 +
 This file tells CDI to scan your add-on for CDI beans. The file can be empty, but it is good practice to include the following contents.
 ----
++
 <!-- Marker file indicating CDI 1.0 should be enabled -->
 <beans xmlns="http://java.sun.com/xml/ns/javaee"
    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
