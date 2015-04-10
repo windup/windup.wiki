@@ -173,11 +173,13 @@ The following are examples of some dependencies you may need for your rule add-o
 
 . Add `beans.xml` file to `META-INF/` dir in resources - typically, `$project-dir/src/main/resources/META-INF/beans.xml`. This file can be empty. It tells CDI to scan your add-on for CDI beans.
 
-. Within your Maven project, create a Java class that extends the `RuleProvider` class. It is suggested that you end the name of the class with `RuleProvider`. For example:
+. Within your Maven project, create a Java class that extends the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/AbstractRuleProvider.html[AbstractRuleProvider] or one of the following helper classes: http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/SingleRuleProvider.html[SingleRuleProvider] class or  http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/IteratingRuleProvider.html[IteratingRuleProvider]. If you prefer not to extend one of these classes, you can implement the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/RuleProvider.html[RuleProvider] interface.
+
+ It is suggested that you end the name of the class with `RuleProvider`. For example:
 +
 [source,xml]
 ----
-public class MyCustomRuleProvider extends RuleProvider
+public class MyCustomRuleProvider extends AbstractRuleProvider
 {
 }
 ----
