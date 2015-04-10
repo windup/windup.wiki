@@ -183,10 +183,10 @@ The following are examples of some dependencies you may need for your rule add-o
 
 ==== Create the Java RuleProvider
 
-. Add a `beans.xml` file to the `META-INF/` directory, for example:
+. Add a `beans.xml` file to the project `META-INF/` directory, for example:
 +
 ----
-PROJECT_DIRECTORY/src/main/resources/META-INF/beans.xml`. 
+PROJECT_DIRECTORY/src/main/resources/META-INF/beans.xml
 ----
 +
 This file tells CDI to scan your add-on for CDI beans. The file can be empty, but it is good practice to include the basic schema information.
