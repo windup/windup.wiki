@@ -200,8 +200,16 @@ public MyCustomRuleProvider()
 ----
 +
 For more information about rule phases, see link:Rules-Rule-Execution-Lifecycle[Rules Execution Lifecycles].
-. Finally, add a rule or rules to the rule provider. 
+. Finally, add rules to the rule provider. Rules are added in the `getConfiguration()` method using the `ConfigurationBuilder.begin().addRule()` code construct. 
+* Java rules consist of _conditions_ and _actions_ and follow the familiar "if/then/else" construct:
 
+    when(condition)
+        perform(action)
+    otherwise
+        perform(action
+
+** Conditions are specified using `.when()`.
+** Actions are performed using `.perform()`.
 * High-level Conditions and Operations
 +
 The following is a specific high-level rule which uses high-level conditions (`JavaClass`) and operations (`Classification`). See the documentation of those conditions and operations for the details.
@@ -213,8 +221,7 @@ public Configuration getConfiguration(GraphContext context)
 {
     return ConfigurationBuilder.begin()
         .addRule()
-        .when(
-            JavaClass.references("weblogic.servlet.annotation.WLServlet").at(TypeReferenceLocation.ANNOTATION)
+        .when(JavaClass.references("weblogic.servlet.annotation.WLServlet").at(TypeReferenceLocation.ANNOTATION)
         )
         .perform(
             Classification.as("WebLogic @WLServlet")
@@ -225,9 +232,7 @@ public Configuration getConfiguration(GraphContext context)
 }
 ----
 +
-For more examples of rule providers, see the
-https://github.com/windup/windup/blob/master/rules/app/java-ee/src/main/java/org/jboss/windup/rules/apps/legacy/java/BaseConfig.java#L53[BaseConfig.java]
-rule.
+Working examples of Java-based rules can be found in the https://github.com/windup/windup-quickstarts[Windup quickstarts] and https://github.com/windup/windup[Windup source code] repositories.
 * Low-level Conditions and Operations
 +
 As you can see, the conditions and operations above are Java-specific.
