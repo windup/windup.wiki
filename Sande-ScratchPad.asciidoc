@@ -1,289 +1,334 @@
-[[Rules-XML-Rule-Perform-Action-Syntax]]
-=== XML Rule - Perform Action Syntax
+[[Rules-Create-a-Basic-Java-based-Rule-Add-on]]
+=== Create a Basic Java-based Rule Add-on
 
-Operations available in the `perform` section of the rule include the classification of application resources, in-line hints for migration steps, links to migration information, and project lineitem reporting. Because XML rules are modeled after the Java-based rule add-ons, links to JavaDocs for the related Java classes are provided for a better understanding of how they behave. 
+You can create a rule using Java or XML. This topic describes how to create a rule add-on using Java.
 
-The complete XML rule schema is located here: https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd.
+==== Prerequisites
 
-The following sections describe the more common XML rule perform actions. 
+* You must link:Install-Windup[Install Windup]. 
+* Be sure you link:Install-and-Configure-Maven[Install and Configure Maven].
+* Before you begin, may want also want to be familiar with the following documentation:
+** Windup rules are based on the ocpsoft *rewrite* project. You can find more information about ocpsoft *rewrite* here: http://ocpsoft.org/rewrite/
+** The JavaDoc for the Windup API is located here: http://windup.github.io/windup/docs/javadoc/latest/
 
-* xref:classification-action[Classification Action]
-* xref:link-action[Link Action]
-* xref:hint-action[Hint Action]
-* xref:xslt-action[XSLT Action]
-* xref:lineitem-action[Lineitem Action]
-* xref:iteration-action[Iteration Action]
+NOTE:  Working examples of Java-based rules can be found in the Windup quickstarts GitHub repository located here: https://github.com/windup/windup-quickstarts
 
-[[classification-action]]
-==== Classification Action
+==== Create the Maven Project
 
-===== Summary 
+Create a new Maven Java Project. These instructions will refer to the project folder location with the *replaceable* variable 'RULE_PROJECT_HOME'. Modify the project `pom.xml` file as follows
 
-The `classification` element is used to identify or classify application resources. It provides a level of effort and can also provide links to additional information about how to migrate this resource classification. For a better understanding of the `classification` action, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/config/classification/Classification.html[Classification] class.
-
-The following is an example of a rule that classifies a resource as a WebLogic EAR application deployment descriptor file.
-
-_Example:_
-
-    <rule id="XmlWebLogicRules_10vvyf">
-        <when>
-            <xmlfile as="default" matches="/*[local-name()='weblogic-application']">
-            </xmlfile>
-        </when>
-        <perform>
-            <iteration>
-                <classification classification="Weblogic EAR Application Descriptor" effort="3"/>
-            </iteration>
-        </perform>
-    </rule>
-
-
-===== `classification` Element: Attributes
-
-classification="STRING":: Classify the resource as the specified string.
+1. Add the following properties. Be sure to replace `WINDUP_VERSION` with the current version of Windup, for example: `2.2.0.Final`.
 +
-_Example:_
+[source,xml]
+----
+<properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.source>1.7</maven.compiler.source>
+    <maven.compiler.target>1.7</maven.compiler.target>
+    <version.windup>WINDUP_VERSION</version.windup>
+</properties>
+----
 
-    classification="JBoss Seam Components"
-    
-effort="NUMBER":: The level of effort assigned to this resource. 
+2. Add a dependency management section for the Windup BOM. 
 +
-_Example:_
+[source,xml]
+----
+<dependencyManagement>
+    <dependencies>
+        <!-- Windup BOM -->
+        <dependency>
+            <groupId>org.jboss.windup</groupId>
+            <artifactId>windup-bom</artifactId>
+            <version>${version.windup}</version>
+            <type>pom</type>
+               <scope>import</scope>
+         </dependency>
+    </dependencies>
+</dependencyManagement>
+----
 
-    effort="2"
-
-===== `classification` Element: Child Elements
-
-link:: Provides a link URI and text description for additional information.
+3. Add a `<dependencies>` section to include Windup, rulesets, and test dependencies required by your rule add-on. Windup is a Forge/Furnace based application and has a modular design, so the dependencies will vary depending on the Windup APIs used by the rule. For more information on Windup dependencies, see link:Dev-Dependencies[Windup Dependencies]. 
 +
-_Example:_
-
-   <classification classification="Websphere Startup Service" effort="4">
-       <link href="http://docs.oracle.com/javaee/6/api/javax/ejb/Singleton.html" description="EJB3.1 Singleton Bean"/>
-       <link href="http://docs.oracle.com/javaee/6/api/javax/ejb/Startup.html" description="EJB3.1 Startup Bean"/>
-    </classification>
-
-[[link-action]]
-==== Link Action
-
-===== Summary 
-
-The `link` element is used in classifications or hints to identify or classify links to informational content. For a better understanding of the `link` action, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/config/Link.html[Link] class.
-
-The following is an example of a rule that creates links to additional information.
-
-_Example:_
-
-    <rule id="SeamToCDIRules_2fmb">
-        <when>
-            <javaclass references="org.jboss.seam.{*}" as="default"/>
-        </when>
-        <perform>
-            <iteration>
-                <classification classification="SEAM Component" effort="1">
-                    <link href="http://www.seamframework.org/Seam3/Seam2ToSeam3MigrationNotes" description="Seam 2 to Seam 3 Migration Notes"/>
-                    <link href="http://docs.jboss.org/weld/reference/latest/en-US/html/example.html" description="JSF Web Application Example"/>
-                    <link href="http://docs.jboss.org/weld/reference/latest/en-US/html/contexts.html" description="JBoss Context Documentation"/>
-                    <link href="http://www.andygibson.net/blog/tutorial/cdi-conversations-part-2/" description="CDI Conversations Blog Post"/>
-                </classification>
-            </iteration>
-        </perform>
-    </rule>
-
-===== link Element: Attributes
-
-href="URI":: The URI for the referenced link/.
+The following are examples of some dependencies you may need for your rule add-on.
 +
-_Example:_
+[source,xml]
+----
+<!-- Windup API dependencies -->
+<dependency>
+    <groupId>org.jboss.windup.graph</groupId>
+    <artifactId>windup-graph</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.windup.config</groupId>
+    <artifactId>windup-config</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.windup.config</groupId>
+    <artifactId>windup-config-xml</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.windup.config</groupId>
+    <artifactId>windup-config-groovy</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.windup.utils</groupId>
+    <artifactId>windup-utils</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.windup.reporting</groupId>
+    <artifactId>windup-reporting</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
 
-    href="https://access.redhat.com/articles/1249423"
-    
-description="URI_DESCRIPTION":: A description for the link. 
+<!-- Dependencies on other rulesets -->
+<dependency>
+    <groupId>org.jboss.windup.rules.apps</groupId>
+    <artifactId>windup-rules-java</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.windup.rules.apps</groupId>
+    <artifactId>windup-rules-java-ee</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.forge.furnace.container</groupId>
+    <artifactId>cdi-api</artifactId>
+    <scope>provided</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.forge.furnace.container</groupId>
+    <artifactId>cdi</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>provided</scope>
+</dependency>
+
+<!-- Test dependencies -->
+<dependency>
+    <groupId>org.jboss.forge.furnace.test</groupId>
+    <artifactId>furnace-test-harness</artifactId>
+    <scope>test</scope>
+</dependency>
+<dependency>
+    <groupId>org.jboss.forge.furnace.test</groupId>
+    <artifactId>arquillian-furnace-classpath</artifactId>
+    <scope>test</scope>
+</dependency>
+<dependency>
+    <groupId>junit</groupId>
+    <artifactId>junit</artifactId>
+    <version>4.11</version>
+    <type>jar</type>
+</dependency>
+
+<dependency>
+    <groupId>org.jboss.windup.exec</groupId>
+    <artifactId>windup-exec</artifactId>
+    <classifier>forge-addon</classifier>
+    <scope>test</scope>
+</dependency>
+----
+
+4. Add the `<plugins>` section to make it a Forge add-on.
 +
-_Example:_
+[source,xml]
+----
+<build>
+    <plugins>
+        <!-- This plugin makes this artifact a Forge add-on. -->
+        <plugin>
+            <groupId>org.jboss.forge.furnace</groupId>
+            <artifactId>furnace-maven-plugin</artifactId>
+            <version>${version.forge}</version>
+            <executions>
+                <execution>
+                    <id>generate-dot</id>
+                    <phase>prepare-package</phase>
+                    <goals> <goal>generate-dot</goal> </goals>
+                    <configuration> <attach>true</attach> </configuration>
+                </execution>
+            </executions>
+        </plugin>
+        <plugin>
+            <artifactId>maven-jar-plugin</artifactId>
+            <executions>
+                <execution>
+                    <id>create-forge-addon</id>
+                    <phase>package</phase>
+                    <goals>
+                        <goal>jar</goal>
+                    </goals>
+                    <configuration>
+                        <classifier>forge-addon</classifier>
+                    </configuration>
+                </execution>
+            </executions>
+        </plugin>
+    </plugins>
+<build>
+----
 
-    description="Migrate WebLogic Proprietary Servlet Annotations"
+==== Create the Java RuleProvider
 
-[[hint-action]]
-==== Hint Action
-
-===== Summary 
-
-The `hint` element is used to provide a hint or inline information about how to migrate a section of code. For a better understanding of the `hint` action, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/config/Hint.html[Hint] class.
-
-The following is an example of a rule that creates a hint.
-
-_Example:_
-
-    <rule id="WebLogicWebServiceRules_8jyqn">
-        <when>
-            <javaclass references="weblogic.wsee.connection.transport.http.HttpTransportInfo.setUsername({*})" as="default">
-                <location>METHOD</location>
-            </javaclass>
-        </when>
-        <perform>
-            <iteration>
-                <hint message="Replace proprietary web-service authentication with JAX-WS standards." effort="0">
-                    <link href="http://java-x.blogspot.com/2009/03/invoking-web-services-through-proxy.html" description="JAX-WS Proxy Password Example"/>
-                </hint>
-            </iteration>
-        </perform>
-    </rule>
-
-===== hint Element:  Attributes
-
-message="MESSAGE":: A message describing the migration hint
+. Add a `beans.xml` file to the `META-INF/` directory, for example:
+----
+PROJECT_DIRECTORY/src/main/resources/META-INF/beans.xml 
+---
 +
-_Example:_
+This file tells CDI to scan your add-on for CDI beans. The file can be empty, but it is good practice to include the following contents.
+----
+<!-- Marker file indicating CDI 1.0 should be enabled -->
+<beans xmlns="http://java.sun.com/xml/ns/javaee"
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+   xsi:schemaLocation="
+      http://java.sun.com/xml/ns/javaee 
+      http://java.sun.com/xml/ns/javaee/beans_1_0.xsd">
+</beans>
+----
 
-    message=""
-    
-effort="NUMBER":: The level of effort assigned to this resource. 
+. Within your Maven project, create a Java class that extends the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/AbstractRuleProvider.html[AbstractRuleProvider] or one of the following helper classes: http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/SingleRuleProvider.html[SingleRuleProvider] class or  http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/IteratingRuleProvider.html[IteratingRuleProvider]. If you prefer not to extend one of these classes, you can implement the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/RuleProvider.html[RuleProvider] interface.
+
+ It is suggested that you end the name of the class with `RuleProvider`. For example:
 +
-_Example:_
+[source,xml]
+----
+public class MyCustomRuleProvider extends AbstractRuleProvider
+{
+}
+----
 
-    effort="2"
-
-===== hint Element: Child Elements
-
-link:: Identify or classify links to informational content. See the section on xref:link-action[Link Action] for details.
-
+. If the rule provider must run in a phase other than the default `MIGRATION_RULES` phase, override the phase using the `getPhase()` method. For example, you may want the rule provider to perform a task during the initial *DISCOVERY* phase, for example, to ignore files with a specific name or extension.
 +
-_Example:_
+[source,java]
+----
+    @Override
+    public RulePhase getPhase() {
+        return RulePhase.DISCOVERY;
+    }
+----
+For more information about rule phases, see link:Rules-Rule-Execution-Lifecycle[Rules Execution Lifecycles].
 
-    link href="http://java-x.blogspot.com/2009/03/invoking-web-services-through-proxy.html" description="JAX-WS Proxy Password Example"/>
-
-[[xslt-action]]
-==== XSLT Action
-
-===== Summary 
-
-The `xslt` element specifies how to transform an XML file. For a better understanding of the `xslt` action, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/xml/operation/xslt/XSLTTransformation.html[XSLTTransformation]  class.
-
-The following is an example of rule that defines an XSLT action.
-
-_Example:_
-
-    <rule id="XmlWebLogicRules_6bcvk">
-        <when>
-            <xmlfile as="default" matches="/weblogic-ejb-jar"/>
-        </when>
-        <perform>
-            <iteration>
-                <classification classification="Weblogic EJB XML" effort="3"/>
-                <xslt description="JBoss EJB Descriptor (Windup-Generated)" template="transformations/xslt/weblogic-ejb-to-jboss.xsl" extension="-jboss.xml"/>
-            </iteration>
-        </perform>
-    </rule>
-
-===== xslt Element:  Attributes
-
-of="STRING":: Create a new transformation for the given reference.
+. To control the order in which the rule is executed, implement the `getExecuteBefore()` or `getExecuteAfter()` method.
 +
-_Example:_
+[source,java]
+----
+List<Class<? extends RuleProvider>> executeBeforeList = new ArrayList<>();
 
-    of="testVariable_instance"
-    
-description="String":: Sets the description of this XSLTTransformation.
+@Override
+public List<Class<? extends RuleProvider>> getExecuteBefore()
+{
+   return executeBeforeList.add(RuleToFireBefore.class);
+}
+----
 +
-_Example:_
+[source,java]
+----
+List<Class<? extends RuleProvider>> executeAfterList = new ArrayList<>();
 
-    description="XSLT Transformed Output"
+@Override
+public List<Class<? extends RuleProvider>> getExecuteAfter()
+{
+    return executeAfterList.add(RuleToFireAfter.class);
+}
+----
 
-extension="String":: Sets the extension for this XSLTTransformation.
+. Finally, add the rule or rules to the rule provider. 
+
+* High-level Conditions and Operations
 +
-_Example:_
-
-    extension="-result.html"
-
-
-template=String:: Sets the XSL template.
+The following is a specific high-level rule which uses high-level conditions (`JavaClass`) and operations (`Classification`). See the documentation of those conditions and operations for the details.
 +
-_Example:_
-
-    template="simpleXSLT.xsl"
-
-===== xslt Element: Child Elements
-
-xslt-parameter=Map<String,String> :: Specify XSLTTransformation parameters as property value pairs 
+[source,java]
+----
+@Override
+public Configuration getConfiguration(GraphContext context)
+{
+    return ConfigurationBuilder.begin()
+        .addRule()
+        .when(
+            JavaClass.references("weblogic.servlet.annotation.WLServlet").at(TypeReferenceLocation.ANNOTATION)
+        )
+        .perform(
+            Classification.as("WebLogic @WLServlet")
+               .with(Link.to("Java EE 6 @WebServlet", "https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/index.html"))
+               .withEffort(0)
+               .and(Hint.withText("Migrate to Java EE 6 @WebServlet.").withEffort(8))
+        );
+}
+----
 +
-_Example:_
-
-    <xslt-parameter property="title" value="EJB Transformation"/>
-
-[[lineitem-action]]
-==== Lineitem Action
-
-===== Summary 
-
-The `lineitem` element is used to provide line item information about a hint on the project or application overview page. For a better understanding of the `lineitem` action, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/operation/LineItem.html[Lineitem] class.
-
-The following is an example of a rule that creates a lineitem message.
-
-_Example:_
-
-    <rule>
-        <when>
-            <javaclass references="weblogic.servlet.annotation.WLServlet" as="default">
-                <location>ANNOTATION</location>
-            </javaclass>
-        </when>
-        <perform>
-            <hint message="Replace the proprietary WebLogic @WLServlet annotation with the Java EE 6 standard @WebServlet annotation." effort="1">
-                <link href="https://access.redhat.com/articles/1249423" description="Migrate WebLogic Proprietary Servlet Annotations" />
-                <lineitem message="Proprietary WebLogic @WLServlet annotation found in file."/>
-            </hint>
-        </perform>
-    </rule>
-
-===== lineitem Element:  Attributes
-
-message="MESSAGE":: A lineitem message
+For more examples of rule providers, see the
+https://github.com/windup/windup/blob/master/rules/app/java-ee/src/main/java/org/jboss/windup/rules/apps/legacy/java/BaseConfig.java#L53[BaseConfig.java]
+rule.
+* Low-level Conditions and Operations
 +
-_Example:_
-
-    message="Proprietary code found."
-    
-[[iteration-action]]
-==== Iteration Action
-
-===== Summary 
-
-The `iteration` element specifies to iterate over an implicit or explicit variable defined within the rule. For a better understanding of the `iteration` action, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/operation/Iteration.html[Iteration] class.
-
-The following is an example of a rule that preforms an iteration.
-
-_Example:_
-
-   <rule id="XmlWebLogicRules_14wscy">
-        <when>
-            <xmlfile as="1" matches="/wl:weblogic-webservices | /wl9:weblogic-webservices">
-                <namespace prefix="wl9" uri="http://www.bea.com/ns/weblogic/90"/>
-                <namespace prefix="wl" uri="http://www.bea.com/ns/weblogic/weblogic-webservices"/>
-            </xmlfile>
-            <xmlfile as="2" matches="//wl:webservice-type | //wl9:webservice-type" from="1">
-                <namespace prefix="wl9" uri="http://www.bea.com/ns/weblogic/90"/>
-                <namespace prefix="wl" uri="http://www.bea.com/ns/weblogic/weblogic-webservices"/>
-            </xmlfile>
-        </when>
-        <perform>
-            <iteration over="1">
-                <classification classification="Weblogic Webservice Descriptor" effort="0"/>
-            </iteration>
-            <iteration over="2">
-                <hint message="Webservice Type" effort="0"/>
-            </iteration>
-        </perform>
-    </rule>
-
-===== iteration Element:  Attributes
-
-over="VARIABLE_NAME":: Iterate over the condition identified by this VARIABLE_NAME.
+As you can see, the conditions and operations above are Java-specific.
+They come with the `Java Basic` ruleset. The list of existing rulesets
+will be part of the project documentation. Each ruleset will be
+accompanied with a documentation for its `Condition`s and `Operation`s
+(and also `Model`s).
 +
-_Example:_
+These high-level elements provided by rulesets may cover majority of
+cases, but not all. Then, you will need to dive into the mid-level
+Windup building elements.
+* Mid-level Conditions and Operations
 
-    over="2"
-    
-===== iteration Element: Child Elements
+==== Install the Java-based Rule Add-on
 
-iteration child elements include a `when` condition, along with the actions `iteration`, `classification`, `hint`, `xslt`, `lineitem`, and `otherwise`.
+The easiest and fastest way to build the rule add-on, install it into the local Maven repository, and install it into Windup as a rule add-on is to use the Windup `addon-build-and-install` command.
+
+* If you have not started Windup, follow the instructions to link:Execute-Windup[Execute Windup].
+* At the Windup console prompt, enter the `addon-build-and-install` command:
+
+        addon-build-and-install --projectRoot RULE_PROJECT_HOME
+
+* You should see the following result.
+
+        ***SUCCESS*** Addon MyCustomRuleProvider:::2.0.0.VERSION was installed successfully.
+
+==== Test the Java-based Rule Add-on
+
+Test the Java-based rule add-on against your application file by running the `windup-migrate-app` command in the Windup console prompt.
+
+The command uses this syntax:
+
+    windup-migrate-app [--sourceMode true] --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
+
+You should see the following result:
+
+    ***SUCCESS*** Windup report created: QUICKSTART_HOME/windup-reports-java/index.html
+
+For more information and examples of how to run Windup, see: link:Execute-Windup[Execute Windup] 
+
+==== Review the Output Report
+
+1. Open OUTPUT_REPORT_DIRECTORY /index.html file in a browser.
+2. You are presented with an Overview page containing the application profiles.
+3. Click on the application link to review the detail page. Check to be sure the warning messages, links, and story points match what you expect to see.
+
+
+TBD.
+
+* Models
+** https://github.com/tinkerpop/frames/wiki[Frames]
+** link:Rules-Windup-Models[Windup Models]
+* Rules
+** http://ocpsoft.org/rewrite/[OCPSoft Rewrite]
+** Conditions, Operations
+*** Variables
+** Inter-rule action
+** link:Rules:-Rules-Execution-Lifecycle[Inter-rule dependency]
+*** Short IDs - https://issues.jboss.org/browse/WINDUP-217[WINDUP-216]
