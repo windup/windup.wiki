@@ -184,6 +184,7 @@ The following are examples of some dependencies you may need for your rule add-o
 ==== Create the Java RuleProvider
 
 . Add a `beans.xml` file to the `META-INF/` directory, for example:
++
 ----
 PROJECT_DIRECTORY/src/main/resources/META-INF/beans.xml 
 ----
