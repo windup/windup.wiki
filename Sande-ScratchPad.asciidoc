@@ -190,8 +190,8 @@ PROJECT_DIRECTORY/src/main/resources/META-INF/beans.xml
 ----
 +
 This file tells CDI to scan your add-on for CDI beans. The file can be empty, but it is good practice to include the following contents.
-----
 +
+----
 <!-- Marker file indicating CDI 1.0 should be enabled -->
 <beans xmlns="http://java.sun.com/xml/ns/javaee"
    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
