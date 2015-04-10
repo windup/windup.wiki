@@ -176,7 +176,7 @@ The following are examples of some dependencies you may need for your rule add-o
 PROJECT_DIRECTORY/src/main/resources/META-INF/beans.xml
 ----
 +
-This file tells CDI to scan your add-on for CDI beans. The file can be empty, but it is good practice to include the basic schema information.
+This file tells CDI to scan your add-on for CDI beans. The file can be empty, but it is a good practice to include the basic schema information.
 +
 ----
 <!-- Marker file indicating CDI 1.0 should be enabled -->
@@ -201,7 +201,7 @@ public class MyCustomRuleProvider extends AbstractRuleProvider
 }
 ----
 
-. If the rule provider must run in a phase other than the default `MIGRATION_RULES` phase, override the phase using the `getPhase()` method. For example, you may want the rule provider to perform a task during the initial *DISCOVERY* phase, for example, to ignore files with a specific name or extension.
+. If the rule provider must run in a phase other than the default http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/MigrationRulesPhase.html[MigrationRulesPhase], override the phase using the `getPhase()` method. For example, you may want the rule provider to perform a task to ignore files with a specific name or extension during the initial http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DiscoveryPhase.html[DiscoveryPhase].
 +
 [source,java]
 ----
