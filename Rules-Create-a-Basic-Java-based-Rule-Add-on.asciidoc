@@ -11,8 +11,8 @@ You can create a rule using Java or XML. This topic describes how to create a ru
 ** Windup rules are based on the ocpsoft *rewrite* project. You can find more information about ocpsoft *rewrite* here: http://ocpsoft.org/rewrite/
 ** The JavaDoc for the Windup API is located here: http://windup.github.io/windup/docs/javadoc/latest/
 
-NOTE:  Working examples of Java-based rules can be found in the Windup quickstarts GitHub repository located here: https://github.com/windup/windup-quickstarts
-
+Working examples of Java-based rules can be found in the https://github.com/windup/windup-quickstarts[Windup quickstarts] and https://github.com/windup/windup[Windup source code] repositories.
+ 
 ==== Create the Maven Project
 
 Create a new Maven Java Project. These instructions will refer to the project folder location with the *replaceable* variable 'RULE_PROJECT_HOME'. Modify the project `pom.xml` file as follows
@@ -201,9 +201,11 @@ This file tells CDI to scan your add-on for CDI beans. The file can be empty, bu
 </beans>
 ----
 
-. Within your Maven project, create a Java class that extends the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/AbstractRuleProvider.html[AbstractRuleProvider] or one of the following helper classes: http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/SingleRuleProvider.html[SingleRuleProvider] class or  http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/IteratingRuleProvider.html[IteratingRuleProvider]. If you prefer not to extend one of these classes, you can implement the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/RuleProvider.html[RuleProvider] interface.
+. Within your Maven project, create a Java class.
 
- It is suggested that you end the name of the class with `RuleProvider`. For example:
+* This class can extend http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/AbstractRuleProvider.html[AbstractRuleProvider] or one of the following helper classes: http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/SingleRuleProvider.html[SingleRuleProvider] or  http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/IteratingRuleProvider.html[IteratingRuleProvider]. 
+* If you prefer not to extend one of these classes, you can implement the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/RuleProvider.html[RuleProvider] interface.
+* It is recommended that you end the name of the class with `RuleProvider`. For example:
 +
 [source,xml]
 ----
@@ -321,16 +323,3 @@ For more information and examples of how to run Windup, see: link:Execute-Windup
 2. You are presented with an Overview page containing the application profiles.
 3. Click on the application link to review the detail page. Check to be sure the warning messages, links, and story points match what you expect to see.
 
-
-TBD.
-
-* Models
-** https://github.com/tinkerpop/frames/wiki[Frames]
-** link:Rules-Windup-Models[Windup Models]
-* Rules
-** http://ocpsoft.org/rewrite/[OCPSoft Rewrite]
-** Conditions, Operations
-*** Variables
-** Inter-rule action
-** link:Rules:-Rules-Execution-Lifecycle[Inter-rule dependency]
-*** Short IDs - https://issues.jboss.org/browse/WINDUP-217[WINDUP-216]
