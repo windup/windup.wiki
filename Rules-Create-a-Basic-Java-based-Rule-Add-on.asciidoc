@@ -13,10 +13,7 @@ You can create a rule using Java or XML. This topic describes how to create a ru
 
 NOTE:  Working examples of Java-based rules can be found in the Windup quickstarts GitHub repository located here: https://github.com/windup/windup-quickstarts
 
-==== Create a Rule Add-on
-
-
-===== Create a Maven Project
+==== Create the Maven Project
 
 Create a new Maven Java Project. These instructions will refer to the project folder location with the *replaceable* variable 'RULE_PROJECT_HOME'. Modify the project `pom.xml` file as follows
 
@@ -169,7 +166,7 @@ The following are examples of some dependencies you may need for your rule add-o
 </plugins>
 ----
 
-===== Create the Java RuleProvider
+==== Create the Java RuleProvider
 
 . Add `beans.xml` file to `META-INF/` dir in resources - typically, `$project-dir/src/main/resources/META-INF/beans.xml`. This file can be empty. It tells CDI to scan your add-on for CDI beans.
 
@@ -259,7 +256,6 @@ These high-level elements provided by rulesets may cover majority of
 cases, but not all. Then, you will need to dive into the mid-level
 Windup building elements.
 * Mid-level Conditions and Operations
-
 
 ==== Install the Java-based Rule Add-on
 
