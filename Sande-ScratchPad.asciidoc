@@ -210,7 +210,6 @@ For more information about rule phases, see link:Rules-Rule-Execution-Lifecycle[
 
 ** Conditions are specified using `.when()`.
 ** Actions are performed using `.perform()`.
-
 * High-level Conditions and Operations
 +
 The following is a specific high-level rule which uses high-level conditions (`JavaClass`) and operations (`Classification`). See the documentation of those conditions and operations for the details.
@@ -222,8 +221,7 @@ public Configuration getConfiguration(GraphContext context)
 {
     return ConfigurationBuilder.begin()
         .addRule()
-        .when(
-            JavaClass.references("weblogic.servlet.annotation.WLServlet").at(TypeReferenceLocation.ANNOTATION)
+       .when(JavaClass.references("weblogic.servlet.annotation.WLServlet").at(TypeReferenceLocation.ANNOTATION)
         )
         .perform(
             Classification.as("WebLogic @WLServlet")
