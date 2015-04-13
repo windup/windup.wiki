@@ -59,31 +59,35 @@ During this phase, migration rules attach data to the graph associated with migr
 This could include hints to migrators for manual migration, automated migration of schemas or source segments, blacklists to indicate vendor specific APIs.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostMigrationRulesPhase.html[PostMigrationRulesPhase]::
+This phase occurs immediately after MigrationRulesPhase. This can be used to execute a rule that must follow all other migration rules. The primary use case at the moment involves unit tests. 
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PreReportGenerationPhase.html[PreReportGenerationPhase]::
+This phase occurs immediately before ReportGenerationPhase. It can be used for initialization tasks that will be needed by all reports during that phase.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ReportGenerationPhase.html[ReportGenerationPhase]::
-During this phase, reporting visitors produce report data in the graph
-that will later be used by the report rendering phase.
+During this phase, reporting visitors produce report data in the graph that is used later by the report rendering phase.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostReportGenerationPhase.html[PostReportGenerationPhase]::
+This phase occurs immediately after the main tasks of report generation. It can be used to generate reports that need data from all of the previously generated reports.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ReportRenderingPhase.html[ReportRenderingPhase]::
 This is the phase that renders the report.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostReportRenderingPhase.html[PostReportRenderingPhase]::
+This phase occurs immediately after reports have been rendered. It can be used to render any reports that need to execute last. One possible use is to render all the entire contents of the graph itself. 
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/FinalizePhase.html[FinalizePhase]::
 This phase is called to clean up resources and close streams.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostFinalizePhase.html[PostFinalizePhase]::
-Rule processing is complete.
+This occurs immediately after the FinalizePhase. This is an ideal place to put Rules that would like to be the absolute last things to fire, for example reporting on the execution time of previous rules or reporting on all of the rules that have executed and which AbstractRuleProviders executed them.
+
 
 
 The following phase can occur during any phase in the execution cycle.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DependentPhase.html[DependentPhase]:: 
-
+This phase can occur during any phase of the execution lifecycle. Its execution order is defined by the the values it returns from `AbstractRuleProvider#getExecuteAfter()` and `AbstractRuleProvider#getExecuteBefore()` methods.
 
 ==== Rule Ordering
 
