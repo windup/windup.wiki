@@ -36,7 +36,7 @@ http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase
 A special phase. Execution order of the rules with this phase is driven by `@RuleMetadata(after = ..., before = ...)`, resp. to what is set by `addExecuteAfter()` and `addExecuteBefore()` methods in the constructor.
 
 
-This is the list of rule phases in the order in which they are executed:
+This is the list of regular rule phases in the order in which they are executed:
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/InitializationPhase.html[InitializationPhase]:: 
 This is the first phase of Windup Execution. Initialization related tasks, such as copying configuration data to the graph, should occur during this phase. 
