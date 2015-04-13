@@ -176,7 +176,7 @@ The following are examples of some dependencies you may need for your rule add-o
 * If you prefer not to extend one of these classes, you can implement the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/RuleProvider.html[RuleProvider] interface.
 * It is recommended that you end the name of the class with `RuleProvider`. For example:
 +
-[source,xml]
+[source,java]
 ----
 public class MyCustomRuleProvider extends AbstractRuleProvider
 {
@@ -254,6 +254,7 @@ PROJECT_DIRECTORY/src/main/resources/META-INF/beans.xml
 +
 This file tells CDI to scan your add-on for CDI beans. The file can be empty, but it is a good practice to include the basic schema information.
 +
+[source,xml]
 ----
 <!-- Marker file indicating CDI 1.0 should be enabled -->
 <beans xmlns="http://java.sun.com/xml/ns/javaee"
