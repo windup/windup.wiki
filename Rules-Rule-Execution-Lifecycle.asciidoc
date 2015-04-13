@@ -91,8 +91,6 @@ This phase can occur during any phase of the execution lifecycle. Its execution 
 Within a rule phase, a rule may specify that one or more rules must be executed before it is
 run. In this case, all named rules will be fired in the order specified before executing the the current rule.
 
-Thi
-In the constructor, specify the addExecuteAfter
 
 [source,java]
 ----
