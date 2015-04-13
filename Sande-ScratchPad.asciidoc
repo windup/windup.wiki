@@ -3,7 +3,7 @@
 
 ==== Rule Lifecycle
 
-Windup executes rules sequentially within rule phases. Rule phases provide a way for stating the order of execution of rules within Windup. By default, rules run in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/MigrationRulesPhase.html[MigrationRulesPhase]. However, a rule can specify that it is run during another phase in the process, for example, while processing the input files during the the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DiscoveryPhase.html[DiscoveryPhase]. 
+Windup executes rules sequentially within rule phases. Rule phases provide a way for stating the order of execution of rules within Windup. By default, rules run in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/MigrationRulesPhase.html[MigrationRulesPhase]. However, a rule can specify that it is run during another phase in the process, for example, while processing the input files during the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DiscoveryPhase.html[DiscoveryPhase]. 
 
 For a graphical overview of rule processing, see
 https://docs.google.com/drawings/d/1IMnds3Qu8Wwcf7_mr7NJ9a3YgtcGJ7dejl09EhWl7Vc/edit[this
@@ -11,12 +11,11 @@ diagram].
 
 ==== Rule Phases
 
-Rule phases are all located in the `orgmust extend the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/RulePhase.html[RulePhase] class. This is the current list of rule phases:
+Rule phases extend the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/RulePhase.html[RulePhase] class in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/package-frame.html[org.jboss.windup.config.phase] package. This is the current list of rule phases:
 
-
-*   ArchiveExtractionPhase
-    ArchiveMetadataExtractionPhase
-    ClassifyFileTypesPhase
+* http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ArchiveExtractionPhase.html[ArchiveExtractionPhase]
+* http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ArchiveMetadataExtractionPhase.html[ArchiveMetadataExtractionPhase]
+* http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ClassifyFileTypesPhase.html[ClassifyFileTypesPhase]
     DecompilationPhase
     DependentPhase
     DiscoverProjectStructurePhase
