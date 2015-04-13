@@ -7,12 +7,9 @@ Windup executes rules sequentially within rule phases. Rule phases provide a way
 
 You can control the phase in which a rule executes by specifying the RulePhase class in the constructor of the rule using the `setPhase(RULE_PHASE.class)` method. 
 
-You can also control the order in which a rule is executed within a phase using `addExcecuteBefore(RULEPROVIDER.class)` or `addExcecuteBefore(RULEPROVIDER.class)` method in the constructor of the rule class.
+You can also control the order in which a rule is executed within a phase in the rule constructor by naming the rule that it should precede or follow in the `addExecuteBefore(RULEPROVIDER.class)` or `addExecuteBefore(RULEPROVIDER.class)` method.
 
 The following is an example of a rule that overrides the rule phase and 
-
-+
-[source,java]
 ----
 public MyCustomRuleProvider()
 {
@@ -31,69 +28,77 @@ By default, rules run in the http://windup.github.io/windup/docs/latest/javadoc/
 This is the current list of rule phases in the order in which they are executed:
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/InitializationPhase.html[InitializationPhase]:: 
+This is the first phase of Windup Execution. Initialization related tasks, such as copying configuration data to the graph, should occur during this phase. 
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DiscoveryPhase.html[DiscoveryPhase]:: 
-This phase is called during resource discovery. Static files are scanned by their basic properties, for example, the name, extension, location, and fully qualified Java class name. Archives are unzipped in this phase. Typically, any rule that only puts data into the graph is executed during this phase.
+This resource discovery phase immediately follows the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/InitializationPhase.html[InitializationPhase]. During this phase, input files are identified by the name, extension, location, and fully qualified Java class names. Typically, any rule that only puts data into the graph is executed during this phase.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ArchiveExtractionPhase.html[ArchiveExtractionPhase]::
+This phase immediately follows the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DiscoveryPhase.html[DiscoveryPhase]. During this phase, input files such and EARs, WARs, JARs, and other zipped files are unzipped during this phase.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ArchiveMetadataExtractionPhase.html[ArchiveMetadataExtractionPhase]::
+This phase occurs immediately after http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ArchiveExtractionPhase.html[ArchiveExtractionPhase]. It calculates checksums for archives and determines whether the archive is an EAR, WAR, JAR, or some other type of compressed file.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ClassifyFileTypesPhase.html[ClassifyFileTypesPhase]::
+This phase follows the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ArchiveMetadataExtractionPhase.html[ArchiveMetadataExtractionPhase]. During this phase, files are scanned and metadata is created for them.For example, this phase may find all of the Java files in an application and mark them as Java, or it may find all of the bash scripts in an input and identify them appropriately. 
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DiscoverProjectStructurePhase.html[DiscoverProjectStructurePhase]::
+This phase, which follows http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ClassifyFileTypesPhase.html[ClassifyFileTypesPhase], identifies the project structure of the input application. This includes identification of project files, any subprojects, and the type of project, for example Maven or Ant.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DecompilationPhase.html[DecompilationPhase]::
+This phase follows the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DiscoverProjectStructurePhase.html[DiscoverProjectStructurePhase]. This phase is responsible for identifying and decompiling classes included in the input application.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/InitialAnalysisPhase.html[InitialAnalysisPhase]::
-This phase is called to perform a basic analysis of the files content.
-It extracts all method names from class files, extracts metadata, such
-as the XML namespace and root element, from XML files.
+This phase follows the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DecompilationPhase.html[DecompilationPhase] and is called to perform a basic analysis of file content.
+It extracts all method names from class files and extracts metadata, such as the XML namespace and root element, from XML files.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/MigrationRulesPhase.html[MigrationRulesPhase]::
-This phase is the default phase for all rules unless it is specifically overridden. 
-During this phase, migration rules attach data to the graph associated with migration. 
-This could include hints to migrators for manual migration, automated migration of schemas or source segments, blacklists to indicate vendor specific APIs.
+This phase, which follows the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/InitialAnalysisPhase.html[InitialAnalysisPhase], is the default phase for all rules unless it is specifically overridden. During this phase, migration rules attach data to the graph associated with migration. This can include hints to migrators for manual migration, automated migration of schemas or source segments, blacklists to indicate vendor specific APIs.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostMigrationRulesPhase.html[PostMigrationRulesPhase]::
+This phase occurs immediately after MigrationRulesPhase. This can be used to execute a rule that must follow all other migration rules. The primary use case at the moment involves unit tests. 
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PreReportGenerationPhase.html[PreReportGenerationPhase]::
+This phase occurs after the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostMigrationRulesPhase.html[PostMigrationRulesPhase] and immediately before the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ReportGenerationPhase.html[ReportGenerationPhase]. It can be used for initialization tasks that will be needed by all reports during that phase.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ReportGenerationPhase.html[ReportGenerationPhase]::
-During this phase, reporting visitors produce report data in the graph
-that will later be used by the report rendering phase.
+During this phase, reporting visitors produce report data in the graph that is used later by the report rendering phase.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostReportGenerationPhase.html[PostReportGenerationPhase]::
+This phase occurs immediately after the main tasks of report generation. It can be used to generate reports that need data from all of the previously generated reports.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ReportRenderingPhase.html[ReportRenderingPhase]::
 This is the phase that renders the report.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostReportRenderingPhase.html[PostReportRenderingPhase]::
+This phase occurs immediately after reports have been rendered. It can be used to render any reports that need to execute last. One possible use is to render all the entire contents of the graph itself. 
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/FinalizePhase.html[FinalizePhase]::
-This phase is called to clean up resources and close streams.
+This phase is called to clean up resources and close streams. This phase occurs at the end of execution. Rules in this phase are responsible for any cleanup of resources and closing any streams that may have been opened. 
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostFinalizePhase.html[PostFinalizePhase]::
-Rule processing is complete.
+This occurs immediately after the FinalizePhase. This is an ideal place to put Rules that would like to be the absolute last things to fire, for example reporting on the execution time of previous rules or reporting on all of the rules that have executed and which AbstractRuleProviders executed them.
+
 
 
 The following phase can occur during any phase in the execution cycle.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DependentPhase.html[DependentPhase]:: 
+This phase can occur during any phase of the execution lifecycle. Its execution order is defined by the the values it returns from `AbstractRuleProvider#getExecuteAfter()` and `AbstractRuleProvider#getExecuteBefore()` methods.
 
+==== Rule Execution Order
 
-==== Rule Ordering
-
-A rule may specify that one or more rules must be executed before it is
+Within a rule phase, a rule may specify that one or more rules must be executed before it is
 run. In this case, all named rules will be fired in the order specified
 before executing the the current rule.
 
 [source,java]
 ----
-@Override
-public List<Class<? extends AbstractRuleProvider>> getExecuteBefore()
+public MyCustomRuleProvider()
 {
-   return asClassList(RuleToFireBefore.class);
+    super(MetadataBuilder.forProvider(MyCustomRuleProvider.class)
+                .setPhase(DiscoveryPhase.class)
+                .addExecuteAfter(MyOtherRuleProvider.class));
 }
 ----
 
@@ -103,10 +108,11 @@ specified after executing the the current rule.
 
 [source,java]
 ----
-@Override
-public List<Class<? extends AbstractRuleProvider>> getExecuteAfter()
+public MyCustomRuleProvider()
 {
-    return asClassList(RuleToFireAfter.class);
+    super(MetadataBuilder.forProvider(MyCustomRuleProvider.class)
+                .setPhase(DiscoveryPhase.class)
+                .addExecuteAfter(MyOtherRuleProvider.class));
 }
 ----
 
