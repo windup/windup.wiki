@@ -10,7 +10,6 @@ You can control the phase in which a rule executes by specifying the RulePhase c
 You can also control the order in which a rule is executed within a phase by specifying another rule in the `addExecuteBefore(RULEPROVIDER.class)` or `addExecuteBefore(RULEPROVIDER.class)` method in the constructor of the rule class.
 
 The following is an example of a rule that overrides the rule phase and 
-
 +
 [source,java]
 ----
