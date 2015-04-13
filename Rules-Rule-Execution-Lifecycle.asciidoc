@@ -3,11 +3,9 @@
 
 ==== Rule Lifecycle
 
-Windup executes rules sequentially within rule phases. Rule phases provide a way for rule authors to specify and control in which phase of the rule lifecycle the rule should execute. 
+Windup executes rules sequentially within rule phases. Rule phases provide a way for rule authors to specify and control in which phase of the rule lifecycle the rule should execute, using `setPhase(RulePhase)` method in the constructor of the rule.
 
-You can control the phase in which a rule executes by specifying the RulePhase class in the constructor of the rule using the `setPhase(RulePhase)` method. 
-
-You can also control the order in which a rule is executed within a phase in the rule constructor by naming the rule that it should precede or follow in the `addExecuteBefore(RuleProvider)` or `addExecuteAfter(RuleProvider)` method.
+More fine-grained control over the order of rule execution within a phase is done using the `addExecuteBefore(RuleProvider)` and `addExecuteAfter(RuleProvider)` methods int the rule constructor, specifying which rules should precede or follow.
 
 The following is an example of a rule that overrides the rule phase and 
 ----
