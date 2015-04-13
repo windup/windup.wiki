@@ -37,7 +37,7 @@ public class MyCustomRuleProvider {
 
 For more information about what can be specified in the `@RuleMetadata` annotation, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/metadata/RuleMetadata.html[RuleMetadata] JavaDoc.
 
-For more information about RuleProvider constructor MetadataBuilder methods, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/metadata/MetadataBuilder.html[MetaDataBuilder] JavaDoc.
+For more information about RuleProvider constructor MetadataBuilder methods, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/metadata/MetadataBuilder.html[MetadataBuilder] JavaDoc.
 
 ==== Rule Phases
 
