@@ -31,7 +31,12 @@ Rule phases extend the http://windup.github.io/windup/docs/latest/javadoc/org/jb
 
 By default, rules run in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/MigrationRulesPhase.html[MigrationRulesPhase].  However, a rule may require certain processing or actions to occur before it executes, such as the extraction of archives and scanning of java or XML files, so a rule can specify that it is run during another phase in the process. Use the setPhase() method in the rule constructor to override the rule phase for the rule.
 
-This is the current list of rule phases in the order in which they are executed:
+
+http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DependentPhase.html[DependentPhase]:: 
+A special phase. Execution order of the rules with this phase is driven by `@RuleMetadata(after = ..., before = ...)`, resp. to what is set by `addExecuteAfter()` and `addExecuteBefore()` methods in the constructor.
+
+
+This is the list of rule phases in the order in which they are executed:
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/InitializationPhase.html[InitializationPhase]:: 
 This is the first phase of Windup Execution. Initialization related tasks, such as copying configuration data to the graph, should occur during this phase. 
@@ -85,12 +90,6 @@ This phase is called to clean up resources and close streams. This phase occurs 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostFinalizePhase.html[PostFinalizePhase]::
 This occurs immediately after the FinalizePhase. This is an ideal place to put Rules that would like to be the absolute last things to fire, for example reporting on the execution time of previous rules or reporting on all of the rules that have executed and which AbstractRuleProviders executed them.
 
-
-
-The following phase can occur during any phase in the execution cycle.
-
-http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DependentPhase.html[DependentPhase]:: 
-This phase can occur during any phase of the execution lifecycle. Its execution order is defined by the the values it returns from `AbstractRuleProvider#getExecuteAfter()` and `AbstractRuleProvider#getExecuteBefore()` methods.
 
 ==== Rule Execution Order
 
