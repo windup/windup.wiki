@@ -107,33 +107,37 @@ This occurs immediately after the FinalizePhase. This is an ideal place to put R
 
 ==== Rule Execution Order
 
+
 Within a rule phase, a rule may specify that one or more rules must be executed before it is
-run. In this case, all named rules will be fired in the order specified before executing the the current rule.
+run. When specified, all named rules will be fired in the order specified before executing the the current rule. A rule may also specify that one or more rules must be executed after it is run. In this case, all named rules will be fired in the order specified after executing the the current rule.
 
+You can using annotations or constructor methods to name one or more `RuleProvider` classes or one or more rule IDs when specifying execution order. 
 
-[source,java]
-----
-public MyCustomRuleProvider()
-{
-    super(MetadataBuilder.forProvider(MyCustomRuleProvider.class)
-                .setPhase(DiscoveryPhase.class)
-                .addExecuteAfter(MyOtherRuleProvider.class));
-}
-----
-
-A rule may also specify that one or more rules must be executed after it
-is run. In this case, all named rules will be fired in the order
-specified after executing the the current rule.
+The following is an example using annotations.
 
 [source,java]
 ----
-public MyCustomRuleProvider()
+@RuleMetadata(id = "MyCustomRuleProvider",
+            phase = DependentPhase.class,
+            after = { MyFirstRuleProvider.class, MySecondRuleProvider.class },
+            before = { MyFinalRuleProvider1.class })
+public class MyCustomRuleProvider extends AbstractRuleProvider
+{
+----
+
+The following example provides the same results using constructor methods.
+
+[source,java]
+----
+public MyCustomRuleProvider extends AbstractRuleProvider
 {
     super(MetadataBuilder.forProvider(MyCustomRuleProvider.class)
                 .setPhase(DiscoveryPhase.class)
-                .addExecuteAfter(MyOtherRuleProvider.class));
+                .addExecuteAfter({ MyFirstRuleProvider.class, MySecondRuleProvider.class }),
+                .addExecuteBefore({MyLastRuleProvider.class}));
 }
 ----
+
 
 ==== Additional Information
 
