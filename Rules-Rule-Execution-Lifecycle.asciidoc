@@ -5,9 +5,9 @@
 
 Windup executes rules sequentially within rule phases. Rule phases provide a way for rule authors to specify and control in which phase of the rule lifecycle the rule should execute. 
 
-You can control the phase in which a rule executes by specifying the RulePhase class in the constructor of the rule using the `setPhase(RULE_PHASE.class)` method. 
+You can control the phase in which a rule executes by specifying the RulePhase class in the constructor of the rule using the `setPhase(RulePhase)` method. 
 
-You can also control the order in which a rule is executed within a phase in the rule constructor by naming the rule that it should precede or follow in the `addExecuteBefore(RULEPROVIDER.class)` or `addExecuteBefore(RULEPROVIDER.class)` method.
+You can also control the order in which a rule is executed within a phase in the rule constructor by naming the rule that it should precede or follow in the `addExecuteBefore(RuleProvider)` or `addExecuteAfter(RuleProvider)` method.
 
 The following is an example of a rule that overrides the rule phase and 
 ----
@@ -89,8 +89,10 @@ This phase can occur during any phase of the execution lifecycle. Its execution 
 ==== Rule Execution Order
 
 Within a rule phase, a rule may specify that one or more rules must be executed before it is
-run. In this case, all named rules will be fired in the order specified
-before executing the the current rule.
+run. In this case, all named rules will be fired in the order specified before executing the the current rule.
+
+Thi
+In the constructor, specify the addExecuteAfter
 
 [source,java]
 ----
