@@ -3,11 +3,19 @@
 
 ==== Rule Lifecycle
 
-Windup executes rules sequentially within rule phases. Rule phases provide a way for rule authors to control in which phase of the rule lifecycle the rule should execute, using the `@RuleMetadata(phase = ...)` annotation, or the `setPhase(RulePhase)` method in the constructor of the rule.
+Windup executes rules sequentially within rule phases. Rule phases provide a way for rule authors to control the rule lifecycle by specifying the phase in which the rule should execute. You can do this in one of the following ways.
 
-More fine-grained control over the order of rule execution within a phase is done using the `@RuleMetadata(after = ..., before = ...)` annotation, or the `addExecuteBefore(RuleProvider)` and `addExecuteAfter(RuleProvider)` methods in the rule constructor, specifying which rules should precede or follow.
+* Add the `@RuleMetadata(phase = RulePhase)` annotation to the rule.
+* Use the `setPhase(RulePhase)` method in the constructor of the rule.
 
-The following is an example of a rule that overrides the rule phase and sets the ordering.
+You can provide more fine-grained control over the order of rule execution within a phase by specifying other rules that should be run before or after the rule. This is done in one of the following ways.
+
+* Add the `@RuleMetadata(after = ..., before = ...)` annotation to the rule.
+* Use the `addExecuteBefore(RuleProvider)` or `addExecuteAfter(RuleProvider)` methods in the constructor, specifying the rules that should precede or follow this rule.
+
+The following is an example of a rule that overrides the rule phase and sets the ordering using the `@RuleMetaData` annotation.
+
+[source,java]
 ----
 @RuleMetadata(phase = DiscoveryPhase.class, after = MyOtherRuleProvider.class)
 public class MyCustomRuleProvider {
@@ -15,7 +23,9 @@ public class MyCustomRuleProvider {
 }
 ----
 
-This does the same:
+The following is an example that provides the same result using methods the constructor.
+
+[source,java]
 ----
 public class MyCustomRuleProvider {
     public MyCustomRuleProvider() {
@@ -24,6 +34,10 @@ public class MyCustomRuleProvider {
             .addExecuteBefore(MyOtherRuleProvider.class));
     }
 ----
+
+For more information about what can be specified in the `@RuleMetadata` annotation, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/metadata/RuleMetadata.html[RuleMetadata] JavaDoc.
+
+For more information about RuleProvider constructor MetadataBuilder methods, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/metadata/MetadataBuilder.html[MetaDataBuilder] JavaDoc.
 
 ==== Rule Phases
 
