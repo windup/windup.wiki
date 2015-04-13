@@ -1,299 +1,145 @@
-[[Rules-Create-a-Basic-Java-based-Rule-Add-on]]
-=== Create a Basic Java-based Rule Add-on
+[[Rules-Rule-Execution-Lifecycle]]
+=== Rule Execution Lifecycle
 
-You can create a rule using Java or XML. This topic describes how to create a rule add-on using Java.
+==== Rule Lifecycle
 
-==== Prerequisites
+Windup executes rules sequentially within rule phases. Rule phases provide a way for stating the order of execution of rules within Windup. By default, rules run in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/MigrationRulesPhase.html[MigrationRulesPhase]. However, a rule can specify that it is run during another phase in the process, for example, while processing the input files during the the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DiscoveryPhase.html[DiscoveryPhase]. 
 
-* You must link:Install-Windup[Install Windup]. 
-* Be sure you link:Install-and-Configure-Maven[Install and Configure Maven].
-* Before you begin, may want also want to be familiar with the following documentation:
-** Windup rules are based on the ocpsoft *rewrite* project. You can find more information about ocpsoft *rewrite* here: http://ocpsoft.org/rewrite/
-** The JavaDoc for the Windup API is located here: http://windup.github.io/windup/docs/javadoc/latest/
+For a graphical overview of rule processing, see
+https://docs.google.com/drawings/d/1IMnds3Qu8Wwcf7_mr7NJ9a3YgtcGJ7dejl09EhWl7Vc/edit[this
+diagram].
 
-Working examples of Java-based rules can be found in the https://github.com/windup/windup-quickstarts[Windup quickstarts] and https://github.com/windup/windup[Windup source code] repositories.
- 
-==== Create the Maven Project
+==== Rule Phases
 
-Create a new Maven Java Project. These instructions will refer to the project folder location with the *replaceable* variable 'RULE_PROJECT_HOME'. Modify the project `pom.xml` file as follows
+Rule phases are all located in the `orgmust extend the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/RulePhase.html[RulePhase] class. This is the current list of rule phases:
 
-1. Add the following properties. Be sure to replace `WINDUP_VERSION` with the current version of Windup, for example: `2.2.0.Final`.
-+
-[source,xml]
-----
-<properties>
-    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <maven.compiler.source>1.7</maven.compiler.source>
-    <maven.compiler.target>1.7</maven.compiler.target>
-    <version.windup>WINDUP_VERSION</version.windup>
-</properties>
-----
 
-2. Add a dependency management section for the Windup BOM. 
-+
-[source,xml]
-----
-<dependencyManagement>
-    <dependencies>
-        <!-- Windup BOM -->
-        <dependency>
-            <groupId>org.jboss.windup</groupId>
-            <artifactId>windup-bom</artifactId>
-            <version>${version.windup}</version>
-            <type>pom</type>
-               <scope>import</scope>
-         </dependency>
-    </dependencies>
-</dependencyManagement>
-----
+*   ArchiveExtractionPhase
+    ArchiveMetadataExtractionPhase
+    ClassifyFileTypesPhase
+    DecompilationPhase
+    DependentPhase
+    DiscoverProjectStructurePhase
+    DiscoveryPhase
+    FinalizePhase
+    InitialAnalysisPhase
+    InitializationPhase
+    MigrationRulesPhase
+    PostFinalizePhase
+    PostMigrationRulesPhase
+    PostReportGenerationPhase
+    PostReportRenderingPhase
+    PreReportGenerationPhase
+    ReportGenerationPhase
+    ReportRenderingPhase
+    RulePhase
 
-3. Add a `<dependencies>` section to include Windup, rulesets, and test dependencies required by your rule add-on. Windup is a Forge/Furnace based application and has a modular design, so the dependencies will vary depending on the Windup APIs used by the rule. For more information on Windup dependencies, see link:Dev-Dependencies[Windup Dependencies]. 
-+
-The following are examples of some dependencies you may need for your rule add-on.
-+
-[source,xml]
-----
-<!-- Windup API dependencies -->
-<dependency>
-    <groupId>org.jboss.windup.graph</groupId>
-    <artifactId>windup-graph</artifactId>
-    <classifier>forge-addon</classifier>
-    <scope>provided</scope>
-</dependency>
-<dependency>
-    <groupId>org.jboss.windup.config</groupId>
-    <artifactId>windup-config</artifactId>
-    <classifier>forge-addon</classifier>
-    <scope>provided</scope>
-</dependency>
-<dependency>
-    <groupId>org.jboss.windup.config</groupId>
-    <artifactId>windup-config-xml</artifactId>
-    <classifier>forge-addon</classifier>
-    <scope>provided</scope>
-</dependency>
-<dependency>
-    <groupId>org.jboss.windup.config</groupId>
-    <artifactId>windup-config-groovy</artifactId>
-    <classifier>forge-addon</classifier>
-    <scope>provided</scope>
-</dependency>
-<dependency>
-    <groupId>org.jboss.windup.utils</groupId>
-    <artifactId>windup-utils</artifactId>
-    <classifier>forge-addon</classifier>
-    <scope>provided</scope>
-</dependency>
-<dependency>
-    <groupId>org.jboss.windup.reporting</groupId>
-    <artifactId>windup-reporting</artifactId>
-    <classifier>forge-addon</classifier>
-    <scope>provided</scope>
-</dependency>
+-------------
+INFO: Loaded [67] org.jboss.windup.config.AbstractRuleProvider [
+org.jboss.windup.config.phase.Implicit
+org.jboss.windup.config.phase.Initialization
+org.jboss.windup.config.phase.Discovery
+org.jboss.windup.config.phase.ArchiveExtraction
+org.jboss.windup.config.phase.ArchiveMetadataExtraction
+org.jboss.windup.config.phase.ClassifyFileTypes
+org.jboss.windup.config.phase.DiscoverProjectStructure
+org.jboss.windup.config.phase.Decompilation
+org.jboss.windup.config.phase.InitialAnalysis
+org.jboss.windup.config.phase.MigrationRules
+org.jboss.windup.config.phase.PostMigrationRules
+org.jboss.windup.config.phase.PreReportGeneration
+org.jboss.windup.config.phase.ReportGeneration
+org.jboss.windup.config.phase.PostReportGeneration
+org.jboss.windup.config.phase.ReportRendering
+org.jboss.windup.config.phase.PostReportRendering
+org.jboss.windup.config.phase.Finalize
+org.jboss.windup.config.phase.PostFinalize
+]
+-------------
 
-<!-- Dependencies on other rulesets -->
-<dependency>
-    <groupId>org.jboss.windup.rules.apps</groupId>
-    <artifactId>windup-rules-java</artifactId>
-    <classifier>forge-addon</classifier>
-    <scope>provided</scope>
-</dependency>
-<dependency>
-    <groupId>org.jboss.windup.rules.apps</groupId>
-    <artifactId>windup-rules-java-ee</artifactId>
-    <classifier>forge-addon</classifier>
-    <scope>provided</scope>
-</dependency>
-<dependency>
-    <groupId>org.jboss.forge.furnace.container</groupId>
-    <artifactId>cdi-api</artifactId>
-    <scope>provided</scope>
-</dependency>
-<dependency>
-    <groupId>org.jboss.forge.furnace.container</groupId>
-    <artifactId>cdi</artifactId>
-    <classifier>forge-addon</classifier>
-    <scope>provided</scope>
-</dependency>
 
-<!-- Test dependencies -->
-<dependency>
-    <groupId>org.jboss.forge.furnace.test</groupId>
-    <artifactId>furnace-test-harness</artifactId>
-    <scope>test</scope>
-</dependency>
-<dependency>
-    <groupId>org.jboss.forge.furnace.test</groupId>
-    <artifactId>arquillian-furnace-classpath</artifactId>
-    <scope>test</scope>
-</dependency>
-<dependency>
-    <groupId>junit</groupId>
-    <artifactId>junit</artifactId>
-    <version>4.11</version>
-    <type>jar</type>
-</dependency>
+By default, a rule runs during the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/RulePhase.html#MIGRATION_RULES[MIGRATION_RULES] phase. However, a
+rule may require certain processing or actions to occur before it
+executes, such as the extraction of archives and scanning of java or XML
+files.
 
-<dependency>
-    <groupId>org.jboss.windup.exec</groupId>
-    <artifactId>windup-exec</artifactId>
-    <classifier>forge-addon</classifier>
-    <scope>test</scope>
-</dependency>
-----
+Rule phases provide a way for rule authors to specify and control in
+which phase of the rule lifecycle the rule should execute. This is done
+by overriding the `RuleProvider.getPhase()` method. The following
+example specifies this rule should execute during the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/RulePhase.html#INITIAL_ANALYSIS[INITIAL_ANALYSIS] rule phase.
 
-4. Add the `<plugins>` section to make it a Forge add-on.
-+
-[source,xml]
-----
-<build>
-    <plugins>
-        <!-- This plugin makes this artifact a Forge add-on. -->
-        <plugin>
-            <artifactId>maven-jar-plugin</artifactId>
-            <executions>
-                <execution>
-                    <id>create-forge-addon</id>
-                    <phase>package</phase>
-                    <goals>
-                        <goal>jar</goal>
-                    </goals>
-                    <configuration>
-                        <classifier>forge-addon</classifier>
-                    </configuration>
-                </execution>
-            </executions>
-        </plugin>
-    </plugins>
-<build>
-----
-
-==== Create the Java RuleProvider Class
-
-. Within your Maven project, create the Java RuleProvider class.
-
-* This class can extend http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/AbstractRuleProvider.html[AbstractRuleProvider] or one of the following helper classes: http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/SingleRuleProvider.html[SingleRuleProvider] or  http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/IteratingRuleProvider.html[IteratingRuleProvider]. 
-* If you prefer not to extend one of these classes, you can implement the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/RuleProvider.html[RuleProvider] interface.
-* It is recommended that you end the name of the class with `RuleProvider`. For example:
-+
-[source,xml]
-----
-public class MyCustomRuleProvider extends AbstractRuleProvider
-{
-}
-----
-
-. Provide a constructor for your rule class. 
-
-* In the constructor, you can create a new http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/metadata/RuleProviderMetadata.html[RuleProviderMetadata] builder instance for thisn RuleProvider type, using the provided parameters and http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/metadata/RulesetMetadata.html[RulesetMetadata]. 
-* By default, rules run in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/MigrationRulesPhase.html[MigrationRulesPhase]. If your rule should run earlier during the initial http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DiscoveryPhase.html[DiscoveryPhase], this can be overridden in the constructor using the `setPhase()` method.
-* Use the `addExecuteAfter()` or `addExecuteBefore()` method to control the order in which the rule is executed, 
-+
-[source,java]
-----
-public MyCustomRuleProvider()
-{
-    super(MetadataBuilder.forProvider(MyCustomRuleProvider.class)
-                .setPhase(DiscoveryPhase.class)
-                .addExecuteBefore(MyOtherRuleProvider.class));
-}
-----
-+
-For more information about rule phases, see link:Rules-Rule-Execution-Lifecycle[Rules Execution Lifecycles].
-. Finally, add rules to the rule provider. Rules are added in the `getConfiguration()` method using the `ConfigurationBuilder.begin().addRule()` code construct. 
-* Java rules consist of _conditions_ and _actions_ and follow the familiar "if/then/else" construct:
-
-    when(condition)
-        perform(action)
-    otherwise
-        perform(action
-
-** Conditions are specified using `.when()`.
-** Actions are performed using `.perform()`.
-* High-level Conditions and Operations
-+
-The following is a specific high-level rule which uses high-level conditions (`JavaClass`) and operations (`Classification`). See the documentation of those conditions and operations for the details.
-+
 [source,java]
 ----
 @Override
-public Configuration getConfiguration(GraphContext context)
-{
-    return ConfigurationBuilder.begin()
-        .addRule()
-        .when(JavaClass.references("weblogic.servlet.annotation.WLServlet").at(TypeReferenceLocation.ANNOTATION)
-        )
-        .perform(
-            Classification.as("WebLogic @WLServlet")
-               .with(Link.to("Java EE 6 @WebServlet", "https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/index.html"))
-               .withEffort(0)
-               .and(Hint.withText("Migrate to Java EE 6 @WebServlet.").withEffort(8))
-        );
+public RulePhase getPhase() {
+    return InitialAnalysis.class;
 }
 ----
-+
-Working examples of Java-based rules can be found in the https://github.com/windup/windup-quickstarts[Windup quickstarts] and https://github.com/windup/windup[Windup source code] repositories.
-* Low-level Conditions and Operations
-+
-As you can see, the conditions and operations above are Java-specific.
-They come with the `Java Basic` ruleset. The list of existing rulesets
-will be part of the project documentation. Each ruleset will be
-accompanied with a documentation for its `Condition`s and `Operation`s
-(and also `Model`s).
-+
-These high-level elements provided by rulesets may cover majority of
-cases, but not all. Then, you will need to dive into the mid-level
-Windup building elements.
-* Mid-level Conditions and Operations
 
-. Create a `beans.xml` file in the project `META-INF/` directory, for example:
-+
+The following is the list of rule phases as defined in the `RulePhase`
+enum class. Note that there are also `PRE_` processing and `POST_`
+processing phases for each of the following rule phases.
+
+http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/RulePhase.html#DISCOVERY[DISCOVERY]::
+This phase is called during resource discovery. Static files are scanned
+by their basic properties, for example, the name, extension, location,
+and fully qualified Java class name. Archives are unzipped in this
+phase. Typically, any rule that only puts data into the graph is
+executed during this phase.
+
+http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/RulePhase.html#INITIAL_ANALYSIS[INITIAL_ANALYSIS]::
+This phase is called to perform a basic analysis of the files content.
+It extracts all method names from class files, extracts metadata, such
+as the XML namespace and root element, from XML files.
+
+http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/RulePhase.html#COMPOSITION[COMPOSITION]::
+This phase is called to perform high-level composition operations on the
+graph. For example, it may link items found in XML files to the related
+Java classes or references to server resources in Java classes.
+
+http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/RulePhase.html#MIGRATION_RULES[MIGRATION_RULES]::
+This phase is the default phase for all rules unless overridden. 
+During this phase, migration rules attach data to the graph associated
+with migration. This could include: - Hints to migrators for manual
+migration - Automated migration of schemas or source segments -
+Blacklists to indicate vendor specific APIs.
+
+http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/RulePhase.html#REPORT_GENERATION[REPORT_GENERATION]::
+During this phase, reporting visitors produce report data in the graph
+that will later be used by the report rendering phase.
+
+http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/RulePhase.html#REPORT_RENDERING[REPORT_RENDERING]::
+This is the phase that renders the report.
+
+http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/RulePhase.html#FINALIZE[FINALIZE]::
+This phase is called to clean up resources and close streams.
+
+For more information about rule phases, see the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/config/RulePhase.html[RulePhase Javadoc].
+
+==== Execute Before and Execute After
+
+A rule may specify that one or more rules must be executed before it is
+run. In this case, all named rules will be fired in the order specified
+before executing the the current rule.
+
+[source,java]
 ----
-PROJECT_DIRECTORY/src/main/resources/META-INF/beans.xml
-----
-+
-This file tells CDI to scan your add-on for CDI beans. The file can be empty, but it is a good practice to include the basic schema information.
-+
-----
-<!-- Marker file indicating CDI 1.0 should be enabled -->
-<beans xmlns="http://java.sun.com/xml/ns/javaee"
-   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-   xsi:schemaLocation="
-      http://java.sun.com/xml/ns/javaee 
-      http://java.sun.com/xml/ns/javaee/beans_1_0.xsd">
-</beans>
+@Override
+public List<Class<? extends AbstractRuleProvider>> getExecuteBefore()
+{
+   return asClassList(RuleToFireBefore.class);
+}
 ----
 
-==== Install the Java-based Rule Add-on
+A rule may also specify that one or more rules must be executed after it
+is run. In this case, all named rules will be fired in the order
+specified after executing the the current rule.
 
-The easiest and fastest way to build the rule add-on, install it into the local Maven repository, and install it into Windup as a rule add-on is to use the Windup `addon-build-and-install` command.
-
-* If you have not started Windup, follow the instructions to link:Execute-Windup[Execute Windup].
-* At the Windup console prompt, enter the `addon-build-and-install` command:
-
-        addon-build-and-install --projectRoot RULE_PROJECT_HOME
-
-* You should see the following result.
-
-        ***SUCCESS*** Addon MyCustomRuleProvider:::2.0.0.VERSION was installed successfully.
-
-==== Test the Java-based Rule Add-on
-
-Test the Java-based rule add-on against your application file by running the `windup-migrate-app` command in the Windup console prompt.
-
-The command uses this syntax:
-
-    windup-migrate-app [--sourceMode true] --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
-
-You should see the following result:
-
-    ***SUCCESS*** Windup report created: QUICKSTART_HOME/windup-reports-java/index.html
-
-For more information and examples of how to run Windup, see: link:Execute-Windup[Execute Windup] 
-
-==== Review the Output Report
-
-1. Open OUTPUT_REPORT_DIRECTORY /index.html file in a browser.
-2. You are presented with an Overview page containing the application profiles.
-3. Click on the application link to review the detail page. Check to be sure the warning messages, links, and story points match what you expect to see.
-
+[source,java]
+----
+@Override
+public List<Class<? extends AbstractRuleProvider>> getExecuteAfter()
+{
+    return asClassList(RuleToFireAfter.class);
+}
+----
