@@ -108,8 +108,8 @@ This occurs immediately after the FinalizePhase. This is an ideal place to put R
 ==== Rule Execution Order
 
 
-Within a rule phase, a rule may specify that one or more rules must be executed before it is
-run. When specified, all named rules will be fired in the order specified before executing the the current rule. A rule may also specify that one or more rules must be executed after it is run. In this case, all named rules will be fired in the order specified after executing the the current rule.
+Within a rule phase, a rule may specify that one or more rules must be executed before it this rule is
+run. All named rules will be fired in the order specified before executing the the current rule. A rule may also specify that one or more rules must be executed after it is run. In this case, all named rules will be fired in the order specified after executing the the current rule.
 
 You can using annotations or constructor methods to name one or more `RuleProvider` classes or one or more rule IDs when specifying execution order. 
 
