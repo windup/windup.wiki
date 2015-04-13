@@ -3,18 +3,26 @@
 
 ==== Rule Lifecycle
 
-Windup executes rules sequentially within rule phases. Rule phases provide a way for rule authors to specify and control in which phase of the rule lifecycle the rule should execute, using `setPhase(RulePhase)` method in the constructor of the rule.
+Windup executes rules sequentially within rule phases. Rule phases provide a way for rule authors to specify and control in which phase of the rule lifecycle the rule should execute, using the `@RuleMetadata(phase = ...)` annotation, or the `setPhase(RulePhase)` method in the constructor of the rule.
 
-More fine-grained control over the order of rule execution within a phase is done using the `addExecuteBefore(RuleProvider)` and `addExecuteAfter(RuleProvider)` methods int the rule constructor, specifying which rules should precede or follow.
+More fine-grained control over the order of rule execution within a phase is done using the `@RuleMetadata(after = ..., before = ...)` annotation, or the `addExecuteBefore(RuleProvider)` and `addExecuteAfter(RuleProvider)` methods in the rule constructor, specifying which rules should precede or follow.
 
-The following is an example of a rule that overrides the rule phase and 
+The following is an example of a rule that overrides the rule phase and sets the ordering.
 ----
-public MyCustomRuleProvider()
-{
-    super(MetadataBuilder.forProvider(MyCustomRuleProvider.class)
-                .setPhase(DiscoveryPhase.class)
-                .addExecuteBefore(MyOtherRuleProvider.class));
+@RuleMetadata(phase = DiscoveryPhase.class, after = MyOtherRuleProvider.class)
+public class MyCustomRuleProvider {
+    ...
 }
+----
+
+This does the same:
+----
+public class MyCustomRuleProvider {
+    public MyCustomRuleProvider() {
+        super(MetadataBuilder.forProvider(MyCustomRuleProvider.class)
+            .setPhase(DiscoveryPhase.class)
+            .addExecuteBefore(MyOtherRuleProvider.class));
+    }
 ----
 
 ==== Rule Phases
