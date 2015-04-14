@@ -274,9 +274,9 @@ The easiest and fastest way to build the rule add-on, install it into the local 
 
         addon-build-and-install --projectRoot RULE_PROJECT_HOME
 
-* You should see the following result.
+* You should see a result similar to the following.
 
-        ***SUCCESS*** Addon MyCustomRuleProvider:::2.0.0.VERSION was installed successfully.
+        ***SUCCESS*** Addon MyCustomRuleProvider:::2.2.0.Final was installed successfully.
 
 ==== Test the Java-based Rule Add-on
 
