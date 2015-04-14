@@ -8,7 +8,7 @@
 
 ==== Windup JavaDoc
 
-Instructions to build the Windup JavaDoc are located here: link:Dev-Create-Windup-JavaDoc
+Instructions to build the Windup JavaDoc are located here: link:Dev-Create-Windup-JavaDoc[Create Windup JavaDoc].
 
 ==== Product Documentation  
 
