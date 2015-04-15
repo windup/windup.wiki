@@ -2,12 +2,12 @@
 === Windup Core Development Guide
 
 This guide is for developers who plan to contribute source code updates
-or core rule add-ons to the Windup 2.0 project.
+or core rule add-ons to the Windup 2 project.
 
 ==== Overview
 
 * link:What-is-Windup[What is Windup]?
-* link:Features-of-Windup-2.0[Features of Windup 2.0]
+* link:Features-of-Windup-2[Features of Windup 2]
 * link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable]
 
 ==== Get Started
