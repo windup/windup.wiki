@@ -51,7 +51,7 @@ Using Windup at WINDUP_HOME
 
 JBoss Windup, version [ 2.2.0.Final ] - JBoss, by Red Hat, Inc. [ http://windup.jboss.org ]
 
-[windup-distribution-2.0.0.Final]$ 
+[windup-distribution-2.2.0.Final]$ 
 ---------------------------------------------------------------------------
 
 ==== Run Windup
