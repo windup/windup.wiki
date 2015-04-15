@@ -2,12 +2,12 @@
 === Rules Development Guide
 
 This guide is for engineers, consultants, or others who plan to create
-rules for Windup 2.0.
+rules for Windup 2.
 
 ==== General Windup Information
 
 * link:What-is-Windup[What is Windup?]
-* link:Features-of-Windup-2.0[Features of Windup 2.0]
+* link:Features-of-Windup-2[Features of Windup 2]
 * link:Get-Involved[Get Involved]
 * link:Report-Issues-with-Windup[Report Issues with Windup]
 * link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable]
