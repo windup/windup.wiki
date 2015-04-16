@@ -1,56 +1,15 @@
-[[Rules-Rule-Execution-Lifecycle]]
-=== Rule Execution Lifecycle
+[[Rule-Execution-Overview]]
+=== Rule Execution Overview
 
 ==== Rule Lifecycle
 
-Windup executes rules sequentially within rule phases. Rule phases provide a way for rule authors to control the rule lifecycle by specifying the phase in which the rule should execute. You can do this in one of the following ways.
+Rule phases provide a way for rule authors to control the rule lifecycle by specifying the phase in which the rule should execute. Windup executes rules sequentially within rule phases, however, the order of rule execution within a phase can be controlled by specifying other rules that should be run before or after the rule. 
 
-* Add the `@RuleMetadata(phase = RulePhase)` annotation to the rule.
-* Use the `setPhase(RulePhase)` method in the constructor of the rule.
-
-You can provide more fine-grained control over the order of rule execution within a phase by specifying other rules that should be run before or after the rule. This is done in one of the following ways.
-
-* Add the `@RuleMetadata(after = ..., before = ...)` annotation to the rule.
-* Use the `addExecuteBefore(RuleProvider)` or `addExecuteAfter(RuleProvider)` methods in the constructor, specifying the rules that should precede or follow this rule.
-
-The following is an example of a rule that overrides the rule phase and sets the ordering using the `@RuleMetaData` annotation.
-
-[source,java]
-----
-@RuleMetadata(phase = DiscoveryPhase.class, after = MyOtherRuleProvider.class)
-public class MyCustomRuleProvider {
-    ...
-}
-----
-
-The following is an example that provides the same result using methods the constructor.
-
-[source,java]
-----
-public class MyCustomRuleProvider {
-    public MyCustomRuleProvider() {
-        super(MetadataBuilder.forProvider(MyCustomRuleProvider.class)
-            .setPhase(DiscoveryPhase.class)
-            .addExecuteBefore(MyOtherRuleProvider.class));
-    }
-----
-
-For more information about what can be specified in the `@RuleMetadata` annotation, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/metadata/RuleMetadata.html[RuleMetadata] JavaDoc.
-
-For more information about RuleProvider constructor MetadataBuilder methods, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/metadata/MetadataBuilder.html[MetaDataBuilder] JavaDoc.
+By default, rules run in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/MigrationRulesPhase.html[MigrationRulesPhase].  However, a rule may require certain processing or actions to occur before it executes, such as the extraction of archives and scanning of java or XML files, so a rule can specify that it is run during another phase in the process. 
 
 ==== Rule Phases
 
-Rule phases extend the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/RulePhase.html[RulePhase] abstract class and currently all are located in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/package-frame.html[org.jboss.windup.config.phase] package. 
-
-By default, rules run in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/MigrationRulesPhase.html[MigrationRulesPhase].  However, a rule may require certain processing or actions to occur before it executes, such as the extraction of archives and scanning of java or XML files, so a rule can specify that it is run during another phase in the process. Use the setPhase() method in the rule constructor to override the rule phase for the rule.
-
-
-http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DependentPhase.html[DependentPhase]:: 
-A special phase. Execution order of the rules with this phase is driven by `@RuleMetadata(after = ..., before = ...)`, resp. to what is set by `addExecuteAfter()` and `addExecuteBefore()` methods in the constructor.
-
-
-This is the list of regular rule phases in the order in which they are executed:
+The following is the list of rule phases in the order in which they are executed:
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/InitializationPhase.html[InitializationPhase]:: 
 This is the first phase of Windup Execution. Initialization related tasks, such as copying configuration data to the graph, should occur during this phase. 
@@ -81,7 +40,7 @@ http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase
 This phase, which follows the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/InitialAnalysisPhase.html[InitialAnalysisPhase], is the default phase for all rules unless it is specifically overridden. During this phase, migration rules attach data to the graph associated with migration. This can include hints to migrators for manual migration, automated migration of schemas or source segments, blacklists to indicate vendor specific APIs.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostMigrationRulesPhase.html[PostMigrationRulesPhase]::
-This phase occurs immediately after MigrationRulesPhase. This can be used to execute a rule that must follow all other migration rules. The primary use case at the moment involves unit tests. 
+This phase occurs immediately after http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/MigrationRulesPhase.html[MigrationRulesPhase]. This phase can be used to execute a rule that must follow all other migration rules. The primary use case at the moment involves unit tests. 
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PreReportGenerationPhase.html[PreReportGenerationPhase]::
 This phase occurs after the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostMigrationRulesPhase.html[PostMigrationRulesPhase] and immediately before the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ReportGenerationPhase.html[ReportGenerationPhase]. It can be used for initialization tasks that will be needed by all reports during that phase.
@@ -104,36 +63,11 @@ This phase is called to clean up resources and close streams. This phase occurs 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostFinalizePhase.html[PostFinalizePhase]::
 This occurs immediately after the FinalizePhase. This is an ideal place to put Rules that would like to be the absolute last things to fire, for example reporting on the execution time of previous rules or reporting on all of the rules that have executed and which AbstractRuleProviders executed them.
 
+There is one additional special phase that is 
 
-==== Rule Execution Order
+http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DependentPhase.html[DependentPhase]:: 
+A special phase. Execution order of the rules with this phase is driven by `@RuleMetadata(after = ..., before = ...)`, resp. to what is set by `addExecuteAfter()` and `addExecuteBefore()` methods in the constructor.
 
-Within a rule phase, a rule may specify that one or more rules must be executed before it is
-run. In this case, all named rules will be fired in the order specified before executing the the current rule.
-
-
-[source,java]
-----
-public MyCustomRuleProvider()
-{
-    super(MetadataBuilder.forProvider(MyCustomRuleProvider.class)
-                .setPhase(DiscoveryPhase.class)
-                .addExecuteAfter(MyOtherRuleProvider.class));
-}
-----
-
-A rule may also specify that one or more rules must be executed after it
-is run. In this case, all named rules will be fired in the order
-specified after executing the the current rule.
-
-[source,java]
-----
-public MyCustomRuleProvider()
-{
-    super(MetadataBuilder.forProvider(MyCustomRuleProvider.class)
-                .setPhase(DiscoveryPhase.class)
-                .addExecuteAfter(MyOtherRuleProvider.class));
-}
-----
 
 ==== Additional Information
 
