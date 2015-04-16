@@ -23,8 +23,7 @@ This is done in one of the following ways.
 * Add the `@RuleMetadata(after = PreviousRuleProvider, before = NextRuleProvider)` annotation to the rule.
 * Use the `addExecuteAfter(NextRuleProvider)` or `addExecuteBefore(PreviousRuleProvider)` methods in the constructor, specifying the rules that should precede or follow this rule.
 
-==== Code Examples
-
+==== Code Example Using the Annotation Method
 
 The following is an example of a rule that overrides the rule phase and sets the ordering using the `@RuleMetaData` annotation.
 
@@ -37,6 +36,8 @@ The following is an example of a rule that overrides the rule phase and sets the
 public class MyCustomRuleProvider extends AbstractRuleProvider
 {
 ----
+
+==== Code Example Using the Constructor Method
 
 
 The following example provides the same results using constructor methods.
