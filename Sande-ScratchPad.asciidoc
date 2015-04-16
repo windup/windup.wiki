@@ -7,7 +7,7 @@ The rule phase and execution order is stored in the associated rule's http://win
 
 For a detailed description of Windup rule phases and the order of their execution, see: link:Rule-Phases[Rule Phases]
 
-==== Set the Rule Phase
+==== Set the Rule Execution Phase 
 
 You can set the phase in which the rule executes in one of the following ways. 
 
