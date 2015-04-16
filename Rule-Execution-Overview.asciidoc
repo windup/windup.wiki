@@ -40,7 +40,7 @@ http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase
 This phase, which follows the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/InitialAnalysisPhase.html[InitialAnalysisPhase], is the default phase for all rules unless it is specifically overridden. During this phase, migration rules attach data to the graph associated with migration. This can include hints to migrators for manual migration, automated migration of schemas or source segments, blacklists to indicate vendor specific APIs.
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostMigrationRulesPhase.html[PostMigrationRulesPhase]::
-This phase occurs immediately after MigrationRulesPhase. This can be used to execute a rule that must follow all other migration rules. The primary use case at the moment involves unit tests. 
+This phase occurs immediately after http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/MigrationRulesPhase.html[MigrationRulesPhase]. This phase can be used to execute a rule that must follow all other migration rules. The primary use case at the moment involves unit tests. 
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PreReportGenerationPhase.html[PreReportGenerationPhase]::
 This phase occurs after the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostMigrationRulesPhase.html[PostMigrationRulesPhase] and immediately before the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/ReportGenerationPhase.html[ReportGenerationPhase]. It can be used for initialization tasks that will be needed by all reports during that phase.
