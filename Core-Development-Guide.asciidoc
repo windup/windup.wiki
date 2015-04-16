@@ -35,6 +35,7 @@ Before you begin to contribute to Windup, take a quick tour to see how to use it
 
 * link:Windup-Processing-Overview.adoc[Windup Processing Overview]
 * link:Rules-Rule-Execution-Lifecycle[Rules Execution Lifecyle]
+* link:Rule-Phases[Rule Phases]
 * link:Rules-Rule-Story-Points[Rule Story Points]
 * link:Rules-Difference-Between-XML-based-and-Java-based-Rules[Difference Between XML-based and Java-based Rules]
 
