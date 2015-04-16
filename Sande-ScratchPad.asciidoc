@@ -9,8 +9,8 @@ By default, rules run in the http://windup.github.io/windup/docs/latest/javadoc/
 
 ==== Rule Phases
 
-The following is the list of rule phases in the order in which they are executed:
-
+* The following is the list of rule phases in the order in which they are executed:
++
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/InitializationPhase.html[InitializationPhase]:: 
 This is the first phase of Windup Execution. Initialization related tasks, such as copying configuration data to the graph, should occur during this phase. 
 
@@ -63,7 +63,7 @@ This phase is called to clean up resources and close streams. This phase occurs 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostFinalizePhase.html[PostFinalizePhase]::
 This occurs immediately after the FinalizePhase. This is an ideal place to put Rules that would like to be the absolute last things to fire, for example reporting on the execution time of previous rules or reporting on all of the rules that have executed and which AbstractRuleProviders executed them.
 
-There is one additional special phase that is 
+* There is one additional special phase that is 
 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DependentPhase.html[DependentPhase]:: 
 A special phase. Execution order of the rules with this phase is driven by `@RuleMetadata(after = ..., before = ...)`, resp. to what is set by `addExecuteAfter()` and `addExecuteBefore()` methods in the constructor.
