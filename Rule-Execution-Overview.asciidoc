@@ -63,6 +63,11 @@ This phase is called to clean up resources and close streams. This phase occurs 
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/PostFinalizePhase.html[PostFinalizePhase]::
 This occurs immediately after the FinalizePhase. This is an ideal place to put Rules that would like to be the absolute last things to fire, for example reporting on the execution time of previous rules or reporting on all of the rules that have executed and which AbstractRuleProviders executed them.
 
+There following is a special phase that can occur during any phase of the execution lifecycle. 
+
+http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/phase/DependentPhase.html[DependentPhase]:: 
+The execution order of the rules within this phase is driven methods in the constructor.
+
 
 ==== Additional Information
 
