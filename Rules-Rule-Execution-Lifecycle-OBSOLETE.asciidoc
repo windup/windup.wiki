@@ -1,5 +1,6 @@
-[[Rules-Rule-Execution-Lifecycle]]
-=== Rule Execution Lifecycle
+[[Rules-Rule-Execution-Lifecycle-OBSOLETE]]
+=== Rule Execution Lifecycle OBSOLETE
+
 
 ==== Rule Lifecycle
 
