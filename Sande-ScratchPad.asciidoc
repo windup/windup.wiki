@@ -1,9 +1,11 @@
 [[Rules-Rule-Execution-Lifecycle]]
 === Rule Execution Lifecycle
 
-Rule phases provide a way for rule authors to control the rule lifecycle by specifying the phase in which the rule should execute. Windup executes rules sequentially within rule phases, however, the order of rule execution within a phase can be controlled by specifying other rules that should be run before or after the rule. The rule phase and execution order information is stored in the associated rule's http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/metadata/RuleMetadata.html[RuleMetadata].
+Rule phases provide a way for rule authors to control the rule lifecycle by specifying the phase in which the rule should execute. Windup executes rules sequentially within rule phases, however, you can also provide more fine-grained control over the order of rule execution within a phase. A rule may specify that one or more rules must be executed before it this rule is run. All named rules will be fired in the order specified before executing the the current rule. A rule may also specify that one or more rules must be executed after it is run. In this case, all named rules will be fired in the order specified after executing the the current rule.
 
-For a detailed description of Windup rule phases and the order of their execution, see link:Rule-Phases[Rule Phases]
+The rule phase and execution order is stored in the associated rule's http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/metadata/RuleMetadata.html[RuleMetadata].
+
+For a detailed description of Windup rule phases and the order of their execution, see: link:Rule-Phases[Rule Phases]
 
 ==== Set the Rule Phase
 
@@ -56,8 +58,6 @@ For more information about what can be specified in the `@RuleMetadata` annotati
 
 For more information about RuleProvider constructor MetadataBuilder methods, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/metadata/MetadataBuilder.html[MetadataBuilder] JavaDoc.
 
-
-
-For a graphical overview of rule processing, see
+//For a graphical overview of rule processing, see
 https://docs.google.com/drawings/d/1IMnds3Qu8Wwcf7_mr7NJ9a3YgtcGJ7dejl09EhWl7Vc/edit[this
 diagram].
