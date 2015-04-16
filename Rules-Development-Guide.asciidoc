@@ -29,6 +29,7 @@ If you plan to create Java-based rule add-ons, you must also do the following.
 
 * link:Windup-Processing-Overview[Windup Processing Overview]
 * link:Rules-Rule-Execution-Lifecycle[Rule Execution Lifecycle]
+* link:Rule-Phases[Rule Phases]
 * link:Rules-Rule-Story-Points[Rule Story Points]
 * link:Rules-Difference-Between-XML-based-and-Java-based-Rules[
 Difference Between XML-based and Java-based Rules]
