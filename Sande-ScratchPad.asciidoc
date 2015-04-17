@@ -3,11 +3,11 @@
 
 .DRAFT
 
-The `windup.jboss.org` web site is hosted by Red Hat / JBoss.org
+The http://windup.jboss.org[windup.jboss.org] web site is hosted by Red Hat / JBoss.org
 
 ==== Get the Source Code
 
-The source code for the `windup.jboss.org` web site is currently located at https://github.com/windup/windup.jboss.org.
+The source code for http://windup.jboss.org[windup.jboss.org] is currently located at https://github.com/windup/windup.jboss.org.
 
 . https://github.com/windup/windup.jboss.org./fork[Fork] the windup.jboss.org project. This creates the `windup.jboss.org` project in your own Git with the default remote name 'origin'.
 . Clone your fork. This creates and populates a `windup.jboss.org` directory in your local file system.
@@ -23,7 +23,7 @@ git remote add -f upstream git@github.com:windup/windup.jboss.org.git
 
 ==== Request Write Access to the Web Site Remote Server 
 
-The `windup.jboss.org` web site is hosted on the `filemgmt.jboss.org` remote server. Follow these steps to request write access.
+The http://windup.jboss.org[windup.jboss.org] web site is hosted on the `filemgmt.jboss.org` remote server. Follow these steps to request write access.
 
 . Send an email to eng-ops@redhat.com requesting write access to `filemgmt.jboss.org` for `windup.jboss.org`.
 . Attach your ssh public key to the email request.
