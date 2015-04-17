@@ -11,12 +11,9 @@ Windup 2 to migrate Java applications or other components.
 
 * link:What-is-Windup[What is Windup?]
 * link:Features-of-Windup-2[Features of Windup 2]
-* link:Windup-Processing-Overview[Windup Processing Overview]
-* link:Get-Involved[Get Involved]
-* link:Report-Issues-with-Windup[Report Issues with Windup]
 * link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable]
 
-==== Run Windup
+==== Get Started
 
 * link:Install-Windup[Install Windup]
 * link:Execute-Windup[Execute Windup]
@@ -25,7 +22,15 @@ Windup 2 to migrate Java applications or other components.
 ==== Additional Resources
 
 * link:Review-the-Windup-Quickstarts[Review the Windup Quickstarts]
+* link:Get-Involved[Get Involved]
 * link:Known-Issues[Known Issues] 
-* link:Glossary[Glossary of Terms]
+* link:Report-Issues-with-Windup[Report Issues with Windup]
+
+==== Appendix
+
+* link:Glossary[Glossary of Terms Used in Windup]
+* link:Windup-Processing-Overview[Windup Processing Overview]
 * link:Windup-Architectural-Components[Windup Architectural Components]
+* link:Rule-Phases[Rule Phases]
+* link:Rule-Story-Points[Rule Story Points]
 
