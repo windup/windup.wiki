@@ -86,7 +86,7 @@ Before you begin to contribute to Windup, take a quick tour to see how to use it
 * link:Ruleset-XML[XML Ruleset]
 * link:Rules-Windup-Models[Windup Models]
 * link:Rules-Create-Java-Queries[Create Java Queries]
-* link:Rules-Rules-Metadata[Rules Metadata]
+* link:Rule-Metadata[Rule Metadata]
 * link:Rules-Rules-Operations[Rules Operations]
 ** link:Rules-Ops-Reporting-Classification[Rules Ops: Reporting: Classification]
 ** link:Rules-Ops-Reporting-Hint[Rules Ops: Reporting: Hint]
