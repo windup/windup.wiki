@@ -9,6 +9,23 @@ This is something the EAP team (Eduardo Martins) works on now.
 
 Ondra suggested generic CLI commands migration rules like this:
 
+```
+<transition>
+     <from command="/subsystem=logging/logger=org.jboss.as:add">
+            <param name="level" equals="EVERYTHING">
+     </from>
+     <to command="/subsystem=logging/logger=org.jboss.as:add">
+            <param name="level" equals="ALL">
+     </to>
+     <from command="/subsystem=logging/logger=org.jboss.as:add">
+            <param name="level" equals="NOTHING">
+     </from>
+     <to command="/subsystem=logging/logger=org.jboss.as:add">
+            <param name="level" equals="NONE">
+     </to>
+     <hint>The add operation now doesn't support EVERYTHING and NOTHING, the value ${level} needs to be changed to either "ALL" or "NONE"</hint>
+</transition>
+```
 
 
 
