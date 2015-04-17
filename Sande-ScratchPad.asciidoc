@@ -21,18 +21,19 @@ git clone https://github.com/<your-username>/windup.git
 git remote add -f upstream git@github.com:windup/windup.jboss.org.git
 --------------------------------------------------------
 
-==== Request Write Access to the Web Site
+==== Request Write Access to the Web Site Remote Server 
 
-. Send an email to eng-ops@redhat.com
-* Request write access to filemgmt.jboss.org to update windup.jboss.org.
-* Attach your ssh public key to the email request.
+The `windup.jboss.org` web site is hosted on the `filemgmt.jboss.org` remote server. Follow these steps to request write access.
+
+. Send an email to eng-ops@redhat.com requesting write access to `filemgmt.jboss.org`.
+. Attach your ssh public key to the email request.
 . When you receive confirmation, you can test access in a terminal with the following command. If you are prompted for a password, you do not have proper access.
 +
 --------
 sftp windup@filemgmt.jboss.org
 --------
 
-==== Push Updates to the Web Site
+==== Push Updates to the Web Site Remote Server
 
 . Log into the remote server and navigate to www_htdocs/windup/
 +
@@ -67,5 +68,4 @@ windup.js                                        100% 1316     1.3KB/s   00:00
 * https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/6/html-single/Deployment_Guide/index.html#s2-ssh-clients-sftp
 * http://www.tecmint.com/sftp-command-examples/
 * https://docs.oracle.com/cd/E26502_01/html/E29001/remotehowtoaccess-14.html
-
 
