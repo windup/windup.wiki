@@ -7,7 +7,7 @@ The `windup.jboss.org` web site is hosted by Red Hat / JBoss.org
 
 ==== Get the Source
 
-The source code for `windup.jboss.org` is currently located at https://github.com/windup/windup.jboss.org.
+The source code for the `windup.jboss.org` web site is currently located at https://github.com/windup/windup.jboss.org.
 
 . https://github.com/windup/windup.jboss.org./fork[Fork] the windup.jboss.org project. This creates the `windup.jboss.org` project in your own Git with the default remote name 'origin'.
 . Clone your fork. This creates and populates a directory in your local file system.
@@ -22,18 +22,31 @@ git clone https://github.com/<your-username>/windup.git
 git remote add -f upstream git@github.com:windup/windup.jboss.org.git
 --------------------------------------------------------
 
-
 ==== Request Write Access to the Web Site
 
 . Send an email to eng-ops@redhat.com
 * Request write access to filemgmt.jboss.org to update windup.jboss.org.
 * Attach your ssh public key to the email request.
+. When you receive confirmation, you can test access in a terminal with the following command. 
++
+--------
+sftp windup@filemgmt.jboss.org
+--------
 
- Be sure to 
-While hosted by Red Hat, the procedure is to send your ssh public key to eng-ops, requesting access to write access to filemgmt.jboss.org to be able to update
-windup.jboss.org; After adding, you can log in the user `windup` to `filemgmt.jboss.org` and access `www_htdocs/windup`. (eng-ops)
 
+==== Push Updates to the Web Site
+
+. Log into the remote server and navigate to www_htdocs/windup/
++
 ----
 sftp windup@filemgmt.jboss.org
 cd www_htdocs/windup 
 ----
+
+==== Additional Help
+
+* Type `man sftp` for a list of commands.
+* https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/6/html-single/Deployment_Guide/index.html#s2-ssh-clients-sftp
+* http://www.tecmint.com/sftp-command-examples/
+* https://docs.oracle.com/cd/E26502_01/html/E29001/remotehowtoaccess-14.html
+
