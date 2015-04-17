@@ -4,19 +4,19 @@
 This guide is for engineers, consultants, or others who plan to create
 rules for Windup 2.
 
-==== General Windup Information
+==== Overview
 
 * link:What-is-Windup[What is Windup?]
 * link:Features-of-Windup-2[Features of Windup 2]
-* link:Get-Involved[Get Involved]
-* link:Report-Issues-with-Windup[Report Issues with Windup]
 * link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable]
 
-==== Get Started with Windup
+==== Get Started
 
 * link:Install-Windup[Install Windup]
 * link:Execute-Windup[Execute Windup]
 * link:Review-the-Report[Review the Report]
+
+==== Understand Rule Processing
 
 ==== Configure Your System for Java-based Rules 
 
@@ -27,12 +27,6 @@ If you plan to create Java-based rule add-ons, you must also do the following.
 
 ==== Understand the Rule Processing
 
-* link:Windup-Processing-Overview[Windup Processing Overview]
-* link:Rules-Rule-Execution-Lifecycle[Rule Execution Lifecycle]
-* link:Rule-Phases[Rule Phases]
-* link:Rules-Rule-Story-Points[Rule Story Points]
-* link:Rules-Difference-Between-XML-based-and-Java-based-Rules[
-Difference Between XML-based and Java-based Rules]
 
 ==== Create and Test Java Rule Add-ons
 
@@ -71,4 +65,6 @@ Difference Between XML-based and Java-based Rules]
 ==== Appendix
 
 * link:Windup-Architectural-Components[Windup Architectural Components]
+* link:Get-Involved[Get Involved]
+* link:Report-Issues-with-Windup[Report Issues with Windup]
 
