@@ -9,25 +9,25 @@ The `windup.jboss.org` web site is hosted by Red Hat / JBoss.org
 
 The source code for `windup.jboss.org` is currently located at https://github.com/windup/windup.jboss.org.
 
-https://github.com/windup/windup.jboss.org./fork[Fork] the windup.jboss.org project. This creates the `windup.jboss.org` project in your own Git with the default remote name 'origin'.
+. https://github.com/windup/windup.jboss.org./fork[Fork] the windup.jboss.org project. This creates the `windup.jboss.org` project in your own Git with the default remote name 'origin'.
 . Clone your fork. This creates and populates a directory in your local file system.
 +
 -------------------------------------------------------
 git clone https://github.com/<your-username>/windup.git
 -------------------------------------------------------
 . Change to the `windup.jboss.org` directory.
-. Add and fetch the remote `upstream` repository so you can fetch any changes to the original forked repository.
+. Add and fetch the remote `upstream` repository so you can update your git with any changes.
 +
 --------------------------------------------------------
 git remote add -f upstream git@github.com:windup/windup.jboss.org.git
 --------------------------------------------------------
 
 
-==== How to get access
+==== Request Write Access to the Web Site
 
-Send an email to eng-ops@redhat.com
-Request write access to filemgmt.jboss.org to update windup.jboss.org.
-Attach your ssh public key to the email request.
+. Send an email to eng-ops@redhat.com
+* Request write access to filemgmt.jboss.org to update windup.jboss.org.
+* Attach your ssh public key to the email request.
 
  Be sure to 
 While hosted by Red Hat, the procedure is to send your ssh public key to eng-ops, requesting access to write access to filemgmt.jboss.org to be able to update
