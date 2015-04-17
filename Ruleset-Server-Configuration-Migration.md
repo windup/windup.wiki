@@ -9,7 +9,7 @@ This is something the EAP team (Eduardo Martins) works on now.
 
 Ondra suggested generic CLI commands migration rules like this:
 
-```
+```xml
 <transition>
      <from command="/subsystem=logging/logger=org.jboss.as:add">
             <param name="level" equals="EVERYTHING">
