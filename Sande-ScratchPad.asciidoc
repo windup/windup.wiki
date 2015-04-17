@@ -5,18 +5,17 @@
 
 The `windup.jboss.org` web site is hosted by Red Hat / JBoss.org
 
-==== Get the Source
+==== Get the Source Code
 
 The source code for the `windup.jboss.org` web site is currently located at https://github.com/windup/windup.jboss.org.
 
 . https://github.com/windup/windup.jboss.org./fork[Fork] the windup.jboss.org project. This creates the `windup.jboss.org` project in your own Git with the default remote name 'origin'.
-. Clone your fork. This creates and populates a directory in your local file system.
+. Clone your fork. This creates and populates a `windup.jboss.org` directory in your local file system.
 +
 -------------------------------------------------------
 git clone https://github.com/<your-username>/windup.git
 -------------------------------------------------------
-. Change to the `windup.jboss.org` directory.
-. Add and fetch the remote `upstream` repository so you can update your git with any changes.
+. Navigate to the `windup.jboss.org` directory, then add and fetch the `upstream` repository so you can update your git with any changes.
 +
 --------------------------------------------------------
 git remote add -f upstream git@github.com:windup/windup.jboss.org.git
@@ -27,20 +26,39 @@ git remote add -f upstream git@github.com:windup/windup.jboss.org.git
 . Send an email to eng-ops@redhat.com
 * Request write access to filemgmt.jboss.org to update windup.jboss.org.
 * Attach your ssh public key to the email request.
-. When you receive confirmation, you can test access in a terminal with the following command. 
+. When you receive confirmation, you can test access in a terminal with the following command. If you are prompted for a password, you do not have proper access.
 +
 --------
 sftp windup@filemgmt.jboss.org
 --------
-
 
 ==== Push Updates to the Web Site
 
 . Log into the remote server and navigate to www_htdocs/windup/
 +
 ----
-sftp windup@filemgmt.jboss.org
-cd www_htdocs/windup 
+$ sftp windup@filemgmt.jboss.org
+sftp> cd www_htdocs/windup 
+----
+. Use the `lcd` command to navigate to the directory on your local machine that contains your updates. You can verify the path on the local machine using the `lpwd` command. For example:
++
+----
+sftp> lcd ~/MyGitRepos/windup.jboss.org/assets/js
+sftp> lpwd 
+Local working directory: /home/username/MyGitRepos/windup.jboss.org/assets/js
+----
+. Use the `cd` command to navigate to the correct directory on the remote server. You can verify the path on the remote machine using the `pwd` command.
++
+----
+sftp> cd www_htdocs/windup/assets/js/
+sftp> pwd
+Remote working directory: /www_htdocs/windup/assets/js
+----
+. Upload the modified file to the remote server.
+----
+sftp> put windup.js 
+Uploading windup.js to /www_htdocs/windup/assets/js/windup.js
+windup.js                                        100% 1316     1.3KB/s   00:00    
 ----
 
 ==== Additional Help
@@ -49,4 +67,5 @@ cd www_htdocs/windup
 * https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/6/html-single/Deployment_Guide/index.html#s2-ssh-clients-sftp
 * http://www.tecmint.com/sftp-command-examples/
 * https://docs.oracle.com/cd/E26502_01/html/E29001/remotehowtoaccess-14.html
+
 
