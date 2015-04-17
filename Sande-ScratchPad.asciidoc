@@ -25,7 +25,7 @@ git remote add -f upstream git@github.com:windup/windup.jboss.org.git
 
 The `windup.jboss.org` web site is hosted on the `filemgmt.jboss.org` remote server. Follow these steps to request write access.
 
-. Send an email to eng-ops@redhat.com requesting write access to `filemgmt.jboss.org`.
+. Send an email to eng-ops@redhat.com requesting write access to `filemgmt.jboss.org` for `windup.jboss.org`.
 . Attach your ssh public key to the email request.
 . When you receive confirmation, you can test access in a terminal with the following command. If you are prompted for a password, you do not have proper access.
 +
@@ -48,7 +48,7 @@ sftp> lcd ~/MyGitRepos/windup.jboss.org/assets/js
 sftp> lpwd 
 Local working directory: /home/username/MyGitRepos/windup.jboss.org/assets/js
 ----
-. Use the `cd` command to navigate to the correct directory on the remote server. You can verify the path on the remote machine using the `pwd` command.
+. Use the `cd` command to navigate to the corresponding directory on the remote server. You can verify the path on the remote machine using the `pwd` command.
 +
 ----
 sftp> cd www_htdocs/windup/assets/js/
@@ -56,11 +56,13 @@ sftp> pwd
 Remote working directory: /www_htdocs/windup/assets/js
 ----
 . Upload the modified file to the remote server.
++
 ----
 sftp> put windup.js 
 Uploading windup.js to /www_htdocs/windup/assets/js/windup.js
 windup.js                                        100% 1316     1.3KB/s   00:00    
 ----
+. Test the change on http://windup.jboss.org[windup.jboss.org].
 
 ==== Additional Help
 
