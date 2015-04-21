@@ -3,6 +3,12 @@
 Ruleset: Server Configuration Migration
 =======================================
 
+Input
+------
+
+* `ServerDirOption`
+
+
 Migration of CLI commands/script
 -------------------------
 This is something the EAP team (Eduardo Martins) works on now.
