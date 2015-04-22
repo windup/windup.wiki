@@ -5,8 +5,7 @@ Windup has several Frames extensions to satisfy its needs.
 
 ==== Multiple Types in a Vertex
 
-Frames stores only one type in the _type_ property. To specify multiple types, use the '|' separator. All sub-parts are indexed.
-
+The upstream frames project only stores one type in the _type_ property by default. Windup extends this default type resolver behavior to support multiple types. The values themselves are stored in a multi-valued Titan property on each Vertex.
 
 ==== Map Handler
 
@@ -37,7 +36,7 @@ public interface MapMainModel extends WindupVertexFrame
 }
 ----
 
-See the `FrameMapHandlerTest`.
+See the https://github.com/windup/windup/blob/master/graph/tests/src/test/java/org/jboss/windup/graph/typedgraph/map/FrameMapHandlerTest.java[FrameMapHandlerTest].
 
 ==== List
 
