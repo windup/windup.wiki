@@ -24,19 +24,19 @@ The `classification` element is used to identify or classify application resourc
 The following is an example of a rule that classifies a resource as a WebLogic EAR application deployment descriptor file.
 
 _Example:_
-
-    <rule id="XmlWebLogicRules_10vvyf">
-        <when>
-            <xmlfile as="default" matches="/*[local-name()='weblogic-application']">
-            </xmlfile>
-        </when>
-        <perform>
-            <iteration>
-                <classification classification="Weblogic EAR Application Descriptor" effort="3"/>
-            </iteration>
-        </perform>
-    </rule>
-
+[source,xml]
+----
+<rule id="XmlWebLogicRules_10vvyf">
+    <when>
+        <xmlfile as="default" matches="/*[local-name()='weblogic-application']"></xmlfile>
+    </when>
+    <perform>
+        <iteration>
+            <classification classification="Weblogic EAR Application Descriptor" effort="3"/>
+        </iteration>
+    </perform>
+</rule>
+----
 
 ===== `classification` Element: Attributes
 
