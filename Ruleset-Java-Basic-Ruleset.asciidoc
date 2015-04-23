@@ -26,7 +26,7 @@ _A definition list (dl/dt/dd) of RuleProviders of given Ruleset._
 
 * JavaClassModel
 * AmbiguousJavaClassModel
-* AmbiguousReferenceModel<REFERENCETYPE>
+* AmbiguousReferenceModel`<REFERENCETYPE>`
 * ClassificationModel
 * EjbBeanBaseModel
 * EjbEntityBeanModel
