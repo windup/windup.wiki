@@ -43,6 +43,7 @@ _Example:_
 classification="STRING":: Classify the resource as the specified string.
 +
 _Example:_
++
 [source,xml]
 --------
 classification="JBoss Seam Components"
@@ -51,6 +52,7 @@ classification="JBoss Seam Components"
 effort="NUMBER":: The level of effort assigned to this resource. 
 +
 _Example:_
++
 [source,xml]
 --------
 effort="2"
@@ -61,6 +63,7 @@ effort="2"
 link:: Provides a link URI and text description for additional information.
 +
 _Example:_
++
 [source,xml]
 --------
 <classification classification="Websphere Startup Service" effort="4">
@@ -103,6 +106,7 @@ _Example:_
 href="URI":: The URI for the referenced link/.
 +
 _Example:_
++
 [source,xml]
 --------
 href="https://access.redhat.com/articles/1249423"
@@ -111,6 +115,7 @@ href="https://access.redhat.com/articles/1249423"
 description="URI_DESCRIPTION":: A description for the link. 
 +
 _Example:_
++
 [source,xml]
 --------
 description="Migrate WebLogic Proprietary Servlet Annotations"
@@ -149,6 +154,7 @@ _Example:_
 message="MESSAGE":: A message describing the migration hint
 +
 _Example:_
++
 [source,xml]
 --------
 message="See this KnowledgeBase article on the Customer Portal: <some-url>"
@@ -157,6 +163,7 @@ message="See this KnowledgeBase article on the Customer Portal: <some-url>"
 effort="NUMBER":: The level of effort assigned to this resource. 
 +
 _Example:_
++
 [source,xml]
 --------
 effort="2"
@@ -168,6 +175,7 @@ link:: Identify or classify links to informational content. See the section on x
 
 +
 _Example:_
++
 [source,xml]
 --------
 link href="http://java-x.blogspot.com/2009/03/invoking-web-services-through-proxy.html" description="JAX-WS Proxy Password Example"/>
@@ -203,6 +211,7 @@ _Example:_
 of="STRING":: Create a new transformation for the given reference.
 +
 _Example:_
++
 [source,xml]
 --------
 of="testVariable_instance"
@@ -211,6 +220,7 @@ of="testVariable_instance"
 description="String":: Sets the description of this XSLTTransformation.
 +
 _Example:_
++
 [source,xml]
 --------
 description="XSLT Transformed Output"
@@ -219,6 +229,7 @@ description="XSLT Transformed Output"
 extension="String":: Sets the extension for this XSLTTransformation.
 +
 _Example:_
++
 [source,xml]
 --------
 extension="-result.html"
@@ -227,6 +238,7 @@ extension="-result.html"
 template=String:: Sets the XSL template.
 +
 _Example:_
++
 [source,xml]
 --------
 template="simpleXSLT.xsl"
@@ -237,6 +249,7 @@ template="simpleXSLT.xsl"
 xslt-parameter=Map<String,String> :: Specify XSLTTransformation parameters as property value pairs 
 +
 _Example:_
++
 [source,xml]
 --------
 <xslt-parameter property="title" value="EJB Transformation"/>
@@ -273,6 +286,7 @@ _Example:_
 message="MESSAGE":: A lineitem message
 +
 _Example:_
++
 [source,xml]
 --------
 message="Proprietary code found."
@@ -317,6 +331,7 @@ _Example:_
 over="VARIABLE_NAME":: Iterate over the condition identified by this VARIABLE_NAME.
 +
 _Example:_
++
 [source,xml]
 --------
 over="2"
