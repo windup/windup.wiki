@@ -51,6 +51,7 @@ references="org.apache.commons.{*}"
 as="VARIABLE_NAME":: A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
 +
 _Example:_
++
 [source,xml]
 --------
 as="MyEjbRule"
@@ -59,6 +60,7 @@ as="MyEjbRule"
 in="PATH_FILTER":: Used to filter input files matching this regex (regular expression) naming pattern. Wildcard characters can be used.
 +
 _Example:_
++
 [source,xml]
 --------
 in="{*}File1"
@@ -67,6 +69,7 @@ in="{*}File1"
 from="VARIABLE_NAME":: Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
 +
 _Example:_
++
 [source,xml]
 --------
 from="MyEjbRule"
@@ -77,6 +80,7 @@ from="MyEjbRule"
 location:: The location where the reference was found in a Java class. Location can refer to annotations, field and variable declarations, imports, and methods. For the complete list of valid values, see the JavaDoc for http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/rules/apps/java/scan/ast/TypeReferenceLocation.html[TypeReferenceLocation].
 +
 _Example:_
++
 [source,xml]
 --------
 <location>IMPORT</location>
@@ -116,6 +120,7 @@ The following is an example of a rule that tests for an `xmlfile`.
 matches="XPATH":: Match on an XML file condition.
 +
 _Example:_
++
 [source,xml]
 --------
 matches="/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']"
@@ -124,6 +129,7 @@ matches="/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']"
 xpathResultMatch="XPATH_RESULT_STRING":: Return results that match the given regex. 
 +
 _Example:_
++
 [source,xml]
 --------
 xpathResultMatch=""
@@ -132,6 +138,7 @@ xpathResultMatch=""
 as="VARIABLE_NAME":: A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
 +
 _Example:_
++
 [source,xml]
 --------
 as="MyEjbRule"
@@ -140,6 +147,7 @@ as="MyEjbRule"
 in="PATH_FILTER":: Used to filter input files matching this regex (regular expression) naming pattern. Wildcard characters can be used.
 +
 _Example:_
++
 [source,xml]
 --------
 in="{*}File1"
@@ -148,6 +156,7 @@ in="{*}File1"
 from="VARIABLE_NAME":: Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
 +
 _Example:_
++
 [source,xml]
 --------
 from="MyEjbRule"
@@ -156,6 +165,7 @@ from="MyEjbRule"
 public-id="PUBLIC_ID":: The DTD public-id regex.
 +
 _Example:_
++
 [source,xml]
 --------
 public-id="public"
@@ -166,6 +176,7 @@ public-id="public"
 namespace:: The namespace to referenced in XML files. This element contains 2 attributes: The `prefix` and the `uri`.
 +
 _Example:_
++
 [source,xml]
 --------
 <namespace prefix="abc" uri="http://maven.apache.org/POM/4.0.0"/>
