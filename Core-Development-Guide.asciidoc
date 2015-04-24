@@ -14,11 +14,18 @@ or core rule add-ons to the Windup 2 project.
 
 Before you begin to contribute to Windup, take a quick tour to see how to use it.
 
+* link:Install-Windup[Install Windup]
+* link:Execute-Windup[Execute Windup]
+* link:Review-the-Report[Review the Report]
+
+==== Prepare Your Development Environment
+
+Now that you've seen Windup in action, prepare your development environment.
+
 * link:Install-and-Configure-Maven[Install and Configure Maven]
 * link:Dev-Get-the-Windup-Source-Code[Get the Windup Source Code]
 * link:Dev-Build-Windup-from-Source[Build Windup from Source]
 * link:Dev-Execute-Windup-Built-from-Source[Execute Windup Built from Source]
-* link:Review-the-Report[Review the Report]
 
 ==== Developer Contributing Information
 
