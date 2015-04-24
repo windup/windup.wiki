@@ -47,8 +47,9 @@ The following is a brief overview.
         See xref:section-header[Section Header] for more information.
     
 * In Asciidoctor 1.5.0, the backtick is no longer an inline monospaced literal. This means that the wildcard character (*) within backticks renders as an emphasis tag, resulting in the following build error.
++
 ----
 parser error : Opening and ending tag mismatch
 ----
-
-Wildcard characters within tick marks must be preceded by `[t-]`. This is described in further detail here: https://github.com/asciidoctor/asciidoctor/issues/1045 
++
+Wildcard characters (*) within tick marks must be preceded by `[t-]`. This is described in further detail here: https://github.com/asciidoctor/asciidoctor/issues/1045 
