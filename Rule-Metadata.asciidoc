@@ -1,7 +1,7 @@
 [[Rule-Metadata]]
 === Rule Metadata
 
-.Draft
+.DRAFT
 
 ==== Overview
 
