@@ -16,7 +16,7 @@ Purpose of this ruleset.
 
 _A definition list (dl/dt/dd) of RuleProviders of given Ruleset._
 
-* **JDKconfigRuleProvider** - Targetted towards the classes distributed with JDK, like `java.lang.*`, `java.security.*`, `org.xml.*`, etc.
+* **JDKconfigRuleProvider** - Targeted towards the classes distributed with JDK, like [x-]`java.lang.*`, [x-]`java.security.*`, [x-]`org.xml.*`, etc.
 * **FooRuleProvider** - blah
 * **BarRuleProvider** - blah 
 * **Maven Project analysis**
