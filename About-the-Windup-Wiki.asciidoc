@@ -35,7 +35,7 @@ The following is a brief overview.
         [[Page-Name]]
         === Page Name
 
-*   Wiki generates anchors using dashes for spaces. AsciiDoctor generates a leading underscore and underscores for spaces.When referring to another section within the same page, do not use the `<<section-title-anchor>>` syntax. Instead, create an anchor and use the 'xref:' syntax to provide the link. Replace spaces in the section title with dashes.
+*   Wiki generates anchors using dashes for spaces. AsciiDoctor generates a leading underscore and underscores for spaces.When referring to another section within the same page, do not use the [x-]`<<section-title-anchor>>` syntax. Instead, create an anchor and use the 'xref:' syntax to provide the link. Replace spaces in the section title with dashes.
 
 ** Create the anchor at the top of the section using double brackets to force the generation of dashes instead of underscores.
 
@@ -46,3 +46,4 @@ The following is a brief overview.
 
         See xref:section-header[Section Header] for more information.
     
+* In Asciidoctor 1.5.0, the backtick is no longer an inline monospaced literal. This means that the wildcard character (*) within tick marks (`). Wildcard characters within tick marks must be preceded by `[t-]`. This is described in further detail here: https://github.com/asciidoctor/asciidoctor/issues/1045 
