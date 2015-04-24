@@ -46,4 +46,4 @@ The following is a brief overview.
 
         See xref:section-header[Section Header] for more information.
     
-* In Asciidoctor 1.5.0, the backtick is no longer an inline monospaced literal. This means that the wildcard character (*) within tick marks (`). Wildcard characters within tick marks must be preceded by `[t-]`. This is described in further detail here: https://github.com/asciidoctor/asciidoctor/issues/1045 
+* In Asciidoctor 1.5.0, the backtick is no longer an inline monospaced literal. This means that the wildcard character (*) within backtics. Wildcard characters within tick marks must be preceded by `[t-]`. This is described in further detail here: https://github.com/asciidoctor/asciidoctor/issues/1045 
