@@ -48,11 +48,10 @@ git fetch upstream
 
 The Windup XML rulesets now live in a separate repository. Follow these instructions to fork and clone them.
 
-. https://github.com/windup/windup-rulesets/fork[Fork] the Windup project. This
+. https://github.com/windup/windup-rulesets/fork[Fork] the Windup Rulesets project. This
 creates the `windup-rulesets` project in your own Git with the default remote
 name 'origin'.
-. Clone your fork. This creates and populates a directory in your
-local file system.
+. Clone your fork. This creates and populates a directory in your local file system.
 +
 -------------------------------------------------------
 git clone https://github.com/<your-username>/windup-rulesets.git
