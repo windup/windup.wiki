@@ -3,27 +3,9 @@
 
 This section describes the how Windup processes configuration arguments. Windup configuration handles of the following types of arguments.
 
-* Forge related arguments
 * Windup Core arguments
 * Windup Rules arguments
-
-== Forge related arguments
-
-Forge related arguments are those that process add-ons and affect Forge execution mode.
-
-* --install
-* --remove
-* --list
-* --addonDir
-* --immutableAddonDir
-* --batchMode
-* --evaluate
-* --debug
-* --version
-
-These arguments are handled in the Windup `Bootstrap` class.
-
-TO_DO: Link (to some Forge page?)
+* Forge related arguments
 
 == Windup Core arguments
 
@@ -59,6 +41,21 @@ Examples:
 * `org.jboss.windup.rules.apps.java.config.ScanPackagesOption`
 * `org.jboss.windup.rules.apps.java.config.ExcludePackagesOption`
 * `org.jboss.windup.rules.apps.java.config.SourceModeOption`
+== Forge related arguments
+
+Forge related arguments are those that process add-ons and affect Forge execution mode.
+
+* --install
+* --remove
+* --list
+* --addonDir
+* --immutableAddonDir
+* --batchMode
+* --evaluate
+* --debug
+* --version
+
+These arguments are handled in the Windup `Bootstrap` class.
 
 ===== Processing Argument Sequence
 
