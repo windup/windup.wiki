@@ -41,6 +41,7 @@ Examples:
 * `org.jboss.windup.rules.apps.java.config.ScanPackagesOption`
 * `org.jboss.windup.rules.apps.java.config.ExcludePackagesOption`
 * `org.jboss.windup.rules.apps.java.config.SourceModeOption`
+
 == Forge related arguments
 
 Forge related arguments are those that process add-ons and affect Forge execution mode.
