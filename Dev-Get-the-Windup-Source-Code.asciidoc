@@ -5,8 +5,9 @@ The source code for the Windup project is located in 2 repositories:
 
 * Windup core code base: https://github.com/windup/windup
 * Windup XML-based rulesets: https://github.com/windup/windup-rulesets
+* Windup distribution: https://github.com/windup/windup-distribution
 
-To contribute to the Windup 2 project source code, you must fork both the Windup and Windup Ruleset repository to your own Git, clone your forks, commit your work on topic branches, and make pull requests back to the Windup or Windup Ruleset repository.
+To contribute to the Windup 2 project source code, you must fork the Windup, Windup ruleset, and Windup distribution repositories to your own Git, clone your forks, commit your work on topic branches, and make pull requests back to the corresponding repository.
 
 ==== Install the Git Client
 
@@ -67,6 +68,31 @@ the original forked repository.
 +
 --------------------------------------------------------
 git remote add upstream git@github.com:windup/windup-rulesets.git
+--------------------------------------------------------
+. Get the latest files from the `upstream` repository.
++
+------------------
+git fetch upstream
+------------------
+
+
+==== Fork and Clone the Windup Distribution Repository
+
+
+. https://github.com/windup/windup-distribution/fork[Fork] the Windup distribution project. This
+creates the `windup-distribution` project in your own Git with the default remote
+name 'origin'.
+. Clone your fork. This creates and populates a directory in your local file system.
++
+-------------------------------------------------------
+git clone https://github.com/<your-username>/windup-distribution.git
+-------------------------------------------------------
+. Change to the `windup-distribution` directory.
+. Add the remote `upstream` repository so you can fetch any changes to
+the original forked repository.
++
+--------------------------------------------------------
+git remote add upstream git@github.com:windup/windup-distribution.git
 --------------------------------------------------------
 . Get the latest files from the `upstream` repository.
 +
