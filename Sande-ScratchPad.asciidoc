@@ -48,6 +48,26 @@ link:Install-and-Configure-Maven[Install and Configure Maven] for details.
 
 ==== Build Windup Using Maven Command Line
 
+Windup consists of 3 projects: 
+* https://github.com/windup/windup-rulesets[windup-ruleset]
+* https://github.com/windup/windup[windup]
+* https://github.com/windup/windup-distribution[windup-distribution]
+
+The `windup-distribution` project has dependencies on the other 2 projects, so you must build the `windup-ruleset` and `windup` projects first. Use the following steps to build the Windup distribution.
+
+. Build the https://github.com/windup/windup-rulesets[windup-ruleset] project.
++
+* Open a command terminal and navigate to the root of the Windup-ruleset project directory. 
++
+--------------
+    cd windup-ruleset/
+--------------
++ 
+* Build the project.
++
+-----------------
+mvn clean install
+-----------------
 . Build the https://github.com/windup/windup[windup] project.
 +
 * Open a command terminal and navigate to the root of the Windup project directory. 
@@ -68,19 +88,6 @@ mvn clean install
 ---------------------------------
 mvn clean install -DskipTests
 ---------------------------------
-. Build the https://github.com/windup/windup-rulesets[windup-ruleset] project.
-+
-* Open a command terminal and navigate to the root of the Windup-ruleset project directory. 
-+
---------------
-    cd windup-ruleset/
---------------
-+ 
-* Build the project.
-+
------------------
-mvn clean install
------------------
 . Build the https://github.com/windup/windup-distribution[windup-distribution] project.
 +
 * Open a command terminal and navigate to the root of the Windup-distribution project directory. 
