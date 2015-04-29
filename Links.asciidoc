@@ -6,8 +6,8 @@
 ** http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html[Windup Rules Development Guide]
 ** http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[Windup Core Development Guide]
 * Windup forums: https://community.jboss.org/en/windup
-* Windup forums: https://developer.jboss.org/en/windup (inherited from Windup 0.x)
-* Windup Issue Tracker: https://issues.jboss.org/browse/WINDUP
+** Windup 0.x legacy forums: https://developer.jboss.org/en/windup
+* Windup issue tracker: https://issues.jboss.org/browse/WINDUP
 * Windup users mailing List: windup-users@lists.jboss.org
 * Windup developers mailing list: windup-dev@lists.jboss.org
 * Windup commits mailing list: windup-commits@lists.jboss.org
