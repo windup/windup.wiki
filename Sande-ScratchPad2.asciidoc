@@ -1,5 +1,5 @@
-//:ProductName: JBoss Migration Toolkit
-:ProductName: Windup
+:productmame: JBoss Migration Toolkit
+//:productname: Windup
 = Welcome to {productname}
 
 _NOTE: The {productname} is still under development. 
