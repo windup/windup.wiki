@@ -1,10 +1,12 @@
 [[Dev-Build-Windup-from-Source]]
 === Build Windup from Source
 
-This information is provided for new developers who plan to contribute code
-to the Windup open source project. This section describes how to build Windup from source and how to extract the Windup distribution that is created during the build process.
+:ProductName: Windup
 
-If you use Linux and are an experienced Windup developer looking for a quick refresher, jump to: xref:quick-build-review-for-experienced-windup-developers[Quick Build Review for Experienced Windup Developers].
+This information is provided for new developers who plan to contribute code
+to the {productname} open source project. This section describes how to build {productname} from source and how to extract the {productname} distribution that is created during the build process.
+
+If you use Linux and are an experienced {productname} developer looking for a quick refresher, jump to: xref:quick-build-review-for-experienced-windup-developers[Quick Build Review for Experienced Windup Developers].
 
 ==== System Requirements to Build Windup
 
@@ -43,22 +45,22 @@ link:Install-and-Configure-Maven[Install and Configure Maven] for details.
 
 * Make sure you have configured Maven as described here: link:Install-and-Configure-Maven[Install and Configure Maven].
 
-* Windup source code is located in 3 GitHub projects. Follow the instructions to link:Dev-Get-the-Windup-Source-Code[Get the Windup Source Code].
+* {productname} source code is located in 3 GitHub projects. Follow the instructions to link:Dev-Get-the-Windup-Source-Code[Get the Windup Source Code].
 
 
 ==== Build Windup Using Maven Command Line
 
-Windup source code consists of 3 projects: 
+{productname} source code consists of 3 projects: 
 
 * https://github.com/windup/windup-rulesets[windup-ruleset]
 * https://github.com/windup/windup[windup]
 * https://github.com/windup/windup-distribution[windup-distribution]
 
-The `windup-distribution` project has dependencies on the other 2 projects, so you must build the `windup-ruleset` and `windup` projects first. Use the following steps to build the Windup distribution.
+The `windup-distribution` project has dependencies on the other 2 projects, so you must build the `windup-ruleset` and `windup` projects first. Use the following steps to build the {productname} distribution.
 
 . Build the https://github.com/windup/windup-rulesets[windup-ruleset] project.
 +
-* Open a command terminal and navigate to the root of the Windup-ruleset project directory. 
+* Open a command terminal and navigate to the root of the windup-ruleset project directory. 
 +
 --------------
     cd windup-ruleset/
@@ -71,7 +73,7 @@ mvn clean install
 -----------------
 . Build the https://github.com/windup/windup[windup] project.
 +
-* Open a command terminal and navigate to the root of the Windup project directory. 
+* Open a command terminal and navigate to the root of the {productname} project directory. 
 +
 --------------
     cd windup/
@@ -106,7 +108,7 @@ mvn clean install
 
 ==== Build Windup Using Red Hat JBoss Developer Studio or Eclipse
 
-If you prefer, you can use an IDE to build Windup.
+If you prefer, you can use an IDE to build {productname}.
 
 . Make sure you have configured the Maven installation in your IDE as described here:
 https://github.com/windup/windup/wiki/Install-and-Configure-Maven[Install and Configure Maven].
