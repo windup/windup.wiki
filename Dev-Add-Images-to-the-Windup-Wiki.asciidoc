@@ -46,7 +46,7 @@ For example:
 
 ==== My Image
 
-image:/windup-logo-large.png[Windup Logo]
+image:windup-logo-large.png[Windup Logo]
 
 * If it works, push the image to the upstream repository
 
