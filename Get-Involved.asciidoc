@@ -23,7 +23,7 @@ To help us make Windup cover most application constructs and server configuratio
 Any level of involvement is greatly appreciated!
 
 
-==== Helpful links
+==== Important links
 
 * Windup Wiki: https://github.com/windup/windup/wiki
 * Windup documentation (generated from the Wiki documentation at the link above): 
