@@ -102,7 +102,7 @@ mvn clean install -DskipTests
 -----------------
 mvn clean install
 -----------------
-* The Windup distribution ZIP file is created in the `windup-distribution/target/` directory.
+* This creates a `windup-distribution-<VERSION>-offline.zip` file in the `windup-distribution/target/` directory.
 
 ==== Build Windup Using Red Hat JBoss Developer Studio or Eclipse
 
