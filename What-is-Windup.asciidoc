@@ -27,6 +27,8 @@ estimate, document, and migrate enterprise applications to Java EE and JBoss EAP
 
 These are some of the of the areas targetted by current core Windup rulesets:
 
+.OUTDATED .SGILDA This is outdated, we need a list of Rulesets and what do they cover.
+
 [cols="2*", options="header"] 
 |===
 |Ruleset
