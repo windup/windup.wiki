@@ -1,4 +1,4 @@
-:productmame: JBoss Migration Toolkit
+:productname: JBoss Migration Toolkit
 //:productname: Windup
 = Welcome to {productname}
 
