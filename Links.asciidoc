@@ -1,15 +1,15 @@
 ==== Important links
 
-* Windup Wiki: https://github.com/windup/windup/wiki
+* Windup wiki: https://github.com/windup/windup/wiki
 * Windup documentation (generated from the Wiki documentation at the link above): 
 ** http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html[Windup User Guide]
 ** http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html[Windup Rules Development Guide]
 ** http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[Windup Core Development Guide]
-* Windup Forums: https://community.jboss.org/en/windup
-* Windup Forums: https://developer.jboss.org/en/windup (inherited from Windup 0.x)
+* Windup forums: https://community.jboss.org/en/windup
+* Windup forums: https://developer.jboss.org/en/windup (inherited from Windup 0.x)
 * Windup Issue Tracker: https://issues.jboss.org/browse/WINDUP
-* Windup Users Mailing List: windup-users@lists.jboss.org
-* Windup Developers mailing list: windup-dev@lists.jboss.org
+* Windup users mailing List: windup-users@lists.jboss.org
+* Windup developers mailing list: windup-dev@lists.jboss.org
 * Windup commits mailing list: windup-commits@lists.jboss.org
 * Windup on Twitter: https://twitter.com/jbosswindup[@JBossWindup]
 * Windup IRC channel: Server FreeNode (`irc.freenode.net`), channel `#windup`.
