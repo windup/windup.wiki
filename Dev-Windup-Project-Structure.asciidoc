@@ -1,7 +1,13 @@
 [[Dev-Windup-Project-Structure]]
-=== Windup Project Structure
+=== Windup Core Project Structure
 
-The Windup 2 project consists of the following subprojects.
+Windup source code consists of 3 projects: 
+
+* https://github.com/windup/windup-rulesets[windup-ruleset]
+* https://github.com/windup/windup[windup core]
+* https://github.com/windup/windup-distribution[windup-distribution]
+ 
+The Windup core project contains the executable source code and consists of the following subprojects.
 
 config/::
 
