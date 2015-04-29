@@ -37,10 +37,10 @@ Now that you've seen Windup in action, prepare your development environment.
 * link:Windup-Processing-Overview[Windup Processing Overview]
 * link:Windup-Architectural-Components[Windup Architectural Components]
 * link:Dev-Windup-Project-Structure[Windup Project Structure]
+* link:Dev-Windup-Configuration[Windup Configuration]
 
 ==== Rules and Rulesets
 
-* link:Windup-Processing-Overview.adoc[Windup Processing Overview]
 * link:Rules-Rule-Execution-Lifecycle[Rules Execution Lifecyle]
 * link:Rule-Phases[Rule Phases]
 * link:Rules-Rule-Story-Points[Rule Story Points]
