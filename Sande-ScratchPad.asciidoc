@@ -48,7 +48,7 @@ link:Install-and-Configure-Maven[Install and Configure Maven] for details.
 
 ==== Build Windup Using Maven Command Line
 
-Windup consists of 3 projects: 
+Windup source code consists of 3 projects: 
 
 * https://github.com/windup/windup-rulesets[windup-ruleset]
 * https://github.com/windup/windup[windup]
