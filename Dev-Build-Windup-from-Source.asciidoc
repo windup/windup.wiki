@@ -39,92 +39,129 @@ Developer Studio 7.1.1] or newer
 You must also make sure the IDE embeds Maven 3.1.1 or later. See
 link:Install-and-Configure-Maven[Install and Configure Maven] for details.
 
+==== Prerequisites
+
+* Make sure you have configured Maven as described here: link:Install-and-Configure-Maven[Install and Configure Maven].
+
+* Windup source code is located in 3 GitHub projects. Follow the instructions to link:Dev-Get-the-Windup-Source-Code[Get the Windup Source Code].
+
 
 ==== Build Windup Using Maven Command Line
 
+Windup source code consists of 3 projects: 
 
-. Make sure you have configured Maven as described here:
-link:Install-and-Configure-Maven[Install and Configure Maven].
-. Follow the instructions to link:Dev-Get-the-Windup-Source-Code[Get the Windup Source Code].
-. Open a command terminal and navigate to the root of the Windup project directory. 
+* https://github.com/windup/windup-rulesets[windup-ruleset]
+* https://github.com/windup/windup[windup]
+* https://github.com/windup/windup-distribution[windup-distribution]
+
+The `windup-distribution` project has dependencies on the other 2 projects, so you must build the `windup-ruleset` and `windup` projects first. Use the following steps to build the Windup distribution.
+
+. Build the https://github.com/windup/windup-rulesets[windup-ruleset] project.
++
+* Open a command terminal and navigate to the root of the Windup-ruleset project directory. 
++
+--------------
+    cd windup-ruleset/
+--------------
++ 
+* Build the project.
++
+-----------------
+mvn clean install
+-----------------
+. Build the https://github.com/windup/windup[windup] project.
++
+* Open a command terminal and navigate to the root of the Windup project directory. 
 +
 --------------
     cd windup/
 --------------
-. To create a branch and build Windup using the latest version of the source code:
-
-*  Fetch the latest source code from the upstream repository.
 + 
----------
-git fetch upstream 
----------
-*  Checkout a local copy of the branch.
-+
------------------------------------------------
-git checkout -b BRANCH_NAME upstream/master
------------------------------------------------
-
-. If, at any point, you want to toss your changes and reset your local branch to the contents of the upstream repository, issue the following 2 commands. Do NOT do this if you have made changes that you don't want to lose!
-+
------------------------------------------------
-git fetch upstream
------------------------------------------------
-+ 
------------------------------------------------
-git reset --hard upstream/master
------------------------------------------------
-+ 
-
-. Build the project.
+* Build the project.
 +
 -----------------
 mvn clean install
 -----------------
 
 +
-You can also build the project without the tests.
+* You can also build the project without the tests.
 +
 ---------------------------------
 mvn clean install -DskipTests
 ---------------------------------
+. Build the https://github.com/windup/windup-distribution[windup-distribution] project.
++
+* Open a command terminal and navigate to the root of the Windup-distribution project directory. 
++
+--------------
+    cd windup-distribution/
+--------------
++ 
+* Build the project.
++
+-----------------
+mvn clean install
+-----------------
+* The windup distribution ZIP file is located in the `windup-distribution/target/` directory.
 
 ==== Build Windup Using Red Hat JBoss Developer Studio or Eclipse
 
 If you prefer, you can use an IDE to build Windup.
 
-. Make sure you have configured the Maven installation in your IDE as
-described here:
-https://github.com/windup/windup/wiki/Install-and-Configure-Maven[Install
-and Configure Maven].
+. Make sure you have configured the Maven installation in your IDE as described here:
+https://github.com/windup/windup/wiki/Install-and-Configure-Maven[Install and Configure Maven].
 . Start JBoss Developer Studio or Eclipse.
-. From the menu, select `File` → `Import`.
-. In the selection list, choose `Maven` → `Existing Maven Projects`,
+. Import the `windup-ruleset` project.
+* From the menu, select `File` → `Import`.
+* In the selection list, choose `Maven` → `Existing Maven Projects`,
 then click Next.
-. Click `Browse` and navigate to the root of the Windup
-project directory, then click `OK`.
-. After all projects are listed, click `Next`. Ignore any Maven build
+* Click `Browse` and navigate to the root of the `windup-ruleset` project directory, then click `OK`.
+* After all projects are listed, click `Next`. Ignore any Maven build
 or dependency errors and click `Finish`. If you get a dialog titled
 _Incomplete Maven Goal Execution_, ignore it and click `OK` to continue.
-. In the Project Explorer tab, find the `windup_parent` project in the
+* In the Project Explorer tab, right-click on the `windup-ruleset` project and choose `Run As` --> `Maven install`.
+. Import the `windup` project.
+* From the menu, select `File` → `Import`.
+* In the selection list, choose `Maven` → `Existing Maven Projects`,
+then click Next.
+* Click `Browse` and navigate to the root of the `windup` project directory, then click `OK`.
+* After all projects are listed, click `Next`. Ignore any Maven build
+or dependency errors and click `Finish`. If you get a dialog titled
+_Incomplete Maven Goal Execution_, ignore it and click `OK` to continue.
+* In the Project Explorer tab, find the `windup_parent` project in the
 list, right-click, and choose `Run As` --> `Maven install`.
+. Import the `windup-distribution` project.
+* From the menu, select `File` → `Import`.
+* In the selection list, choose `Maven` → `Existing Maven Projects`,
+then click Next.
+* Click `Browse` and navigate to the root of the `windup-distribution` project directory, then click `OK`.
+* After all projects are listed, click `Next`. Ignore any Maven build
+or dependency errors and click `Finish`. If you get a dialog titled
+_Incomplete Maven Goal Execution_, ignore it and click `OK` to continue.
+* In the Project Explorer tab, right-click on the `windup-distribution` project and choose `Run As` --> `Maven install`.
 
 ==== Extract the Windup Distribution Source File
 
-The build process creates a `windup-distribution-2.2.0-SNAPSHOT-offline.zip file` in the Windup source `dist/target/` directory. 
+The build process creates a `windup-distribution-<VERSION>-offline.zip file` in the `windup-distribution/target/` directory. 
 
-Unzip the `dist/target/windup-distribution-2.2.0-SNAPSHOT-offline.zip` file into a directory of your choice.
+Unzip the file into a directory of your choice.
 
 
 [[quick-build-review-for-experienced-windup-developers]]
 ==== Quick Build Review for Experienced Windup Developers
 
 ---------------
+git clone git@github.com:windup/windup-ruleset.git windup
+cd windup-ruleset
+mvn clean install
 git clone git@github.com:windup/windup.git windup
 ## Or if you haven't set up github account:
 #git clone https://github.com/windup/windup.git
 cd windup
 mvn clean install -DskipTests
-rm -rf /tmp/windup-zip/ /tmp/windup/
-unzip -q dist/target/windup-distribution-*-offline.zip -d /tmp/windup-zip
+git clone git@github.com:windup/windup-distribution.git windup
+cd windup-distribution
+mvn clean install
+unzip target/windup-distribution-<VERSION-offline.zip -d <WINDUP-DIRECTORY>
 mv /tmp/windup-zip/windup-distribution-* /tmp/windup
 ---------------
