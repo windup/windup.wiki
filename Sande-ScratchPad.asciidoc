@@ -1,7 +1,7 @@
 [[Dev-Build-Windup-from-Source]]
 === Build Windup from Source
 
-:ProductName: Windup
+:ProductName: JBoss Migration Toolkit
 
 This information is provided for new developers who plan to contribute code
 to the {productname} open source project. This section describes how to build {productname} from source and how to extract the {productname} distribution that is created during the build process.
