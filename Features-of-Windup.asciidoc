@@ -1,5 +1,5 @@
-[[Features-of-Windup-2]]
-=== Features of Windup 2
+[[Features-of-Windup]]
+=== Features of Windup
 
 [horizontal]
 
