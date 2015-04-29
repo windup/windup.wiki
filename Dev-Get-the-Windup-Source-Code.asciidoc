@@ -7,7 +7,7 @@ The source code for the Windup project is located in 2 repositories:
 * Windup XML-based rulesets: https://github.com/windup/windup-rulesets
 * Windup distribution: https://github.com/windup/windup-distribution
 
-To contribute to the Windup 2 project source code, you must fork the Windup, Windup ruleset, and Windup distribution repositories to your own Git, clone your forks, commit your work on topic branches, and make pull requests back to the corresponding repository.
+To contribute to the Windup project source code, you must fork the Windup, Windup ruleset, and Windup distribution repositories to your own Git, clone your forks, commit your work on topic branches, and make pull requests back to the corresponding repository.
 
 ==== Install the Git Client
 
