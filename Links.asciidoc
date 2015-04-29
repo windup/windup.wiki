@@ -2,9 +2,9 @@
 
 * Windup Wiki: https://github.com/windup/windup/wiki
 * Windup documentation (generated from the Wiki documentation at the link above): 
-** http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html
-** http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
-** http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html
+** http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html[Windup User Guide]
+** http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html[Windup Rules Development Guide]
+** http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[Windup Core Development Guide]
 * Windup Forums: https://community.jboss.org/en/windup
 * Windup Forums: https://developer.jboss.org/en/windup (inherited from Windup 0.x)
 * Windup Issue Tracker: https://issues.jboss.org/browse/WINDUP
