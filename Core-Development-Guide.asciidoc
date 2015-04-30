@@ -1,43 +1,46 @@
+:productname: Windup
+:producthome: WINDUP_HOME 
+
 [[Core-Development-Guide]]
-=== Windup Core Development Guide
+=== {productname} Core Development Guide
 
 This guide is for developers who plan to contribute source code updates
-or core rule add-ons to the Windup project.
+or core rule add-ons to the {productname} project.
 
 ==== Overview
 
-* link:What-is-Windup[What is Windup]?
-* link:Features-of-Windup[Features of Windup]
-* link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable]
+* link:What-is-{productname}[What is {productname}]?
+* link:Features-of-{productname}[Features of {productname}]
+* link:About-the-{producthome}_HOME-Variable[About the {producthome} Variable]
 
 ==== Get Started
 
-Before you begin to contribute to Windup, take a quick tour to see how to use it.
+Before you begin to contribute to {productname}, take a quick tour to see how to use it.
 
-* link:Install-Windup[Install Windup]
-* link:Execute-Windup[Execute Windup]
+* link:Install-{productname}[Install {productname}]
+* link:Execute-{productname}[Execute {productname}]
 * link:Review-the-Report[Review the Report]
 
 ==== Prepare Your Development Environment
 
-Now that you've seen Windup in action, prepare your development environment.
+Now that you've seen {productname} in action, prepare your development environment.
 
 * link:Install-and-Configure-Maven[Install and Configure Maven]
-* link:Dev-Get-the-Windup-Source-Code[Get the Windup Source Code]
-* link:Dev-Build-Windup-from-Source[Build Windup from Source]
-* link:Dev-Execute-Windup-Built-from-Source[Execute Windup Built from Source]
+* link:Dev-Get-the-{productname}-Source-Code[Get the {productname} Source Code]
+* link:Dev-Build-{productname}-from-Source[Build Windup from Source]
+* link:Dev-Execute-{productname}-Built-from-Source[Execute {productname} Built from Source]
 
 ==== Developer Contributing Information
 
 * link:Dev-Development-Guidelines-and-Conventions[Developer Guidelines and Conventions]
-* link:Dev-Submit-Code-Updates-to-the-Windup-Project[Submit Code Updates to the Windup Project]
+* link:Dev-Submit-Code-Updates-to-the-{productname}-Project[Submit Code Updates to the {productname} Project]
 
-==== Understand the Windup Architecture and Structure
+==== Understand the {productname} Architecture and Structure
 
-* link:Windup-Processing-Overview[Windup Processing Overview]
-* link:Windup-Architectural-Components[Windup Architectural Components]
-* link:Dev-Windup-Project-Structure[Windup Project Structure]
-* link:Dev-Windup-Configuration[Windup Configuration]
+* link:{productname}-Processing-Overview[{productname} Processing Overview]
+* link:{productname}-Architectural-Components[{productname} Architectural Components]
+* link:Dev-{productname}-Project-Structure[{productname} Project Structure]
+* link:Dev-{productname}-Configuration[{productname} Configuration]
 
 ==== Rules and Rulesets
 
@@ -57,7 +60,7 @@ Now that you've seen Windup in action, prepare your development environment.
 
 * link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
 
-* link:Rules-Test-a-Basic-XML-Rule-in-Windup[Test an XML Rule in Windup]
+* link:Rules-Test-a-Basic-XML-Rule-in-{productname}[Test an XML Rule in {productname}]
 
 ==== Debugging and Troubleshooting
 
@@ -66,7 +69,7 @@ Now that you've seen Windup in action, prepare your development environment.
 
 ==== Developer topics
 
-* link:Dev-Windup-Bootstrap[Bootstrap]
+* link:Dev-{productname}-Bootstrap[Bootstrap]
 * link:Dev-Classloading-Notes[Classloading Notes]
 * link:Dev-Connect-to-the-Graph-via-Rexster[Connect to the Graph via Rexster]
 * link:Dev-Decompiling[Decompiling]
@@ -75,9 +78,9 @@ Now that you've seen Windup in action, prepare your development environment.
 * link:Dev-Internal-API-Features[Internal API Features]
 * link:Dev-Logging[Logging]
 * link:Dev-Variables-Stack[Variables Stack]
-* link:Dev-Port-WindRide-Functionality-to-Windup[Port WindRide Functionality to Windup]
+* link:Dev-Port-WindRide-Functionality-to-{productname}[Port WindRide Functionality to {productname}]
 * link:Dev-Git-Rebasing[Git Rebasing]
-* link:Dev-Releasing-Windup[Releasing Windup]
+* link:Dev-Releasing-{productname}[Releasing {productname}]
 
 ==== Rules topics
 
@@ -91,7 +94,7 @@ Now that you've seen Windup in action, prepare your development environment.
 ** link:Ruleset-Java-EE-Servers[Java EE Servers Ruleset]
 ** link:Ruleset-Reporting[Reporting Ruleset]
 * link:Ruleset-XML[XML Ruleset]
-* link:Rules-Windup-Models[Windup Models]
+* link:Rules-{productname}-Models[{productname} Models]
 * link:Rules-Create-Java-Queries[Create Java Queries]
 * link:Rule-Metadata[Rule Metadata]
 * link:Rules-Rules-Operations[Rules Operations]
@@ -103,21 +106,21 @@ Now that you've seen Windup in action, prepare your development environment.
 
 ==== Wiki and Product Documentation
 
-* link:About-the-Windup-Wiki[About the Windup Wiki]
-* link:Dev-Add-Images-to-the-Windup-Wiki[Add Images to the Windup Wiki]
-* link:Dev-Create-Windup-JavaDoc[Create Windup JavaDoc]
-* link:Dev-Windup-Documentation-Process[Windup Documentation Process]
+* link:About-the-{productname}-Wiki[About the {productname} Wiki]
+* link:Dev-Add-Images-to-the-{productname}-Wiki[Add Images to the {productname} Wiki]
+* link:Dev-Create-{productname}-JavaDoc[Create {productname} JavaDoc]
+* link:Dev-{productname}-Documentation-Process[{productname} Documentation Process]
 
 ==== Additional Resources
 
-* link:Review-the-Windup-Quickstarts[Review the Windup Quickstarts]
+* link:Review-the-{productname}-Quickstarts[Review the {productname} Quickstarts]
 * link:Get-Involved[Get Involved] - We need your feedback!
 * link:Known-Issues[Known Issues] 
-* link:Report-Issues-with-Windup[Report Issues with Windup]
+* link:Report-Issues-with-{productname}[Report Issues with {productname}]
 
 ==== Appendix
 
 * link:Glossary[Glossary of Terms]
-* link:Dev-Windup-Project-Information[Windup Project Information] - Github
+* link:Dev-{productname}-Project-Information[{productname} Project Information] - Github
 repository, IRC, Mailing lists, ...
 
