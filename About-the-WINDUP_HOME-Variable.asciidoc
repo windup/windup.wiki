@@ -1,7 +1,7 @@
 :productname: Windup
 :productversion: 2.2.0-Final
 :productdistribution: windup-distribution-2.2.0-Final
-:producthome: JMT_HOME 
+:producthome: WINDUP_HOME 
 
 [[About-the-WINDUP_HOME-Variable]]
 === About the WINDUP_HOME Variable
