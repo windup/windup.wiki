@@ -3,7 +3,7 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[Ruleset-Ruleset-Template]]
+[[Ruleset-Docs-Template]]
 === Ruleset Template
 
 .DRAFT
