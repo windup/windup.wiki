@@ -1,20 +1,22 @@
-[[About-the-Windup-Wiki]]
-=== About the Windup Wiki
+:productname: Windup
+
+[[About-the-{productname}-Wiki]]
+=== About the {productname} Wiki
 
 ==== Purpose
 
-This wiki is a place to create Windup documentation in a collaborative manner, a bit wildly, and on the fly. It is intended to reflect the state of the Windup source code master branch, however pages may become obsolete as the master changes quickly.
+This wiki is a place to create {productname} documentation in a collaborative manner, a bit wildly, and on the fly. It is intended to reflect the state of the {productname} source code master branch, however pages may become obsolete as the master changes quickly.
 
 ==== Areas of Interest
 
 The Wiki pages are divided into the following main areas of interest, which may often overlap. The page names use these prefixes:
 
-* *Dev-: ...*: These pages are of interest to Windup core developers.
+* *Dev-: ...*: These pages are of interest to {productname} core developers.
 * *Rules- ...*: These pages are of interest to rules developers.
-* *User- ...*: These pages that are of interest to Windup users.
-* no prefix: These pages that are also of interest to Windup users.
+* *User- ...*: These pages that are of interest to {productname} users.
+* no prefix: These pages that are also of interest to all users.
 
-==== Markdown, AsciiDoc, or...?
+==== AsciiDoc
 
 This Wiki uses AsciiDoc because it is capable of handling the publishing requirements and structural elements needed to create technical books. If you would like to contribute to the documentation, feel free to use your favorite Wiki language, however, it will ultimately be converted to AsciiDoc.
 
@@ -28,7 +30,7 @@ The following is a brief overview.
 
 * Be sure to add a level 3 page heading (===) at the top of each page. When compiled in a book, the Guide name is the top level, chapters are level 2, and the page is level  3. This is the title that appears in the table of contents for the page.
 
-        === Build Windup from Source
+        === Build {productname} from Source
 
 * At the beginning of each new Wiki page, add an anchor with the exact page name, including the dashes. This generates the correct anchors that are needed when the pages are combined into a book.
 
