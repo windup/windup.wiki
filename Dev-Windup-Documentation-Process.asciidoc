@@ -7,7 +7,7 @@
 :ProductReleaseVar: WINDUP_RELEASE
 
 [[Dev-{ProductName}-Documentation-Process]]
-=== {productname} Documentation Process
+=== {ProductName} Documentation Process
 
 ==== Wiki Documentation
 
