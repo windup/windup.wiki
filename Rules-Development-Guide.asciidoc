@@ -1,23 +1,28 @@
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
+
 [[Rules-Development-Guide]]
 === Rules Development Guide
 
-This guide is for engineers, consultants, or others who plan to create rules for Windup.
+This guide is for engineers, consultants, or others who plan to create rules for {productname}.
 
 ==== Overview
 
-* link:What-is-Windup[What is Windup?]
-* link:Features-of-Windup[Features of Windup]
+* link:What-is-{productname}[What is {productname}?]
+* link:Features-of-{productname}[Features of {productname}]
 * link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable]
 
 ==== Get Started
 
-* link:Install-Windup[Install Windup]
-* link:Execute-Windup[Execute Windup]
+* link:Install-{productname}[Install {productname}]
+* link:Execute-{productname}[Execute {productname}]
 * link:Review-the-Report[Review the Report]
 
 ==== Understand Rule Processing
 
-* link:Windup-Processing-Overview[Windup Processing Overview]
+* link:{productname}-Processing-Overview[{productname} Processing Overview]
 * link:Rules-Rule-Execution-Lifecycle[Rule Execution Lifecycle]
 * link:Rule-Phases[Rule Phases]
 * link:Rules-Rule-Story-Points[Rule Story Points]
@@ -36,26 +41,26 @@ Difference Between XML-based and Java-based Rules]
 * link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
 * link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax]
 * link:Rules-XML-Rule-Perform-Action-Syntax[XML Rule - Perform Action Syntax]
-* link:Rules-Test-a-Basic-XML-Rule-in-Windup[Test an XML Rule in Windup]
+* link:Rules-Test-a-Basic-XML-Rule-in-{productname}[Test an XML Rule in {productname}]
 
 ==== Debugging and Troubleshooting
 
 * link:Dev-Debugging-and-Profiling[Debugging and Profiling]
-* link:Dev-Troubleshoot-Windup-Issues[Troubleshoot Windup Issues]
+* link:Dev-Troubleshoot-{productname}-Issues[Troubleshoot {productname} Issues]
 
 ==== Additional Resources
 
 * link:Get-Involved[Get Involved]
-* link:Review-the-Windup-Quickstarts[Review the Windup Quickstarts]
+* link:Review-the-{productname}-Quickstarts[Review the {productname} Quickstarts]
 * link:Rules-Available-Rules-Utilities[Available Rules Utilities]
 * link:Known-Issues[Known Issues]
-* link:Report-Issues-with-Windup[Report Issues with Windup]
+* link:Report-Issues-with-{productname}[Report Issues with {productname}]
 
 ==== Appendix
 
 * link:Glossary[Glossary of Terms]
-* link:Windup-Architectural-Components[Windup Architectural Components]
-* link:Rules-Windup-Models[Windup Model]
+* link:{productname}-Architectural-Components[{productname} Architectural Components]
+* link:Rules-{productname}-Models[{productname} Model]
 
 
 

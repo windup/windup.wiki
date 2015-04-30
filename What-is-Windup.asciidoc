@@ -1,27 +1,33 @@
+:productname: Windup
+:productshortname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
+
 :imagesdir: images
 
-image:windup-logo-large.png[Windup Logo] 
+image:windup-logo-large.png[{productname} Logo] 
 
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-=== What is Windup?
+=== What is {productname}?
 
-JBoss Windup is a rule-based tool to simplify application migrations.
+{productname} is a rule-based tool to simplify application migrations.
 
 Running from a http://forge.jboss.org[Forge] environment, the tool examines EAR, WAR, and
 JAR deployments (or a project source directory) and produces an HTML report detailing the inner workings of
 the Java application to simplify migration efforts. It seeks to make
 migrating from other containers to JBoss EAP a piece of cake.
 
-==== How Does Windup Simplify Migration?
+==== How Does {productname} Simplify Migration?
 
-Windup looks for common resources and highlight technologies and known “trouble
-spots” in migrating applications. The goal of Windup is to provide a
+{productname} looks for common resources and highlight technologies and known “trouble
+spots” in migrating applications. The goal of {productname} is to provide a
 high level view into relevant technologies in use within the
 application, and provide a consumable report for organizations to
 estimate, document, and migrate enterprise applications to Java EE and JBoss EAP.
 
-These are some of the of the areas targetted by current core Windup rulesets:
+These are some of the of the areas targetted by current core {productname} rulesets:
 
 .OUTDATED .SGILDA This is outdated, we need a list of Rulesets and what do they cover.
 
@@ -41,6 +47,6 @@ profile the resource
 |Reads XML files into a DOM objects and continues to profile the resource.
 |===
 
-==== Follow Windup on Twitter!
+==== Follow {productname} on Twitter!
 
-Follow Windup on Twitter https://twitter.com/jbosswindup[@JBossWindup] for updates and more!
+Follow {productname} on Twitter https://twitter.com/jbosswindup[@JBossWindup] for updates and more!

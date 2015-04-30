@@ -1,26 +1,31 @@
-[[Dev-Windup-Documentation-Process]]
-=== Windup Documentation Process
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
+
+[[Dev-{productname}-Documentation-Process]]
+=== {productname} Documentation Process
 
 ==== Wiki Documentation
 
 * Name wiki pages using only letters, numbers and dashes. Do not include spaces, colons, or other special characters in page names.
 * Use AsciiDoc rather than Markdown for the syntax.
 
-==== Windup JavaDoc
+==== {productname} JavaDoc
 
-Instructions to build the Windup JavaDoc are located here: link:Dev-Create-Windup-JavaDoc[Create Windup JavaDoc].
+Instructions to build the {productname} JavaDoc are located here: link:Dev-Create-{productname}-JavaDoc[Create {productname} JavaDoc].
 
 ==== Product Documentation  
 
-Windup product documentation is stored here: https://github.com/windup/windup-documentation
+{productname} product documentation is stored here: https://github.com/windup/windup-documentation
 
 See the https://github.com/windup/windup-documentation/blob/master/CONTRIBUTING.adoc[CONTRIBUTING guide] for AsciiDoc syntax rules regarding headers and links to make this process easier.
 
-==== Update the Windup Documentation with the Latest Wiki Changes
+==== Update the {productname} Documentation with the Latest Wiki Changes
 
 ===== Summary
 
-The Windup guides are located in the windup-documentation/docs directory. They are named the same as the guides in the Wiki but have a 'Windup-' prefix. The windup-documentation/docs guides should kept synchronized with the versions in the windup.wiki.
+The {productname} guides are located in the windup-documentation/docs directory. They are named the same as the guides in the Wiki but have a 'Windup-' prefix. The windup-documentation/docs guides should kept synchronized with the versions in the windup.wiki.
 
 [cols="2*", options="header"] 
 |===
@@ -42,11 +47,11 @@ The Windup guides are located in the windup-documentation/docs directory. They a
 
 ====== Documentation Update Scripts
 
-The https://github.com/windup/windup-documentation/tree/master/scripts/windupDocUpdate.sh script copies the pages from the Windup wiki to the windup-documentation repository, makes minor modifications, and generates each guide in a single HTML page book format. The resulting guides are created in the `WINDUP_DOCUMENTATION_HOME/html/` directory.
+The https://github.com/windup/windup-documentation/tree/master/scripts/windupDocUpdate.sh script copies the pages from the {productname} wiki to the windup-documentation repository, makes minor modifications, and generates each guide in a single HTML page book format. The resulting guides are created in the `WINDUP_DOCUMENTATION_HOME/html/` directory.
 
 The script performs the following steps.
 
-. Copies the Windup wiki pages to the `WINDUP_DOCUMENTATION_HOME/docs/` directory, renaming them with the `.adoc` extension.
+. Copies the {productname} wiki pages to the `WINDUP_DOCUMENTATION_HOME/docs/` directory, renaming them with the `.adoc` extension.
 
 . Makes sure each guide includes all pages that are referenced by pages within it. Scripts are provided to search for links within each individual guide. They navigate to the `WINDUP_DOCUMENTATION_HOME/docs/` directory and search using the following command:
 
@@ -77,7 +82,7 @@ The script performs the following steps.
 
 ==== Publish the HTML Docs for Access at GitHub IO
 
-The https://github.com/windup/windup-documentation/tree/master/scripts/windupPublish.sh script copies the pages from the Windup wiki to the windup-documentation repository, makes minor modifications, and generates each guide in a single HTML page book format. The resulting guides are created in the `WINDUP_DOCUMENTATION_HOME/html/` directory.
+The https://github.com/windup/windup-documentation/tree/master/scripts/windupPublish.sh script copies the pages from the {productname} wiki to the windup-documentation repository, makes minor modifications, and generates each guide in a single HTML page book format. The resulting guides are created in the `WINDUP_DOCUMENTATION_HOME/html/` directory.
 
 The script performs the following steps.
 

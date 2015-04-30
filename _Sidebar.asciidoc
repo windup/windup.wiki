@@ -1,5 +1,10 @@
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
+
 === Downloads
-https://repository.jboss.org/nexus/service/local/artifact/maven/redirect?r=releases&g=org.jboss.windup&a=windup-distribution&v=LATEST&e=zip&c=offline[Latest Windup ZIP distribution]
+https://repository.jboss.org/nexus/service/local/artifact/maven/redirect?r=releases&g=org.jboss.windup&a=windup-distribution&v=LATEST&e=zip&c=offline[Latest {productname} ZIP distribution]
 
 === Wiki Guides:
 
@@ -12,17 +17,17 @@ link:./Migration-Planning-Guide[Migration Planning Guide] +
 
 ==== Single-page HTML Format
 
-http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html[Windup User Guide] +
-http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html[Windup Rules Development Guide] +
-http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[Windup Core Development Guide] +
+http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html[{productname} User Guide] +
+http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html[{productname} Rules Development Guide] +
+http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[{productname} Core Development Guide] +
 
 ==== PDF Format
 
-http://windup.github.io/windup/docs/latest/pdf/WindupUserGuide.pdf[Windup User Guide] +
-http://windup.github.io/windup/docs/latest/pdf/WindupRulesDevelopmentGuide.pdf[Windup Rules Development Guide] +
-http://windup.github.io/windup/docs/latest/pdf/WindupCoreDevelopmentGuide.pdf[Windup Core Development Guide] +
+http://windup.github.io/windup/docs/latest/pdf/WindupUserGuide.pdf[{productname} User Guide] +
+http://windup.github.io/windup/docs/latest/pdf/WindupRulesDevelopmentGuide.pdf[{productname} Rules Development Guide] +
+http://windup.github.io/windup/docs/latest/pdf/WindupCoreDevelopmentGuide.pdf[{productname} Core Development Guide] +
 
 === Developer Materials
 
-http://windup.github.io/windup/docs/latest/javadoc[Windup Javadoc] +
+http://windup.github.io/windup/docs/latest/javadoc[{productname} Javadoc] +
 https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd[Rule Schema]

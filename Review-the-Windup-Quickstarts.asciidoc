@@ -1,7 +1,12 @@
-[[Review-the-Windup-Quickstarts]]
-=== Review the Windup Quickstarts
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
 
-The Windup quickstarts provide working examples of how to create custom Java-based rule add-ons and XML rules. You can use them as a starting point for creating your own custom rules. The quickstarts are available on GitHub here: https://github.com/windup/windup-quickstarts
+[[Review-the-{productname}-Quickstarts]]
+=== Review the {productname} Quickstarts
+
+The {productname} quickstarts provide working examples of how to create custom Java-based rule add-ons and XML rules. You can use them as a starting point for creating your own custom rules. The quickstarts are available on GitHub here: https://github.com/windup/windup-quickstarts
 
 You can fork and clone the project to have access to regular updates or you can download a ZIP file of the latest version.
 
@@ -15,8 +20,8 @@ Click on the most recent release to download the ZIP to your local file system.
 
 If you don't have the GitHub client (`git`), download it from: <http://git-scm.com/>
 
-. Click the `Fork` link on the https://github.com/windup/windup-quickstarts/[Windup quickstart] GitHub page to create the project in your own Git. The forked GitHub repository URL created by the fork should look like this: https://github.com/YOUR_USER_NAME/windup-quickstarts.git
-. Clone your Windup quickstart repository to your local file system:
+. Click the `Fork` link on the https://github.com/windup/windup-quickstarts/[{productname} quickstart] GitHub page to create the project in your own Git. The forked GitHub repository URL created by the fork should look like this: https://github.com/YOUR_USER_NAME/windup-quickstarts.git
+. Clone your {productname} quickstart repository to your local file system:
 +
 --------
 git clone https://github.com/YOUR_USER_NAME/windup-quickstarts.git

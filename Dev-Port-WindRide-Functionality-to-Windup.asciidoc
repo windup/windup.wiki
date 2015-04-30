@@ -1,7 +1,12 @@
-[[Dev-Port-WindRide-Functionality-to-Windup]]
-=== Port WindRide Functionality to Windup
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
 
-_For the purposes of tracking the porting WindRide functionality to Windup. Will be
+[[Dev-Port-WindRide-Functionality-to-{productname}]]
+=== Port WindRide Functionality to {productname}
+
+_For the purposes of tracking the porting WindRide functionality to {productname}. Will be
 removed when done._
 
 [[some-classes-mapping]]

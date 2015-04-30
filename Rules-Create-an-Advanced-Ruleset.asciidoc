@@ -1,3 +1,8 @@
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
+
 [[Rules-Create-an-Advanced-Ruleset]]
 === Create an Advanced Ruleset
 

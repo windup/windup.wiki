@@ -1,3 +1,8 @@
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
+
 [[Dev-Logging]]
 === Logging
 
@@ -7,7 +12,7 @@ _This page describes how to log from the Java-based rules._
 
 ==== Textual logging
 
-Windup uses `java.util.logging`. Convenient way to get the logger is:
+{productname} uses `java.util.logging`. Convenient way to get the logger is:
 
 [source,java]
 ----

@@ -1,11 +1,16 @@
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
+
 [[Dev-Frames-Extensions]]
 === Frames Extensions
 
-Windup has several Frames extensions to satisfy its needs.
+{productname} has several Frames extensions to satisfy its needs.
 
 ==== Multiple Types in a Vertex
 
-The upstream frames project only stores one type in the _type_ property by default. Windup extends this default type resolver behavior to support multiple types. The values themselves are stored in a multi-valued Titan property on each Vertex.
+The upstream frames project only stores one type in the _type_ property by default. {productname} extends this default type resolver behavior to support multiple types. The values themselves are stored in a multi-valued Titan property on each Vertex.
 
 ==== Map Handler
 

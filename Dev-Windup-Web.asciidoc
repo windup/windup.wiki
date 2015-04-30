@@ -1,5 +1,10 @@
-[Dev-Windup-Web]
-=== Windup Web
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
+
+[Dev-{productname}-Web]
+=== {productname} Web
 
 The http://windup.jboss.org[windup.jboss.org] web site is hosted by Red Hat / JBoss.org
 

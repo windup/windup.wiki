@@ -1,7 +1,12 @@
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
+
 [[Ruleset-XML-Ruleset-Element-Reference]]
 === XML Ruleset Element Reference
 
-ruleset:: Defines this as a Windup rule.
+ruleset:: Defines this as a {productname} rule.
 phase:: Specifies when the ruleset should execute. See link:Rules-Rule-Execution-Lifecycle[Rule Execution Lifecyle] for more information about rule phases.
 rules:: Encapsulates all the the individual rules for this ruleset.
 rule:: Child of the the `rules` element. One or more rules can be defined for a ruleset.

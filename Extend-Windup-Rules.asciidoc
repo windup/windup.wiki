@@ -1,5 +1,10 @@
-[[Extend-Windup-Rules]]
-=== Extend Windup Rules
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
+
+[[Extend-{productname}-Rules]]
+=== Extend {productname} Rules
 
 .DRAFT
 

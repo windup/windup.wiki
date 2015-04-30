@@ -1,5 +1,10 @@
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
+
 [[Dev-Release-Checklist]]
-=== Windup Release Checklist
+=== {productname} Release Checklist
 
 * Build & upload artifacts
 * Update `<version.windup>...</version.windup>` in:

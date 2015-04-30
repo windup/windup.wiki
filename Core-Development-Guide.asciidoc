@@ -1,4 +1,6 @@
 :productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
 :producthome: WINDUP_HOME 
 
 [[Core-Development-Guide]]
@@ -27,7 +29,7 @@ Now that you've seen {productname} in action, prepare your development environme
 
 * link:Install-and-Configure-Maven[Install and Configure Maven]
 * link:Dev-Get-the-{productname}-Source-Code[Get the {productname} Source Code]
-* link:Dev-Build-{productname}-from-Source[Build Windup from Source]
+* link:Dev-Build-{productname}-from-Source[Build {productname} from Source]
 * link:Dev-Execute-{productname}-Built-from-Source[Execute {productname} Built from Source]
 
 ==== Developer Contributing Information

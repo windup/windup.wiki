@@ -1,5 +1,10 @@
-[Dev-Troubleshoot-Windup-Issues]
-=== Troubleshoot Windup Issues
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
+
+[[Dev-Troubleshoot-{productname}-Issues]]
+=== Troubleshoot {productname} Issues
 
 ==== Logging
 

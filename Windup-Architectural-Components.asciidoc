@@ -1,9 +1,15 @@
-[[Windup-Architectural-Components]]
-=== Windup Architectural Components
+:productname: Windup
+:productshortname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
+
+[[{productname}-Architectural-Components]]
+=== {productname} Architectural Components
 
 The following open source software, tools, and APIs are used within
-Windup to analyze and provide migration information. If you plan to
-contribute source code to the core Windup project, you should be
+{productname} to analyze and provide migration information. If you plan to
+contribute source code to the core {productname} project, you should be
 familiar with them.
 
 ==== Forge
@@ -35,7 +41,7 @@ Frames represents graph data in the form of interrelated Java Objects or
 a collection of annotated Java Interfaces. For more information, see:
 https://github.com/tinkerpop/frames/wiki[TinkerPop Frames].
 
-Windup includes several Frames extensions, which are documented here:
+{productname} includes several Frames extensions, which are documented here:
 link:Dev-Frames-Extensions[Frames Extensions].
 
 ==== Gremlin

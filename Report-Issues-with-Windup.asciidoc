@@ -1,7 +1,12 @@
-[[Report-Issues-with-Windup]]
-=== Report Issues with Windup
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
 
-Windup uses JIRA as its issue tracking system. If you encounter an issue executing Windup, please file a Windup JIRA Issue.
+[[Report-Issues-with-{productname}]]
+=== Report Issues with {productname}
+
+{productname} uses JIRA as its issue tracking system. If you encounter an issue executing {productname}, please file a {productname} JIRA Issue.
 
 ==== Create a JIRA Account
 
@@ -32,4 +37,4 @@ If you do not yet have a JIRA account, create one using the following procedure.
 * *Description*: Provide a detailed description of the issue. Be sure to include logs and exceptions traces.
 
 4. Click the `Create` button to create the JIRA issue. 
-5. If the application or archive causing the issue does not contain sensitive information and you are comfortable sharing it with the Windup development team, attach it to the issue by choosing `More -> Attach Files`. You are provided with an option to restrict visibility to JBoss employees.
+5. If the application or archive causing the issue does not contain sensitive information and you are comfortable sharing it with the {productname} development team, attach it to the issue by choosing `More -> Attach Files`. You are provided with an option to restrict visibility to JBoss employees.

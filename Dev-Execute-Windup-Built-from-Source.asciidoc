@@ -1,9 +1,14 @@
-[[Dev-Execute-Windup-Built-from-Source]]
-=== Execute Windup (Built from Windup Source)
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
 
-These instructions are for Windup core developers who plan to build Windup from source to test code updates. 
+[[Dev-Execute-{productname}-Built-from-Source]]
+=== Execute {productname} (Built from {productname} Source)
 
-* If you are new to the project and not familiar with the procedures to execute Windup, see link:Execute-Windup[Execute Windup]. It contains complete step-by-step instructions to execute Windup and also provides command line examples.
+These instructions are for {productname} core developers who plan to build {productname} from source to test code updates. 
+
+* If you are new to the project and not familiar with the procedures to execute {productname}, see link:Execute-{productname}[Execute {productname}]. It contains complete step-by-step instructions to execute {productname} and also provides command line examples.
 
 * Experienced users who need a refresher can follow the steps below.
 +
@@ -15,10 +20,10 @@ cd windup-*
 rm -rf ~/.forge/addons/
 bin/windup.sh
 
-## Execute Windup
+## Execute {productname}
 $ windup-migrate-app --input /home/username/work/Migration/TestApps/_apps/BradApp --output Report --packages org com net
 
-## Exit Windup
+## Exit {productname}
 $ exit
 
 ## View the Report
@@ -27,7 +32,7 @@ firefox Report/index.html
 
 ////
 I believe the following is obsolete
-==== Execute Windup as an Installed Forge Add-on
+==== Execute {productname} as an Installed Forge Add-on
 
 ------------------
 ## Install Forge
@@ -35,7 +40,7 @@ wget -O forge.zip https://repository.jboss.org/nexus/service/local/repositories/
 unzip forge.zip
 mv forge-distribution-2.12.0.Final Forge
 
-## Configure Forge and Install Windup
+## Configure Forge and Install {productname}
 export FORGE_HOME=./Forge/
 export PATH=$PATH:$FORGE_HOME/bin
 rm -rf ~/.forge/addons/
@@ -46,7 +51,7 @@ forge -b --install org.jboss.windup.rules.apps:rules-java-ee,2.0.0-SNAPSHOT
 ## Start Forge
 forge
 
-## Execute Windup
+## Execute {productname}
 $ windup-migrate-app --input /home/username/work/Migration/TestApps/_apps/BradApp --output Report --packages org com net
 
 ## Exit forge

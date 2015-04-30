@@ -1,10 +1,15 @@
-[[Dev-Add-Images-to-the-Windup-Wiki]]
-=== Add Images to the Windup Wiki
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
+
+[[Dev-Add-Images-to-the-{productname}-Wiki]]
+=== Add Images to the {productname} Wiki
 
 :imagesdir: images
 
 * Fork https://github.com/windup/windup/wiki
-* Clone the Windup Wiki into a `windup.wiki/` directory using the SSH clone URL: 
+* Clone the {productname} Wiki into a `windup.wiki/` directory using the SSH clone URL: 
 
          git clone git@github.com:USER_NAME/windup.git windup.wiki
 
@@ -30,7 +35,7 @@
 
         git commit -m "Add new image"
 
-* Push the change to your Windup Wiki repository.
+* Push the change to your {productname} Wiki repository.
 
         git push origin HEAD:master
 
@@ -46,7 +51,7 @@ For example:
 
 ==== My Image
 
-image:windup-logo-large.png[Windup Logo]
+image:windup-logo-large.png[{productname} Logo]
 
 * If it works, push the image to the upstream repository
 

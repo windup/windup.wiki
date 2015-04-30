@@ -1,9 +1,14 @@
-[[Dev-Windup-Bootstrap]]
-=== Windup Bootstrap
+:productname: Windup
+:productversion: 2.2.0-Final
+:productdistribution: windup-distribution-2.2.0-Final
+:producthome: WINDUP_HOME 
+
+[[Dev-{productname}-Bootstrap]]
+=== {productname} Bootstrap
 
 .DRAFT
 
-This section describes how Windup starts up, finds the resources, loads the rules, and executes them.
+This section describes how {productname} starts up, finds the resources, loads the rules, and executes them.
 
 ==== Boot
 
