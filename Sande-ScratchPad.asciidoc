@@ -1,4 +1,4 @@
-:ProductName: JBoss Migration Toolkit
+:productname: JBoss Migration Toolkit
 
 [[Dev-Build-{productname}-from-Source]]
 === Build {productname} from Source
