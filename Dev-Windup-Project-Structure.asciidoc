@@ -1,18 +1,18 @@
-:productname: Windup
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME 
+:ProductName: Windup
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
-[[Dev-{productname}-Project-Structure]]
-=== {productname} Core Project Structure
+[[Dev-{ProductName}-Project-Structure]]
+=== {ProductName} Core Project Structure
 
-{productname} source code consists of 3 projects: 
+{ProductName} source code consists of 3 projects: 
 
 * https://github.com/windup/windup-rulesets[windup-ruleset]
 * https://github.com/windup/windup[windup core]
 * https://github.com/windup/windup-distribution[windup-distribution]
  
-The {productname} core project contains the executable source code and consists of the following subprojects.
+The {ProductName} core project contains the executable source code and consists of the following subprojects.
 
 config/::
 
@@ -21,11 +21,11 @@ This project is for the engine that runs the rules and abstracts the graph opera
 decompiler/::
 
 This subproject contains an API that wraps calls to the decompiler. 
-{productname} currently uses only one decompiler: _Procyon_
+{ProductName} currently uses only one decompiler: _Procyon_
 
 exec/::
 
-This subproject contains the bootstrap code to run the {productname} application.
+This subproject contains the bootstrap code to run the {ProductName} application.
 
 ext/::
 

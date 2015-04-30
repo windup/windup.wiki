@@ -1,33 +1,33 @@
-:productname: Windup
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME 
+:ProductName: Windup
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
 [[Get-Involved]]
 === Get Involved
 
 ==== How can you help?
 
-To help us make {productname} cover most application constructs and server configurations, including yours, you can help with any of the following items. Many require only a few minutes of your time!
+To help us make {ProductName} cover most application constructs and server configurations, including yours, you can help with any of the following items. Many require only a few minutes of your time!
 
-* Send an email to windup-users@lists.jboss.org and let us know what {productname} migration rules should cover.
+* Send an email to windup-users@lists.jboss.org and let us know what {ProductName} migration rules should cover.
 * Provide example applications to test migration rules.
 * Identify application components and problem areas that may be difficult to migrate.
 ** Write a short description of these problem migration areas.
 ** Write a brief overview describing how to solve the problem migration areas.
-* link:Execute-{productname}[Try {productname}] on your application. Be sure to link:Report-Issues-with-{productname}[report any issues] you encounter.
-* You can contribute to the {productname} rules repository. 
-** Write a {productname} rule to identify or automate a migration process.
+* link:Execute-{ProductName}[Try {ProductName}] on your application. Be sure to link:Report-Issues-with-{ProductName}[report any issues] you encounter.
+* You can contribute to the {ProductName} rules repository. 
+** Write a {ProductName} rule to identify or automate a migration process.
 ** Create a test for the new rule.
-** Details are provided in the _{productname} Rules Development Guide_.
+** Details are provided in the _{ProductName} Rules Development Guide_.
 * You can also contribute to the project source code. 
 ** Create a core rule.
-** Improve {productname} performance or efficiency.
-** See the_{productname} Core Development Guide_ for information about how to configure your environment and set up the project.
+** Improve {ProductName} performance or efficiency.
+** See the_{ProductName} Core Development Guide_ for information about how to configure your environment and set up the project.
 
 Any level of involvement is greatly appreciated!
 
 
 ==== Important links
 
-See the link:Links[list of links to {productname} resources].
+See the link:Links[list of links to {ProductName} resources].

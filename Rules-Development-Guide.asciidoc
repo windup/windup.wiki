@@ -1,28 +1,28 @@
-:productname: Windup
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME 
+:ProductName: Windup
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
 [[Rules-Development-Guide]]
 === Rules Development Guide
 
-This guide is for engineers, consultants, or others who plan to create rules for {productname}.
+This guide is for engineers, consultants, or others who plan to create rules for {ProductName}.
 
 ==== Overview
 
-* link:What-is-{productname}[What is {productname}?]
-* link:Features-of-{productname}[Features of {productname}]
+* link:What-is-{ProductName}[What is {ProductName}?]
+* link:Features-of-{ProductName}[Features of {ProductName}]
 * link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable]
 
 ==== Get Started
 
-* link:Install-{productname}[Install {productname}]
-* link:Execute-{productname}[Execute {productname}]
+* link:Install-{ProductName}[Install {ProductName}]
+* link:Execute-{ProductName}[Execute {ProductName}]
 * link:Review-the-Report[Review the Report]
 
 ==== Understand Rule Processing
 
-* link:{productname}-Processing-Overview[{productname} Processing Overview]
+* link:{ProductName}-Processing-Overview[{ProductName} Processing Overview]
 * link:Rules-Rule-Execution-Lifecycle[Rule Execution Lifecycle]
 * link:Rule-Phases[Rule Phases]
 * link:Rules-Rule-Story-Points[Rule Story Points]
@@ -41,26 +41,26 @@ Difference Between XML-based and Java-based Rules]
 * link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
 * link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax]
 * link:Rules-XML-Rule-Perform-Action-Syntax[XML Rule - Perform Action Syntax]
-* link:Rules-Test-a-Basic-XML-Rule-in-{productname}[Test an XML Rule in {productname}]
+* link:Rules-Test-a-Basic-XML-Rule-in-{ProductName}[Test an XML Rule in {ProductName}]
 
 ==== Debugging and Troubleshooting
 
 * link:Dev-Debugging-and-Profiling[Debugging and Profiling]
-* link:Dev-Troubleshoot-{productname}-Issues[Troubleshoot {productname} Issues]
+* link:Dev-Troubleshoot-{ProductName}-Issues[Troubleshoot {ProductName} Issues]
 
 ==== Additional Resources
 
 * link:Get-Involved[Get Involved]
-* link:Review-the-{productname}-Quickstarts[Review the {productname} Quickstarts]
+* link:Review-the-{ProductName}-Quickstarts[Review the {ProductName} Quickstarts]
 * link:Rules-Available-Rules-Utilities[Available Rules Utilities]
 * link:Known-Issues[Known Issues]
-* link:Report-Issues-with-{productname}[Report Issues with {productname}]
+* link:Report-Issues-with-{ProductName}[Report Issues with {ProductName}]
 
 ==== Appendix
 
 * link:Glossary[Glossary of Terms]
-* link:{productname}-Architectural-Components[{productname} Architectural Components]
-* link:Rules-{productname}-Models[{productname} Model]
+* link:{ProductName}-Architectural-Components[{ProductName} Architectural Components]
+* link:Rules-{ProductName}-Models[{ProductName} Model]
 
 
 

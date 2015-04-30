@@ -1,10 +1,10 @@
-:productname: Windup
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME 
+:ProductName: Windup
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
-[[Dev-Troubleshoot-{productname}-Issues]]
-=== Troubleshoot {productname} Issues
+[[Dev-Troubleshoot-{ProductName}-Issues]]
+=== Troubleshoot {ProductName} Issues
 
 ==== Logging
 

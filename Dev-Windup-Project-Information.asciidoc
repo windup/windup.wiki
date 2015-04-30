@@ -1,26 +1,26 @@
-:productname: Windup
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME 
+:ProductName: Windup
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
-[[Dev-{productname}-Project-Information]]
-=== {productname} Project Information
+[[Dev-{ProductName}-Project-Information]]
+=== {ProductName} Project Information
 
 ==== Github Repository
 
-The {productname} project github repository is located at https://github.com/windup/windup/.
+The {ProductName} project github repository is located at https://github.com/windup/windup/.
 
-See the _Core-Developer-Guide_ for details on how to contribute to the {productname} project source code. 
+See the _Core-Developer-Guide_ for details on how to contribute to the {ProductName} project source code. 
 
 ==== Documentation
 
-The {productname} documentation is currently located here in the {productname} project https://github.com/windup/windup/wiki/[Wiki].
+The {ProductName} documentation is currently located here in the {ProductName} project https://github.com/windup/windup/wiki/[Wiki].
 
-For additional information, refer to the {productname} http://windup.github.io/windup/docs/javadoc/latest/index.html[Javadoc].
+For additional information, refer to the {ProductName} http://windup.github.io/windup/docs/javadoc/latest/index.html[Javadoc].
 
 ==== Website
 
-There is currently no website for {productname}.
+There is currently no website for {ProductName}.
 
 The windup.jboss.org website currently provides information primarily for legacy Windup 1.x (legacy).
 

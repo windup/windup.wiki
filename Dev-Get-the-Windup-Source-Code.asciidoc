@@ -1,18 +1,18 @@
-:productname: Windup
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME 
+:ProductName: Windup
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
-[[Dev-Get-the-{productname}-Source-Code]]
-=== Get the {productname} Source Code
+[[Dev-Get-the-{ProductName}-Source-Code]]
+=== Get the {ProductName} Source Code
 
-The source code for the {productname} project is located in 2 repositories:
+The source code for the {ProductName} project is located in 2 repositories:
 
-* {productname} core code base: https://github.com/windup/windup
-* {productname} XML-based rulesets: https://github.com/windup/windup-rulesets
-* {productname} distribution: https://github.com/windup/windup-distribution
+* {ProductName} core code base: https://github.com/windup/windup
+* {ProductName} XML-based rulesets: https://github.com/windup/windup-rulesets
+* {ProductName} distribution: https://github.com/windup/windup-distribution
 
-To contribute to the {productname} project source code, you must fork the {productname}, {productname} ruleset, and {productname} distribution repositories to your own Git, clone your forks, commit your work on topic branches, and make pull requests back to the corresponding repository.
+To contribute to the {ProductName} project source code, you must fork the {ProductName}, {ProductName} ruleset, and {ProductName} distribution repositories to your own Git, clone your forks, commit your work on topic branches, and make pull requests back to the corresponding repository.
 
 ==== Install the Git Client
 
@@ -30,9 +30,9 @@ You should see a message indicating your ID has successfully authenticated.
             git config --global user_name "FIRST_NAME LAST_NAME"
             git config --global user_email "YOUR_EMAIL_ADDRESS"
 
-==== Fork and Clone the {productname} Repository
+==== Fork and Clone the {ProductName} Repository
 
-. https://github.com/windup/windup/fork[Fork] the {productname} project. This
+. https://github.com/windup/windup/fork[Fork] the {ProductName} project. This
 creates the `windup` project in your own Git with the default remote
 name 'origin'.
 . Clone your fork. This creates and populates a directory in your
@@ -55,11 +55,11 @@ git fetch upstream
 ------------------
 
 
-==== Fork and Clone the {productname} Rulesets Repository
+==== Fork and Clone the {ProductName} Rulesets Repository
 
-The {productname} XML rulesets now live in a separate repository. Follow these instructions to fork and clone them.
+The {ProductName} XML rulesets now live in a separate repository. Follow these instructions to fork and clone them.
 
-. https://github.com/windup/windup-rulesets/fork[Fork] the {productname} Rulesets project. This
+. https://github.com/windup/windup-rulesets/fork[Fork] the {ProductName} Rulesets project. This
 creates the `windup-rulesets` project in your own Git with the default remote
 name 'origin'.
 . Clone your fork. This creates and populates a directory in your local file system.
@@ -81,10 +81,10 @@ git fetch upstream
 ------------------
 
 
-==== Fork and Clone the {productname} Distribution Repository
+==== Fork and Clone the {ProductName} Distribution Repository
 
 
-. https://github.com/windup/windup-distribution/fork[Fork] the {productname} distribution project. This
+. https://github.com/windup/windup-distribution/fork[Fork] the {ProductName} distribution project. This
 creates the `windup-distribution` project in your own Git with the default remote
 name 'origin'.
 . Clone your fork. This creates and populates a directory in your local file system.

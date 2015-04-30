@@ -1,17 +1,17 @@
-:productname: JBoss Migration Toolkit
-:productshortname: JMT
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME 
+:ProductName: JBoss Migration Toolkit
+:ProductShortName: JMT
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
-[[Start-{productname}]]
-=== Start {productname}
+[[Start-{ProductName}]]
+=== Start {ProductName}
 
-For information about the use of {producthome} in the instructions below, see link:About-the-{producthome}-Variable[About the {producthome} Variable].
+For information about the use of {ProductHomeVar} in the instructions below, see link:About-the-{ProductHomeVar}-Variable[About the {ProductHomeVar} Variable].
 
-1. Open a terminal and navigate to the `{producthome}/bin` directory
+1. Open a terminal and navigate to the `{ProductHomeVar}/bin` directory
 
-2. Type the following command to start {productname}:
+2. Type the following command to start {ProductName}:
 +
 ---------------------------------------------------------------------------
 For Linux:    WINDUP_HOME/bin $ ./windup

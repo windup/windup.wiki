@@ -1,7 +1,7 @@
-:productname: Windup
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME 
+:ProductName: Windup
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
 [[Rules-XML-Rule-Construction]]
 === XML-Rule-Construction
@@ -14,7 +14,7 @@ This section describes the basic construction of XML rules. All XML rules are de
 
 A  ruleset is a group of one or more rules that targets a specific area of migration. This is the basic construct for the `<ruleset>` element.
 
-* **<ruleset>**: This element defines this as a {productname} ruleset.
+* **<ruleset>**: This element defines this as a {ProductName} ruleset.
 ** **<phase/>**: This element specifies when the ruleset should execute.
 + 
 See link:Rules-Rule-Execution-Lifecycle[Rule Execution Lifecyle] for more information about rule phases.
@@ -142,7 +142,7 @@ This element can contain the following elements:
 
 ==== Predefined Rules
 
-{productname} provides some predefined rules for more common migration requirements, for example, mapping files from the source platform to target platform. The following is an example of the predefined "XmlFileMappings" rule.
+{ProductName} provides some predefined rules for more common migration requirements, for example, mapping files from the source platform to target platform. The following is an example of the predefined "XmlFileMappings" rule.
 
         <?xml version="1.0"?>
         <ruleset xmlns="http://windup.jboss.org/v1/xml" id="XmlFileMappings">

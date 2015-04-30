@@ -1,48 +1,48 @@
-:productname: Windup
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME 
+:ProductName: Windup
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
 [[Core-Development-Guide]]
-=== {productname} Core Development Guide
+=== {ProductName} Core Development Guide
 
 This guide is for developers who plan to contribute source code updates
-or core rule add-ons to the {productname} project.
+or core rule add-ons to the {ProductName} project.
 
 ==== Overview
 
-* link:What-is-{productname}[What is {productname}]?
-* link:Features-of-{productname}[Features of {productname}]
-* link:About-the-{producthome}_HOME-Variable[About the {producthome} Variable]
+* link:What-is-{ProductName}[What is {ProductName}]?
+* link:Features-of-{ProductName}[Features of {ProductName}]
+* link:About-the-{ProductHomeVar}_HOME-Variable[About the {ProductHomeVar} Variable]
 
 ==== Get Started
 
-Before you begin to contribute to {productname}, take a quick tour to see how to use it.
+Before you begin to contribute to {ProductName}, take a quick tour to see how to use it.
 
-* link:Install-{productname}[Install {productname}]
-* link:Execute-{productname}[Execute {productname}]
+* link:Install-{ProductName}[Install {ProductName}]
+* link:Execute-{ProductName}[Execute {ProductName}]
 * link:Review-the-Report[Review the Report]
 
 ==== Prepare Your Development Environment
 
-Now that you've seen {productname} in action, prepare your development environment.
+Now that you've seen {ProductName} in action, prepare your development environment.
 
 * link:Install-and-Configure-Maven[Install and Configure Maven]
-* link:Dev-Get-the-{productname}-Source-Code[Get the {productname} Source Code]
-* link:Dev-Build-{productname}-from-Source[Build {productname} from Source]
-* link:Dev-Execute-{productname}-Built-from-Source[Execute {productname} Built from Source]
+* link:Dev-Get-the-{ProductName}-Source-Code[Get the {ProductName} Source Code]
+* link:Dev-Build-{ProductName}-from-Source[Build {ProductName} from Source]
+* link:Dev-Execute-{ProductName}-Built-from-Source[Execute {ProductName} Built from Source]
 
 ==== Developer Contributing Information
 
 * link:Dev-Development-Guidelines-and-Conventions[Developer Guidelines and Conventions]
-* link:Dev-Submit-Code-Updates-to-the-{productname}-Project[Submit Code Updates to the {productname} Project]
+* link:Dev-Submit-Code-Updates-to-the-{ProductName}-Project[Submit Code Updates to the {ProductName} Project]
 
-==== Understand the {productname} Architecture and Structure
+==== Understand the {ProductName} Architecture and Structure
 
-* link:{productname}-Processing-Overview[{productname} Processing Overview]
-* link:{productname}-Architectural-Components[{productname} Architectural Components]
-* link:Dev-{productname}-Project-Structure[{productname} Project Structure]
-* link:Dev-{productname}-Configuration[{productname} Configuration]
+* link:{ProductName}-Processing-Overview[{ProductName} Processing Overview]
+* link:{ProductName}-Architectural-Components[{ProductName} Architectural Components]
+* link:Dev-{ProductName}-Project-Structure[{ProductName} Project Structure]
+* link:Dev-{ProductName}-Configuration[{ProductName} Configuration]
 
 ==== Rules and Rulesets
 
@@ -62,7 +62,7 @@ Now that you've seen {productname} in action, prepare your development environme
 
 * link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
 
-* link:Rules-Test-a-Basic-XML-Rule-in-{productname}[Test an XML Rule in {productname}]
+* link:Rules-Test-a-Basic-XML-Rule-in-{ProductName}[Test an XML Rule in {ProductName}]
 
 ==== Debugging and Troubleshooting
 
@@ -71,7 +71,7 @@ Now that you've seen {productname} in action, prepare your development environme
 
 ==== Developer topics
 
-* link:Dev-{productname}-Bootstrap[Bootstrap]
+* link:Dev-{ProductName}-Bootstrap[Bootstrap]
 * link:Dev-Classloading-Notes[Classloading Notes]
 * link:Dev-Connect-to-the-Graph-via-Rexster[Connect to the Graph via Rexster]
 * link:Dev-Decompiling[Decompiling]
@@ -80,9 +80,9 @@ Now that you've seen {productname} in action, prepare your development environme
 * link:Dev-Internal-API-Features[Internal API Features]
 * link:Dev-Logging[Logging]
 * link:Dev-Variables-Stack[Variables Stack]
-* link:Dev-Port-WindRide-Functionality-to-{productname}[Port WindRide Functionality to {productname}]
+* link:Dev-Port-WindRide-Functionality-to-{ProductName}[Port WindRide Functionality to {ProductName}]
 * link:Dev-Git-Rebasing[Git Rebasing]
-* link:Dev-Releasing-{productname}[Releasing {productname}]
+* link:Dev-Releasing-{ProductName}[Releasing {ProductName}]
 
 ==== Rules topics
 
@@ -96,7 +96,7 @@ Now that you've seen {productname} in action, prepare your development environme
 ** link:Ruleset-Java-EE-Servers[Java EE Servers Ruleset]
 ** link:Ruleset-Reporting[Reporting Ruleset]
 * link:Ruleset-XML[XML Ruleset]
-* link:Rules-{productname}-Models[{productname} Models]
+* link:Rules-{ProductName}-Models[{ProductName} Models]
 * link:Rules-Create-Java-Queries[Create Java Queries]
 * link:Rule-Metadata[Rule Metadata]
 * link:Rules-Rules-Operations[Rules Operations]
@@ -108,21 +108,21 @@ Now that you've seen {productname} in action, prepare your development environme
 
 ==== Wiki and Product Documentation
 
-* link:About-the-{productname}-Wiki[About the {productname} Wiki]
-* link:Dev-Add-Images-to-the-{productname}-Wiki[Add Images to the {productname} Wiki]
-* link:Dev-Create-{productname}-JavaDoc[Create {productname} JavaDoc]
-* link:Dev-{productname}-Documentation-Process[{productname} Documentation Process]
+* link:About-the-{ProductName}-Wiki[About the {ProductName} Wiki]
+* link:Dev-Add-Images-to-the-{ProductName}-Wiki[Add Images to the {ProductName} Wiki]
+* link:Dev-Create-{ProductName}-JavaDoc[Create {ProductName} JavaDoc]
+* link:Dev-{ProductName}-Documentation-Process[{ProductName} Documentation Process]
 
 ==== Additional Resources
 
-* link:Review-the-{productname}-Quickstarts[Review the {productname} Quickstarts]
+* link:Review-the-{ProductName}-Quickstarts[Review the {ProductName} Quickstarts]
 * link:Get-Involved[Get Involved] - We need your feedback!
 * link:Known-Issues[Known Issues] 
-* link:Report-Issues-with-{productname}[Report Issues with {productname}]
+* link:Report-Issues-with-{ProductName}[Report Issues with {ProductName}]
 
 ==== Appendix
 
 * link:Glossary[Glossary of Terms]
-* link:Dev-{productname}-Project-Information[{productname} Project Information] - Github
+* link:Dev-{ProductName}-Project-Information[{ProductName} Project Information] - Github
 repository, IRC, Mailing lists, ...
 

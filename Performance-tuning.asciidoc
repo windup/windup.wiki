@@ -1,7 +1,7 @@
-:productname: Windup
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME 
+:ProductName: Windup
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
 [[Performance-tuning]]
 === Performance Tuning
@@ -29,13 +29,13 @@ Each line in the file is one pattern. All artifacts matched by these patterns wi
 
 
 ===== Ignore Java Packages (and sub-packages)
-{productname} may be configured to ignore packages during decompilation and analysis. 
+{ProductName} may be configured to ignore packages during decompilation and analysis. 
 
 When running windup via the command line, you may specify `--excludePackages com.foo` to exclude packages (and all sub-packages.)
 
 Ignored packages may also be configured via a text file with the naming convention `*.package-ignore.txt`.
 
-{productname} looks for these files in multiple locations:
+{ProductName} looks for these files in multiple locations:
 
   * `~/.windup/ignore/` folder
   * `$WINDUP_HOME/ignore/` folder
@@ -50,9 +50,9 @@ com.acme
 ----
 
 ===== Ignore Files
-{productname} may be configured to ignore files during scanning and report generation. Ignored files may be configured via a text file with the naming convention `*.windup-ignore.txt`.
+{ProductName} may be configured to ignore files during scanning and report generation. Ignored files may be configured via a text file with the naming convention `*.windup-ignore.txt`.
 
-{productname} looks for these files in multiple locations:
+{ProductName} looks for these files in multiple locations:
 
   * `~/.windup/ignore/` folder
   * `$WINDUP_HOME/ignore/` folder

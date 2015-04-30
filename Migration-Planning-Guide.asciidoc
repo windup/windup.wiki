@@ -1,7 +1,7 @@
-:productname: Windup
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME 
+:ProductName: Windup
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
 [[Migration-Planning-Guide]]
 === Migration Planning Guide
@@ -9,7 +9,7 @@
 .DRAFT
 
 This guide is for developers, Project Managers, or IT managers who must
-interpret the {productname} reports and develop a migration project plan.
+interpret the {ProductName} reports and develop a migration project plan.
 
 * link:Migration-Planning-Process[Migration Planning Process]
 * link:Review-the-Report[Review the Report]

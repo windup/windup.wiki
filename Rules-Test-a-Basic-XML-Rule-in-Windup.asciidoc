@@ -1,24 +1,24 @@
-:productname: Windup
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME 
+:ProductName: Windup
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
-[[Rules-Test-an-XML-Rule-In-{productname}]]
-=== Test an XML Rule in {productname}
+[[Rules-Test-an-XML-Rule-In-{ProductName}]]
+=== Test an XML Rule in {ProductName}
 
-==== Add the Rule to {productname}
+==== Add the Rule to {ProductName}
 
-A {productname} rule is installed simply by copying the rule to the appropriate {productname} folder. {productname} scans for rules in the following locations for files ending with `*.windup.groovy` and `.windup.xml`:
+A {ProductName} rule is installed simply by copying the rule to the appropriate {ProductName} folder. {ProductName} scans for rules in the following locations for files ending with `*.windup.groovy` and `.windup.xml`:
 
 * The directory specified in the `--userRulesDirectory` option to the `windup-migrate-app`.
 
 * The `WINDUP_HOME/rules/` directory. 
 +
-`WINDUP_HOME` is the directory where you run the {productname} executable (see link:About-the-WINDUP_HOME-Variable[here]).
+`WINDUP_HOME` is the directory where you run the {ProductName} executable (see link:About-the-WINDUP_HOME-Variable[here]).
 
 * The `${user.home}/.windup/rules/` directory. 
 +
-The `${user.home}/.windup` is a directory created by {productname} at first run and contains rules, add-ons, and the {productname} log.
+The `${user.home}/.windup` is a directory created by {ProductName} at first run and contains rules, add-ons, and the {ProductName} log.
 +
 --------
 For Linux or Mac:   ~/.windup/rules/
@@ -27,9 +27,9 @@ For Windows: "\Documents and Settings\USER_NAME\.windup\rules\"  -or-  "\Users\U
 
 ==== Test the XML Rule
 
-. If you have not started {productname}, follow the instructions to link:Execute-{productname}[Execute {productname}].
+. If you have not started {ProductName}, follow the instructions to link:Execute-{ProductName}[Execute {ProductName}].
 
-. Test the XML rule against your application file by running the `windup-migrate-app` command in the {productname} console prompt. 
+. Test the XML rule against your application file by running the `windup-migrate-app` command in the {ProductName} console prompt. 
 +
 The command uses this syntax:
 +
@@ -45,6 +45,6 @@ You should see the following result:
 
 ==== Additional Resources
 
-* For more information and examples of how to run {productname}, see: link:Execute-{productname}[Execute {productname}] 
-* Working examples of XML-based rules can be found on GitHub in the https://github.com/windup/windup/[{productname} source code] GitHub repository and the {productname} quickstarts https://github.com/windup/windup-quickstarts/[GitHub repository] or https://github.com/windup/windup-quickstarts/releases[latest release ZIP download].
+* For more information and examples of how to run {ProductName}, see: link:Execute-{ProductName}[Execute {ProductName}] 
+* Working examples of XML-based rules can be found on GitHub in the https://github.com/windup/windup/[{ProductName} source code] GitHub repository and the {ProductName} quickstarts https://github.com/windup/windup-quickstarts/[GitHub repository] or https://github.com/windup/windup-quickstarts/releases[latest release ZIP download].
  

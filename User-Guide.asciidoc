@@ -1,41 +1,41 @@
-:productname: JBoss Migration Toolkit
-:productshortname: JMT
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME 
+:ProductName: JBoss Migration Toolkit
+:ProductShortName: JMT
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
 [[User-Guide]]
-=== {productname} User Guide
+=== {ProductName} User Guide
 
 :toc:
 :toclevels: 4
 
 ==== Overview
 
-This guide is for engineers, consultants, and others who plan to use {productname} to migrate Java applications or other components.
+This guide is for engineers, consultants, and others who plan to use {ProductName} to migrate Java applications or other components.
 
-* link:What-is-{productname}[What is {productname}?]
-* link:Features-of-{productname}[Features of {productname}]
-* link:About-the-{producthome}-Variable[About the WINDUP_HOME Variable]
+* link:What-is-{ProductName}[What is {ProductName}?]
+* link:Features-of-{ProductName}[Features of {ProductName}]
+* link:About-the-{ProductHomeVar}-Variable[About the WINDUP_HOME Variable]
 
 ==== Get Started
 
-* link:Install-{productname}[Install {productname}]
-* link:Execute-{productname}[Execute {productname}]
+* link:Install-{ProductName}[Install {ProductName}]
+* link:Execute-{ProductName}[Execute {ProductName}]
 * link:Review-the-Report[Review the Report]
 
 ==== Additional Resources
 
-* link:Review-the-{productname}-Quickstarts[Review the {productname} Quickstarts]
+* link:Review-the-{ProductName}-Quickstarts[Review the {ProductName} Quickstarts]
 * link:Get-Involved[Get Involved]
 * link:Known-Issues[Known Issues] 
-* link:Report-Issues-with-{productname}[Report Issues with {productname}]
+* link:Report-Issues-with-{ProductName}[Report Issues with {ProductName}]
 
 ==== Appendix
 
-* link:Glossary[Glossary of Terms Used in {productname}]
-* link:{productname}-Processing-Overview[{productname} Processing Overview]
-* link:{productname}-Architectural-Components[{productname} Architectural Components]
+* link:Glossary[Glossary of Terms Used in {ProductName}]
+* link:{ProductName}-Processing-Overview[{ProductName} Processing Overview]
+* link:{ProductName}-Architectural-Components[{ProductName} Architectural Components]
 * link:Rule-Phases[Rule Phases]
 * link:Rule-Story-Points[Rule Story Points]
 

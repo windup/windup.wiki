@@ -1,17 +1,17 @@
-:productname: Windup
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME
+:ProductName: Windup
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME
  
-[[Dev-Build-{productname}-from-Source]]
-=== Build {productname} from Source
+[[Dev-Build-{ProductName}-from-Source]]
+=== Build {ProductName} from Source
 
 This information is provided for new developers who plan to contribute code
-to the {productname} open source project. This section describes how to build {productname} from source and how to extract the {productname} distribution that is created during the build process.
+to the {ProductName} open source project. This section describes how to build {ProductName} from source and how to extract the {ProductName} distribution that is created during the build process.
 
-If you use Linux and are an experienced {productname} developer looking for a quick refresher, jump to: xref:quick-build-review-for-experienced-windup-developers[Quick Build Review for Experienced {productname} Developers].
+If you use Linux and are an experienced {ProductName} developer looking for a quick refresher, jump to: xref:quick-build-review-for-experienced-windup-developers[Quick Build Review for Experienced {ProductName} Developers].
 
-==== System Requirements to Build {productname}
+==== System Requirements to Build {ProductName}
 
 . Java 1.7.
 +
@@ -48,22 +48,22 @@ link:Install-and-Configure-Maven[Install and Configure Maven] for details.
 
 * Make sure you have configured Maven as described here: link:Install-and-Configure-Maven[Install and Configure Maven].
 
-* {productname} source code is located in 3 GitHub projects. Follow the instructions to link:Dev-Get-the-{productname}-Source-Code[Get the {productname} Source Code].
+* {ProductName} source code is located in 3 GitHub projects. Follow the instructions to link:Dev-Get-the-{ProductName}-Source-Code[Get the {ProductName} Source Code].
 
 
-==== Build {productname} Using Maven Command Line
+==== Build {ProductName} Using Maven Command Line
 
-{productname} source code consists of 3 projects: 
+{ProductName} source code consists of 3 projects: 
 
 * https://github.com/windup/windup-rulesets[windup-ruleset]
 * https://github.com/windup/windup[windup]
 * https://github.com/windup/windup-distribution[windup-distribution]
 
-The `windup-distribution` project has dependencies on the other 2 projects, so you must build the `windup-ruleset` and `windup` projects first. Use the following steps to build the {productname} distribution.
+The `windup-distribution` project has dependencies on the other 2 projects, so you must build the `windup-ruleset` and `windup` projects first. Use the following steps to build the {ProductName} distribution.
 
 . Build the https://github.com/windup/windup-rulesets[windup-ruleset] project.
 +
-* Open a command terminal and navigate to the root of the {productname} Ruleset project directory. 
+* Open a command terminal and navigate to the root of the {ProductName} Ruleset project directory. 
 +
 --------------
     cd windup-ruleset/
@@ -96,7 +96,7 @@ mvn clean install -DskipTests
 ---------------------------------
 . Build the https://github.com/windup/windup-distribution[windup-distribution] project.
 +
-* Open a command terminal and navigate to the root of the {productname} distribution project directory. 
+* Open a command terminal and navigate to the root of the {ProductName} distribution project directory. 
 +
 --------------
     cd windup-distribution/
@@ -109,9 +109,9 @@ mvn clean install
 -----------------
 * This creates a `windup-distribution-<VERSION>-offline.zip` file in the `windup-distribution/target/` directory.
 
-==== Build {productname} Using Red Hat JBoss Developer Studio or Eclipse
+==== Build {ProductName} Using Red Hat JBoss Developer Studio or Eclipse
 
-If you prefer, you can use an IDE to build {productname}.
+If you prefer, you can use an IDE to build {ProductName}.
 
 . Make sure you have configured the Maven installation in your IDE as described here:
 https://github.com/windup/windup/wiki/Install-and-Configure-Maven[Install and Configure Maven].
@@ -145,7 +145,7 @@ or dependency errors and click `Finish`. If you get a dialog titled
 _Incomplete Maven Goal Execution_, ignore it and click `OK` to continue.
 * In the Project Explorer tab, right-click on the `windup-distribution` project and choose `Run As` --> `Maven install`.
 
-==== Extract the {productname} Distribution Source File
+==== Extract the {ProductName} Distribution Source File
 
 The build process creates a `windup-distribution-<VERSION>-offline.zip file` in the `windup-distribution/target/` directory. 
 
@@ -153,7 +153,7 @@ Unzip the file into a directory of your choice.
 
 
 [[quick-build-review-for-experienced-windup-developers]]
-==== Quick Build Review for Experienced {productname} Developers
+==== Quick Build Review for Experienced {ProductName} Developers
 
 ---------------
 git clone git@github.com:windup/windup-ruleset.git windup

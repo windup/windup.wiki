@@ -1,14 +1,14 @@
-:productname: Windup
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME 
+:ProductName: Windup
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
-[[Dev-Submit-Code-Updates-to-the-{productname}-Project]]
-=== Submit Code Updates to the {productname} Project
+[[Dev-Submit-Code-Updates-to-the-{ProductName}-Project]]
+=== Submit Code Updates to the {ProductName} Project
 
-To get the {productname} Source Code, see link:Dev-Get-the-{productname}-Source-Code[Get the {productname} Source Code] for instructions.
+To get the {ProductName} Source Code, see link:Dev-Get-the-{ProductName}-Source-Code[Get the {ProductName} Source Code] for instructions.
 
-. Open a command terminal and navigate to the root of the {productname} project directory.
+. Open a command terminal and navigate to the root of the {ProductName} project directory.
 
 . Create a new topic branch to contain your features, changes, or fixes using the `git checkout` command:
 +
@@ -74,4 +74,4 @@ Requests].
 * Review the modifications that are to be submitted in the pull to be sure it contains
 only the changes you expect.
 
-. The pull request will be reviewed and merged by a {productname} project administrator.
+. The pull request will be reviewed and merged by a {ProductName} project administrator.

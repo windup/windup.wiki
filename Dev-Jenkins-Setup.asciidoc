@@ -1,12 +1,12 @@
-:productname: Windup
-:productversion: 2.2.0-Final
-:productdistribution: windup-distribution-2.2.0-Final
-:producthome: WINDUP_HOME 
+:ProductName: Windup
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
 [[Dev-Jenkins-Setup]]
 === Jenkins Setup
 
-The {productname} team has a Jenkins instance on OpenStack.
+The {ProductName} team has a Jenkins instance on OpenStack.
 
 This is the description of how to set it up.
 
