@@ -27,7 +27,7 @@ For Windows: "\Documents and Settings\USER_NAME\.windup\rules\"  -or-  "\Users\U
 
 ==== Test the XML Rule
 
-. If you have not started {ProductName}, follow the instructions to link:Execute-{ProductName}[Execute {ProductName}].
+. If you have not started {ProductName}, follow the instructions to link:Execute[Execute {ProductName}].
 
 . Test the XML rule against your application file by running the `windup-migrate-app` command in the {ProductName} console prompt. 
 +
