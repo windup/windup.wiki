@@ -6,11 +6,12 @@
 
 :imagesdir: images
 
-image:windup-logo-large.png[{ProductName} Logo] 
 
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 [[What-is-it]]
 === What is {ProductName}?
+
+image:windup-logo-large.png[{ProductName} Logo] 
 
 {ProductName} is a rule-based tool to simplify application migrations.
 
