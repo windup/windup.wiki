@@ -3,12 +3,12 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[Dev-Execute-{ProductName}-Built-from-Source]]
+[[Dev-Execute-Built-from-Source]]
 === Execute {ProductName} (Built from {ProductName} Source)
 
 These instructions are for {ProductName} core developers who plan to build {ProductName} from source to test code updates. 
 
-* If you are new to the project and not familiar with the procedures to execute {ProductName}, see link:Execute-{ProductName}[Execute {ProductName}]. It contains complete step-by-step instructions to execute {ProductName} and also provides command line examples.
+* If you are new to the project and not familiar with the procedures to execute {ProductName}, see link:Execute[Execute {ProductName}]. It contains complete step-by-step instructions to execute {ProductName} and also provides command line examples.
 
 * Experienced users who need a refresher can follow the steps below.
 +
