@@ -3,7 +3,7 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[Dev-Port-WindRide-Functionality-to-{ProductName}]]
+[[Dev-Port-WindRide-Functionality]]
 === Port WindRide Functionality to {ProductName}
 
 _For the purposes of tracking the porting WindRide functionality to {ProductName}. Will be
