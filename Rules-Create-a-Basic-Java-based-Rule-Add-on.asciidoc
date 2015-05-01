@@ -10,7 +10,7 @@ You can create a rule using Java or XML. This topic describes how to create a ru
 
 ==== Prerequisites
 
-* You must link:Install-{ProductName}[Install {ProductName}]. 
+* You must link:Install[Install {ProductName}]. 
 * Be sure you link:Install-and-Configure-Maven[Install and Configure Maven].
 * Before you begin, may want also want to be familiar with the following documentation:
 ** {ProductName} rules are based on the ocpsoft *rewrite* project. You can find more information about ocpsoft *rewrite* here: http://ocpsoft.org/rewrite/
