@@ -3,7 +3,7 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[Dev-Add-Images-to-the-{ProductName}-Wiki]]
+[[Dev-Add-Images-to-the-Wiki]]
 === Add Images to the {ProductName} Wiki
 
 :imagesdir: images
