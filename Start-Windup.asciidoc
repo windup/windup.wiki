@@ -1,10 +1,10 @@
-:ProductName: JBoss Migration Toolkit
-:ProductShortName: JMT
+:ProductName: Windup
+:ProductShortName: Windup
 :ProductVersion: 2.2.0-Final
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[Start-{ProductName}]]
+[[Start]]
 === Start {ProductName}
 
 For information about the use of {ProductHomeVar} in the instructions below, see link:About-the-{ProductHomeVar}-Variable[About the {ProductHomeVar} Variable].
