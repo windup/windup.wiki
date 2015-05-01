@@ -3,8 +3,8 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[Dev-{ProductName}-Web]
-=== {ProductName} Web
+[Dev-Web-Instructions]
+=== {ProductName} Web Instructions
 
 The http://windup.jboss.org[windup.jboss.org] web site is hosted by Red Hat / JBoss.org
 
