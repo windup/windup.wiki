@@ -3,7 +3,7 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[Dev-{ProductName}-Project-Information]]
+[[Dev-Project-Information]]
 === {ProductName} Project Information
 
 ==== Github Repository
