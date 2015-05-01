@@ -31,7 +31,7 @@ NOTE: Be careful not to specify a directory that contains important information!
 
 ==== Start {ProductName}
 
-For information about the use of WINDUP_HOME in the instructions below, see link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable].
+For information about the use of WINDUP_HOME in the instructions below, see link:About-the-HOME-Variable[About the {ProductHomeVar} Variable].
 
 . Open a terminal and navigate to the `WINDUP_HOME/bin` directory
 
