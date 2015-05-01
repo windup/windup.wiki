@@ -6,7 +6,7 @@
 [[Dev-Concepts-and-Philosophy]]
 === Concepts & Philosophy
 
-TO_DO: - OZIZKA: Can this topic be marked obsolete and be replaced by this one: link:{ProductName}-Processing-Overview[{ProductName} Processing Overview] ?_
+TO_DO: - OZIZKA: Can this topic be marked obsolete and be replaced by this one: link:Processing-Overview[{ProductName} Processing Overview] ?_
 
 {ProductName} is a rule-based tool that allows users to write customized rules
 based on the needs, constructs, and custom APIs used in their
