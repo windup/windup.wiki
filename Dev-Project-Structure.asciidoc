@@ -3,7 +3,7 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[Dev-{ProductName}-Project-Structure]]
+[[Dev-Project-Structure]]
 === {ProductName} Core Project Structure
 
 {ProductName} source code consists of 3 projects: 
