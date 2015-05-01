@@ -19,8 +19,8 @@ or core rule add-ons to the {ProductName} project.
 
 Before you begin to contribute to {ProductName}, take a quick tour to see how to use it.
 
-* link:Install-{ProductName}[Install {ProductName}]
-* link:Execute-{ProductName}[Execute {ProductName}]
+* link:Install[Install {ProductName}]
+* link:Execute[Execute {ProductName}]
 * link:Review-the-Report[Review the Report]
 
 ==== Prepare Your Development Environment
