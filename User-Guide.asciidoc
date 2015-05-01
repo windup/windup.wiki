@@ -1,5 +1,5 @@
-:ProductName: JMT
-:ProductShortName: JMT
+:ProductName: Windup
+:ProductShortName: Windup
 :ProductVersion: 2.2.0-Final
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
@@ -14,19 +14,19 @@
 
 This guide is for engineers, consultants, and others who plan to use {ProductName} to migrate Java applications or other components.
 
-* link:What-is-{ProductName}[What is {ProductName}?]
+* link:What-is-it[What is {ProductName}?]
 * link:Features[Features of {ProductName}]
-* link:About-the-{ProductHomeVar}-Variable[About the WINDUP_HOME Variable]
+* link:About-the-HOME-Variable[About the {ProductHomeVariable} Variable]
 
 ==== Get Started
 
-* link:Install-{ProductName}[Install {ProductName}]
-* link:Execute-{ProductName}[Execute {ProductName}]
+* link:Install[Install {ProductName}]
+* link:Execute[Execute {ProductName}]
 * link:Review-the-Report[Review the Report]
 
 ==== Additional Resources
 
-* link:Review-the-{ProductName}-Quickstarts[Review the {ProductName} Quickstarts]
+* link:Review-the-Quickstarts[Review the {ProductName} Quickstarts]
 * link:Get-Involved[Get Involved]
 * link:Known-Issues[Known Issues] 
 * link:Report-Issues[Report Issues with {ProductName}]
@@ -34,8 +34,8 @@ This guide is for engineers, consultants, and others who plan to use {ProductNam
 ==== Appendix
 
 * link:Glossary[Glossary of Terms Used in {ProductName}]
-* link:{ProductName}-Processing-Overview[{ProductName} Processing Overview]
-* link:{ProductName}-Architectural-Components[{ProductName} Architectural Components]
+* link:Processing-Overview[{ProductName} Processing Overview]
+* link:Architectural-Components[{ProductName} Architectural Components]
 * link:Rule-Phases[Rule Phases]
 * link:Rule-Story-Points[Rule Story Points]
 
