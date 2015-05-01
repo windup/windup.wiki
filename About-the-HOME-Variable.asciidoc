@@ -3,8 +3,8 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[About-the-WINDUP_HOME-Variable]]
-=== About the WINDUP_HOME Variable
+[[About-the-HOME-Variable]]
+=== About the {ProductHomeVar} Variable
 
 This documentation uses the `WINDUP_HOME` *replaceable* value to denote the path to the {ProductName} distribution. When you encounter this value in the documentation, be sure to replace it with the actual path to your {ProductName} installation.
 
