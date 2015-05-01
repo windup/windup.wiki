@@ -41,8 +41,8 @@ Frames represents graph data in the form of interrelated Java Objects or
 a collection of annotated Java Interfaces. For more information, see:
 https://github.com/tinkerpop/frames/wiki[TinkerPop Frames].
 
-{ProductName} includes several Frames extensions, which are documented here:
-link:Dev-Frames-Extensions[Frames Extensions].
+// Commenting the following because we don't want to bring this topic into the User Guide.
+// {ProductName} includes several Frames extensions, which are documented here: link:Dev-Frames-Extensions[Frames Extensions].
 
 ==== Gremlin
 
