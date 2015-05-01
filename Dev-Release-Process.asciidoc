@@ -3,7 +3,7 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[Dev-{ProductName}-Release-Process]]
+[[Dev-Release-Process]]
 === {ProductName} Release Process
 
 {ProductName} consists of artifacts from multiple GitHub repositories. Use the following procedure to create a Windup release.
