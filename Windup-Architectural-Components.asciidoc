@@ -4,7 +4,7 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[{ProductName}-Architectural-Components]]
+[[Architectural-Components]]
 === {ProductName} Architectural Components
 
 The following open source software, tools, and APIs are used within
