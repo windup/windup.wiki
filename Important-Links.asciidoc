@@ -3,7 +3,7 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[links]]
+[[Important-Links]]
 === Important links
 
 * {ProductName} wiki: https://github.com/windup/windup/wiki
