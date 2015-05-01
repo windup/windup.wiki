@@ -17,7 +17,7 @@ This guide is for engineers, consultants, or others who plan to create rules for
 ==== Get Started
 
 * link:Install-{ProductName}[Install {ProductName}]
-* link:Execute-{ProductName}[Execute {ProductName}]
+* link:Execute[Execute {ProductName}]
 * link:Review-the-Report[Review the Report]
 
 ==== Understand Rule Processing
