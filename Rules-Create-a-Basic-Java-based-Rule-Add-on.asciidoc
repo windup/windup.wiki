@@ -275,7 +275,7 @@ This file tells CDI to scan your add-on for CDI beans. The file can be empty, bu
 
 The easiest and fastest way to build the rule add-on, install it into the local Maven repository, and install it into {ProductName} as a rule add-on is to use the {ProductName} `addon-build-and-install` command.
 
-* If you have not started {ProductName}, follow the instructions to link:Execute-{ProductName}[Execute {ProductName}].
+* If you have not started {ProductName}, follow the instructions to link:Execute[Execute {ProductName}].
 * At the {ProductName} console prompt, enter the `addon-build-and-install` command:
 
         addon-build-and-install --projectRoot RULE_PROJECT_HOME
@@ -296,7 +296,7 @@ You should see the following result:
 
     ***SUCCESS*** Windup report created: QUICKSTART_HOME/windup-reports-java/index.html
 
-For more information and examples of how to run {ProductName}, see: link:Execute-{ProductName}[Execute {ProductName}] 
+For more information and examples of how to run {ProductName}, see: link:Execute[Execute {ProductName}] 
 
 ==== Review the Output Report
 
