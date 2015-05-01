@@ -3,7 +3,7 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[Rules-{ProductName}-Models]]
+[[Rules-Models]]
 === {ProductName} Models
 
 :imagesdir: images
