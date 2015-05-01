@@ -3,7 +3,7 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[Dev-Get-the-{ProductName}-Source-Code]]
+[[Dev-Get-the-Source-Code]]
 === Get the {ProductName} Source Code
 
 The source code for the {ProductName} project is located in 2 repositories:
