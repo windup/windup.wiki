@@ -3,7 +3,7 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[Dev-Create-{ProductName}-JavaDoc]]
+[[Dev-Create-the-JavaDoc]]
 === Create {ProductName} JavaDoc
 
 The most recent {ProductName} JavaDoc build is located here: http://windup.github.io/windup/docs/javadoc/latest/index.html
