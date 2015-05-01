@@ -11,9 +11,9 @@ or core rule add-ons to the {ProductName} project.
 
 ==== Overview
 
-* link:What-is-{ProductName}[What is {ProductName}]?
+* link:What-is-it[What is {ProductName}]?
 * link:Features[Features of {ProductName}]
-* link:About-the-{ProductHomeVar}_HOME-Variable[About the {ProductHomeVar} Variable]
+* link:About-the-HOME-Variable[About the {ProductHomeVar} Variable]
 
 ==== Get Started
 
@@ -28,21 +28,21 @@ Before you begin to contribute to {ProductName}, take a quick tour to see how to
 Now that you've seen {ProductName} in action, prepare your development environment.
 
 * link:Install-and-Configure-Maven[Install and Configure Maven]
-* link:Dev-Get-the-{ProductName}-Source-Code[Get the {ProductName} Source Code]
-* link:Dev-Build-{ProductName}-from-Source[Build {ProductName} from Source]
-* link:Dev-Execute-{ProductName}-Built-from-Source[Execute {ProductName} Built from Source]
+* link:Dev-Get-the-Source-Code[Get the {ProductName} Source Code]
+* link:Dev-Build-from-Source[Build {ProductName} from Source]
+* link:Dev-Execute-Built-from-Source[Execute {ProductName} Built from Source]
 
 ==== Developer Contributing Information
 
 * link:Dev-Development-Guidelines-and-Conventions[Developer Guidelines and Conventions]
-* link:Dev-Submit-Code-Updates-to-the-{ProductName}-Project[Submit Code Updates to the {ProductName} Project]
+* link:Dev-Submit-Code-Updates-to-the-Project[Submit Code Updates to the {ProductName} Project]
 
 ==== Understand the {ProductName} Architecture and Structure
 
-* link:{ProductName}-Processing-Overview[{ProductName} Processing Overview]
-* link:{ProductName}-Architectural-Components[{ProductName} Architectural Components]
-* link:Dev-{ProductName}-Project-Structure[{ProductName} Project Structure]
-* link:Dev-{ProductName}-Configuration[{ProductName} Configuration]
+* link:Processing-Overview[{ProductName} Processing Overview]
+* link:Architectural-Components[{ProductName} Architectural Components]
+* link:Dev-Project-Structure[{ProductName} Project Structure]
+* link:Dev-Configuration[{ProductName} Configuration]
 
 ==== Rules and Rulesets
 
@@ -62,7 +62,7 @@ Now that you've seen {ProductName} in action, prepare your development environme
 
 * link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
 
-* link:Rules-Test-a-Basic-XML-Rule-in-{ProductName}[Test an XML Rule in {ProductName}]
+* link:Rules-Test-a-Basic-XML-Rule[Test an XML Rule in {ProductName}]
 
 ==== Debugging and Troubleshooting
 
@@ -71,7 +71,7 @@ Now that you've seen {ProductName} in action, prepare your development environme
 
 ==== Developer topics
 
-* link:Dev-{ProductName}-Bootstrap[Bootstrap]
+* link:Dev-Bootstrap-Process[Bootstrap]
 * link:Dev-Classloading-Notes[Classloading Notes]
 * link:Dev-Connect-to-the-Graph-via-Rexster[Connect to the Graph via Rexster]
 * link:Dev-Decompiling[Decompiling]
@@ -81,7 +81,7 @@ Now that you've seen {ProductName} in action, prepare your development environme
 * link:Dev-Logging[Logging]
 * link:Dev-Variables-Stack[Variables Stack]
 * link:Dev-Git-Rebasing[Git Rebasing]
-* link:Dev-Releasing-{ProductName}[Releasing {ProductName}]
+* link:Dev-Release-Process[{ProductName} Release Process]
 
 ==== Rules topics
 
@@ -95,7 +95,7 @@ Now that you've seen {ProductName} in action, prepare your development environme
 ** link:Ruleset-Java-EE-Servers[Java EE Servers Ruleset]
 ** link:Ruleset-Reporting[Reporting Ruleset]
 * link:Ruleset-XML[XML Ruleset]
-* link:Rules-{ProductName}-Models[{ProductName} Models]
+* link:Rules-Models[{ProductName} Models]
 * link:Rules-Create-Java-Queries[Create Java Queries]
 * link:Rule-Metadata[Rule Metadata]
 * link:Rules-Rules-Operations[Rules Operations]
@@ -107,14 +107,14 @@ Now that you've seen {ProductName} in action, prepare your development environme
 
 ==== Wiki and Product Documentation
 
-* link:About-the-{ProductName}-Wiki[About the {ProductName} Wiki]
-* link:Dev-Add-Images-to-the-{ProductName}-Wiki[Add Images to the {ProductName} Wiki]
-* link:Dev-Create-{ProductName}-JavaDoc[Create {ProductName} JavaDoc]
-* link:Dev-{ProductName}-Documentation-Process[{ProductName} Documentation Process]
+* link:About-the-Wiki[About the {ProductName} Wiki]
+* link:Dev-Add-Images-to-the-Wiki[Add Images to the {ProductName} Wiki]
+* link:Dev-Create-the-JavaDoc[Create {ProductName} JavaDoc]
+* link:Dev-Documentation-Process[{ProductName} Documentation Process]
 
 ==== Additional Resources
 
-* link:Review-the-{ProductName}-Quickstarts[Review the {ProductName} Quickstarts]
+* link:Review-the-Quickstarts[Review the {ProductName} Quickstarts]
 * link:Get-Involved[Get Involved] - We need your feedback!
 * link:Known-Issues[Known Issues] 
 * link:Report-Issues[Report Issues with {ProductName}]
@@ -122,6 +122,6 @@ Now that you've seen {ProductName} in action, prepare your development environme
 ==== Appendix
 
 * link:Glossary[Glossary of Terms]
-* link:Dev-{ProductName}-Project-Information[{ProductName} Project Information] - Github
+* link:Dev-Project-Information[{ProductName} Project Information] - Github
 repository, IRC, Mailing lists, ...
 
