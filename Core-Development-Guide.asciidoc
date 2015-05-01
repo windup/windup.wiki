@@ -80,7 +80,6 @@ Now that you've seen {ProductName} in action, prepare your development environme
 * link:Dev-Internal-API-Features[Internal API Features]
 * link:Dev-Logging[Logging]
 * link:Dev-Variables-Stack[Variables Stack]
-* link:Dev-Port-WindRide-Functionality-to-{ProductName}[Port WindRide Functionality to {ProductName}]
 * link:Dev-Git-Rebasing[Git Rebasing]
 * link:Dev-Releasing-{ProductName}[Releasing {ProductName}]
 
