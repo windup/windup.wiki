@@ -16,7 +16,7 @@
 
 ==== {ProductName} JavaDoc
 
-Instructions to build the {ProductName} JavaDoc are located here: link:Dev-Create-{ProductName}-JavaDoc[Create {ProductName} JavaDoc].
+Instructions to build the {ProductName} JavaDoc are located here: link:Dev-Create-the-JavaDoc[Create {ProductName} JavaDoc].
 
 ==== Product Documentation  
 
