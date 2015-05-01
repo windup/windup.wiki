@@ -3,8 +3,8 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[Dev-{ProductName}-Configuration]]
-=== {ProductName} Configuration
+[[Dev-Startup-Configuration-Arguments]]
+=== {ProductName} Startup Configuration Arguments
 
 This section describes the how {ProductName} processes configuration arguments. {ProductName} configuration handles of the following types of arguments.
 
