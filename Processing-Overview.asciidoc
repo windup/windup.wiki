@@ -17,7 +17,7 @@ Wnen you run the `windup-migrate-app` command against your application, {Product
 
 For more information about the phases of rule execution, see link:Rule-Phases[Rule Phases].
 
-For more information about the graph database components, see link:{ProductName}-Architectural-Components[{ProductName} Architectural Components].
+For more information about the graph database components, see link:Architectural-Components[{ProductName} Architectural Components].
 
 ==== Application Migration
 
