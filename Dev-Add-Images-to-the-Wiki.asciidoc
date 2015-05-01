@@ -49,7 +49,7 @@ For example:
 +
 :imagesdir: images
 
-==== My Image
+*My Image*
 
 image:windup-logo-large.png[{ProductName} Logo]
 
