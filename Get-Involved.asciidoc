@@ -15,7 +15,7 @@ To help us make {ProductName} cover most application constructs and server confi
 * Identify application components and problem areas that may be difficult to migrate.
 ** Write a short description of these problem migration areas.
 ** Write a brief overview describing how to solve the problem migration areas.
-* link:Execute-{ProductName}[Try {ProductName}] on your application. Be sure to link:Report-Issues-with-{ProductName}[report any issues] you encounter.
+* link:Execute-{ProductName}[Try {ProductName}] on your application. Be sure to link:Report-Issues[report any issues] you encounter.
 * You can contribute to the {ProductName} rules repository. 
 ** Write a {ProductName} rule to identify or automate a migration process.
 ** Create a test for the new rule.

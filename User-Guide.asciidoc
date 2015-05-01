@@ -15,7 +15,7 @@
 This guide is for engineers, consultants, and others who plan to use {ProductName} to migrate Java applications or other components.
 
 * link:What-is-{ProductName}[What is {ProductName}?]
-* link:Features-of-{ProductName}[Features of {ProductName}]
+* link:Features[Features of {ProductName}]
 * link:About-the-{ProductHomeVar}-Variable[About the WINDUP_HOME Variable]
 
 ==== Get Started
@@ -29,7 +29,7 @@ This guide is for engineers, consultants, and others who plan to use {ProductNam
 * link:Review-the-{ProductName}-Quickstarts[Review the {ProductName} Quickstarts]
 * link:Get-Involved[Get Involved]
 * link:Known-Issues[Known Issues] 
-* link:Report-Issues-with-{ProductName}[Report Issues with {ProductName}]
+* link:Report-Issues[Report Issues with {ProductName}]
 
 ==== Appendix
 

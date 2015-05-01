@@ -12,7 +12,7 @@ or core rule add-ons to the {ProductName} project.
 ==== Overview
 
 * link:What-is-{ProductName}[What is {ProductName}]?
-* link:Features-of-{ProductName}[Features of {ProductName}]
+* link:Features[Features of {ProductName}]
 * link:About-the-{ProductHomeVar}_HOME-Variable[About the {ProductHomeVar} Variable]
 
 ==== Get Started
@@ -118,7 +118,7 @@ Now that you've seen {ProductName} in action, prepare your development environme
 * link:Review-the-{ProductName}-Quickstarts[Review the {ProductName} Quickstarts]
 * link:Get-Involved[Get Involved] - We need your feedback!
 * link:Known-Issues[Known Issues] 
-* link:Report-Issues-with-{ProductName}[Report Issues with {ProductName}]
+* link:Report-Issues[Report Issues with {ProductName}]
 
 ==== Appendix
 

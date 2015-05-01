@@ -11,7 +11,7 @@ This guide is for engineers, consultants, or others who plan to create rules for
 ==== Overview
 
 * link:What-is-{ProductName}[What is {ProductName}?]
-* link:Features-of-{ProductName}[Features of {ProductName}]
+* link:Features[Features of {ProductName}]
 * link:About-the-WINDUP_HOME-Variable[About the WINDUP_HOME Variable]
 
 ==== Get Started
@@ -54,7 +54,7 @@ Difference Between XML-based and Java-based Rules]
 * link:Review-the-{ProductName}-Quickstarts[Review the {ProductName} Quickstarts]
 * link:Rules-Available-Rules-Utilities[Available Rules Utilities]
 * link:Known-Issues[Known Issues]
-* link:Report-Issues-with-{ProductName}[Report Issues with {ProductName}]
+* link:Report-Issues[Report Issues with {ProductName}]
 
 ==== Appendix
 

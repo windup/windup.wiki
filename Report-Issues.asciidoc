@@ -3,7 +3,7 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[Report-Issues-with-{ProductName}]]
+[[Report-Issues]]
 === Report Issues with {ProductName}
 
 {ProductName} uses JIRA as its issue tracking system. If you encounter an issue executing {ProductName}, please file a {ProductName} JIRA Issue.
