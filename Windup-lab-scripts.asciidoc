@@ -4,8 +4,8 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[{ProductName}-Lab-Scripts]]
-=== {ProductName} Lab Scripts
+[[Lab-Setup Scripts]]
+=== {ProductName} Lab Setup Scripts
 
 Semi-automated installation script (for Linux).
 
