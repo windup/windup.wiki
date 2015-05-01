@@ -3,7 +3,7 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[Dev-Submit-Code-Updates-to-the-{ProductName}-Project]]
+[[Dev-Submit-Code-Updates-to-the-Project]]
 === Submit Code Updates to the {ProductName} Project
 
 To get the {ProductName} Source Code, see link:Dev-Get-the-{ProductName}-Source-Code[Get the {ProductName} Source Code] for instructions.
