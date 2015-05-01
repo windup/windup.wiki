@@ -12,9 +12,9 @@ A {ProductName} rule is installed simply by copying the rule to the appropriate 
 
 * The directory specified in the `--userRulesDirectory` option to the `windup-migrate-app`.
 
-* The `WINDUP_HOME/rules/` directory. 
+* The {ProductHomeVar}/rules/ directory. 
 +
-`WINDUP_HOME` is the directory where you run the {ProductName} executable (see link:About-the-WINDUP_HOME-Variable[here]).
+{ProductHomeVar} is the directory where you run the {ProductName} executable (see link:About-the-HOME-Variable[here]).
 
 * The `${user.home}/.windup/rules/` directory. 
 +
