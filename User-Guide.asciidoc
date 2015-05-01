@@ -20,7 +20,7 @@ This guide is for engineers, consultants, and others who plan to use {ProductNam
 
 ==== Get Started
 
-* link:Install-{ProductName}[Install {ProductName}]
+* link:Install[Install {ProductName}]
 * link:Execute-{ProductName}[Execute {ProductName}]
 * link:Review-the-Report[Review the Report]
 
