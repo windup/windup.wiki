@@ -3,8 +3,8 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[Dev-{ProductName}-Bootstrap]]
-=== {ProductName} Bootstrap
+[[Dev-Bootstrap-Process]]
+=== {ProductName} Bootstrap Process
 
 .DRAFT
 
