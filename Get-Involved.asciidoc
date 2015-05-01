@@ -30,4 +30,4 @@ Any level of involvement is greatly appreciated!
 
 ==== Important links
 
-See the link:Links[list of links to {ProductName} resources].
+See the link:Important-Links[list of links to {ProductName} resources].
