@@ -37,5 +37,5 @@ This guide is for engineers, consultants, and others who plan to use {ProductNam
 * link:Processing-Overview[{ProductName} Processing Overview]
 * link:Architectural-Components[{ProductName} Architectural Components]
 * link:Rule-Phases[Rule Phases]
-* link:Rule-Story-Points[Rules-Rule-Story-Points]
+* link:Rules-Rule-Story-Points[Rule-Story-Points]
 
