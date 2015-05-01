@@ -6,7 +6,7 @@
 [[Dev-Submit-Code-Updates-to-the-Project]]
 === Submit Code Updates to the {ProductName} Project
 
-To get the {ProductName} Source Code, see link:Dev-Get-the-{ProductName}-Source-Code[Get the {ProductName} Source Code] for instructions.
+To get the {ProductName} Source Code, see link:Dev-Get-the-Source-Code[Get the {ProductName} Source Code] for instructions.
 
 . Open a command terminal and navigate to the root of the {ProductName} project directory.
 
