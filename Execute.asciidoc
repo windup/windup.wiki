@@ -31,9 +31,9 @@ NOTE: Be careful not to specify a directory that contains important information!
 
 ==== Start {ProductName}
 
-For information about the use of WINDUP_HOME in the instructions below, see link:About-the-HOME-Variable[About the {ProductHomeVar} Variable].
+For information about the use of {ProductHomeVar} in the instructions below, see link:About-the-HOME-Variable[About the {ProductHomeVar} Variable].
 
-. Open a terminal and navigate to the `WINDUP_HOME/bin` directory
+. Open a terminal and navigate to the {ProductHomeVar}/bin directory
 
 . Type the following command to start {ProductName}:
 +
@@ -124,7 +124,7 @@ The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the suppor
 
 {ProductName} can be also executed in batch mode within a shell or batch script using the `--evaluate` argument as follows.
 
-. Open a terminal and navigate to the WINDUP_HOME directory. 
+. Open a terminal and navigate to the {ProductHomeVar} directory. 
 . Type the following command to run {ProductName} in batch mode:
 +
 ---------------------------------------------------------------------------
