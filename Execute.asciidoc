@@ -94,7 +94,7 @@ To run {ProductName} against application source code, you must add the `--source
 windup-migrate-app --sourceMode true --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
 ---------------------------------------------------------------------------
 +
-See xref:{ProductName}-command-examples[{ProductName} Command Examples] below for concrete examples of commands that use source code directories and archives located in the {ProductName} GitHub repository.
+See xref:command-examples[{ProductName} Command Examples] below for concrete examples of commands that use source code directories and archives located in the {ProductName} GitHub repository.
 
 . You should see the following result upon completion of the command:
 +
@@ -138,7 +138,7 @@ To see the complete list of available arguments for the `windup-migrate-app` com
 
     man windup-migrate-app
 
-[[{ProductName}-command-examples]]
+[[command-examples]]
 ==== {ProductName} Command Examples
 
 The following {ProductName} command examples report against applications located in the {ProductName} source https://github.com/windup/windup/tree/master/test-files[test-files] directory.
