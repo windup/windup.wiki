@@ -6,7 +6,7 @@
 :ProductSrcHomeVar: WINDUP_SOURCE_HOME
 :ProductReleaseVar: WINDUP_RELEASE
 
-[[Dev-{ProductName}-Documentation-Process]]
+[[Dev-Documentation-Process]]
 === {ProductName} Documentation Process
 
 ==== Wiki Documentation
