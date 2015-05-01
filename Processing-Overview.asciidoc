@@ -4,7 +4,7 @@
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
-[[{ProductName}-Processing-Overview]]
+[[Processing-Overview]]
 === {ProductName} Processing Overview
 
 {ProductName} is a rule-based migration tool that allows you to write customized rules to analyze the APIs, technologies, and architectures used by the applications you plan to migrate. The {ProductName} tool also executes its own core rules through all phases of the migration process. 
