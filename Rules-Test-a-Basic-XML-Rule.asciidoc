@@ -8,15 +8,15 @@
 
 ==== Add the Rule to {ProductName}
 
-A {ProductName} rule is installed simply by copying the rule to the appropriate {ProductName} folder. {ProductName} scans for rules in the following locations for files ending with `*.windup.groovy` and `.windup.xml`:
+A {ProductName} rule is installed simply by copying the rule to the appropriate {ProductName} folder. {ProductName} scans for rules, which are files that end with either `*.windup.groovy` or `.windup.xml`, in the following locations:
 
-* The directory specified in the `--userRulesDirectory` option to the `windup-migrate-app`.
+* In the directory specified on the `windup-migrate-app` using the `--userRulesDirectory` argument.
 
-* The {ProductHomeVar}/rules/ directory. 
+* In the {ProductHomeVar}/rules/ directory. 
 +
-link:About-the-HOME-Variable[{ProductHomeVar}] is the directory where you run the {ProductName} executable.
+link:About-the-HOME-Variable[{ProductHomeVar}] is the directory where you install and run the {ProductName} executable.
 
-* The `${user.home}/.windup/rules/` directory. 
+* In the `${user.home}/.windup/rules/` directory. 
 +
 The `${user.home}/.windup` is a directory created by {ProductName} at first run and contains rules, add-ons, and the {ProductName} log.
 +
