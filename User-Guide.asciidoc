@@ -3,6 +3,9 @@
 :ProductVersion: 2.2.0-Final
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
+:ProductDocHomeVar: WINDUP_DOCUMENTATION_HOME
+:ProductSrcHomeVar: WINDUP_SOURCE_HOME
+:ProductReleaseVar: WINDUP_RELEASE
 
 [[User-Guide]]
 === {ProductName} User Guide
