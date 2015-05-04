@@ -1,5 +1,5 @@
-:ProductName: Red Hat JBoss Migration Toolkit
-:ProductAbbreviatedName: JBoss Migration Toolkit
+:ProductName: Windup
+:ProductAbbreviatedName: Windup
 :ProductVersion: 2.2.0-Final
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
