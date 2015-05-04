@@ -29,7 +29,9 @@ The following is a brief overview.
 
 * Name wiki pages using only letters, numbers and dashes. Do not include spaces, colons, or other special characters in page names.
 
-* Do not use the product name in page names. You should always use the variable `ProductName` or `ProductShortName` when referring to the product name in these pages and variables do not work in generated anchors.
+* Always use the `ProductName` or `ProductShortName` variables when referring to the product name/
+
+* Do not use the product name in page names or in headers. This is because you should always use the variables when referring to the product names and the variables do not work in generated anchors.
 
 * Use the following variables instead of hard-coded values
 +
