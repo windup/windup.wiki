@@ -32,16 +32,16 @@ The following is a brief overview.
 * Do not use the product name in page names. You should always use the variable `ProductName` or `ProductShortName` when referring to the product name in these pages and variables do not work in generated anchors.
 
 * Use the following variables instead of hard-coded values
-*
++
 ----
-{ProductName}
-:ProductAbbreviatedName: JBoss Migration Toolkit
-:ProductVersion: 2.2.0-Final
-:ProductDistribution: windup-distribution-2.2.0-Final
-:ProductHomeVar: WINDUP_HOME 
-:ProductDocHomeVar: WINDUP_DOCUMENTATION_HOME
-:ProductSrcHomeVar: WINDUP_SOURCE_HOME
-:ProductReleaseVar: WINDUP_RELEASE
+{ProductName} - The full product name
+{ProductShortName} - The abbreviated product name
+{ProductVersion} - The current product version
+{ProductDistribution} - The distribution file name
+{ProductHomeVar} - The installation home variable
+{ProductDocHomeVar} - The documentation home variable
+{ProductSrcHomeVar} - The source home variable
+{ProductReleaseVar} - The product release variable
 ----
 * Be sure to add a level 3 page heading (===) at the top of each page. When compiled in a book, the Guide name is the top level, chapters are level 2, and the page is level  3. This is the title that appears in the table of contents for the page.
 
