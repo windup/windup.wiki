@@ -1,5 +1,5 @@
 :ProductName: Windup
-:ProductVersion: 2.2.0-Final
+:ProductShortName: Windup
 
 [[Dev-Logging]]
 === Logging
