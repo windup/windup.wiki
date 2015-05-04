@@ -37,7 +37,7 @@ For information about the use of {ProductHomeVar} in the instructions below, see
 . Type the following command to start {ProductShortName}:
 +
 ---------------------------------------------------------------------------
-For Linux:    WINDUP_HOME/bin $ ./windup
+For Linux:    {ProductHomeVar}/bin $ ./windup
 For Windows:  C:\WINDUP_HOME\bin> windup
 ---------------------------------------------------------------------------
 
