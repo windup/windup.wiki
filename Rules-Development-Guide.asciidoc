@@ -59,6 +59,7 @@ Difference Between XML-based and Java-based Rules]
 ==== Additional Resources
 
 * link:Get-Involved[Get Involved]
+* link:Important-Links[Important Links]
 * link:Review-the-Quickstarts[Review the {ProductName} Quickstarts]
 * link:Known-Issues[Known Issues]
 * link:Report-Issues[Report Issues with {ProductName}]
