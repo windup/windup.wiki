@@ -189,7 +189,7 @@ The build process creates a `windup-distribution-<VERSION>-offline.zip file` in 
 Unzip the file into a directory of your choice.
 
 
-[[quick-build-review-for-experienced-windup-developers]]
+[[quick-build-review-for-experienced-developers]]
 ==== Quick Build Review for Experienced {ProductShortName} Developers
 
 ---------------
