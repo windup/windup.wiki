@@ -48,8 +48,8 @@ system.
 . See the Maven documentation for information on how to download and
 install Apache Maven for your operating system.
 
-[[configure-maven-to-build-using-command-line]]
-===== Configure Maven to Build Using Command Line
+[[configure-maven-settings-for-command-line]]
+===== Configure Maven Settings for Command Line
 
 {ProductShortName} uses artifacts located in the
 http://repository.jboss.org/nexus/content/groups/public/[JBoss Nexus]
