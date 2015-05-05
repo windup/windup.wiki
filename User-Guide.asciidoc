@@ -13,7 +13,7 @@
 :toc:
 :toclevels: 4
 
-==== Overview
+==== Introduction
 
 This guide is for engineers, consultants, and others who plan to use {ProductName} to migrate Java applications or other components.
 
@@ -33,6 +33,13 @@ This guide is for engineers, consultants, and others who plan to use {ProductNam
 * link:Get-Involved[Get Involved]
 * link:Known-Issues[Known Issues] 
 * link:Report-Issues[Report Issues with {ProductName}]
+
+==== How {ProductName} Works
+
+* link:Processing-Overview[{ProductName} Processing Overview]
+* link:Architectural-Components[{ProductName} Architectural Components]
+* link:Rule-Phases[Rule Phases]
+* link:Rules-Rule-Story-Points[Rule-Story-Points]
 
 ==== Appendix
 
