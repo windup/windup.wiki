@@ -12,7 +12,7 @@
 
 This guide is for engineers, consultants, or others who plan to create rules for {ProductName}.
 
-==== Overview
+==== Introduction
 
 * link:What-is-it[What is {ProductName}?]
 * link:Features[Features of {ProductName}]
@@ -39,6 +39,7 @@ Difference Between XML-based and Java-based Rules]
 * link:Rules-Java-based-Rule-Structure[Java-based Rule Structure]
 * link:Rules-Basic-Rule-Execution-Flow-Patterns[Basic Rule Execution Flow Patterns]
 * link:Rules-Create-a-Basic-Java-based-Rule-Add-on[Create a Basic Java-based Rule Add-on]
+* link:Dev-Create-A-Test-for-A-Java-based-Rule-Add-on[Create a Test for a Java-based Rule Add-on]
 
 ==== Create and Test XML Rules
 
