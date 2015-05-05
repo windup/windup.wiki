@@ -27,11 +27,21 @@ This guide is for engineers, consultants, or others who plan to create rules for
 ==== Understand Rule Processing
 
 * link:Processing-Overview[{ProductName} Processing Overview]
+* link:Architectural-Components[{ProductName} Architectural Components]
 * link:Rules-Rule-Execution-Lifecycle[Rule Execution Lifecycle]
 * link:Rule-Phases[Rule Phases]
+* link:Rules-Models[{ProductName} Model]
+* link:Rules-Available-Rules-Utilities[Available Rules Utilities]
 * link:Rules-Rule-Story-Points[Rule Story Points]
 * link:Rules-Difference-Between-XML-based-and-Java-based-Rules[
 Difference Between XML-based and Java-based Rules]
+
+==== Create and Test XML Rules
+
+* link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
+* link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax]
+* link:Rules-XML-Rule-Perform-Action-Syntax[XML Rule - Perform Action Syntax]
+* link:Rules-Test-a-Basic-XML-Rule[Test an XML Rule in {ProductName}]
 
 ==== Create and Test Java Rule Add-ons
 
@@ -40,13 +50,6 @@ Difference Between XML-based and Java-based Rules]
 * link:Rules-Basic-Rule-Execution-Flow-Patterns[Basic Rule Execution Flow Patterns]
 * link:Rules-Create-a-Basic-Java-based-Rule-Add-on[Create a Basic Java-based Rule Add-on]
 * link:Dev-Create-A-Test-for-A-Java-based-Rule-Add-on[Create a Test for a Java-based Rule Add-on]
-
-==== Create and Test XML Rules
-
-* link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
-* link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax]
-* link:Rules-XML-Rule-Perform-Action-Syntax[XML Rule - Perform Action Syntax]
-* link:Rules-Test-a-Basic-XML-Rule[Test an XML Rule in {ProductName}]
 
 ==== Debugging and Troubleshooting
 
@@ -57,15 +60,12 @@ Difference Between XML-based and Java-based Rules]
 
 * link:Get-Involved[Get Involved]
 * link:Review-the-Quickstarts[Review the {ProductName} Quickstarts]
-* link:Rules-Available-Rules-Utilities[Available Rules Utilities]
 * link:Known-Issues[Known Issues]
 * link:Report-Issues[Report Issues with {ProductName}]
 
 ==== Appendix
 
 * link:Glossary[Glossary of Terms]
-* link:Architectural-Components[{ProductName} Architectural Components]
-* link:Rules-Models[{ProductName} Model]
 
 
 
