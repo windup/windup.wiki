@@ -1,8 +1,8 @@
 :ProductName: Windup
 :ProcuctShortName: Windup
 
-[[Dev-How-to-Write-a-Rule-Test]]
-=== How to Write a Rule Test
+[[Dev-Create-A-Test-for-A-Java-Rule]]
+=== Create a Test for a Java Rule
 
 It is important to write an Arquillian test for every new rule add-on you create. 
 
