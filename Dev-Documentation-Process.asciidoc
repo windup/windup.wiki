@@ -50,13 +50,13 @@ The {ProductName} guides are located in the windup-documentation/docs directory.
 
 ====== Documentation Update Scripts
 
-The https://github.com/windup/windup-documentation/tree/master/scripts/windupDocUpdate.sh script copies the pages from the {ProductName} wiki to the windup-documentation repository, makes minor modifications, and generates each guide in a single HTML page book format. The resulting guides are created in the `{ProductDocHomeVar}/html/` directory.
+The https://github.com/windup/windup-documentation/tree/master/scripts/windupDocUpdate.sh script copies the pages from the {ProductName} wiki to the windup-documentation repository, makes minor modifications, and generates each guide in a single HTML page book format. The resulting guides are created in the _{ProductDocHomeVar}/html/_ directory.
 
 The script performs the following steps.
 
-. Copies the {ProductName} wiki pages to the `{ProductDocHomeVar}/docs/` directory, renaming them with the `.adoc` extension.
+. Copies the {ProductName} wiki pages to the _{ProductDocHomeVar}/docs/_ directory, renaming them with the `.adoc` extension.
 
-. Makes sure each guide includes all pages that are referenced by pages within it. Scripts are provided to search for links within each individual guide. They navigate to the `{ProductDocHomeVar}/docs/` directory and search using the following command:
+. Makes sure each guide includes all pages that are referenced by pages within it. Scripts are provided to search for links within each individual guide. They navigate to the _{ProductDocHomeVar}/docs/_ directory and search using the following command:
 
     grep 'link:[A-Z]' `find . -name '*.adoc'`.
 
@@ -64,7 +64,7 @@ The script performs the following steps.
 
     find . -name '*.adoc' -print | xargs sed -i 's/link:/xref:/g'
 
-. Navigates to the `{ProductDocHomeVar}/` directory and builds the books. The single page HTML files are created in the `{ProductDocHomeVar}/html/` directory.
+. Navigates to the _{ProductDocHomeVar}/_ directory and builds the books. The single page HTML files are created in the _{ProductDocHomeVar}/html/_ directory.
 
 +
 [cols="2*", options="header"] 
@@ -85,7 +85,7 @@ The script performs the following steps.
 
 ==== Publish the HTML Docs for Access at GitHub IO
 
-The https://github.com/windup/windup-documentation/tree/master/scripts/windupPublish.sh script copies the pages from the {ProductName} wiki to the windup-documentation repository, makes minor modifications, and generates each guide in a single HTML page book format. The resulting guides are created in the `{ProductSrcHomeVar}/html/` directory.
+The https://github.com/windup/windup-documentation/tree/master/scripts/windupPublish.sh script copies the pages from the {ProductName} wiki to the windup-documentation repository, makes minor modifications, and generates each guide in a single HTML page book format. The resulting guides are created in the _{ProductSrcHomeVar}/html/_ directory.
 
 The script performs the following steps.
 
@@ -96,7 +96,7 @@ git clone https://github.com/windup/windup.git
 git fetch upstream
 ----
     
-* Navigate to the local `{ProductSrcHomeVar}/` directory.
+* Navigate to the local _{ProductSrcHomeVar}/_ directory.
 +
 ----
 cd windup
@@ -108,10 +108,10 @@ cd windup
 git checkout -b gh-pages windup/gh-pages
 ----
 
-* If the `{ProductSrcHomeVar}/docs/{ProductReleaseVar}/` directory does not yet exist, create a `docs/{ProductReleaseVar}/html/images/` 
+* If the _{ProductSrcHomeVar}/docs/{ProductReleaseVar}/_ directory does not yet exist, create a _docs/{ProductReleaseVar}/html/images/_ directory. 
 +
 ----
-mkdir -p docs/WINDUP_RELEASE/html/images (if it doesn't exist!)
+mkdir -p docs/{ProductReleaseVar}/html/images (if it doesn't exist!)
 ----
     
 * Copy any the images, stylesheets, and html files from windup-documentation:
