@@ -3,8 +3,7 @@
 
 .DRAFT Intended as dev notes. User instructions to be added later.
 
-Input
-------
+==== Input
 
 * `ServerDirOption`
 
