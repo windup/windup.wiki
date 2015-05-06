@@ -90,39 +90,31 @@ The https://github.com/windup/windup-documentation/tree/master/scripts/windupPub
 The script performs the following steps.
 
 * The first time, you must fork and clone the windup GitHub repository. After that, just fetch the latest upstream.
-+
-----
-git clone https://github.com/windup/windup.git
-git fetch upstream
-----
+
+    git clone https://github.com/windup/windup.git
+    git fetch upstream
+
     
 * Navigate to the local _{ProductSrcHomeVar}/_ directory.
-+
-----
-cd windup
-----
+
+    cd windup
+
     
 * Checkout the `gh-pages` from the {ProductName} repository
-+
-----
-git checkout -b gh-pages windup/gh-pages
-----
+
+    git checkout -b gh-pages windup/gh-pages
 
 * If the _{ProductSrcHomeVar}/docs/{ProductReleaseVar}/_ directory does not yet exist, create a _docs/{ProductReleaseVar}/html/images/_ directory. 
-+
-mkdir -p docs/{ProductReleaseVar}/html/images (if it doesn't exist!)
+
+    mkdir -p docs/{ProductReleaseVar}/html/images (if it doesn't exist!)
 
     
 * Copy any the images, stylesheets, and html files from windup-documentation:
-+
-----
 
-cp {ProductDocHomeVar}/html/*.html {ProductSrcHomeVar}/docs/{ProductReleaseVar}/html/
-cp {ProductDocHomeVar}/*.css {ProductSrcHomeVar}/docs/{ProductReleaseVar}/html/
-cp {ProductDocHomeVar}/images/* {ProductSrcHomeVar}/docs/{ProductReleaseVar}/html/images/
+    cp {ProductDocHomeVar}/html/*.html {ProductSrcHomeVar}/docs/{ProductReleaseVar}/html/
+    cp {ProductDocHomeVar}/*.css {ProductSrcHomeVar}/docs/{ProductReleaseVar}/html/
+    cp {ProductDocHomeVar}/images/* {ProductSrcHomeVar}/docs/{ProductReleaseVar}/html/images/
 
-----
- 
 * Add the updated files to GitHub.
 +
 ----
