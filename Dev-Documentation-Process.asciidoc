@@ -111,15 +111,15 @@ git checkout -b gh-pages windup/gh-pages
 * If the _{ProductSrcHomeVar}/docs/{ProductReleaseVar}/_ directory does not yet exist, create a _docs/{ProductReleaseVar}/html/images/_ directory. 
 +
 ----
-mkdir -p docs/2.0.0.Final/html/images (if it doesn't exist!)
+mkdir -p docs/2.2.0-Final/html/images (if it doesn't exist!)
 ----
     
 * Copy any the images, stylesheets, and html files from windup-documentation:
 +
 ----
-cp windup-documentation/html/*.html windup/docs/{ProductReleaseVar}/html/
-cp windup-documentation/*.css windup/docs/{ProductReleaseVar}/html/
-cp windup-documentation/images/* windup/docs/{ProductReleaseVar}/html/images/
+cp windup-documentation/html/*.html windup/docs/2.2.0-Final/html/
+cp windup-documentation/*.css windup/docs/2.2.0-Final/html/
+cp windup-documentation/images/* windup/docs/2.2.0-Final/html/images/
 ----
 
 * Add the updated files to GitHub.
