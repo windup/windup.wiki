@@ -153,7 +153,7 @@ git push upstream gh-pages
 ** Create a symlink to the new documentation.
 
         Syntax: ln -s WINDUP_RELEASE latest
-        Example: ln -s 2.0.0.Final latest
+        Example: ln -s 2.2.0-Final latest
 
 ** Add the modified "latest" directory to Git.
 
@@ -161,7 +161,7 @@ git push upstream gh-pages
 
 ** Commit the change.
 
-        git commit -m 'Replace symlink for latest to point to 2.0.0.Final'
+        git commit -m 'Replace symlink for latest to point to 2.2.0-Final'
 
 ** Push the changes to your own git repository, verify and issue a pull.
 
