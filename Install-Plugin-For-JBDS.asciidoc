@@ -28,7 +28,7 @@
 
 ===== Configure Red Hat JBoss Developer Studio Maven Settings
 
-.  Follow these steps to configure maven to build using JBoss Developer Studio: link:Install-and-Configure-Maven#configure-maven-to-build-using-your-ide
+.  Follow these steps to configure maven to build using JBoss Developer Studio: link:Install-and-Configure-Maven#configure-maven-to-build-using-your-ide[Configure Maven].
 
 ==== Use Forge to Install {ProductShortName} Add-ons
 
