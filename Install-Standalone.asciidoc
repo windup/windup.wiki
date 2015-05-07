@@ -1,0 +1,60 @@
+:ProductName: Windup
+:ProductShortName: Windup
+
+[[Install]]
+=== Install {ProductName}
+
+==== Minimum System Requirements
+
+* Java Platform, Enterprise Edition 7
+* A minimum of 4 GB RAM. For better performance, a 4-core processor with 8 GB RAM is recommended. This allows 3 - 4 GB RAM for use by the JVM.
+* A minimum of 4 GB of free disk space. A fast disk, especially a Solid State Drive (SSD), will improve performance.
+* {ProductShortName} is tested on Linux, Mac OS X, and Windows. Other Operating Systems with Java 7 support should work equally well.
+
+==== Installation Options
+
+You can install {ProductShortName} to run as a standalone product or as a plug-in to Red Hat JBoss Developer Studio. Both options are described below. 
+
+* xref:install-standalone[Install {ProductShortName} Standalone]
+* xref:install-plugin-for-jbds[Install {ProductShortName} Plug-in for JBoss Developer Studio]
+
+[[install-standalone]]
+==== Install {ProductShortName} Standalone
+
+===== Download and Install {ProductShortName}
+
+. Download the latest https://repository.jboss.org/nexus/service/local/artifact/maven/redirect?r=releases&g=org.jboss.windup&a=windup-distribution&v=LATEST&e=zip&c=offline[{ProductShortName} ZIP distribution].
+. Extract the ZIP file in to a directory of your choice. 
+
+NOTE: If you used previous versions of {ProductShortName}, delete the `${user.home}/.windup/` directory. Otherwise you may see errors like the following when you execute {ProductShortName}:  
+           _Command: windup-migrate-app was not found_
+
+[[install-plugin-for-jbds]]
+==== Install {ProductShortName} Plug-in for JBoss Developer Studio
+
+===== Download and Install Red Hat JBoss Developer Studio
+
+. Go to https://www.jboss.org/products/devstudio.html.
+. Click the `Download` button. You are prompted to save the ZIP file to a directory of your choice. 
+. Open a terminal and navigate to the directory containing the downloaded `.jar` file. 
+. Run the following command to launch the GUI installation program: 
+
+    java -jar jbdevstudio-build_version.jar
+
+. Click Next to start the installation process.
+. Select "I accept the terms of this license agreement" and click `Next`.
+. Adjust the installation path and click `Next`. 
+. Choose a JVM, or leave the default JVM selected, and click `Next`. 
+. Choose whether you want to install an embedded Red Hat JBoss Enterprise Application Platform.
+. Review the installation details, and click `Next`.
+. Click `Next` when the installation process is complete.
+. Configure the desktop shortcuts for Red Hat JBoss Developer Studio, and click `Next`.
+. Click `Done`. 
+
+===== Configure Red Hat JBoss Developer Studio Maven Settings
+
+.  Follow these steps to configure maven to build using JBoss Developer Studio: link:Install-and-Configure-Maven#configure-maven-to-build-using-your-ide[Configure Maven].
+
+===== Use Forge to Install {ProductShortName} Add-ons
+
+===== Execute 
