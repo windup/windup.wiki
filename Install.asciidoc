@@ -13,10 +13,10 @@
 
 ==== Installation Options
 
-You can install {ProductShortName} to run as a standalone product or as a plug-in to Red Hat JBoss Developer Studio. Both options are described below. 
+There are 2 ways to install {ProductShortName}.
 
-* xref:install-standalone[Install {ProductShortName} Standalone]
-* xref:install-plugin-for-jbds[Install {ProductShortName} Plug-in for JBoss Developer Studio]
+* You can xref:install-standalone[install {ProductShortName} to run as a standalone product].
+* You can xref:install-plugin-for-jbds[Install {ProductShortName} to run as a Plug-in in Red Hat JBoss Developer Studio].
 
 [[install-standalone]]
 ==== Install {ProductShortName} Standalone
@@ -53,8 +53,15 @@ NOTE: If you used previous versions of {ProductShortName}, delete the `${user.ho
 
 ===== Configure Red Hat JBoss Developer Studio Maven Settings
 
-.  Follow these steps to configure maven to build using JBoss Developer Studio: link:Install-and-Configure-Maven#configure-maven-to-build-using-your-ide[Configure Maven].
+Follow these steps to configure maven to build using JBoss Developer Studio: link:Install-and-Configure-Maven#configure-maven-to-build-using-your-ide[Configure Maven].
 
 ===== Use Forge to Install {ProductShortName} Add-ons
+
+The {ProductShortName} plug-in is installed using the JBoss Forge tooling included with JBoss Developer Studio.
+
+. Start Forge by pressing `CTRL` + `4` if you are using Linux, or `Command` + `4` if you are using OS X.
+. The version of JBoss Forge appears in the status at the bottom of the dialog. Verify that it is version `2.1.3.0.Final 2.1.0.A` or greater.
+. Choose `Forge/Manage` --> `Install an Addon`.
+. Enter the following coordinate: 
 
 ===== Execute 
