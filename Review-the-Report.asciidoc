@@ -42,7 +42,7 @@ The first section of the application report page summarizes the migration effort
 
 In the following  {ProductName} Application Report example, the migration of the *JEE Example App* EAR is assigned a total of 42 story points. A pie chart shows the breakdown of story points by package. This is followed by a section for each of the archives contained in the EAR. It provides the total of the story points assigned to the archive and lists the files contained in archive along with the warnings and story point assigned to each file.
 
-Example of a {ProductName} Application Report. 
+*_Example of a {ProductName} Application Report_*
 
 image:report-javaee-ear-summary.png[Report Summary Page, 500]
 
