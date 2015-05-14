@@ -36,7 +36,7 @@ Level of effort:: The level of effort required for the migration task. The follo
 
 * _Lift and Shift_: The code or file is standards-based and can be ported to the new environment with no changes.
 
-* _Mapped_: There is a standard mapping algorithm to port the code or file to the new environment.
+* _Known Solution_: There is a standard mapping algorithm to port the code or file to the new environment.
 
 * _Custom_: The code or file must be rewritten or modified to work in the new environment.
 
