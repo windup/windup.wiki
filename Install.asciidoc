@@ -4,8 +4,10 @@
 [[Install]]
 === Install {ProductName}
 
-. If you installed previous versions of {ProductShortName}, delete the `${user.home}/.windup/` directory. Otherwise you may see errors like the following when you execute {ProductShortName}:  
-           _Command: windup-migrate-app was not found_
+. If you installed previous versions of {ProductShortName}, delete the `${user.home}/.windup/` directory. Otherwise you may see errors like the following when you execute {ProductShortName}.
+----  
+_Command: windup-migrate-app was not found_
+----
 
 . Download the latest https://repository.jboss.org/nexus/service/local/artifact/maven/redirect?r=releases&g=org.jboss.windup&a=windup-distribution&v=LATEST&e=zip&c=offline[{ProductShortName} ZIP distribution].
 
