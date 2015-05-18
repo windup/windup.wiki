@@ -1,0 +1,40 @@
+:ProductName: Windup
+:ProductShortName: Windup
+
+[[Rules-Write-Your-First-Rule]]
+=== Write Your First Rule
+
+{ProductName} rules can be written using XML and follow the familiar pattern:
+
+    when(condition)
+        perform(action)
+    otherwise 
+        perform(action)
+
+Follow the steps below to to create and test your first rule.
+
+. Create a directory to contain your first rule and the data file to use for testing.
+----
+$ mkdir -p MigrationRules/rules
+$ mkdir -p MigrationRules/data
+----
+
+. Using your favorite editor or IDE, create an XML file in the `rules` subdirectory using the following template:
+----
+<?xml version="1.0"?>
+<ruleset xmlns="http://windup.jboss.org/v1/xml" id="">
+    <rules>
+        <rule id="UNIQUE_RULE_ID">
+            <when>
+                <!-- Test for a condition here -->
+            </when>
+            <perform>
+                <!-- Perform an action -->
+            </perform>
+        </rule>
+     </rules>
+</ruleset>
+----
+
+
+
