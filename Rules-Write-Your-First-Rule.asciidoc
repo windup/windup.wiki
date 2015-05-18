@@ -1,12 +1,15 @@
 :ProductName: Windup
 :ProductShortName: Windup
+:ProductHomeVar: WINDUP_HOME 
+
+:imagesdir: images
 
 [[Rules-Write-Your-First-Rule]]
 === Write Your First Rule
 
 ==== Overview 
 
-{ProductName} rules can be written using XML and follow the familiar pattern:
+{ProductName} rules can be written using XML and use the following familiar rule pattern:
 
     when(condition)
         perform(action)
@@ -56,7 +59,7 @@ $ mkdir -p MigrationRules/data
     <filecontent pattern="class-loading" filename="jboss-web.xml"/>
 </when>
 ----
-. Complete the `perform` action for this rule. In this example, we want to provide a message and point to documentation that describes the migration details. We also want to assign a level of effort to this task.
+. Complete the `perform` action for this rule. In this example, we want to provide a message and point to documentation that describes the migration details. We also want to assign a level of effort of "1" to this task.
 +
 ----
 <perform>
@@ -104,7 +107,7 @@ For Windows: "\Documents and Settings\USER_NAME\.windup\rules\" or "\Users\USER_
 ==== Create Data to Test the Rule
 
 Use your favorite editor or IDE to create a `jboss-web.xml` file in the `data` subdirectory. Copy in the following content.
-+
+
 ----
 <!DOCTYPE jboss-web PUBLIC
 ​    "-//JBoss//DTD Web Application 4.2//EN"
@@ -120,6 +123,38 @@ Use your favorite editor or IDE to create a `jboss-web.xml` file in the `data` s
 ----
 
 ==== Test the Rule
+
+. Open a terminal and navigate to the {ProductHomeVar}/bin directory
+
+. Type the following command to start {ProductShortName}:
++
+---------------------------------------------------------------------------
+For Linux:    windup/bin $ ./windup
+For Windows:  C:\WINDUP_HOME\bin> windup
+---------------------------------------------------------------------------
+. Execute the `windup-migrate-app` command, passing the test data file as the input parameter.
++
+----
+windup-migrate-app sourceMode true --input ~/MigrationRules/data --output ~/MigrationRules/reports
+----
+. You should see this result.
++
+----
+***SUCCESS*** Windup report created: /home/your-username/MigrationRules/reports/index.html
+              Access it at this URL: file:///home/your-username/MigrationRules/reports/index.html
+
+----
+. Access the report at ~/MigrationRules/reports/index.html to make sure it provides the expected results. 
+* The _Overview_ page displays the *Name* of the input folder, "data", along with the expected *Effort* of "1 Story Points".
+image: CreateYourFirstRule-ReportOverview.png[Overview, 500]
+
+* Drill down into the _Application Report_ detail by clicking on the "data" link. This report displays the name of the file, "jboss-web.xml" and reports "1" item in the *Issues* column and the expected *Estimated Story Points" of "1".
+image: CreateYourFirstRule-ReportApplication.png[Overview, 500]
+
+* Drill down into _Source Report_ by clicking on the "jboss-web.xml" file link. This report highlights the `<class-loading>` line in the `jboss-web.xml` file, provides the message "The class-loading element is no longer valid in the jboss-web.xml file.", and provides a link to the https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6[Create or Modify Files That Control Class Loading in JBoss EAP 6] topic in the JBoss EAP 6 Migration Guide.
+ 
+
+
 
 
 ==== Additional Resources
