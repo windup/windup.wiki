@@ -62,6 +62,8 @@ Operations allowed in the `perform` section of the rule include the classificati
 === Test XML Rules with .xsd schema 
 To test all the xml rules with the .xsd schema, follow this steps
 
-* Download https://github.com/amouat/xsd-validator and unzip it into your selected folder (referred to as XSD_VAL)
-* prepare ruleset directory as RULESET_DIRECTORY and assume the xsd file is placed in $XSD_SCHEMA path
-* run the command find $RULESET_DIRECTORY -type f -iname "*windup.xml" -exec $XSD_VAL./xsdv.sh $XSD_SCHEMA {} \;
+* Download https://github.com/amouat/xsd-validator and unzip it into your selected folder (referred to as $XSD_VAL)
+* prepare ruleset directory as $RULESET_DIRECTORY and assume the xsd file is placed in $XSD_SCHEMA path
+* run the command 
+
+         find $RULESET_DIRECTORY -type f -iname "*windup.xml" -exec $XSD_VAL./xsdv.sh $XSD_SCHEMA {} \;
