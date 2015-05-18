@@ -20,7 +20,7 @@ This guide is for engineers, consultants, or others who plan to create rules for
 
 ==== Get Started
 
-* link:Install-[Install {ProductName}]
+* link:Install[Install {ProductName}]
 * link:Execute[Execute {ProductName}]
 * link:Review-the-Report[Review the Report]
 
