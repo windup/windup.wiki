@@ -9,14 +9,14 @@
 
 ==== Overview 
 
+This topic guides you through the process of creating and testing your first rule.
+
 {ProductName} XML-base rules use the following familiar rule pattern:
 
     when(condition)
         perform(action)
     otherwise 
         perform(action)
-
-This topic guides you through the process of creating and testing your first rule.
 
 ==== Rule Example Description
 
