@@ -14,12 +14,13 @@
 Follow the steps below to to create and test your first rule.
 
 . Create a directory to contain your first rule and the data file to use for testing.
++
 ----
 $ mkdir -p MigrationRules/rules
 $ mkdir -p MigrationRules/data
 ----
-
 . Using your favorite editor or IDE, create an XML file in the `rules` subdirectory using the following template:
++
 ----
 <?xml version="1.0"?>
 <ruleset xmlns="http://windup.jboss.org/v1/xml" id="">
