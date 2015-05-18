@@ -56,7 +56,7 @@ NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XM
 . Add the unique identifier for the ruleset and rule.
 * Replace the UNIQUE_RULESET_ID with the file name: "JBoss5-web-class-loading"
 * Replace the UNIQUE_RULE_ID with the ruleset ID appended with '_001': "JBoss5-web-class-loading_001"
-. Complete the `when` condition. This rule finds `jboss-web.xml` files containing the file content `class-loading`. 
+. Complete the `when` condition. Because this rule finds `jboss-web.xml` files containing the file content `class-loading`, we use the `filecontent` element to evaluate the files. 
 +
 ----
 <when>
