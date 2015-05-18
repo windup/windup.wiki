@@ -4,6 +4,8 @@
 [[Rules-Write-Your-First-Rule]]
 === Write Your First Rule
 
+==== Overview 
+
 {ProductName} rules can be written using XML and follow the familiar pattern:
 
     when(condition)
@@ -11,7 +13,15 @@
     otherwise 
         perform(action)
 
-Follow the steps below to to create and test your first rule.
+NOTE: You must name the XML rule file with the `.windup.xml` extension. {ProductShortName} identifies files with this extension as XML-based rules, so be sure to use this naming convention, otherwise the rule will not be evaluated!
+
+==== Rule Example Description
+
+In Red Hat JBoss Enterprise Application 5, you could provide application class namespace isolation during deployment by defining a `<class-loading>` element in the `jboss-web.xml` file. Due to the change in JBoss EAP 6 to use modular class loading, this element is no longer necessary, and can result in `ParseError` and `XMLStreamException` errors in the server log. In this example, you write a rule to discover instances where an application defines a `jboss-web.xml` file containing a `<class-loading>` element.
+
+==== Create the Rule
+
+Follow these steps to create and test your first rule.
 
 . Create a directory to contain your first rule and the data file to use for testing.
 +
@@ -19,11 +29,11 @@ Follow the steps below to to create and test your first rule.
 $ mkdir -p MigrationRules/rules
 $ mkdir -p MigrationRules/data
 ----
-. Using your favorite editor or IDE, create an XML file in the `rules` subdirectory using the following template:
+. Using your favorite editor or IDE, create an XML file in the `rules` subdirectory named `JBoss5-web-class-loading.windup.xml`, containing the following content.
 +
 ----
 <?xml version="1.0"?>
-<ruleset xmlns="http://windup.jboss.org/v1/xml" id="">
+<ruleset xmlns="http://windup.jboss.org/v1/xml" id="UNIQUE_RULESET_ID">
     <rules>
         <rule id="UNIQUE_RULE_ID">
             <when>
@@ -36,6 +46,7 @@ $ mkdir -p MigrationRules/data
      </rules>
 </ruleset>
 ----
-
-
+. Each ruleset must have a unique ruleset ID and each rule must have a unique rule ID. Provide these values.
+* Set the UNIQUE_RULESET_ID to the file name: JBoss5-web-class-loading
+* Set the UNIQUE_RULE_ID to the ruleset ID, appended with '_001':  JBoss5-web-class-loading_001
 
