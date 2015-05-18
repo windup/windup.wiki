@@ -11,6 +11,10 @@
 
 This topic guides you through the process of creating and testing your first rule.
 
+Find `*.xml`.
+
+Find [t-]`*.xml`
+
 {ProductName} XML-base rules use the following familiar rule pattern:
 
     when(condition)
