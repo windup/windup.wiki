@@ -2,10 +2,10 @@
 :ProductShortName: Windup
 :ProductHomeVar: WINDUP_HOME 
 
-:imagesdir: images
-
 [[Rules-Write-Your-First-Rule]]
 === Write Your First Rule
+
+:imagesdir: images
 
 ==== Overview 
 
@@ -150,6 +150,7 @@ windup-migrate-app sourceMode true --input ~/MigrationRules/data --output ~/Migr
 ----
 . Access the report at ~/MigrationRules/reports/index.html to make sure it provides the expected results. 
 * The _Overview_ page displays the *Name* of the input folder, "data", along with the expected *Effort* of "1 Story Points".
+
 image: CreateYourFirstRule-ReportOverview.png[Overview, 500]
 
 * Drill down into the _Application Report_ detail by clicking on the "data" link. This report displays the name of the file, "jboss-web.xml" and reports "1" item in the *Issues* column and the expected *Estimated Story Points" of "1".
@@ -161,6 +162,5 @@ image: CreateYourFirstRule-ReportApplication.png[Overview, 500]
 
 ==== Additional Resources
 
-* For more information about XML rule construction, see link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule].
 * As you create your first rule, refer to the https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd[Rules Schema] for valid XML syntax. 
-  
+* For more information about XML rule construction, see link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule].
