@@ -54,8 +54,8 @@ $ mkdir -p MigrationRules/data
 NOTE: You must name the XML rule file with the `.windup.xml` extension. {ProductShortName} identifies files with this extension as XML-based rules, so be sure to use this naming convention, otherwise the rule will not be evaluated!
 
 . Add the unique identifier for the ruleset and rule.
-* Set the UNIQUE_RULESET_ID to the file name: "JBoss5-web-class-loading"
-* Set the UNIQUE_RULE_ID to the ruleset ID, appended with '_001':  "JBoss5-web-class-loading_001"
+* Replace the UNIQUE_RULESET_ID with the file name: "JBoss5-web-class-loading"
+* Replace the UNIQUE_RULE_ID with the ruleset ID appended with '_001': "JBoss5-web-class-loading_001"
 . Complete the `when` condition. This rule finds `jboss-web.xml` files containing the file content `class-loading`. 
 +
 ----
