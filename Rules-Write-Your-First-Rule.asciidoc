@@ -17,7 +17,7 @@ NOTE: You must name the XML rule file with the `.windup.xml` extension. {Product
 
 ==== Rule Example Description
 
-In Red Hat JBoss Enterprise Application 5, you could provide application class namespace isolation during deployment by defining a `<class-loading>` element in the `jboss-web.xml` file. Due to the change in JBoss EAP 6 to use modular class loading, this element is no longer necessary, and can result in `ParseError` and `XMLStreamException` errors in the server log. In this example, you write a rule to discover instances where an application defines a `jboss-web.xml` file containing a `<class-loading>` element.
+In Red Hat JBoss Enterprise Application 5, you could provide application class namespace isolation during deployment by defining a `<class-loading>` element in the `jboss-web.xml` file. Due to the change in JBoss EAP 6 to use modular class loading, this element is no longer necessary, and can result in `ParseError` and `XMLStreamException` errors in the server log. This issue is described in the https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6[JBoss EAP Migration Guide]. In this example, you write a rule to discover instances where an application defines a `jboss-web.xml` file containing a `<class-loading>` element. 
 
 ==== Create the Rule
 
@@ -68,7 +68,28 @@ $ mkdir -p MigrationRules/data
     </iteration>
 </perform>
 ----
-. The rule is now complete!
+. The rule is now complete and should look like the following example.
++
+----
+<?xml version="1.0"?>
+<ruleset xmlns="http://windup.jboss.org/v1/xml" id="JBoss5-web-class-loading">
+    <rules>
+        <rule id="JBoss5-web-class-loading_001">
+            <when>
+                <filecontent pattern="class-loading" filename="jboss-web.xml"/>
+            </when>
+            <perform>
+                <iteration>
+                    <classification classification="JBoss Web Application Descriptor" effort="0"/>
+                    <hint message="The class-loading element is no longer valid in the jboss-web.xml file." effort="1">
+                        <link href="https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6" description="Create or Modify Files That Control Class Loading in JBoss EAP 6"/>
+                    </hint>
+                </iteration>
+            </perform>
+        </rule>
+     </rules>
+</ruleset>
+----
 
 ==== Install the Rule
 
@@ -80,7 +101,26 @@ For Linux or Mac: ~/.windup/rules/
 For Windows: "\Documents and Settings\USER_NAME\.windup\rules\" or "\Users\USER_NAME\.windup\rules\"
 ----
 
-==== Create the Data to Test the Rule
+==== Create Data to Test the Rule
+
+Using your favorite editor or IDE, create a `jboss-web.xml` file in the `data` subdirectory and copy the following content.
++
+----
+<!DOCTYPE jboss-web PUBLIC
+​    "-//JBoss//DTD Web Application 4.2//EN"
+​    "http://www.jboss.org/j2ee/dtd/jboss-web_4_2.dtd">
+​<jboss-web>  
+​    <class-loading java2ClassLoadingCompliance="false">
+​        <loader-repository>
+​            seam.jboss.org:loader=MyApplication
+​            <loader-repository-config>java2ParentDelegation=false</loader-repository-config>
+​        </loader-repository>
+​    </class-loading>
+​</jboss-web>
+----
+
+==== Test the Rule
+
 
 ==== Additional Resources
 
