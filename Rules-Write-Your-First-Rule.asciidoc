@@ -29,7 +29,7 @@ Follow these steps to create and test your first rule.
 $ mkdir -p MigrationRules/rules
 $ mkdir -p MigrationRules/data
 ----
-. Using your favorite editor or IDE, create an XML file in the `rules` subdirectory named `JBoss5-web-class-loading.windup.xml`, containing the following content.
+. Using your favorite editor or IDE, create an XML file in the `rules` subdirectory named `JBoss5-web-class-loading.windup.xml` and copy the following content.
 +
 ----
 <?xml version="1.0"?>
@@ -46,7 +46,26 @@ $ mkdir -p MigrationRules/data
      </rules>
 </ruleset>
 ----
-. Each ruleset must have a unique ruleset ID and each rule must have a unique rule ID. Provide these values.
-* Set the UNIQUE_RULESET_ID to the file name: JBoss5-web-class-loading
-* Set the UNIQUE_RULE_ID to the ruleset ID, appended with '_001':  JBoss5-web-class-loading_001
-
+. Add the unique identifier for the ruleset and rule.
+* Set the UNIQUE_RULESET_ID to the file name: "JBoss5-web-class-loading"
+* Set the UNIQUE_RULE_ID to the ruleset ID, appended with '_001':  "JBoss5-web-class-loading_001"
+. Complete the `when` condition. This rule finds `jboss-web.xml` files containing the file content `class-loading`.
++
+----
+<when>
+    <filecontent pattern="class-loading" filename="jboss-web.xml"/>
+</when>
+----
+. Complete the `perform` action for this rule. In this example, we want to provide a message and point to documentation that describes the migration details.
++
+----
+<perform>
+    <iteration>
+        <classification classification="JBoss Web Application Descriptor" effort="0"/>
+        <hint message="" effort="1">
+            <link href="https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6" description="Create or Modify Files That Control Class Loading in JBoss EAP 6"/>
+        </hint>
+    </iteration>
+</perform>
+----
+.
