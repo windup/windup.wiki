@@ -49,23 +49,41 @@ $ mkdir -p MigrationRules/data
 . Add the unique identifier for the ruleset and rule.
 * Set the UNIQUE_RULESET_ID to the file name: "JBoss5-web-class-loading"
 * Set the UNIQUE_RULE_ID to the ruleset ID, appended with '_001':  "JBoss5-web-class-loading_001"
-. Complete the `when` condition. This rule finds `jboss-web.xml` files containing the file content `class-loading`.
+. Complete the `when` condition. This rule finds `jboss-web.xml` files containing the file content `class-loading`. For more information about 
 +
 ----
 <when>
     <filecontent pattern="class-loading" filename="jboss-web.xml"/>
 </when>
 ----
-. Complete the `perform` action for this rule. In this example, we want to provide a message and point to documentation that describes the migration details.
+. Complete the `perform` action for this rule. In this example, we want to provide a message and point to documentation that describes the migration details. We also want to assign a level of effort to this task.
 +
 ----
 <perform>
     <iteration>
         <classification classification="JBoss Web Application Descriptor" effort="0"/>
-        <hint message="" effort="1">
+        <hint message="The class-loading element is no longer valid in the jboss-web.xml file." effort="1">
             <link href="https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6" description="Create or Modify Files That Control Class Loading in JBoss EAP 6"/>
         </hint>
     </iteration>
 </perform>
 ----
-.
+. The rule is now complete!
+
+==== Install the Rule
+
+A {ProductShortName} rule is installed simply by copying the rule to the appropriate folder. 
+
+Copy the `JBoss5-web-class-loading.windup.xml` file to your `${user.home}/.windup/rules/` directory.
+----
+For Linux or Mac: ~/.windup/rules/
+For Windows: "\Documents and Settings\USER_NAME\.windup\rules\" or "\Users\USER_NAME\.windup\rules\"
+----
+
+==== Create the Data to Test the Rule
+
+==== Additional Resources
+
+* For more information about XML rule construction, see link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule].
+* As you create your first rule, refer to the https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd[Rules Schema] for valid XML syntax. 
+  
