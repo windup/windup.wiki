@@ -31,10 +31,10 @@ Follow these steps to create and test your first rule.
 . Create a directory to contain your first rule and the data file to use for testing.
 +
 ----
-$ mkdir -p MigrationRules/rules
-$ mkdir -p MigrationRules/data
+$ mkdir -p migration-rules/rules
+$ mkdir -p migration-rules/data
 ----
-. Use your favorite editor or IDE to create an XML file in the `~/MigrationRules/rules/` subdirectory named `JBoss5-web-class-loading.windup.xml`. Copy in the following content.
+. Use your favorite editor or IDE to create an XML file in the `~/migration-rules/rules/` subdirectory named `JBoss5-web-class-loading.windup.xml`. Copy in the following content.
 +
 ----
 <?xml version="1.0"?>
@@ -110,7 +110,7 @@ For Windows: "\Documents and Settings\USER_NAME\.windup\rules\" or "\Users\USER_
 
 ==== Create Data to Test the Rule
 
-Use your favorite editor or IDE to create a `jboss-web.xml` file in the `~/MigrationRules/data/` subdirectory. Copy in the following content.
+Use your favorite editor or IDE to create a `jboss-web.xml` file in the `~/migration-rules/data/` subdirectory. Copy in the following content.
 
 ----
 <!DOCTYPE jboss-web PUBLIC
@@ -139,16 +139,16 @@ For Windows:  C:\WINDUP_HOME\bin> windup
 . Execute the `windup-migrate-app` command, passing the test data file as the input parameter.
 +
 ----
-windup-migrate-app sourceMode true --input ~/MigrationRules/data --output ~/MigrationRules/reports
+windup-migrate-app sourceMode true --input ~/migration-rules/data --output ~/migration-rules/reports
 ----
 . You should see this result.
 +
 ----
-***SUCCESS*** Windup report created: /home/your-username/MigrationRules/reports/index.html
-              Access it at this URL: file:///home/your-username/MigrationRules/reports/index.html
+***SUCCESS*** Windup report created: /home/your-username/migration-rules/reports/index.html
+              Access it at this URL: file:///home/your-username/migration-rules/reports/index.html
 
 ----
-. Access the report at ~/MigrationRules/reports/index.html to make sure it provides the expected results. 
+. Access the report at ~/migration-rules/reports/index.html to make sure it provides the expected results. 
 * The _Overview_ page displays the *Name* of the input folder, "data", along with the expected *Effort* of "1 Story Points".
 
 image:CreateYourFirstRule-ReportOverview.png[Overview, 500]
