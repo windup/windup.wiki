@@ -29,7 +29,7 @@ Follow these steps to create and test your first rule.
 $ mkdir -p MigrationRules/rules
 $ mkdir -p MigrationRules/data
 ----
-. Using your favorite editor or IDE, create an XML file in the `rules` subdirectory named `JBoss5-web-class-loading.windup.xml` and copy the following content.
+. Use your favorite editor or IDE to create an XML file in the `rules` subdirectory named `JBoss5-web-class-loading.windup.xml`. Copy in the following content.
 +
 ----
 <?xml version="1.0"?>
@@ -103,7 +103,7 @@ For Windows: "\Documents and Settings\USER_NAME\.windup\rules\" or "\Users\USER_
 
 ==== Create Data to Test the Rule
 
-Using your favorite editor or IDE, create a `jboss-web.xml` file in the `data` subdirectory and copy the following content.
+Use your favorite editor or IDE to create a `jboss-web.xml` file in the `data` subdirectory. Copy in the following content.
 +
 ----
 <!DOCTYPE jboss-web PUBLIC
