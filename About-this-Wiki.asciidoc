@@ -72,7 +72,7 @@ parser error : Opening and ending tag mismatch
 ----
 +
 Wildcard characters (*) within tick marks must be preceded by `[x-]`, for example"
-
++
 ----
 [x-]`org.apache.commons.{*}`
 ----
