@@ -71,4 +71,4 @@ The following is a brief overview.
 parser error : Opening and ending tag mismatch
 ----
 +
-Wildcard characters (*) within tick marks must be preceded by `[t-]`. This is described in further detail here: https://github.com/asciidoctor/asciidoctor/issues/1045 
+Wildcard characters (*) within tick marks must be preceded by `[x-]`, for example "[x-]`org.apache.commons.{*}`". This is described in further detail here: https://github.com/asciidoctor/asciidoctor/issues/1045 
