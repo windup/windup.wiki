@@ -116,6 +116,7 @@ For Windows: "\Documents and Settings\USER_NAME\.windup\rules\" or "\Users\USER_
 Use your favorite editor or IDE to create a `jboss-web.xml` file in the `~/migration-rules/data/` subdirectory. Copy in the following content.
 
 ----
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE jboss-web PUBLIC
 ​    "-//JBoss//DTD Web Application 4.2//EN"
 ​    "http://www.jboss.org/j2ee/dtd/jboss-web_4_2.dtd">
