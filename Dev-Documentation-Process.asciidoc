@@ -91,13 +91,13 @@ The script performs the following steps.
 |Command
 
 |Windup User Guide
-|Command: ccutil compile --lang en_US --main-file ~/GitRepos/windup-documentation/docs/Windup-User-Guide.adoc
+|ccutil compile --lang en_US --main-file ~/windup-documentation/docs/Windup-User-Guide.adoc
 
 |Windup Rules Development Guide
-|ccutil compile --lang en_US --main-file ~/GitRepos/windup-documentation/docs/Windup-Rules-Development-Guide.adoc
+|ccutil compile --lang en_US --main-file ~/windup-documentation/docs/Windup-Rules-Development-Guide.adoc
 
 |Windup Core Development Guide
-|ccutil compile --lang en_US --main-file ~/GitRepos/windup-documentation/docs/Windup-Core-Development-Guide.adoc
+|ccutil compile --lang en_US --main-file ~/windup-documentation/docs/Windup-Core-Development-Guide.adoc
 |===
 
 
