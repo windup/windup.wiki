@@ -29,6 +29,7 @@ This guide is for engineers, consultants, or others who plan to create rules for
 
 // * link:Processing-Overview[{ProductName} Processing Overview]
 // * link:Architectural-Components[{ProductName} Architectural Components]
+
 * link:Rules-Rule-Execution-Lifecycle[Rule Execution Lifecycle]
 * link:Rule-Phases[Rule Phases]
 // * link:Rules-Models[{ProductName} Model]
@@ -41,6 +42,7 @@ Difference Between XML-based and Java-based Rules]
 
 * link:Rules-Difference-Between-XML-based-and-Java-based-Rules[
 Difference Between XML-based and Java-based Rules]
+* link:Rules-XML-Rule-Construction[XML Rule Construction]
 * link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
 * link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax]
 * link:Rules-XML-Rule-Perform-Action-Syntax[XML Rule - Perform Action Syntax]
