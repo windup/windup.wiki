@@ -2,18 +2,14 @@
 :ProductShortName: Windup
 :ProductHomeVar: WINDUP_HOME 
 
+:imagesdir: images
+
 [[Rules-Write-Your-First-Rule]]
 === Write Your First Rule
-
-:imagesdir: images
 
 ==== Overview 
 
 This topic guides you through the process of creating and testing your first rule.
-
-Find `*.xml`.
-
-Find [t-]`*.xml`
 
 {ProductName} XML-base rules use the following familiar rule pattern:
 
@@ -22,23 +18,45 @@ Find [t-]`*.xml`
     otherwise 
         perform(action)
 
+* As you create your first rule, refer to the https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd[Rules Schema] for valid XML syntax. 
+* For more information about XML rule construction, see link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule].
+
 ==== Rule Example Description
 
 In Red Hat JBoss Enterprise Application 5, you could provide application class namespace isolation during deployment by defining a `<class-loading>` element in the `jboss-web.xml` file. Due to the change in JBoss EAP 6 to use modular class loading, this element is no longer necessary, and can result in `ParseError` and `XMLStreamException` errors in the server log. This issue is described in the https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6[JBoss EAP Migration Guide]. 
 
 In this example, you write a rule to discover instances where an application defines a `jboss-web.xml` file containing a `<class-loading>` element and provide a link to the documentation that describes how to migrate the code. 
 
-==== Create the Rule
+==== Create the Directory Structure for the Rule
 
-Follow these steps to create and test your first rule.
+Create a directory structure to contain your first rule and the data file to use for testing. 
+----
+$ mkdir -p migration-rules/rules
+$ mkdir -p migration-rules/data
+----
 
-. Create a directory to contain your first rule and the data file to use for testing.
+This directory structure will also be used to hold the generated {ProductShortName} reports.
+
+==== Create Data to Test the Rule
+
+* Use your favorite editor or IDE to create a `jboss-web.xml` file in the `~/migration-rules/data/` subdirectory. 
+* Copy in the following content.
 +
 ----
-$ mkdir -p MigrationRules/rules
-$ mkdir -p MigrationRules/data
+<!DOCTYPE jboss-web PUBLIC "-//JBoss//DTD Web Application 4.2//EN" "http://www.jboss.org/j2ee/dtd/jboss-web_4_2.dtd">
+<jboss-web>
+    <class-loading java2ClassLoadingCompliance="false">
+        <loader-repository>
+            seam.jboss.org:loader=@projectName@
+            <loader-repository-config>java2ParentDelegation=false</loader-repository-config>
+        </loader-repository>
+    </class-loading>
+</jboss-web>
 ----
-. Use your favorite editor or IDE to create an XML file in the `~/MigrationRules/rules/` subdirectory named `JBoss5-web-class-loading.windup.xml`. Copy in the following content.
+
+==== Create the Rule
+
+. Use your favorite editor or IDE to create an XML file in the `~/migration-rules/rules/` subdirectory named `JBoss5-web-class-loading.windup.xml`. Copy in the following content.
 +
 ----
 <?xml version="1.0"?>
@@ -60,11 +78,13 @@ NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XM
 . Add the unique identifier for the ruleset and rule.
 * Replace the UNIQUE_RULESET_ID with the file name: "JBoss5-web-class-loading"
 * Replace the UNIQUE_RULE_ID with the ruleset ID appended with '_001': "JBoss5-web-class-loading_001"
-. Complete the `when` condition. Because this rule finds `jboss-web.xml` files containing the file content `class-loading`, we use the `filecontent` element to evaluate the files. 
+. Complete the `when` condition. 
+* Because this rule finds `jboss-web.xml` files containing the `class-loading` element, we use `xmlfile` to evaluate the files. 
+* To match on the `class-loading` element that is a child of `jboss-web`, use the xpath expression "jboss-web/class-loading".
 +
 ----
 <when>
-    <filecontent pattern="class-loading" filename="jboss-web.xml"/>
+    <xmlfile matches="jboss-web/class-loading" />
 </when>
 ----
 . Complete the `perform` action for this rule. In this example, we want to provide a message and point to documentation that describes the migration details. We also want to assign a level of effort of "1" to this task.
@@ -87,7 +107,7 @@ NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XM
     <rules>
         <rule id="JBoss5-web-class-loading_001">
             <when>
-                <filecontent pattern="class-loading" filename="jboss-web.xml"/>
+                <xmlfile matches="jboss-web/class-loading" />
             </when>
             <perform>
                 <iteration>
@@ -112,23 +132,6 @@ For Linux or Mac: ~/.windup/rules/
 For Windows: "\Documents and Settings\USER_NAME\.windup\rules\" or "\Users\USER_NAME\.windup\rules\"
 ----
 
-==== Create Data to Test the Rule
-
-Use your favorite editor or IDE to create a `jboss-web.xml` file in the `~/MigrationRules/data/` subdirectory. Copy in the following content.
-
-----
-<!DOCTYPE jboss-web PUBLIC
-​    "-//JBoss//DTD Web Application 4.2//EN"
-​    "http://www.jboss.org/j2ee/dtd/jboss-web_4_2.dtd">
-​<jboss-web>  
-​    <class-loading java2ClassLoadingCompliance="false">
-​        <loader-repository>
-​            seam.jboss.org:loader=MyApplication
-​            <loader-repository-config>java2ParentDelegation=false</loader-repository-config>
-​        </loader-repository>
-​    </class-loading>
-​</jboss-web>
-----
 
 ==== Test the Rule
 
@@ -143,28 +146,22 @@ For Windows:  C:\WINDUP_HOME\bin> windup
 . Execute the `windup-migrate-app` command, passing the test data file as the input parameter.
 +
 ----
-windup-migrate-app sourceMode true --input ~/MigrationRules/data --output ~/MigrationRules/reports
+windup-migrate-app sourceMode true --input ~/migration-rules/data --output ~/migration-rules/reports
 ----
 . You should see this result.
 +
 ----
-***SUCCESS*** Windup report created: /home/your-username/MigrationRules/reports/index.html
-              Access it at this URL: file:///home/your-username/MigrationRules/reports/index.html
+***SUCCESS*** Windup report created: /home/your-username/migration-rules/reports/index.html
+              Access it at this URL: file:///home/your-username/migration-rules/reports/index.html
 
 ----
-. Access the report at ~/MigrationRules/reports/index.html to make sure it provides the expected results. 
+. Access the report at ~/migration-rules/reports/index.html to make sure it provides the expected results. 
 * The _Overview_ page displays the *Name* of the input folder, "data", along with the expected *Effort* of "1 Story Points".
 
-image: CreateYourFirstRule-ReportOverview.png[Overview, 500]
+image:CreateYourFirstRule-ReportOverview.png[Overview, 500]
 
 * Drill down into the _Application Report_ detail by clicking on the "data" link. This report displays the name of the file, "jboss-web.xml" and reports "1" item in the *Issues* column and the expected *Estimated Story Points" of "1".
-image: CreateYourFirstRule-ReportApplication.png[Overview, 500]
+image:CreateYourFirstRule-ReportApplication.png[Overview, 500]
 
 * Drill down into _Source Report_ by clicking on the "jboss-web.xml" file link. This report highlights the `<class-loading>` line in the `jboss-web.xml` file, provides the message "The class-loading element is no longer valid in the jboss-web.xml file.", and provides a link to the https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6[Create or Modify Files That Control Class Loading in JBoss EAP 6] topic in the JBoss EAP 6 Migration Guide.
- 
-
-
-==== Additional Resources
-
-* As you create your first rule, refer to the https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd[Rules Schema] for valid XML syntax. 
-* For more information about XML rule construction, see link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule].
+image:CreateYourFirstRule-ReportSource.png[Overview, 500]
