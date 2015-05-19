@@ -57,7 +57,7 @@ This element can have the following attributes:
 |Attribute
 |Description
 |references="CLASS_NAME"
-|Match on the fully qualified class name. Wildcards can be specified using `{[t-]*}` syntax. For example: "org.apache.commons.{*}"
+|Match on the fully qualified class name. Wildcards can be specified using [x-]`{*}` syntax. For example: "org.apache.commons.{*}"
 |in="FILE_NAME"
 |The file name
 |as="VARIABLE_NAME"
