@@ -27,16 +27,34 @@ In Red Hat JBoss Enterprise Application 5, you could provide application class n
 
 In this example, you write a rule to discover instances where an application defines a `jboss-web.xml` file containing a `<class-loading>` element and provide a link to the documentation that describes how to migrate the code. 
 
-==== Create the Rule
+==== Create the Directory Structure for the Rule
 
-Follow these steps to create and test your first rule.
-
-. Create a directory to contain your first rule and the data file to use for testing.
+. Create a directory structure to contain your first rule and the data file to use for testing. 
 +
 ----
 $ mkdir -p migration-rules/rules
 $ mkdir -p migration-rules/data
 ----
+
+==== Create Data to Test the Rule
+
+* Use your favorite editor or IDE to create a `jboss-web.xml` file in the `~/migration-rules/data/` subdirectory. 
+* Copy in the following content.
++
+----
+<!DOCTYPE jboss-web PUBLIC "-//JBoss//DTD Web Application 4.2//EN" "http://www.jboss.org/j2ee/dtd/jboss-web_4_2.dtd">
+<jboss-web>
+    <class-loading java2ClassLoadingCompliance="false">
+        <loader-repository>
+            seam.jboss.org:loader=@projectName@
+            <loader-repository-config>java2ParentDelegation=false</loader-repository-config>
+        </loader-repository>
+    </class-loading>
+</jboss-web>
+----
+
+==== Create the Rule
+
 . Use your favorite editor or IDE to create an XML file in the `~/migration-rules/rules/` subdirectory named `JBoss5-web-class-loading.windup.xml`. Copy in the following content.
 +
 ----
@@ -59,11 +77,13 @@ NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XM
 . Add the unique identifier for the ruleset and rule.
 * Replace the UNIQUE_RULESET_ID with the file name: "JBoss5-web-class-loading"
 * Replace the UNIQUE_RULE_ID with the ruleset ID appended with '_001': "JBoss5-web-class-loading_001"
-. Complete the `when` condition. Because this rule finds `jboss-web.xml` files containing the file content `class-loading`, we use the `filecontent` element to evaluate the files. 
+. Complete the `when` condition. 
+* Because this rule finds `jboss-web.xml` files containing the `class-loading` element, we use `xmlfile` to evaluate the files. 
+* You match on the `class-loading` element that is a child of `jboss-web`, so the xpath expression we need to match is "jboss-web/class-loading"
 +
 ----
 <when>
-    <filecontent pattern="class-loading" filename="jboss-web.xml"/>
+    <xmlfile matches="jboss-web/class-loading" />
 </when>
 ----
 . Complete the `perform` action for this rule. In this example, we want to provide a message and point to documentation that describes the migration details. We also want to assign a level of effort of "1" to this task.
@@ -111,24 +131,6 @@ For Linux or Mac: ~/.windup/rules/
 For Windows: "\Documents and Settings\USER_NAME\.windup\rules\" or "\Users\USER_NAME\.windup\rules\"
 ----
 
-==== Create Data to Test the Rule
-
-Use your favorite editor or IDE to create a `jboss-web.xml` file in the `~/migration-rules/data/` subdirectory. Copy in the following content.
-
-----
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE jboss-web PUBLIC
-​    "-//JBoss//DTD Web Application 4.2//EN"
-​    "http://www.jboss.org/j2ee/dtd/jboss-web_4_2.dtd">
-​<jboss-web>  
-​    <class-loading java2ClassLoadingCompliance="false">
-​        <loader-repository>
-​            seam.jboss.org:loader=MyApplication
-​            <loader-repository-config>java2ParentDelegation=false</loader-repository-config>
-​        </loader-repository>
-​    </class-loading>
-​</jboss-web>
-----
 
 ==== Test the Rule
 
