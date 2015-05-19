@@ -18,6 +18,9 @@ This topic guides you through the process of creating and testing your first rul
     otherwise 
         perform(action)
 
+* As you create your first rule, refer to the https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd[Rules Schema] for valid XML syntax. 
+* For more information about XML rule construction, see link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule].
+
 ==== Rule Example Description
 
 In Red Hat JBoss Enterprise Application 5, you could provide application class namespace isolation during deployment by defining a `<class-loading>` element in the `jboss-web.xml` file. Due to the change in JBoss EAP 6 to use modular class loading, this element is no longer necessary, and can result in `ParseError` and `XMLStreamException` errors in the server log. This issue is described in the https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6[JBoss EAP Migration Guide]. 
@@ -158,10 +161,3 @@ image:CreateYourFirstRule-ReportApplication.png[Overview, 500]
 
 * Drill down into _Source Report_ by clicking on the "jboss-web.xml" file link. This report highlights the `<class-loading>` line in the `jboss-web.xml` file, provides the message "The class-loading element is no longer valid in the jboss-web.xml file.", and provides a link to the https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6[Create or Modify Files That Control Class Loading in JBoss EAP 6] topic in the JBoss EAP 6 Migration Guide.
 image:CreateYourFirstRule-ReportSource.png[Overview, 500]
-
-
-
-==== Additional Resources
-
-* As you create your first rule, refer to the https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd[Rules Schema] for valid XML syntax. 
-* For more information about XML rule construction, see link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule].
