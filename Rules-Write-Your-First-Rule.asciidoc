@@ -79,7 +79,7 @@ NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XM
 * Replace the UNIQUE_RULE_ID with the ruleset ID appended with '_001': "JBoss5-web-class-loading_001"
 . Complete the `when` condition. 
 * Because this rule finds `jboss-web.xml` files containing the `class-loading` element, we use `xmlfile` to evaluate the files. 
-* You match on the `class-loading` element that is a child of `jboss-web`, so the xpath expression we need to match is "jboss-web/class-loading"
+* To match on the `class-loading` element that is a child of `jboss-web`, use the xpath expression "jboss-web/class-loading".
 +
 ----
 <when>
@@ -106,7 +106,7 @@ NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XM
     <rules>
         <rule id="JBoss5-web-class-loading_001">
             <when>
-                <filecontent pattern="class-loading" filename="jboss-web.xml"/>
+                <xmlfile matches="jboss-web/class-loading" />
             </when>
             <perform>
                 <iteration>
