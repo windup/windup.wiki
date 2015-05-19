@@ -30,18 +30,19 @@ In this example, you write a rule to discover instances where an application def
 
 ==== Create the Directory Structure for the Rule
 
-Create a directory structure to contain your first rule and the data file to use for testing. 
+. Create a directory structure to contain your first rule and the data file to use for testing. 
++
 ----
 $ mkdir -p migration-rules/rules
 $ mkdir -p migration-rules/data
 ----
 
-This directory structure will also be used to hold the generated {ProductShortName} reports.
+.This directory structure will also be used to hold the generated {ProductShortName} reports.
 
 ==== Create Data to Test the Rule
 
-* Use your favorite editor or IDE to create a `jboss-web.xml` file in the `~/migration-rules/data/` subdirectory. 
-* Copy in the following content.
+. Use your favorite editor or IDE to create a `jboss-web.xml` file in the `~/migration-rules/data/` subdirectory. 
+. Copy in the following content.
 +
 ----
 <!DOCTYPE jboss-web PUBLIC "-//JBoss//DTD Web Application 4.2//EN" "http://www.jboss.org/j2ee/dtd/jboss-web_4_2.dtd">
