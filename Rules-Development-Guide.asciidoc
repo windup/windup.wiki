@@ -24,10 +24,6 @@ This guide is for engineers, consultants, or others who plan to create rules for
 * link:Install[Install {ProductName}]
 * link:Rules-Write-Your-First-Rule[Write Your First Rule]
 
-
-// * link:Rules-Difference-Between-XML-based-and-Java-based-Rules[
-Difference Between XML-based and Java-based Rules]
-
 ==== Create and Test XML Rules
 
 * link:Rules-Difference-Between-XML-based-and-Java-based-Rules[Difference Between XML-based and Java-based Rules]
