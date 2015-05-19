@@ -10,12 +10,6 @@ This section describes the basic construction of XML rules. All XML rules are de
 A  ruleset is a group of one or more rules that targets a specific area of migration. This is the basic construct for the `<ruleset>` element.
 
 * **<ruleset>**: This element defines this as a {ProductName} ruleset.
-** **<metadata/>**: This element specifies when the ruleset should execute.
-+
-Define add-on dependencies, source and target technologies, and whether this ruleset needs to execute before or after other rulesets.
-** **<phase/>**: This element specifies when the ruleset should execute.
-+ 
-See link:Rules-Rule-Execution-Lifecycle[Rule Execution Lifecyle] for more information about rule phases.
 ** **<rules>**: This element contains the individual rules.
 *** **<rule/>**: This element is defines the rule.
 + 
