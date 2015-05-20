@@ -69,6 +69,7 @@ windup.js                                        100% 1316     1.3KB/s   00:00
 
 ====
 *_Upload Schema Example_* 
+
 cd ~/windup.jboss.org/
 git fetch upstream
 git checkout -b update-schema upstream/master
