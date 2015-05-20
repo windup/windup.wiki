@@ -57,9 +57,9 @@ The syntax is dependent on whether you are creating a rule to evaluate Java clas
 
 Operations allowed in the `perform` section of the rule include the classification of application resources, in-line hints for migration steps, links to migration information, and project lineitem reporting. The syntax is described in detail here: link:Rules-XML-Rule-Perform-Action-Syntax[XML Rule - Perform Action Syntax].
 
-=== Test Multiple XML Rulesets with .xsd schema 
+=== Validate the Rule 
 
-To validate XML rules using the {ProductShortName} `rule-schema.xsd` schema, follow these steps.
+To validate XML rules using the {ProductShortName} `rule-schema.xsd` schema, see Rules-Validate-Rulesets-Against-the-Schema[Validate Rulesets Against the Schema].
 
 . Download this XML validator: https://github.com/amouat/xsd-validator https://github.com/amouat/xsd-validator/releases/download/v1.0/xsdv-1.0.zip 
 . Extract the ZIP file in to a directory of your choice.
