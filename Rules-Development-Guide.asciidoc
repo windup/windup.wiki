@@ -22,7 +22,7 @@ This guide is for engineers, consultants, or others who plan to create rules for
 ==== Get Started
 
 * link:Install[Install {ProductName}]
-* link:Rules-Write-Your-First-Rule[Write Your First Rule]
+* link:Rules-Create-Your-First-Rule[Write Your First Rule]
 
 ==== Create and Test XML Rules
 
