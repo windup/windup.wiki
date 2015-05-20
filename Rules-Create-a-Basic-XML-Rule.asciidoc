@@ -59,21 +59,5 @@ Operations allowed in the `perform` section of the rule include the classificati
 
 === Validate the Rule 
 
-To validate XML rules using the {ProductShortName} `rule-schema.xsd` schema, see Rules-Validate-Rulesets-Against-the-Schema[Validate Rulesets Against the Schema].
+To validate XML rules using the {ProductShortName} `rule-schema.xsd` schema, see link:Rules-Validate-Rulesets-Against-the-Schema[Validate Rulesets Against the Schema].
 
-. Download this XML validator: https://github.com/amouat/xsd-validator https://github.com/amouat/xsd-validator/releases/download/v1.0/xsdv-1.0.zip 
-. Extract the ZIP file in to a directory of your choice.
-. Run the following command, replacing the variables as follows.
-* RULESET_DIRECTORY: The path to the top level folder that contains the rules.
-* XSD_VALIDATOR: The path to the extracted xsd-validator.
-* XSD_SCHEMA: The path to the {ProductShortName} rule-schema.xsd file.
-+
----------------------------------------------------------------------------
-find RULESET_DIRECTORY -type f -iname "*.windup.xml" -exec XSD_VALIDATOR./xsdv.sh XSD_SCHEMA {} \;
----------------------------------------------------------------------------
-+
-For example: 
-+
----------------------------------------------------------------------------
- find ~/MigrationRules/ -type f -iname "*.windup.xml" -exec ~/Downloads/xsdv/xsdv.sh ~/windup/config-xml/rule-schema.xsd {} \;
----------------------------------------------------------------------------
