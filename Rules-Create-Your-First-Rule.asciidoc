@@ -137,6 +137,10 @@ For Linux or Mac: ~/.windup/rules/
 For Windows: "\Documents and Settings\USER_NAME\.windup\rules\" or "\Users\USER_NAME\.windup\rules\"
 ----
 
+=== Validate the Rule Against the Schema
+
+To validate your XML rule using the {ProductShortName} `rule-schema.xsd` schema, see link:Rules-Validate-Rulesets-Against-the-Schema[Validate Rulesets Against the Schema].
+
 
 ==== Test the Rule
 
