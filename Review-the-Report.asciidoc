@@ -88,7 +88,7 @@ image:report-javaee-ear-03-services-jar.png[Report Archive Page, 500]
 
 ===== File Analysis Pages
 
-The analysis of the `jee-example-services.jar` lists the files in the JAR and the warnings and story points assigned to each one. Notice the `com.acme.anvil.listener.AnvilWebLifecycleListener` file has 5 warnings and is assigned 7 story points. Click on the file to see the detail. 
+The analysis of the `jee-example-services.jar` lists the files in the JAR and the warnings and story points assigned to each one. Notice the `com.acme.anvil.listener.AnvilWebLifecycleListener` file has 6 warnings and is assigned 16 story points. Click on the file to see the detail. 
 
 * The *Information* section provides a summary of the story points and notes that the file was decompiled by {ProductShortName}. 
 * This is followed by the file source code listing. Warnings appear in the file at the point where  migration is required. 
