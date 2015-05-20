@@ -27,7 +27,7 @@ Use your favorite browser to open the `index.html` file located in the output re
 
 
 ====
-*_Windup Report: Overview_*
+*_{ProductShortName} Report: Overview_*
 
 image:report-index-page.png[Report Index Page, 500]
 ====
@@ -50,7 +50,7 @@ The first section of the application report page summarizes the migration effort
 In the following  {ProductShortName} Application Report example, the migration of the *JEE Example App* EAR is assigned a total of 34 story points. A pie chart shows the breakdown of story points by package. This is followed by a section for each of the archives contained in the EAR. It provides the total of the story points assigned to the archive and lists the files contained in archive along with the warnings and story point assigned to each file.
 
 ====
-*_ {ProductShortName} Report: Application Report_*
+*_{ProductShortName} Report: Application Report_*
 
 image:report-javaee-ear-summary.png[Report Summary Page, 500]
 ====
