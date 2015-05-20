@@ -27,6 +27,7 @@ Use your favorite browser to open the `index.html` file located in the output re
 
 .Windup Overview Report Page
 ====
+*_Windup Overview Report Page_*
 image:report-index-page.png[Report Index Page, 500]
 ====
 
