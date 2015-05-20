@@ -67,8 +67,8 @@ windup.js                                        100% 1316     1.3KB/s   00:00
 ----
 . Test the change on http://windup.jboss.org[windup.jboss.org].
 
-.Example
 ====
+*_Upload Schema Example_* 
 cd ~/windup.jboss.org/
 git fetch upstream
 git checkout -b update-schema upstream/master
@@ -77,8 +77,8 @@ sftp> cd www_htdocs/windup/schema/
 sftp> lcd ~/windup/config-xml/
 sftp> put rule-schema.xsd
 sftp> exit
-Use your favorite browser to browse to http://windup.jboss.org/schema/rule-schema.xsd
 
+Use your favorite browser to browse to http://windup.jboss.org/schema/rule-schema.xsd
 ====
 
 ==== Additional Help
