@@ -4,8 +4,8 @@
 
 :imagesdir: images
 
-[[Rules-Write-Your-First-Rule]]
-=== Write Your First Rule
+[[Rules-Create-Your-First-Rule]]
+=== Create Your First Rule
 
 ==== Overview 
 
