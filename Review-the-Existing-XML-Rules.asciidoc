@@ -1,3 +1,6 @@
+:ProductName: Windup
+:ProductShortName: Windup
+
 [Review-the-Existing-XML-Rules]
 === Review the Existing {ProcductShortName} XML Rules
 
