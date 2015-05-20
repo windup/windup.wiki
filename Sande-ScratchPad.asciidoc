@@ -69,8 +69,6 @@ To validate XML rules using the {ProductShortName} `rule-schema.xsd` schema, fol
 * RULESET_DIRECTORY: The path to the top level folder that contains the rules.
 * XSD_VALIDATOR: The path to the extracted xsd-validator.
 * XSD_SCHEMA: The path to the {ProductShortName} rule-schema.xsd file.
-
-
 +
 ---------------------------------------------------------------------------
 find RULESET_DIRECTORY -type f -iname "*.windup.xml" -exec XSD_VALIDATOR./xsdv.sh XSD_SCHEMA {} \;
