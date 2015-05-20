@@ -44,8 +44,9 @@ The first section of the application report page summarizes the migration effort
 
 In the following  {ProductShortName} Application Report example, the migration of the *JEE Example App* EAR is assigned a total of 34 story points. A pie chart shows the breakdown of story points by package. This is followed by a section for each of the archives contained in the EAR. It provides the total of the story points assigned to the archive and lists the files contained in archive along with the warnings and story point assigned to each file.
 
++
 *_Example of a {ProducTShortName} Application Report_*
-
++
 image:report-javaee-ear-summary.png[Report Summary Page, 500]
 
 ===== Archive Analysis Sections
@@ -57,24 +58,21 @@ The name of the file being analyzed
 
 Technology::
 The type of file being analyzed. For example:
-[cols="3*"] 
-|===
-| * Java Source
-| * Decompiled Java File
-| * Manifest
-| * Properties
-| * EJB XML
-| * Spring XML
-| * Web XML
-| * Hibernate Cfg
-| * Hibernate Mapping
-|===
+* Java Source
+* Decompiled Java File
+* Manifest
+* Properties
+* EJB XML
+* Spring XML
+* Web XML
+* Hibernate Cfg
+* Hibernate Mapping
 
 Issues:: Warnings about areas of code that need review or changes.
 
 Estimated Story Points:: Level of effort required for migrating the file.
 
-The following is an example of the archive analysis summary section of a {ProductShortName} Report. In this example, it's the analysis of the `WINDUP_SOURCE/test-files/jee-example-app-1.0.0.ear/jee-example-services.jar`.
+The following is an example of the archive analysis summary section of a {ProductShortName} Report. The following is an the analysis of the `WINDUP_SOURCE/test-files/jee-example-app-1.0.0.ear/jee-example-services.jar`.
 
 image:report-javaee-ear-03-services-jar.png[Report Archive Page, 500]
 
