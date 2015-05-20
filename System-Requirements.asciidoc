@@ -1,3 +1,6 @@
+:ProductName: Windup
+:ProductShortName: Windup
+
 [[System-Requirements]]
 === System Requirements
 
