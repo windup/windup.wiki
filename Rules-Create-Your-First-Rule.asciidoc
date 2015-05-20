@@ -18,7 +18,7 @@ This topic guides you through the process of creating and testing your first rul
     otherwise 
         perform(action)
 
-As you create your first rule, refer to the https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd[Rules Schema] for valid XML syntax. 
+As you create your first rule, refer to the http://windup.jboss.org/schema/rule-schema.xsd[Rules Schema] for valid XML syntax. 
 
 For more information about XML rule construction, see link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule].
 
