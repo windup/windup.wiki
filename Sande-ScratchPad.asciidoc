@@ -1,174 +1,117 @@
 :ProductName: Windup
 :ProductShortName: Windup
-:ProductHomeVar: WINDUP_HOME 
+
+
+[[Review-the-Report]]
+=== Review the Report
 
 :imagesdir: images
 
-[[Rules-Write-Your-First-Rule]]
-=== Write Your First Rule
+==== About the Report
 
-==== Overview 
+When you execute {ProductName}, the report is generated in the `OUTPUT_REPORT_DIRECTORY` you specify for the `--output` argument in the command line. This output directory contains the following files and subdirectories:
 
-This topic guides you through the process of creating and testing your first rule.
+* `index.html`: This is the landing page for the report.
+* `archives/`: Contains the archives extracted from the application
+* `graph/`: Contains binary graph database files
+* `reports/`: This directory contains the generated HTML report files
+* `stats/`: Contains {ProductShortName} performance statistics
 
-{ProductName} XML-base rules use the following familiar rule pattern:
+The examples below use the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[test-files/jee-example-app-1.0.0.ear] located in the {ProductShortName} GitHub source repository for input and specify the `com.acme` and `org.apache` package name prefixes to scan. For example:
 
-    when(condition)
-        perform(action)
-    otherwise 
-        perform(action)
+        windup-migrate-app --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --packages com.acme org.apache
 
-As you create your first rule, refer to the https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd[Rules Schema] for valid XML syntax. 
+==== Open the Report
 
-For more information about XML rule construction, see link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule].
+Use your favorite browser to open the `index.html` file located in the output report directory. You should see something like the following:
 
-==== Rule Example Description
+image:report-index-page.png[Report Index Page, 500]
 
-In previous releases of Red Hat JBoss Enterprise Application, you could ensure application class namespace isolation during deployment by defining a `<class-loading>` element in the `jboss-web.xml` file. Due to the change in JBoss EAP 6 to use modular class loading, this element is no longer necessary, and can result in `ParseError` and `XMLStreamException` errors in the server log. This issue is described in the https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6[JBoss EAP Migration Guide]. 
+This page lists the applications that were processed along with the technologies that were encountered.
 
-In this example, you write a rule to discover instances where an application defines a `jboss-web.xml` file containing a `<class-loading>` element and provide a link to the documentation that describes how to migrate the code. 
+Click on the link under the *Name* column to view the {ProductShortName} application report page.
 
-==== Create the Directory Structure for the Rule
+==== Report Sections
 
-. Create a directory structure to contain your first rule and the data file to use for testing. 
-+
-----
-$ mkdir -p migration-rules/rules
-$ mkdir -p migration-rules/data
-----
+===== Application Report Page
 
-. This directory structure will also be used to hold the generated {ProductShortName} reports.
+The first section of the application report page summarizes the migration effort. It displays the following information both graphically and in list form by application artifact for each file that is analyzed.
 
-==== Create Data to Test the Rule
+* The file name
+* The file type
+* A list of issues, if any, that were found in the file
+* The estimated total _Story Points_ to migrate the file. A _Story Point_ is a term commonly used in Scrum Agile software development methodology to estimate the level of effort needed to implement a feature or change. It does not necessarily translate to man-hours, but the value should be consistent across tasks.
 
-. Use your favorite editor or IDE to create a `jboss-web.xml` file in the `~/migration-rules/data/` subdirectory. 
-. Copy in the following content.
-+
-----
-<!DOCTYPE jboss-web PUBLIC "-//JBoss//DTD Web Application 4.2//EN" "http://www.jboss.org/j2ee/dtd/jboss-web_4_2.dtd">
-<jboss-web>
-    <class-loading java2ClassLoadingCompliance="false">
-        <loader-repository>
-            seam.jboss.org:loader=@projectName@
-            <loader-repository-config>java2ParentDelegation=false</loader-repository-config>
-        </loader-repository>
-    </class-loading>
-</jboss-web>
-----
+In the following  {ProductShortName} Application Report example, the migration of the *JEE Example App* EAR is assigned a total of 34 story points. A pie chart shows the breakdown of story points by package. This is followed by a section for each of the archives contained in the EAR. It provides the total of the story points assigned to the archive and lists the files contained in archive along with the warnings and story point assigned to each file.
 
-==== Create the Rule
+*_Example of a {ProducTShortName} Application Report_*
 
-. Use your favorite editor or IDE to create an XML file in the `~/migration-rules/rules/` subdirectory named `JBoss5-web-class-loading.windup.xml`. Copy in the following content.
-+
-----
-<?xml version="1.0"?>
-<ruleset xmlns="http://windup.jboss.org/v1/xml" id="UNIQUE_RULESET_ID">
-    <rules>
-        <rule id="UNIQUE_RULE_ID">
-            <when>
-                <!-- Test for a condition here -->
-            </when>
-            <perform>
-                <!-- Perform an action -->
-            </perform>
-        </rule>
-     </rules>
-</ruleset>
-----
-NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XML-based rules, so make sure to use this naming convention, otherwise the rule will not be evaluated!
+image:report-javaee-ear-summary.png[Report Summary Page, 500]
 
-. Add the unique identifier for the ruleset and rule.
-* Replace the UNIQUE_RULESET_ID with the file name: "JBoss5-web-class-loading"
-* Replace the UNIQUE_RULE_ID with the ruleset ID appended with '_001': "JBoss5-web-class-loading_001"
-. Complete the `when` condition. 
-* Because this rule finds `jboss-web.xml` files containing the `class-loading` element, we use `xmlfile` to evaluate the files. 
-* To match on the `class-loading` element that is a child of `jboss-web`, use the xpath expression "jboss-web/class-loading".
-+
-----
-<when>
-    <xmlfile matches="jboss-web/class-loading" />
-</when>
-----
-. Complete the `perform` action for this rule. 
-* Provide an informative message.
-* Provide a link to documentation that describes the migration details. 
-* Assign a level of effort of "1" to this task.
-+
-----
-<perform>
-    <iteration>
-        <classification classification="JBoss Web Application Descriptor" effort="0"/>
-        <hint message="The class-loading element is no longer valid in the jboss-web.xml file." effort="1">
-            <link href="https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6" description="Create or Modify Files That Control Class Loading in JBoss EAP 6"/>
-        </hint>
-    </iteration>
-</perform>
-----
-. The rule is now complete and should look like the following example.
-+
-----
-<?xml version="1.0"?>
-<ruleset xmlns="http://windup.jboss.org/v1/xml" id="JBoss5-web-class-loading">
-    <rules>
-        <rule id="JBoss5-web-class-loading_001">
-            <when>
-                <xmlfile matches="jboss-web/class-loading" />
-            </when>
-            <perform>
-                <iteration>
-                    <classification classification="JBoss Web Application Descriptor" effort="0"/>
-                    <hint message="The class-loading element is no longer valid in the jboss-web.xml file." effort="1">
-                        <link href="https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6" description="Create or Modify Files That Control Class Loading in JBoss EAP 6"/>
-                    </hint>
-                </iteration>
-            </perform>
-        </rule>
-     </rules>
-</ruleset>
-----
+===== Archive Analysis Sections
 
-==== Install the Rule
+Each archive summary begins with a total of the story points assigned to its migration, followed by a table detailing the changes required for each file in the archive. The report contains the following columns.
 
-A {ProductShortName} rule is installed simply by copying the rule to the appropriate folder. 
+Name:: 
+The name of the file being analyzed
 
-Copy the `JBoss5-web-class-loading.windup.xml` file to your `${user.home}/.windup/rules/` directory.
-----
-For Linux or Mac: ~/.windup/rules/
-For Windows: "\Documents and Settings\USER_NAME\.windup\rules\" or "\Users\USER_NAME\.windup\rules\"
-----
+Technology::
+The type of file being analyzed. For example:
+[cols="3*"] 
+|===
+| * Java Source
+| * Decompiled Java File
+| * Manifest
+| * Properties
+| * EJB XML
+| * Spring XML
+| * Web XML
+| * Hibernate Cfg
+| * Hibernate Mapping
+|===
+
+Issues:: Warnings about areas of code that need review or changes.
+
+Estimated Story Points:: Level of effort required for migrating the file.
+
+The following is an example of the archive analysis summary section of a {ProductShortName} Report. In this example, it's the analysis of the `WINDUP_SOURCE/test-files/jee-example-app-1.0.0.ear/jee-example-services.jar`.
+
+image:report-javaee-ear-03-services-jar.png[Report Archive Page, 500]
+
+===== File Analysis Pages
+
+The analysis of the `jee-example-services.jar` lists the files in the JAR and the warnings and story points assigned to each one. Notice the `com.acme.anvil.listener.AnvilWebLifecycleListener` file has 5 warnings and is assigned 7 story points. Click on the file to see the detail. 
+
+* The *Information* section provides a summary of the story points and notes that the file was decompiled by {ProductShortName}. 
+* This is followed by the file source code listing. Warnings appear in the file at the point where  migration is required. 
 
 
-==== Test the Rule
+In this example, warnings appear at the import of `weblogic.application.ApplicationLifecycleEvent` and report that the class is proprietary to WebLogic and must be removed.
 
-. Open a terminal and navigate to the {ProductHomeVar}/bin directory
+image:report-javaee-ear-file-detail-part1.png[File Detail - Part 1, 500]
 
-. Type the following command to start {ProductShortName}:
-+
----------------------------------------------------------------------------
-For Linux:    windup/bin $ ./windup
-For Windows:  C:\WINDUP_HOME\bin> windup
----------------------------------------------------------------------------
-. Execute the `windup-migrate-app` command, passing the test data file as the input parameter.
-+
-----
-windup-migrate-app sourceMode true --input ~/migration-rules/data --output ~/migration-rules/reports
-----
-. You should see this result.
-+
-----
-***SUCCESS*** Windup report created: /home/your-username/migration-rules/reports/index.html
-              Access it at this URL: file:///home/your-username/migration-rules/reports/index.html
+Later in the code, warnings appear for the creation of the InitialContext and for the object name when registering and unregistering an MBeans
 
-----
-. Access the report at ~/migration-rules/reports/index.html to make sure it provides the expected results. 
-* The _Overview_ page displays the *Name* of the input folder, "data", along with the expected *Effort* of "1 Story Points".
-+
-image:CreateYourFirstRule-ReportOverview.png[Overview, 500]
+image:report-javaee-ear-file-detail-part2.png[File Detail - Part 2, 500]
 
-* Drill down into the _Application Report_ detail by clicking on the "data" link. This report displays the name of the file, "jboss-web.xml", the warning "seam.jboss.org:loader=@projectName@ java2ParentDelegation=false" in the *Issues* column, and displays "1" *Estimated Story Points", as expected.
-+
-image:CreateYourFirstRule-ReportApplication.png[Overview, 500]
+==== Additional Reports
 
-* Drill down into _Source Report_ by clicking on the "jboss-web.xml" file link. This report highlights the `<class-loading>` line in the `jboss-web.xml` file, provides the message "The class-loading element is no longer valid in the jboss-web.xml file.", and provides a link to the https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6[Create or Modify Files That Control Class Loading in JBoss EAP 6] topic in the JBoss EAP 6 Migration Guide. Click on the link to make sure the documentation is accessible.
-+
-image:CreateYourFirstRule-ReportSource.png[Overview, 500]
+Explore the {ProductShortName} `OUTPUT_REPORT_DIRECTORY/reports` folder to find additional reporting information.
+
+===== Rule Provider Execution Report
+
+The `OUTPUT_REPORT_DIRECTORY/reports/windup_ruleproviders.html` page provides the list of rule providers that executed when running the {ProductShortName} migration command against the application.
+
+image:report-javaee-ear-ruleprovider.png[RuleProvider Report, 500]
+
+===== Rule Provider Execution Report
+
+The `OUTPUT_REPORT_DIRECTORY/reports/windup_ruleproviders.html` page provides the list of rule providers that executed when running the {ProductShortName} migration command against the application.
+
+===== Individual File Analysis Reports
+
+You can directly access the the file analysis report pages described above by browsing for them by name in the `OUTPUT_REPORT_DIRECTORY/reports/` directory. Because the same common file names can exist in multiple archives, for example "manifest.mf" or "web.xml", {ProductShortName} adds a unique numeric suffix to each report file name.
+
+image:report-directory-file-list.png[Report Directory File List, 500]
+
+
