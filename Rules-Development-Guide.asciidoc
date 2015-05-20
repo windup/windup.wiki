@@ -27,6 +27,7 @@ This guide is for engineers, consultants, or others who plan to create rules for
 ==== Create and Test XML Rules
 
 * link:Rules-Difference-Between-XML-based-and-Java-based-Rules[Difference Between XML-based and Java-based Rules]
+* link:Rules-Review-the-Existing-XML-Rules[Review the Existing Windup XML Rules]
 * link:Rules-XML-Rule-Construction[XML Rule Construction]
 * link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
 * link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax]
@@ -35,6 +36,7 @@ This guide is for engineers, consultants, or others who plan to create rules for
 
 ==== {ProductName} Processing
 
+* link:Rules-Review-the-Existing-XML-Rules[Review the Existing {ProductShortName} XML Rules]
 * link:Execute[Execute {ProductName}]
 * link:Review-the-Report[Review the Report]
 
