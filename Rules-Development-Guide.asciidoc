@@ -33,6 +33,7 @@ This guide is for engineers, consultants, or others who plan to create rules for
 * link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax]
 * link:Rules-XML-Rule-Perform-Action-Syntax[XML Rule - Perform Action Syntax]
 * link:Rules-Test-a-Basic-XML-Rule[Test an XML Rule in {ProductName}]
+* link:Rules-Validate-Rulesets-Against-the-Schema[Validate Rulesets Against the Schema]
 
 ==== {ProductName} Processing
 
