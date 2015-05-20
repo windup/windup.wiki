@@ -24,11 +24,11 @@ The examples below use the https://github.com/windup/windup/blob/master/test-fil
 ==== Open the Report
 
 Use your favorite browser to open the `index.html` file located in the output report directory. You should see something like the following:
-+
-----
-*_Windup Overview Report Page_*
+
+.Windup Overview Report Page
+====
 image:report-index-page.png[Report Index Page, 500]
-----
+====
 
 This page lists the applications that were processed along with the technologies that were encountered.
 
