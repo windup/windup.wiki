@@ -47,9 +47,9 @@ sftp> cd www_htdocs/windup
 . Use the `lcd` command to navigate to the directory on your local machine that contains your updates. You can verify the path on the local machine using the `lpwd` command. For example:
 +
 ----
-sftp> lcd ~/MyGitRepos/windup.jboss.org/assets/js
+sftp> lcd ~/windup.jboss.org/assets/js
 sftp> lpwd 
-Local working directory: /home/username/MyGitRepos/windup.jboss.org/assets/js
+Local working directory: /home/username/windup.jboss.org/assets/js
 ----
 . Use the `cd` command to navigate to the corresponding directory on the remote server. You can verify the path on the remote machine using the `pwd` command.
 +
@@ -67,6 +67,7 @@ windup.js                                        100% 1316     1.3KB/s   00:00
 ----
 . Test the change on http://windup.jboss.org[windup.jboss.org].
 
++
 ====
 *_Upload Schema Example_* 
 
