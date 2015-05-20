@@ -8,10 +8,13 @@ To validate XML rules using the {ProductShortName} `rule-schema.xsd` schema, fol
 
 . Download this XML validator: https://github.com/amouat/xsd-validator https://github.com/amouat/xsd-validator/releases/download/v1.0/xsdv-1.0.zip 
 . Extract the ZIP file in to a directory of your choice.
+. The xsd-validator requires the schema file to be located on the local file system. Download the {ProductShortName} rule schema from one of the following locations to a directory of your choice.
+* http://windup.jboss.org/schema/rule-schema.xsd
+* https://github.com/windup/windup/blob/master/config-xml/rule-schema.xsd
 . Run the following command, replacing the variables as follows.
 * RULESET_DIRECTORY: The path to the top level folder that contains the rules.
 * XSD_VALIDATOR: The path to the extracted xsd-validator.
-* XSD_SCHEMA: The path to the {ProductShortName} rule-schema.xsd file.
+* XSD_SCHEMA: The path to the local {ProductShortName} rule-schema.xsd file.
 +
 ---------------------------------------------------------------------------
 find RULESET_DIRECTORY -type f -iname "*.windup.xml" -exec XSD_VALIDATOR./xsdv.sh XSD_SCHEMA {} \;
