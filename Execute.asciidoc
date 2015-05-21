@@ -100,8 +100,8 @@ See xref:command-examples[{ProductShortName} Command Examples] below for concret
 --------
 ***SUCCESS*** Windup execution successful!
 --------
-
-WARNING: Depending on the size of the application and the hardware {ProductShortName} is running on, this command can take a very long time. For tips on how to improve performance, see link:Optimize-Performance.
++
+WARNING: Depending on the size of the application and the hardware {ProductShortName} is running on, this command can take a very long time. For tips on how to improve performance, see link:Optimize-Performance{Optimize {ProductShortName} Performance].
 
 . To exit {ProductShortName}, type:
 +
