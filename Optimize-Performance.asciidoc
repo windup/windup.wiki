@@ -1,8 +1,8 @@
 :ProductName: Windup
 :ProductShortName: Windup
 
-[[Improve-Performance]]
-=== Improve {ProductShortName} Performance
+[[Optimize-Performance]]
+=== Optimize {ProductShortName} Performance
 
 ==== Overview
 
@@ -10,5 +10,6 @@
 
 In general, {ProductShortName} spends about 40% of the time decompiling classes, 40% of the time executing rules, and the remainder of the time processing other tasks and generating rules. This section describes what you can do to improve the performance of {ProductShortName}.
 
-==== Tips to Improve Performance
+==== Tips to Optimize Performance
+
 
