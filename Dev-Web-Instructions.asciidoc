@@ -1,10 +1,8 @@
 :ProductName: Windup
-:ProductVersion: 2.2.0-Final
-:ProductDistribution: windup-distribution-2.2.0-Final
-:ProductHomeVar: WINDUP_HOME 
+:ProductShortName: Windup
 
 [Dev-Web-Instructions]
-=== {ProductName} Web Instructions
+=== {ProductShortName} Web Instructions
 
 The http://windup.jboss.org[windup.jboss.org] web site is hosted by Red Hat / JBoss.org
 
@@ -67,20 +65,37 @@ windup.js                                        100% 1316     1.3KB/s   00:00
 ----
 . Test the change on http://windup.jboss.org[windup.jboss.org].
 
-//+
-//====
-//*_Upload Schema Example_* 
-//cd ~/windup.jboss.org/
-//git fetch upstream
-//git checkout -b update-schema upstream/master
-//sftp windup@filemgmt.jboss.org
-//sftp> cd www_htdocs/windup/schema/
-//sftp> lcd ~/windup/config-xml/
-//sftp> put rule-schema.xsd
-//sftp> exit
-//
-//Use your favorite browser to browse to http://windup.jboss.org/schema/rule-schema.xsd
-//====
+==== Push the Rule Schema to the Web Site Remote Server 
+
+*_Upload Schema Example_* 
+
+----
+### Navigate to your local cloned windup.jboss.org directory
+cd ~/windup.jboss.org/
+
+### Fetch the latest and check out a branch to work in
+git fetch upstream
+git checkout -b update-schema upstream/master
+
+### sftp into the remote repository
+sftp windup@filemgmt.jboss.org
+
+### Navidate to the remote schema directory
+sftp> cd www_htdocs/windup/schema/
+
+### Navigate to the local directory containing the schema
+sftp> lcd /home/username/windup/config-xml/
+
+### Push the schema to the remote repository
+sftp> put rule-schema.xsd
+
+### You should see "Uploading rule-schema.xsd to /www_htdocs/windup/schema/rule-schema.xsd" rule-schema.xsd  100%   10KB   9.9KB/s   00:00    
+
+### Exit sftp
+sftp> exit
+----
+
+Use your favorite browser to browse to http://windup.jboss.org/schema/rule-schema.xsd
 
 ==== Additional Help
 
