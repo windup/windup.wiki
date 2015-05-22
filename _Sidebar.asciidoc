@@ -5,6 +5,7 @@
 
 === Downloads
 https://repository.jboss.org/nexus/service/local/artifact/maven/redirect?r=releases&g=org.jboss.windup&a=windup-distribution&v=LATEST&e=zip&c=offline[Latest {ProductName} ZIP distribution]
+https://github.com/windup/windup-quickstarts/releases[ProductName} Quickstarts]
 
 === Wiki Guides:
 
