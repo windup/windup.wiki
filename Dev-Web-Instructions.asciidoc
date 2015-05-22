@@ -80,7 +80,7 @@ git checkout -b update-schema upstream/master
 ### sftp into the remote repository
 sftp windup@filemgmt.jboss.org
 
-### Navidate to the remote schema directory
+### Navigate to the remote schema directory
 sftp> cd www_htdocs/windup/schema/
 
 ### Navigate to the local directory containing the schema
