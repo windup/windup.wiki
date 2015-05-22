@@ -18,7 +18,7 @@ This topic guides you through the process of creating and testing your first rul
     otherwise 
         perform(action)
 
-As you create your first rule, refer to the http://windup.jboss.org/schema/rule-schema.xsd[Rules Schema] for valid XML syntax. 
+As you create your first rule, refer to the http://windup.jboss.org/schema/rule-schema_1_0.xsd[Rules Schema] for valid XML syntax. 
 
 For more information about XML rule construction, see link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule].
 
@@ -139,7 +139,7 @@ For Windows: "\Documents and Settings\USER_NAME\.windup\rules\" or "\Users\USER_
 
 ==== Validate the Rule Against the Schema
 
-To validate your XML rule using the {ProductShortName} `rule-schema.xsd` schema, see link:Rules-Validate-Rulesets-Against-the-Schema[Validate Rulesets Against the Schema].
+To validate your XML rule using the {ProductShortName} rule schema, see link:Rules-Validate-Rulesets-Against-the-Schema[Validate Rulesets Against the Schema].
 
 
 ==== Test the Rule
