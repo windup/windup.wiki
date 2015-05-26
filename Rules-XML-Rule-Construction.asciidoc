@@ -4,7 +4,7 @@
 [[Rules-XML-Rule-Construction]]
 === XML-Rule-Construction
 
-This section describes the basic construction of XML rules. All XML rules are defined as elements within rulesets. Rulesets also define the phase in which the rules are run. 
+This section describes the basic construction of XML rules. All XML rules are defined as elements within rulesets. 
 
 ==== Ruleset Element
 
