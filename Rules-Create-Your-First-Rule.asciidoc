@@ -63,6 +63,13 @@ $ mkdir -p migration-rules/data
 ----
 <?xml version="1.0"?>
 <ruleset xmlns="http://windup.jboss.org/v1/xml" id="UNIQUE_RULESET_ID">
+    <metadata>
+        <description>
+            <!-- Ruleset Description -->
+        </description>
+        <sourceTechnology id="SOURCE_ID" versionRange="VERSION-RANGE"/>
+        <targetTechnology id="TARGET_ID" versionRange="VERSION-RANGE"/>
+    </metadata>
     <rules>
         <rule id="UNIQUE_RULE_ID">
             <when>
@@ -109,6 +116,13 @@ NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XM
 ----
 <?xml version="1.0"?>
 <ruleset xmlns="http://windup.jboss.org/v1/xml" id="JBoss5-web-class-loading">
+    <metadata>
+        <description>
+            This ruleset looks for the class-loading element in a jboss-web.xml file, which is no longer valid in JBoss EAP 6
+        </description>
+        <sourceTechnology id="eap" versionRange="(4,5)"/>
+        <targetTechnology id="eap" versionRange="[6,)"/>
+    </metadata>
     <rules>
         <rule id="JBoss5-web-class-loading_001">
             <when>
