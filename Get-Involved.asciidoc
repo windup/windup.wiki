@@ -20,7 +20,7 @@ To help us make {ProductName} cover most application constructs and server confi
 ** Write a {ProductName} rule to identify or automate a migration process.
 ** Create a test for the new rule.
 ** Fork the `windup-rulesets` Github repository and put the rule therein. 
-** Details are provided in the _{ProductName} Rules Development Guide_.
+** Details are provided in the _http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html#_fork_and_clone_the_quickstart_github_project[{ProductName} Rules Development Guide]_.
 * You can also contribute to the project source code. 
 ** Create a core rule.
 ** Improve {ProductName} performance or efficiency.
