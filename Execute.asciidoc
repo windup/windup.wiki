@@ -11,9 +11,9 @@ Before you begin, you must gather the following information.
 
 . The fully qualified path of the application archive or folder you plan to migrate. 
 . The fully qualified path to a folder that will contain the resulting report information.
-
-* If the folder does not exist, it is created by {ProductName}. 
-* If the folder exists, you see the following:
+* If you do not specify a folder, {ProductShortName} creates one for you at the same level as the application. 
+* If you specify a folder and it does not exist, it is created by {ProductName}. 
+* If you specify a folder and it does exist, you see the following:
 
 ** In batch mode, you must specify `--overwrite` or you see the following error. 
 
@@ -52,7 +52,7 @@ For Windows:   > WINDUP_HOME\bin\windup.bat --input INPUT_ARCHIVE --output OUTPU
 +
 --input *INPUT_ARCHIVE_OR_FOLDER*:: This is the fully qualified application archive or source path.
 +
---output *OUTPUT_REPORT_DIRECTORY*:: The fully qualified path to the folder that will contain the the report information produced by {ProductShortName}.
+--output *OUTPUT_REPORT_DIRECTORY* (optional):: The fully qualified path to the folder that will contain the the report information produced by {ProductShortName}. If omitted, the report will be generated in a  *INPUT_ARCHIVE_OR_FOLDER.report* folder.
 +
 NOTE: If the *OUTPUT_REPORT_DIRECTORY* directory exists and you do not specify the `--overwrite` argument, you are prompted to overwrite the contents. If you respond "y", it is deleted and recreated by {ProductShortName}, so be careful not to specify an output directory that contains important information!
 +
