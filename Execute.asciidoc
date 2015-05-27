@@ -17,7 +17,7 @@ Before you begin, you must gather the following information.
 
 ** In batch mode, you must specify `--overwrite` or you see the following error. 
 
-    ***ERROR*** Files exist in /home/sgilda/MigrationRules/reports, but --overwrite not specified. Aborting!
+    ***ERROR*** Files exist in /home/username/OUTPUT_REPORT_DIRECTORY, but --overwrite not specified. Aborting!
 
 ** In interactive mode, you see see the following prompt and can choose whether to overwrite the directory.
 
