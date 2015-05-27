@@ -51,6 +51,38 @@ The following is the basic syntax for XML rules.
           <rules>
         </ruleset>
 
+==== Create the Ruleset Metadata
+
+The XML ruleset `metadata` element provides additional information about the ruleset such as a description, the source and target technologies, and add-on dependencies. The metadata also allows for specification of tags, which allow you to provide additional information about a ruleset.
+
+_Example:_
+[source,xml]
+--------
+<ruleset id=”ruleset-id”>
+<metadata>
+        <description>
+                This is the description.
+        </description>
+        <dependencies>
+                <addon id="org.jboss.windup.rules,windup-rules-javaee,2.0.1.Final"/>    
+                <addon id="org.jboss.windup.rules,windup-rules-java,2.0.0.Final"/>
+        </dependencies>
+        <sourceTechnology id="weblogic" versionRange="(10,12]"/>
+        <sourceTechnology id="ejb" versionRange="(2,3]"/>
+        <targetTechnology id="eap" versionRange="(5,6]"/>
+        <targetTechnology id="ejb" versionRange="(2,3]"/>
+        <tags>
+                <tag>require-stateless</tag>
+                <tag>require-nofilesystem-io</tag>
+        </tags>
+        <executeAfter>AfterId</executeAfter>
+        <executeBefore>BeforeId</executeBefore>
+    </metadata>
+    <rules>
+    </rules>
+</ruleset>
+--------
+
 ==== Create the Rule When Condition
 
 The syntax is dependent on whether you are creating a rule to evaluate Java class, an XML file, a project, or file content and is described in more detail here: link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax]
