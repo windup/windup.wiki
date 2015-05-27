@@ -1,178 +1,210 @@
 :ProductName: Windup
 :ProductShortName: Windup
+:ProductHomeVar: WINDUP_HOME 
 
-[[Rules-XML-Rule-Construction]]
-=== XML-Rule-Construction
+[[Execute]]
+=== Execute {ProductName}
 
-This section describes the basic construction of XML rules. All XML rules are defined as elements within rulesets. Rulesets also define the phase in which the rules are run. 
+==== Prerequisites
 
-==== Ruleset Element
+Before you begin, you must gather the following information.
 
-A  ruleset is a group of one or more rules that targets a specific area of migration. This is the basic construct for the `<ruleset>` element.
+. The fully qualified path of the application archive or folder you plan to migrate. 
+. The fully qualified path to a folder that will contain the resulting report information.
 
-* **<ruleset>**: This element defines this as a {ProductName} ruleset.
-** **<metadata>**: Provide metadata about the ruleset.
-*** **<description>**: Description of the ruleset.
-*** **<dependencies/>**: Rule add-ons required by this ruleset.
-*** ** <sourceTechnology/>**: Source technology
-*** ** <targetTechnology/>**: Target technology
-** **<rules>**: This element contains the individual rules.
-*** **<rule/>**: This element is defines the rule.
-+ 
-One or more rules can be defined for a ruleset. 
-See xref:rule-elements[Rule Elements] in the following section for details on how to define `<rule>` elements.
-*** **<rule/>**
+* If the folder does not exist, it is created by {ProductName}. 
+* If the folder exists, you see the following:
+
+** In batch mode, you must specify `--overwrite` or you see the following error. 
+
+    ***ERROR*** Files exist in /home/sgilda/MigrationRules/reports, but --overwrite not specified. Aborting!
+
+** In interactive mode, you see see the following prompt and can choose whether to overwrite the directory.
+       Overwrite all contents of <OUTPUT_DIRECTORY> (anything already in the directory will be deleted)? [y/N] 
 +
-Defines an individual rule.
-*** **<file-mapping/>**
+Choose "y" if you want {ProductShortName} to delete and recreate the directory. If you are confident you want to overwrite the output directory, you can specify `--overwrite` on the command line to automatically delete and recreate the directory. 
 +
-Map an extension to a graph type  
-*** **<package-mapping/>**
+NOTE: Be careful not to specify a directory that contains important information!
+
+. You must also provide a list of the application packages to be evaluated. 
+
+* In most cases, you are interested only in evaluating the custom application class packages and not the standard Java EE or 3rd party packages. For example, if the _MyCustomApp_ application uses the package `com.mycustomapp`, you provide that package using the `--packages` argument on the command line. It is not necessary to provide the standard Java EE packages, like `java.util` or `javax.ejb`. 
+* While you can provide package names for standard Java EE 3rd party software like `org.apache`, it is usually best not to include them as they should not impact the migration effort.
+* If you omit the `--packages` argument, every package in the application is scanned, resulting in very slow performance. It is best to provide the argument with one or more packages.
+* For information about the use of {ProductHomeVar} in the instructions below, see link:About-the-HOME-Variable[About the {ProductHomeVar} Variable].
+
+==== Run {ProductShortName} in Batch Mode 
+
+This is the quickest way to run {ProductShortName}.
+
+. Open a terminal and navigate to the {ProductHomeVar} directory. 
+. Type the following command to run {ProductShortName} in batch mode:
 +
-Maps from a package pattern (regular expression) to a organization name.
+---------------------------------------------------------------------------
+For Linux:     $ WINDUP_HOME/bin/windup --input INPUT_ARCHIVE --output OUTPUT_REPORT --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
+For Windows:   > WINDUP_HOME\bin\windup.bat --input INPUT_ARCHIVE --output OUTPUT_REPORT --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
+---------------------------------------------------------------------------
 
-** **</rules>**
-* **</ruleset>**: 
+. This command can take arbitrary options processed by different add-ons. The list of options in the core {ProductShortName} distribution can be found in http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/ConfigurationOption.html[Javadoc]. Most commonly used command line arguments are:
 
-
-[[rule-elements]]
-==== Rule Elements
-
-Rule elements follow the familiar construct:
-
-    when(condition)
-        perform(action)
-    otherwise 
-        perform(action)
-
-The following section describes the more commonly used elements in a `<rule.`.
-
-* **<when>**: This element defines the condition or conditions to match on.
-** **<javaclass/>**: Match on a Java class. 
 +
-This element can have the following attributes:
+--input *INPUT_ARCHIVE_OR_FOLDER*:: This is the fully qualified application archive or source path.
 +
-[cols="2*", options="header"] 
-|===
-|Attribute
-|Description
-|references="CLASS_NAME"
-|Match on the fully qualified class name. Wildcards can be specified using [x-]`{*}` syntax. For example: "org.apache.commons.{*}"
-|in="FILE_NAME"
-|The file name
-|as="VARIABLE_NAME"
-|An optional variable name that can be used in later processing.
-|===
+--output *OUTPUT_REPORT_DIRECTORY*:: The fully qualified path to the folder that will contain the the report information produced by {ProductShortName}.
 +
-This element can contain the following elements:
+NOTE: If the *OUTPUT_REPORT_DIRECTORY* directory exists and you do not specify the `--overwrite` argument, you are prompted to overwrite the contents. If you respond "y", it is deleted and recreated by {ProductShortName}, so be careful not to specify an output directory that contains important information!
 +
-[cols="2*", options="header"] 
-|===
-|Element
-|Description
-|<location>
-|The location where the reference was found in a Java source file, for example, in the IMPORT, ANNOTATION, METHOD, VARIABLE_DECLARATION. You can specify multiple locations. See the http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/rules/apps/java/scan/ast/TypeReferenceLocation.html[TypeReferenceLocation] Javadoc for the full list of valid values.
-|===
+--source (optional):: One or more source technologies, platforms, or frameworks to migrate from.
 +
-For more information, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] JavaDoc.
-
-** **<xmlfile/>**: Match on an XML file. The following table lists some of the most commonly used attributes and elements. 
+--target (optional):: One or more source technologies, platforms, or frameworks to migrate to.
 +
-This element can have the following attributes:
+--overwrite (optional):: Specify this optional argument only if you are certain you want to force {ProductShortName} to delete the existing *OUTPUT_REPORT_DIRECTORY*. The default value is `false`.
 +
-[cols="2*", options="header"] 
-|===
-|Attribute
-|Description
-|matches="XPATH_PATH"
-|Match on the XPath, for example: "/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']". Wildcards can be specified using `{*}` syntax.
-|in="FILE_NAME"
-|The file name
-|as="VARIABLE_NAME"
-|An optional variable name that can be used in later processing.
-|===
+--userRulesDirectory:: Points to a directory to load XML rules from. (Search pattern: *.windup.groovy and *.windup.xml)
 +
-This element can contain the following elements:
+--packages *PACKAGE_1*, *PACKAGE_2*, *PACKAGE_N* (optional):: This is a comma-delimited list of the packages to be evaluated by {ProductShortName}.
 +
-[cols="2*", options="header"] 
-|===
-|Element
-|Description
-|<namespace>
-|The namespace prefix and URI
-|===
+--excludePackages *PACKAGE_1*, *PACKAGE_2*, *PACKAGE_N* (optional):: This is a comma-delimited list of the packages to be excluded by {ProductShortName}.
 +
-For more information, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/xml/condition/XmlFile.html[XmlFile] JavaDoc.
+--source-mode true (optional):: This argument is optional and is only required if the application to be evaluated contains source files rather than compiled binaries. The default value is `false`.
 
-** **<project/>**: Match on a project. The following table lists some of the most commonly used attributes and elements. For more information, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/condition/Project.html[Project] JavaDoc.
-
-* **</when>**
-
-* **<perform>**: This element is invoked when the condition is met.
-
-** **<hint>**: This child element of **perform** is used to create a `hint`
-This element can have the following attributes:
+. To evaluate an application archive, use the following syntax:
 +
-[cols="2*", options="header"] 
-|===
-|Attribute
-|Description
-|effort=LEVEL_OF_EFFORT
-|A level of effort assigned to this rule
-|message="MESSAGE"
-|The message ??
-|in="VARIABLE_NAME"
-|A variable to use for substitution.
-|title="Title"
-|The title ??.
-|===
+---------------------------------------------------------------------------
+WINDUP_HOME/bin/windup --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
+---------------------------------------------------------------------------
 +
-This element can contain the following elements:
+To run {ProductShortName} against application source code, you must add the `--sourceMode true` argument:
 +
-[cols="2*", options="header"] 
-|===
-|Element
-|Description
-|<message>
-|The message to display in the report.
-|<link>
-|An HREF link and description for further information.
-|===
+---------------------------------------------------------------------------
+WINDUP_HOME/bin/windup  --sourceMode true --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
+---------------------------------------------------------------------------
++
+See xref:command-examples[{ProductShortName} Command Examples] below for concrete examples of commands that use source code directories and archives located in the {ProductShortName} GitHub repository.
 
-** **<xslt>**: This specifies how to transform the the specified XML file
+. You should see the following result upon completion of the command:
++
+--------
+**SUCCESS*** Windup report created: PATH_TO_REPORTS/index.html
+              Access it at this URL: file:///home/username/PATH_TO_REPORTS/index.html
+--------
++
+WARNING: Depending on the size of the application and the hardware {ProductShortName} is running on, this command can take a very long time. For tips on how to improve performance, see link:Optimize-Performance[Optimize {ProductShortName} Performance].
 
-** **<log>**: This child element of **perform** is used to log a message. It takes the attribute **message** to define the text message.
+. To exit {ProductShortName}, type:
++
+--------
+exit
+--------
 
-* **</perform>**
+.  Open the `OUTPUT_REPORT_DIRECTORY/index.html` file in a browser to access the report.
+The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the supporting information for the report:
 
-* The **<otherwise/>** element is invoked when the condition is not met.
+        OUTPUT_REPORT_DIRECTORY/
+            graph/
+            renderedGraph/
+            reports/
+            stats/
+            index.html
 
-==== Predefined Rules
+. For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
 
-{ProductName} provides some predefined rules for more common migration requirements, for example, mapping files from the source platform to target platform. The following is an example of the predefined "XmlFileMappings" rule.
 
-        <?xml version="1.0"?>
-        <ruleset xmlns="http://windup.jboss.org/v1/xml" id="XmlFileMappings">
-          <rules>
-            <file-mapping from=".*\.tld$" to="XmlFileModel"/>
-            <file-mapping from=".*\.bpel$" to="XmlFileModel"/>
-            <file-mapping from=".*\.wsdl$" to="XmlFileModel"/>
-            <file-mapping from=".*\.wsdd$" to="XmlFileModel"/>
-            <file-mapping from=".*\.bpelex$" to="XmlFileModel"/>
-            <file-mapping from=".*\.mon$" to="XmlFileModel"/>
-            <file-mapping from=".*\.xmi$" to="XmlFileModel"/>
-            <file-mapping from=".*\.export$" to="XmlFileModel"/>
-            <file-mapping from=".*\.import$" to="XmlFileModel"/>
-            <file-mapping from=".*\.bcfg$" to="XmlFileModel"/>
-            <file-mapping from=".*\.map$" to="XmlFileModel"/>
-            <file-mapping from=".*\.brg$" to="XmlFileModel"/>
-            <file-mapping from=".*\.brgt$" to="XmlFileModel"/>
-            <file-mapping from=".*\.ruleset$" to="XmlFileModel"/>
-            <file-mapping from=".*\.module$" to="XmlFileModel"/>
-            <file-mapping from=".*\.modulex$" to="XmlFileModel"/>
-            <file-mapping from=".*\.composite$" to="XmlFileModel"/>
-            <file-mapping from=".*\.requirements$" to="XmlFileModel"/>
-          </rules>
-        </ruleset>
+==== {ProductShortName} Help for Batch Mode
 
+To see the complete list of available arguments for the `windup` command, execute the following command in the terminal:
+
+    WINDUP_HOME/bin/windup --help
+
+==== Start {ProductShortName} in Interactive Mode
+
+{ProductShortName} can also be run in interactive mode. This mode offers tab completion, which is useful if you need assistance with valid argument values, for example, valid `--source` or `--target` technologies. 
+
+. Open a terminal and navigate to the {ProductHomeVar}/bin directory
+
+. Type the following command to start {ProductShortName}:
++
+---------------------------------------------------------------------------
+For Linux:    WINDUP_HOME/bin $ ./windup
+For Windows:  C:\WINDUP_HOME\bin> windup
+---------------------------------------------------------------------------
+
+. You are presented with the following prompt.
++
+---------------------------------------------------------------------------
+Using Windup at WINDUP_HOME
+
+ _       ___           __          
+| |     / (_)___  ____/ /_  ______ 
+| | /| / / / __ \/ __  / / / / __ \
+| |/ |/ / / / / / /_/ / /_/ / /_/ /
+|__/|__/_/_/ /_/\__,_/\__,_/ .___/ 
+                          /_/      
+
+JBoss Windup, version [ 2.2.0.Final ] - JBoss, by Red Hat, Inc. [ http://windup.jboss.org ]
+
+[windup-distribution-2.2.0.Final]$ 
+---------------------------------------------------------------------------
+
+. The command to run {ProductShortName} is `windup-migrate-app`. It uses the same arguments as batch mode, however, if you are unsure of any values, hit the `tab` a few times to see what is available.
+
+. To evaluate an application archive, use the following syntax:
++
+---------------------------------------------------------------------------
+windup-migrate-app --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY -source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY--packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
+---------------------------------------------------------------------------
++
+To run {ProductShortName} against application source code, you must add the `--sourceMode true` argument:
++
+---------------------------------------------------------------------------
+windup-migrate-app --sourceMode true --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY -source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
+---------------------------------------------------------------------------
++
+See xref:command-examples[{ProductShortName} Command Examples] below for concrete examples of commands that use source code directories and archives located in the {ProductShortName} GitHub repository.
+
+. You should see the following result upon completion of the command:
++
+--------
+***SUCCESS*** Windup execution successful!
+--------
++
+WARNING: Depending on the size of the application and the hardware {ProductShortName} is running on, this command can take a very long time. For tips on how to improve performance, see link:Optimize-Performance[Optimize {ProductShortName} Performance].
+
+. To exit {ProductShortName}, type:
++
+--------
+exit
+--------
+
+.  Review the report as described for batch mode.
+
+==== {ProductShortName} Help for Interactive Mode
+
+To see the complete list of available arguments for the `windup-migrate-app` command, execute the following command at the {ProductShortName} prompt:
+
+    man windup-migrate-app
+
+[[command-examples]]
+==== Command Examples
+
+The following batch mode examples report against applications located in the {ProductShortName} source https://github.com/windup/windup/tree/master/test-files[test-files] directory. The same arguments can be used to run the commands interactively.
+
+===== Source Code Example
+
+The following command runs against the https://github.com/windup/windup/tree/master/test-files/seam-booking-5.2[seam-booking-5.2] application source code. It evaluates all `org.jboss.seam` packages and creates a folder named 'seam-booking-report' in the `/home/username/windup-reports/` directory to contain the reporting output.
+
+   WINDUP_HOME/bin/windup --sourceMode true --input /home/username/windup-source/test-files/seam-booking-5.2/ --output /home/username/windup-reports/seam-booking-report --source eap4,eap5 --target eap6 --packages org.jboss.seam
+
+===== Archive Example
+
+The following command runs against the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[jee-example-app-1.0.0.ear] EAR archive. It evaluates all `com.acme` and `org.apache` packages and creates a folder named 'jee-example-app-1.0.0.ear-report' in the `/home/username/windup-reports/` directory to contain the reporting output.
+
+    WINDUP_HOME/bin/windup  --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --source eap4,eap5 --target eap6 --packages com.acme org.apache
+
+
+===== {ProductShortName} Quickstart Examples
+
+For more concrete examples, see the {ProductShortName} quickstarts located on GitHub here: https://github.com/windup/windup-quickstarts. If you prefer, you can download the https://github.com/windup/windup-quickstarts/releases/[latest release] ZIP or TAR  distribution of the quickstarts.
+
+The quickstarts provide examples of Java-based and XML-based rules you can run and test using {ProductShortName}. The README instructions provide a step-by-step guide to run the quickstart example. You can also look through the code examples and use them as a starting point for creating your own rules.
 
