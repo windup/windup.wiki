@@ -62,7 +62,7 @@ NOTE: If the *OUTPUT_REPORT_DIRECTORY* directory exists and you do not specify t
 +
 --overwrite (optional):: Specify this optional argument only if you are certain you want to force {ProductShortName} to delete the existing *OUTPUT_REPORT_DIRECTORY*. The default value is `false`.
 +
---userRulesDirectory:: Points to a directory to load XML rules from. (Search pattern: *.windup.groovy and *.windup.xml)
+--userRulesDirectory (optional):: Points to a directory to load XML rules from. (Search pattern: *.windup.groovy and *.windup.xml)
 +
 --packages *PACKAGE_1*, *PACKAGE_2*, *PACKAGE_N* (optional):: This is a comma-delimited list of the packages to be evaluated by {ProductShortName}.
 +
