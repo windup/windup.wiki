@@ -142,7 +142,7 @@ JBoss Windup, version [ 2.2.0.Final ] - JBoss, by Red Hat, Inc. [ http://windup.
 [windup-distribution-2.2.0.Final]$ 
 ---------------------------------------------------------------------------
 
-. The command to run {ProductShortName} is `windup-migrate-app`. It uses the same arguments as batch mode, however, if you are unsure of any values, hit the `tab` a few times to see what is available.
+. The command to run {ProductShortName} is `windup-migrate-app`. It uses the same arguments as batch mode. If you are unsure of valid arguement values, hit the `tab` a few times to see what is available.
 
 . To evaluate an application archive, use the following syntax:
 +
