@@ -155,8 +155,6 @@ To run {ProductShortName} against application source code, you must add the `--s
 ---------------------------------------------------------------------------
 windup-migrate-app --sourceMode true --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY -source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
 ---------------------------------------------------------------------------
-+
-See xref:command-examples[{ProductShortName} Command Examples] below for concrete examples of commands that use source code directories and archives located in the {ProductShortName} GitHub repository.
 
 . You should see the following result upon completion of the command:
 +
