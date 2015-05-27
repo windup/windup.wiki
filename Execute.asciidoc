@@ -25,7 +25,7 @@ Before you begin, you must gather the following information.
 +
 Choose "y" if you want {ProductShortName} to delete and recreate the directory. If you are confident you want to overwrite the output directory, you can specify `--overwrite` on the command line to automatically delete and recreate the directory. 
 +
-NOTE: Be careful not to specify a directory that contains important information!
+WARNING: Be careful not to specify a directory that contains important information!
 
 . You must also provide a list of the application packages to be evaluated. 
 
@@ -52,9 +52,7 @@ For Windows:   > WINDUP_HOME\bin\windup.bat --input INPUT_ARCHIVE --output OUTPU
 +
 --input *INPUT_ARCHIVE_OR_FOLDER*:: This is the fully qualified application archive or source path.
 +
---output *OUTPUT_REPORT_DIRECTORY* (optional):: The fully qualified path to the folder that will contain the the report information produced by {ProductShortName}. If omitted, the report will be generated in a  *INPUT_ARCHIVE_OR_FOLDER.report* folder.
-+
-NOTE: If the *OUTPUT_REPORT_DIRECTORY* directory exists and you do not specify the `--overwrite` argument, you are prompted to overwrite the contents. If you respond "y", it is deleted and recreated by {ProductShortName}, so be careful not to specify an output directory that contains important information!
+--output *OUTPUT_REPORT_DIRECTORY* (optional):: The fully qualified path to the folder that will contain the the report information produced by {ProductShortName}. If omitted, the report will be generated in a  *INPUT_ARCHIVE_OR_FOLDER.report* folder. If the output directory exists, you will see the error described above and must specify the `--overwrite` argument. This forces {ProductShortName} to delete and recreate the folder, so be careful not to specify an output directory that contains important information!
 +
 --source (optional):: One or more source technologies, platforms, or frameworks to migrate from.
 +
