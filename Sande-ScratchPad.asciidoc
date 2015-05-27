@@ -93,12 +93,6 @@ See xref:command-examples[{ProductShortName} Command Examples] below for concret
 +
 WARNING: Depending on the size of the application and the hardware {ProductShortName} is running on, this command can take a very long time. For tips on how to improve performance, see link:Optimize-Performance[Optimize {ProductShortName} Performance].
 
-. To exit {ProductShortName}, type:
-+
---------
-exit
---------
-
 .  Open the `OUTPUT_REPORT_DIRECTORY/index.html` file in a browser to access the report.
 The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the supporting information for the report:
 
