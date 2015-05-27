@@ -24,7 +24,7 @@ To help us make {ProductName} cover most application constructs and server confi
 * You can also contribute to the project source code. 
 ** Create a core rule.
 ** Improve {ProductName} performance or efficiency.
-** See the _{ProductName} Core Development Guide_ for information about how to configure your environment and set up the project.
+** See the _http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html\[_{ProductName} Core Development Guide] for information about how to configure your environment and set up the project.
 
 Any level of involvement is greatly appreciated!
 
