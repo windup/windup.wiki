@@ -19,11 +19,12 @@ To help us make {ProductName} cover most application constructs and server confi
 * You can contribute to the {ProductName} rules repository. 
 ** Write a {ProductName} rule to identify or automate a migration process.
 ** Create a test for the new rule.
+** Fork the `windup-rulesets` Github repository and put the rule therein. 
 ** Details are provided in the _{ProductName} Rules Development Guide_.
 * You can also contribute to the project source code. 
 ** Create a core rule.
 ** Improve {ProductName} performance or efficiency.
-** See the_{ProductName} Core Development Guide_ for information about how to configure your environment and set up the project.
+** See the _{ProductName} Core Development Guide_ for information about how to configure your environment and set up the project.
 
 Any level of involvement is greatly appreciated!
 
