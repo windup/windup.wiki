@@ -20,7 +20,8 @@ Before you begin, you must gather the following information.
     ***ERROR*** Files exist in /home/sgilda/MigrationRules/reports, but --overwrite not specified. Aborting!
 
 ** In interactive mode, you see see the following prompt and can choose whether to overwrite the directory.
-       Overwrite all contents of <OUTPUT_DIRECTORY> (anything already in the directory will be deleted)? [y/N] 
+
+    Overwrite all contents of <OUTPUT_DIRECTORY> (anything already in the directory will be deleted)? [y/N] 
 +
 Choose "y" if you want {ProductShortName} to delete and recreate the directory. If you are confident you want to overwrite the output directory, you can specify `--overwrite` on the command line to automatically delete and recreate the directory. 
 +
