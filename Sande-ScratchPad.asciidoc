@@ -181,7 +181,7 @@ To see the complete list of available arguments for the `windup-migrate-app` com
 [[command-examples]]
 ==== Command Examples
 
-The following batch mode examples report against applications located in the {ProductShortName} source https://github.com/windup/windup/tree/master/test-files[test-files] directory. The same arguments can be used to run the commands interactively.
+The following batch mode examples report against applications located in the {ProductShortName} source https://github.com/windup/windup/tree/master/test-files[test-files] directory. The same arguments can be used to run the commands interactively in {ProductShortName} using the `windup-migrate-app` command.
 
 ===== Source Code Example
 
