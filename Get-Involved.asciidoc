@@ -10,7 +10,7 @@
 
 To help us make {ProductName} cover most application constructs and server configurations, including yours, you can help with any of the following items. Many require only a few minutes of your time!
 
-* Send an email to windup-users@lists.jboss.org and let us know what {ProductName} migration rules should cover.
+* Send an email to windup-users@lists.jboss.org and let us know what should {ProductName} migration rules  cover.
 * Provide example applications to test migration rules.
 * Identify application components and problem areas that may be difficult to migrate.
 ** Write a short description of these problem migration areas.
