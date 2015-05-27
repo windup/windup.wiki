@@ -25,7 +25,7 @@ Before you begin, you must gather the following information.
 +
 Choose "y" if you want {ProductShortName} to delete and recreate the directory. If you are confident you want to overwrite the output directory, you can specify `--overwrite` on the command line to automatically delete and recreate the directory. 
 +
-WARNING: Be careful not to specify a directory that contains important information!
+WARNING: Be careful not to specify a report output directory that contains important information!
 
 . You must also provide a list of the application packages to be evaluated. 
 
