@@ -16,42 +16,44 @@ or core rule add-ons to the {ProductName} project.
 ==== Overview
 
 * link:What-is-it[What is {ProductName}]?
-* link:Features[Features of {ProductName}]
+* link:Features[Features of {ProductShortName}]
+* link:About-Rules[About {ProductShortName} Rules]
+* link:System-Requirements[System Requirements]
 * link:About-the-HOME-Variable[About the {ProductHomeVar} Variable]
 
 ==== Get Started
 
-Before you begin to contribute to {ProductName}, take a quick tour to see how to use it.
+Before you begin to contribute to {ProductShortName}, take a quick tour to see how to use it.
 
-* link:Install[Install {ProductName}]
-* link:Execute[Execute {ProductName}]
+* link:Install[Install {ProductShortName}]
+* link:Execute[Execute {ProductShortName}]
 * link:Review-the-Report[Review the Report]
 
 ==== Prepare Your Development Environment
 
-Now that you've seen {ProductName} in action, prepare your development environment.
+Now that you've seen {ProductShortName} in action, prepare your development environment.
 
 * link:Install-and-Configure-Maven[Install and Configure Maven]
-* link:Dev-Get-the-Source-Code[Get the {ProductName} Source Code]
-* link:Dev-Build-from-Source[Build {ProductName} from Source]
-* link:Dev-Execute-Built-from-Source[Execute {ProductName} Built from Source]
+* link:Dev-Get-the-Source-Code[Get the {ProductShortName} Source Code]
+* link:Dev-Build-from-Source[Build {ProductShortName} from Source]
+* link:Dev-Execute-Built-from-Source[Execute {ProductShortName} Built from Source]
 
 ==== Developer Contributing Information
 
 * link:Dev-Development-Guidelines-and-Conventions[Developer Guidelines and Conventions]
-* link:Dev-Submit-Code-Updates-to-the-Project[Submit Code Updates to the {ProductName} Project]
+* link:Dev-Submit-Code-Updates-to-the-Project[Submit Code Updates to the {ProductShortName} Project]
 
-==== Understand the {ProductName} Architecture and Structure
+==== Understand the {ProductShortName} Architecture and Structure
 
-* link:Processing-Overview[{ProductName} Processing Overview]
-* link:Architectural-Components[{ProductName} Architectural Components]
-* link:Dev-Project-Structure[{ProductName} Project Structure]
-* link:Dev-Configuration[{ProductName} Configuration]
+* link:Architectural-Components[{ProductShortName} Architectural Components]
+* link:Dev-Project-Structure[{ProductShortName} Project Structure]
 
 ==== Rules and Rulesets
 
+* link:Processing-Overview[{ProductShortName} Processing Overview]
 * link:Rules-Rule-Execution-Lifecycle[Rules Execution Lifecyle]
 * link:Rule-Phases[Rule Phases]
+* link:Rules-Available-Rules-Utilities[Available Rules Utilities]
 * link:Rules-Rule-Story-Points[Rule Story Points]
 * link:Rules-Difference-Between-XML-based-and-Java-based-Rules[Difference Between XML-based and Java-based Rules]
 
@@ -60,72 +62,28 @@ Now that you've seen {ProductName} in action, prepare your development environme
 * link:Rules-Java-based-Rule-Structure[Java-based Rule Structure]
 * link:Rules-Basic-Rule-Execution-Flow-Patterns[Basic Rule Execution Flow Patterns]
 * link:Rules-Create-a-Basic-Java-based-Rule-Add-on[Create a Basic Java-based Rule Add-on]
-* link:Rules-Create-an-Advanced-Ruleset[Create an Advanced Ruleset]
 
 ==== Create and Test XML Rules
 
-* link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
-
-* link:Rules-Test-a-Basic-XML-Rule[Test an XML Rule in {ProductName}]
+See the {ProductName} Rules Development Guide for instructions to create XML-based rules.
 
 ==== Debugging and Troubleshooting
 
 * link:Dev-Debugging-and-Profiling[Debugging and Profiling]
 * link:Dev-Troubleshooting[Troubleshooting]
 
-==== Developer topics
-
-* link:Dev-Bootstrap-Process[Bootstrap]
-* link:Dev-Classloading-Notes[Classloading Notes]
-* link:Dev-Connect-to-the-Graph-via-Rexster[Connect to the Graph via Rexster]
-* link:Dev-Decompiling[Decompiling]
-* link:Dev-Dependencies[Dependencies]
-* link:Dev-Frames-Extensions[Frames Extensions]
-* link:Dev-Internal-API-Features[Internal API Features]
-* link:Dev-Logging[Logging]
-* link:Dev-Variables-Stack[Variables Stack]
-* link:Dev-Git-Rebasing[Git Rebasing]
-* link:Dev-Release-Process[{ProductName} Release Process]
-
-==== Rules topics
-
-* link:Rules-Available-Rules-Utilities[Available Utilities]
-* link:Dev-Concepts-and-Philosophy[Concepts and Philosophy]
-* link:Rules-Creating-Rule-Operations[Creating Rules Operations]
-* link:Rules-Rulesets[Rulesets]
-** link:Ruleset-Java-Basic-Ruleset[Java Basic Ruleset]
-** link:Ruleset-Java-Classifications-and-Inline-Hints[Ruleset Java Classifications and Inline Hints]
-** link:Ruleset-Java-EE-Apps[Java EE Apps Ruleset]
-** link:Ruleset-Java-EE-Servers[Java EE Servers Ruleset]
-** link:Ruleset-Reporting[Reporting Ruleset]
-* link:Ruleset-XML[XML Ruleset]
-* link:Rules-Models[{ProductName} Models]
-* link:Rules-Create-Java-Queries[Create Java Queries]
-* link:Rule-Metadata[Rule Metadata]
-* link:Rules-Rules-Operations[Rules Operations]
-** link:Rules-Ops-Reporting-Classification[Rules Ops: Reporting: Classification]
-** link:Rules-Ops-Reporting-Hint[Rules Ops: Reporting: Hint]
-** link:Rules-Ops-Reporting-TypeReference[Rules Ops: Reporting: TypeReference]
-** link:Rules-Ops-Xml-XsltTrasformation[Rules Ops: XML: XSLT Transformation]
-* link:Rules-Java-based-Rule-Structure[Java-Based Rule Structure]
-
-==== Wiki and Product Documentation
-
-* link:About-the-Wiki[About the {ProductName} Wiki]
-* link:Dev-Add-Images-to-the-Wiki[Add Images to the {ProductName} Wiki]
-* link:Dev-Create-the-JavaDoc[Create {ProductName} JavaDoc]
-* link:Dev-Documentation-Process[{ProductName} Documentation Process]
-
 ==== Additional Resources
 
-* link:Review-the-Quickstarts[Review the {ProductName} Quickstarts]
+* link:Review-the-Quickstarts[Review the {ProductShortName} Quickstarts]
 * link:Get-Involved[Get Involved] - We need your feedback!
+* link:Important Links[Important Links]
 * link:Known-Issues[Known Issues] 
-* link:Report-Issues[Report Issues with {ProductName}]
+* link:Report-Issues[Report Issues with {ProductShortName}]
 
 ==== Appendix
 
 * link:Glossary[Glossary of Terms]
-* link:Dev-Project-Information[{ProductName} Project Information] - Github
+* link:Dev-Project-Information[{ProductShortName} Project Information] - Github
 repository, IRC, Mailing lists, ...
+* link:Optimize-Performance[Optimize {ProductShortName} Performance]
 
