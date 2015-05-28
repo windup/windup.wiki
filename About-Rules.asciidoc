@@ -1,3 +1,4 @@
+:ProductName: Windup
 :ProductShortName: Windup
 
 [About-Rules]
