@@ -3,7 +3,7 @@
 [About-Rules]
 === About {ProductShortName} Rules
 
-{ProductShortName} is a rule-based migration tool that analyzes the APIs, technologies, and architectures used by the applications you plan to migrate. In fact, the {ProductShortName} tool executes its own core set of rules through all phases of the migration process. It uses rules to extract archives, decompile files, scan and classify file types, analyze XML and other file content, execute migration rules, and build reports. During rule execution, results are place on a data graph where they are accessible by other rules.
+{ProductShortName} is a rule-based migration tool that analyzes the APIs, technologies, and architectures used by the applications you plan to migrate. In fact, the {ProductShortName} tool is base on rules and executes its own core set of rules through all phases of the migration process. It uses rules to extract files from archives, decompile files, scan and classify file types, analyze XML and other file content, analyze the application code, xecute migration rules, and build the reports. During rule execution, {ProductShortName} builds a data model and stores component data and relationships in a graph database,which can then be queried and updated as needed by the migration rules and for reporting purposes.
 
 {ProductShortName} rules use the following familiar rule pattern:
 
