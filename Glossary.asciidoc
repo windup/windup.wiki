@@ -32,6 +32,6 @@ Rules Pipeline:: A collection of rules that feed information into the knowledge 
 
 ==== Reporting Terms
 
-Level of effort:: The level of effort required for the migration task. _Level of effort_ is represented as _story points_ in the {ProductShortName} reports.
+Level of effort:: The effort required to complete the migration task. _Level of effort_ is represented as _story points_ in the {ProductShortName} reports.
 
-Story Point:: A term commonly used in Scrum Agile software development methodology to estimate the level of effort needed to implement a feature or change. It does not necessarily translate to man-hours, but the value should be consistent across tasks.  _Story points_ and _level of effort_ are described in more detail here: link:Rules-Rule-Story-Points[Rule Story Points].
+Story Point:: A term commonly used in Scrum Agile software development methodology to estimate the _level of effort_ needed to implement a feature or change. It does not necessarily translate to man-hours, but the value should be consistent across tasks.  _Story points_ and _level of effort_ are described in more detail here: link:Rules-Rule-Story-Points[Rule Story Points].
