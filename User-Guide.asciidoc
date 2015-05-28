@@ -18,31 +18,29 @@
 This guide is for engineers, consultants, and others who plan to use {ProductName} to migrate Java applications or other components.
 
 * link:What-is-it[What is {ProductName}?]
-* link:Features[Features of {ProductName}]
+* link:Features[Features of {ProductShortName}]
+* link:About-Rules[About {ProductShortName} Rules]
 * link:System-Requirements[System Requirements]
 * link:About-the-HOME-Variable[About the {ProductHomeVar} Variable]
 
 ==== Get Started
 
-* link:Install[Install {ProductName}]
-* link:Execute[Execute {ProductName}]
+* link:Install[Install {ProductShortName}]
+* link:Execute[Execute {ProductShortName}]
 * link:Review-the-Report[Review the Report]
-
-==== How {ProductName} Works
-
-* link:Processing-Overview[{ProductName} Processing Overview]
-* link:Architectural-Components[{ProductName} Architectural Components]
-* link:Rule-Phases[Rule Phases]
-* link:Rules-Rule-Story-Points[Rule-Story-Points]
 
 ==== Additional Resources
 
 * link:Review-the-Quickstarts[Review the {ProductName} Quickstarts]
 * link:Get-Involved[Get Involved]
+* link:Important-Links[Important Links]
 * link:Known-Issues[Known Issues] 
 * link:Report-Issues[Report Issues with {ProductName}]
 
 ==== Appendix
 
 * link:Glossary[Glossary of Terms Used in {ProductName}]
+* link:Rules-Rule-Story-Points[Rule Story Points]
+* link:Optimize-Performance[Optimize Performance]
+
 
