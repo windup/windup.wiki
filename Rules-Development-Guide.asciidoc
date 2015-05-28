@@ -15,7 +15,8 @@ This guide is for engineers, consultants, or others who plan to create rules for
 ==== Introduction
 
 * link:What-is-it[What is {ProductName}?]
-* link:Features[Features of {ProductName}]
+* link:Features[Features of {ProductShortName}]
+* link:About-Rules[About {ProductShortName} Rules]
 * link:System-Requirements[System Requirements]
 * link:About-the-HOME-Variable[About the {ProductHomeVar} Variable]
 
@@ -27,20 +28,16 @@ This guide is for engineers, consultants, or others who plan to create rules for
 ==== Create and Test XML Rules
 
 * link:Rules-Difference-Between-XML-based-and-Java-based-Rules[Difference Between XML-based and Java-based Rules]
-* link:Rules-Review-the-Existing-XML-Rules[Review the Existing Windup XML Rules]
 * link:Rules-XML-Rule-Construction[XML Rule Construction]
 * link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule]
-* link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax]
-* link:Rules-XML-Rule-Perform-Action-Syntax[XML Rule - Perform Action Syntax]
-* link:Rules-Test-a-Basic-XML-Rule[Test an XML Rule in {ProductName}]
 * link:Rules-Validate-Rulesets-Against-the-Schema[Validate Rulesets Against the Schema]
+* link:Rules-Test-a-Basic-XML-Rule[Test an XML Rule in {ProductName}]
 
-==== {ProductName} Processing
+== Learn More About {ProductName}
 
-* link:Rules-Review-the-Existing-XML-Rules[Review the Existing {ProductShortName} XML Rules]
 * link:Execute[Execute {ProductName}]
 * link:Review-the-Report[Review the Report]
-
+* link:Rules-Review-the-Existing-XML-Rules[Review the Existing Windup XML Rules]
 
 ==== Additional Resources
 
@@ -54,7 +51,9 @@ This guide is for engineers, consultants, or others who plan to create rules for
 
 * link:Glossary[Glossary of Terms]
 * link:Rules-Rule-Story-Points[Rule Story Points]
-
+* link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax]
+* link:Rules-XML-Rule-Perform-Action-Syntax[XML Rule - Perform Action Syntax]
+* link:Optimize-Performance[Optimize {ProductShortName} Performance]
 
 
 
