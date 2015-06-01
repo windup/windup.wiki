@@ -28,14 +28,14 @@ public class MyRules extends AbstractRuleProvider
     public List<Class<? extends AbstractRuleProvider>> getExecuteAfter() {
         return asClassList(UpdateVictimsDbRules.class, ComputeArchivesSHA512.class);
     }
------
+----
 
 NOTE: The order is set for whole `RuleProvider`. There's no way to set it for individual rules.
 
 
 To specify the *rule ID*, use `.withId("...")`.
 
-[source,java]
+[source,java,options="nowrap"]
 ----
     .addRule()
     .perform(...)
