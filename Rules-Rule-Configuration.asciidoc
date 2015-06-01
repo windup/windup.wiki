@@ -28,6 +28,7 @@ GraphOperation copyConfigToGraph = new GraphOperation()
 ----
 
 Example: Java ruleset uses a model for its options
+
 [source,java,options="nowrap"]
 ----
 WindupJavaConfigurationModel javaCfg = WindupJavaConfigurationService.getJavaConfigurationModel(event
