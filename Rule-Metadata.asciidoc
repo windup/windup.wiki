@@ -37,9 +37,9 @@ To specify the *rule ID*, use `.withId("...")`.
 
 [source,java,options="nowrap"]
 ----
-.addRule()
-.perform(...)
-.withId("CheckArchivesWithVictims")
+    .addRule()
+    .perform(...)
+    .withId("CheckArchivesWithVictims")
 ----
 
 
