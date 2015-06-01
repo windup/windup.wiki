@@ -19,7 +19,8 @@ NOTE:  Working examples of Groovy-based rules can be found in the {ProductShortN
 
 The following is an example of a Groovy rule add-on.
 
---------
+[source,options="nowrap"]
+----
 ruleSet("ExampleBlacklistRule").setPhase(RulePhase.MIGRATION_RULES)
 
     .addRule()
@@ -36,7 +37,7 @@ ruleSet("ExampleBlacklistRule").setPhase(RulePhase.MIGRATION_RULES)
         )
     )
     .withMetadata(RuleMetadata.CATEGORY, "Java")
---------    
+----    
 
 NOTE: {ProductShortName} only analyzes Groovy rule files with names ending in `.windup.groovy`. Be sure to name Groovy-based rules using this naming convention!
 
