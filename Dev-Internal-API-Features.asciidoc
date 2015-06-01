@@ -16,7 +16,7 @@ For more information about the metadata stored in the context, see link:Rule-Met
 ==== In-memory Frames
 
 [source,java,options="nowrap"]
------
+----
 GraphService<FooModel> fooModelService = context.getService(FooModel.class);
 FooModel inMemoryModel = fooModelService.create();
 ----
