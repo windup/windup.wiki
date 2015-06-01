@@ -35,7 +35,7 @@ NOTE: The order is set for whole `RuleProvider`. There's no way to set it for in
 
 To specify the *rule ID*, use `.withId("...")`.
 
-[source,java,options="nowrap"]
+[source,java]
 ----
     .addRule()
     .perform(...)
