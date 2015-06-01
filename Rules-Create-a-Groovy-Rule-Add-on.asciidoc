@@ -19,7 +19,7 @@ NOTE:  Working examples of Groovy-based rules can be found in the {ProductShortN
 
 The following is an example of a Groovy rule add-on.
 
-[source,options="nowrap"]
+[source,groovy,options="nowrap"]
 ----
 ruleSet("ExampleBlacklistRule").setPhase(RulePhase.MIGRATION_RULES)
 
