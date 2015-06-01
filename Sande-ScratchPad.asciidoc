@@ -1,51 +1,54 @@
 :ProductName: Windup
 :ProductShortName: Windup
+:ProductVersion: 2.2.0-Final
+:ProductDistribution: windup-distribution-2.2.0-Final
+:ProductHomeVar: WINDUP_HOME 
 
-[[Rules-Rule-Story-Points]]
-=== Rule Story Points
+[[Features]]
+=== Features of {ProductName}
 
-==== What are Story Points?
+[horizontal]
 
-_Story Points_ are an abstract metric commonly used in Scrum Agile software development methodology to estimate the _level of effort_ needed to implement a feature or change. They are based on a http://scrummethodology.com/scrum-effort-estimation-and-story-points/[modified Fibonacci sequence]. 
+Shared Data Model:: {ProductName} creates a shared data model graph that provides the following benefits.
 
-In a similar manner, {ProductName} uses _story points_ to express the _level of effort_ needed to migrate particular application constructs, and in a sum, the application as a whole. It does not necessarily translate to man-hours, but the value should be consistent across tasks.
+* It enables complex rule interaction, allowing rules to pass findings to other rules.
+* It enables 3rd-party plug-ins to interact with other plug-ins, rules and reports.
+* The findings in data graph model can be searched and queried during rule execution and used for reporting purposes.
 
-==== How Story Points are Estimated in Rules
+Extensibility::
 
-Estimating the _level of effort_ for the _story points_ for a rule can be tricky. The following are the general guidelines {ProductShortName} uses when estimating the _level of effort_ required for a rule.
+{ProductName} can be extended by developers, users, and 3rd-party software.
 
-[cols="3*", options="header"] 
-|===
-|Level of Effort
-|Story Points
-|Description
+* It provides a plug-in API to inject other applications into {ProductName}.
+* It enables 3rd-parties to create simple POJO plug-ins that can interact with the data graph.
+* Means we don’t have to invent everything. Users with domain knowledge can implement their own rules.
 
-|Trivial
-|1
-|The migration is a trivial change or a simple library swap with no or minimal API changes.
+Better Rules::
 
-|Complex
-| 3
-|The changes required for the migration task are complex, but have a documented solution.
+{ProductName} provides more powerful and complex rules. 
 
-|Redesign
-|5
-|The migration task requires a redesign or a complete library change, with significant API changes.
+* XML-based rules are simple to write and and easy to implement.
+* Java-based rule add-ons are based on  http://ocpsoft.org/rewrite/[OCPsoft Rewrite] and provide greater flexibility and power creating when rules.
+* Rules can now be nested to handle more complex situations. This means you can nest simple statements rather than use complex XPATH or REGEX expressions.
+*Rules can be linked using and/or statements
 
-|Rearchitecture
-|7
-|The migration requires a complete rearchitecture of the component or subsystem.
+Automation:: 
 
-|Unknown
-|13
-|The migration solution is not known and may need a complete rewrite.
-|===
+{ProductName} has the ability to automate some of the migration processes.
 
-==== Task Severity
+* {ProductName} is integrated with Forge 2, meaning it can generate projects, libraries, and configuration files.
+* Rules can create Forge inputs and put them into the data graph.
+* During the automation phase, the data graph inputs can be processed to generate a new project.
 
-In addition to the _level of effort_, migration tasks can be assigned a _severity_ that indicates whether the task must be completed or can be postponed.
+Work Estimation:: 
 
-SEVERE:: The task must be completed for a successful migration. If the changes are not made, the resulting application will not build or run successfully. Examples include replacement of proprietary APIs that are not supported in the target platform. 
-WARNING:: If the migration task is not completed, the application will work, but the results may not be the optimal. If the change is not made at the time of migration, it is recommended to put it on the schedule soon after migration is completed. An example of this would be the upgrade of EJB 2.x code to EJB 3.
+Estimates for the _level of effort_ are based on the skills required and the classification of migration work needed. _Level of effort_ is represented as _story points_ in the {ProductShortName} reports and are described in more detail here: link:Rules-Rule-Story-Points[Rule Story Points].
 
+Better Reporting::
+
+{ProductName}  reports are now targeted for specific audiences.
+
+* IT Management - Applications are ranked by cost of migration.
+* Project Management - Reports detail the type of work and estimation of effort to complete the tasks.
+* Developers - An Eclipse plug-in provides hints and suggested code changes within the IDE.
 
