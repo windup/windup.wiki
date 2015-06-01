@@ -12,7 +12,7 @@ The following sections describe the more common XML rule perform actions.
 * xref:hint-syntax[Hint Syntax]
 * xref:xslt-syntax[XSLT Syntax]
 * xref:lineitem-syntax[Lineitem Syntax]
-* xref:iteration-syntax[Iteration Syntax]
+* xref:xmlfile-syntax[Iteration Syntax]
 
 [[classification-syntax]]
 ==== Classification Syntax
@@ -292,7 +292,7 @@ _Example:_
 message="Proprietary code found."
 --------
     
-[[iteration-syntax]]
+[[xmlfile-syntax]]
 ==== Iteration Syntax
 
 ===== Summary 
