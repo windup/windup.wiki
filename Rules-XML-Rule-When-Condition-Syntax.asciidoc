@@ -20,8 +20,8 @@ The following sections describe the more common XML `when` rule conditions.
 Use the `javaclass` element to find imports, methods, variable declarations, annotations, class implementations, and other items related to Java classes. For a better understanding of the `javaclass` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] class.
 
 The following is an example of a rule that tests for a `javaclass`.
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 <rule>
     <when>
         <javaclass references="org.jboss.ws.api.annotation.WebContext" in="org/jboss/{*}" as="webcontextclasses">
@@ -33,7 +33,7 @@ The following is an example of a rule that tests for a `javaclass`.
         <hint message="WebContext is deprecated." effort="0"/>
     </perform>
 </rule>
---------
+----
 
 ===== Construct a javaclass Element
 
@@ -43,37 +43,37 @@ references="CLASS_NAME":: The package or class name to match on. Wildcard charac
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 references="org.apache.commons.{*}"
---------
+----
     
 as="VARIABLE_NAME":: A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 as="MyEjbRule"
---------
+----
 
 in="PATH_FILTER":: Used to filter input files matching this regex (regular expression) naming pattern. Wildcard characters can be used.
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 in="{*}File1"
---------
+----
 
 from="VARIABLE_NAME":: Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 from="MyEjbRule"
---------
+----
 
 ====== JavaClass Element Child Elements
 
@@ -81,10 +81,10 @@ location:: The location where the reference was found in a Java class. Location 
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 <location>IMPORT</location>
---------
+----
 
 [[xmlfile-syntax]]
 ==== xmlfile Syntax
@@ -94,8 +94,8 @@ _Example:_
 Use the `xmlfile` element to find information in XML files. For a better understanding of the `xmlfile` condition, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/xml/condition/XmlFile.html[XmlFile] JavaDoc.
 
 The following is an example of a rule that tests for an `xmlfile`.
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 <rule>
     <when>
         <xmlfile matches="/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']">
@@ -110,7 +110,7 @@ The following is an example of a rule that tests for an `xmlfile`.
               template="/exampleconversion.xsl"/>
     </perform>
 </rule>
---------
+----
 
 ===== Construct an xmlfile Element
 
@@ -121,55 +121,55 @@ matches="XPATH":: Match on an XML file condition.
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 matches="/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']"
---------
+----
     
 xpathResultMatch="XPATH_RESULT_STRING":: Return results that match the given regex. 
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 xpathResultMatch=""
---------
+----
 
 as="VARIABLE_NAME":: A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 as="MyEjbRule"
---------
+----
 
 in="PATH_FILTER":: Used to filter input files matching this regex (regular expression) naming pattern. Wildcard characters can be used.
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 in="{*}File1"
---------
+----
 
 from="VARIABLE_NAME":: Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 from="MyEjbRule"
---------
+----
 
 public-id="PUBLIC_ID":: The DTD public-id regex.
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 public-id="public"
---------
+----
 
 ====== xmlfile Element: Child Elements
 
@@ -177,10 +177,10 @@ namespace:: The namespace to referenced in XML files. This element contains 2 at
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 <namespace prefix="abc" uri="http://maven.apache.org/POM/4.0.0"/>
---------
+----
 
 [[project-syntax]]
 ==== project Syntax
@@ -190,8 +190,8 @@ _Example:_
 Use the `project` element to query for the project charateristics. For a better understanding of the `project` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/condition/Project.html[Project] class.
 
 The following is an example of a rule that checks a rule is dependent on the junit in the version between 2.0.0.Final and 2.2.0.Final.
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 <rule>
     <when>
         <project>
@@ -202,7 +202,7 @@ The following is an example of a rule that checks a rule is dependent on the jun
         <lineitem message="The project uses junit with the version between 2.0.0.Final and 2.2.0.Final"/>
     </perform>
 </rule>
---------
+----
 
 ===== Construct a project Element
 
