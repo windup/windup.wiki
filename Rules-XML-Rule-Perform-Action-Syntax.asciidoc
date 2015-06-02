@@ -32,7 +32,7 @@ _Example:_
     </when>
     <perform>
         <iteration>
-            <classification classification="Weblogic EAR Application Descriptor" effort="3"/>
+            <classification title="Weblogic EAR Application Descriptor" effort="3"/>
         </iteration>
     </perform>
 </rule>
@@ -93,7 +93,7 @@ _Example:_
 +
 [source,xml,options="nowrap"]
 ----
-<classification classification="Websphere Startup Service" effort="4">
+<classification title="Websphere Startup Service" effort="4">
    <link href="http://docs.oracle.com/javaee/6/api/javax/ejb/Singleton.html" description="EJB3.1 Singleton Bean"/>
    <link href="http://docs.oracle.com/javaee/6/api/javax/ejb/Startup.html" description="EJB3.1 Startup Bean"/>
 </classification>
@@ -104,7 +104,7 @@ _Example:_
 +
 [source,xml,options="nowrap"]
 ----
-<classification classification="Websphere Startup Service" effort="4">
+<classification title="JBoss Seam Components" effort="4">
    <tag>Seam3</tag>
 ----
 
@@ -126,7 +126,7 @@ _Example:_
     </when>
     <perform>
         <iteration>
-            <classification classification="SEAM Component" effort="1">
+            <classification title="SEAM Component" effort="1">
                 <link href="http://www.seamframework.org/Seam3/Seam2ToSeam3MigrationNotes" description="Seam 2 to Seam 3 Migration Notes"/>
                 <link href="http://docs.jboss.org/weld/reference/latest/en-US/html/example.html" description="JSF Web Application Example"/>
                 <link href="http://docs.jboss.org/weld/reference/latest/en-US/html/contexts.html" description="JBoss Context Documentation"/>
@@ -177,7 +177,8 @@ _Example:_
     </when>
     <perform>
         <iteration>
-            <hint message="Replace proprietary web-service authentication with JAX-WS standards." effort="0">
+            <hint effort="3">
+                <message>Replace proprietary web-service authentication with JAX-WS standards.</message>
                 <link href="http://java-x.blogspot.com/2009/03/invoking-web-services-through-proxy.html" description="JAX-WS Proxy Password Example"/>
             </hint>
         </iteration>
@@ -235,7 +236,7 @@ _Example:_
     </when>
     <perform>
         <iteration>
-            <classification classification="Weblogic EJB XML" effort="3"/>
+            <classification title="Weblogic EJB XML" effort="3"/>
             <xslt description="JBoss EJB Descriptor (Windup-Generated)" template="transformations/xslt/weblogic-ejb-to-jboss.xsl" extension="-jboss.xml"/>
         </iteration>
     </perform>
@@ -310,7 +311,8 @@ _Example:_
         </javaclass>
     </when>
     <perform>
-        <hint message="Replace the proprietary WebLogic @WLServlet annotation with the Java EE 6 standard @WebServlet annotation." effort="1">
+        <hint effort="1">
+            <message>Replace the proprietary WebLogic @WLServlet annotation with the Java EE 6 standard @WebServlet annotation.</message>
             <link href="https://access.redhat.com/articles/1249423" description="Migrate WebLogic Proprietary Servlet Annotations" />
             <lineitem message="Proprietary WebLogic @WLServlet annotation found in file."/>
         </hint>
@@ -353,10 +355,11 @@ _Example:_
     </when>
     <perform>
         <iteration over="1">
-            <classification classification="Weblogic Webservice Descriptor" effort="0"/>
+            <classification title="Weblogic Webservice Descriptor" effort="0"/>
         </iteration>
         <iteration over="2">
-            <hint message="Webservice Type" effort="0"/>
+            <hint effort="1">
+                <message>Webservice Type</message>
         </iteration>
     </perform>
 </rule>
