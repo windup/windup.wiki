@@ -24,8 +24,8 @@ The `classification` element is used to identify or classify application resourc
 The following is an example of a rule that classifies a resource as a WebLogic EAR application deployment descriptor file.
 
 _Example:_
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 <rule id="XmlWebLogicRules_10vvyf">
     <when>
         <xmlfile as="default" matches="/*[local-name()='weblogic-application']"></xmlfile>
@@ -36,7 +36,7 @@ _Example:_
         </iteration>
     </perform>
 </rule>
---------
+----
 
 ===== `classification` Element: Attributes
 
@@ -44,19 +44,19 @@ classification="STRING":: Classify the resource as the specified string.
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 classification="JBoss Seam Components"
---------    
+----    
 
 effort="NUMBER":: The level of effort assigned to this resource. 
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 effort="2"
---------
+----
 
 ===== `classification` Element: Child Elements
 
@@ -64,13 +64,13 @@ link:: Provides a link URI and text description for additional information.
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 <classification classification="Websphere Startup Service" effort="4">
    <link href="http://docs.oracle.com/javaee/6/api/javax/ejb/Singleton.html" description="EJB3.1 Singleton Bean"/>
    <link href="http://docs.oracle.com/javaee/6/api/javax/ejb/Startup.html" description="EJB3.1 Startup Bean"/>
 </classification>
---------
+----
 
 [[link-syntax]]
 ==== Link Syntax
@@ -82,8 +82,8 @@ The `link` element is used in classifications or hints to identify or classify l
 The following is an example of a rule that creates links to additional information.
 
 _Example:_
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 <rule id="SeamToCDIRules_2fmb">
     <when>
         <javaclass references="org.jboss.seam.{*}" as="default"/>
@@ -99,7 +99,7 @@ _Example:_
         </iteration>
     </perform>
 </rule>
---------
+----
 
 ===== `link` Element: Attributes
 
@@ -107,19 +107,19 @@ href="URI":: The URI for the referenced link/.
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 href="https://access.redhat.com/articles/1249423"
---------
+----
     
 description="URI_DESCRIPTION":: A description for the link. 
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 description="Migrate WebLogic Proprietary Servlet Annotations"
---------
+----
 
 [[hint-syntax]]
 ==== Hint Syntax
@@ -131,8 +131,8 @@ The `hint` element is used to provide a hint or inline information about how to 
 The following is an example of a rule that creates a hint.
 
 _Example:_
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 <rule id="WebLogicWebServiceRules_8jyqn">
     <when>
         <javaclass references="weblogic.wsee.connection.transport.http.HttpTransportInfo.setUsername({*})" as="default">
@@ -147,7 +147,7 @@ _Example:_
         </iteration>
     </perform>
 </rule>
---------
+----
 
 ===== `hint` Element:  Attributes
 
@@ -155,19 +155,19 @@ message="MESSAGE":: A message describing the migration hint
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 message="See this KnowledgeBase article on the Customer Portal: <some-url>"
---------
+----
 
 effort="NUMBER":: The level of effort assigned to this resource. 
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 effort="2"
---------
+----
 
 ===== `hint` Element: Child Elements
 
@@ -176,10 +176,10 @@ link:: Identify or classify links to informational content. See the section on x
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 link href="http://java-x.blogspot.com/2009/03/invoking-web-services-through-proxy.html" description="JAX-WS Proxy Password Example"/>
---------
+----
 
 [[xslt-syntax]]
 ==== XSLT Syntax
@@ -191,8 +191,8 @@ The `xslt` element specifies how to transform an XML file. For a better understa
 The following is an example of rule that defines an XSLT action.
 
 _Example:_
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 <rule id="XmlWebLogicRules_6bcvk">
     <when>
         <xmlfile as="default" matches="/weblogic-ejb-jar"/>
@@ -204,7 +204,7 @@ _Example:_
         </iteration>
     </perform>
 </rule>
---------
+----
 
 ===== `xslt` Element:  Attributes
 
@@ -212,37 +212,37 @@ of="STRING":: Create a new transformation for the given reference.
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 of="testVariable_instance"
---------
+----
     
 description="String":: Sets the description of this XSLTTransformation.
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 description="XSLT Transformed Output"
---------
+----
 
 extension="String":: Sets the extension for this XSLTTransformation.
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 extension="-result.html"
---------
+----
 
 template=String:: Sets the XSL template.
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 template="simpleXSLT.xsl"
---------
+----
 
 ===== `xslt` Element: Child Elements
 
@@ -250,10 +250,10 @@ xslt-parameter=Map<String,String> :: Specify XSLTTransformation parameters as pr
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 <xslt-parameter property="title" value="EJB Transformation"/>
---------
+----
 
 [[lineitem-syntax]]
 ==== Lineitem Syntax
@@ -265,8 +265,8 @@ The `lineitem` element is used to provide line item information about a hint on 
 The following is an example of a rule that creates a lineitem message.
 
 _Example:_
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 <rule>
     <when>
         <javaclass references="weblogic.servlet.annotation.WLServlet" as="default">
@@ -280,17 +280,17 @@ _Example:_
         </hint>
     </perform>
 </rule>
---------
+----
 ===== `lineitem` Element:  Attributes
 
 message="MESSAGE":: A lineitem message
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 message="Proprietary code found."
---------
+----
     
 [[iteration-syntax]]
 ==== Iteration Syntax
@@ -302,8 +302,8 @@ The `iteration` element specifies to iterate over an implicit or explicit variab
 The following is an example of a rule that preforms an iteration.
 
 _Example:_
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 <rule id="XmlWebLogicRules_14wscy">
     <when>
         <xmlfile as="1" matches="/wl:weblogic-webservices | /wl9:weblogic-webservices">
@@ -324,7 +324,7 @@ _Example:_
         </iteration>
     </perform>
 </rule>
---------
+----
 
 ===== `iteration` Element:  Attributes
 
@@ -332,10 +332,10 @@ over="VARIABLE_NAME":: Iterate over the condition identified by this VARIABLE_NA
 +
 _Example:_
 +
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 over="2"
---------
+----
     
 ===== `iteration` Element: Child Elements
 
