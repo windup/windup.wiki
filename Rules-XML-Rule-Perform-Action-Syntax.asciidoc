@@ -40,13 +40,13 @@ _Example:_
 
 ===== `classification` Element: Attributes
 
-classification="STRING":: Classify the resource as the specified string.
+title="STRING":: Title the resource as the specified string.
 +
 _Example:_
 +
 [source,xml,options="nowrap"]
 ----
-classification="JBoss Seam Components"
+title="JBoss Seam Components"
 ----    
 
 effort="NUMBER":: The level of effort assigned to this resource. 
@@ -56,6 +56,33 @@ _Example:_
 [source,xml,options="nowrap"]
 ----
 effort="2"
+----
+
+severity="String":: Whether this migration is mandatory or optional
++
+_Example:_
++
+[source,xml,options="nowrap"]
+----
+severity="mandatory"
+----
+
+description="STRING":: Description of this resource
++
+_Example:_
++
+[source,xml,options="nowrap"]
+----
+description="JBoss Seam components must be replaced"
+----
+
+of="VARIABLE_NAME":: Create a new classification for the given reference.
++
+_Example:_
++
+[source,xml,options="nowrap"]
+----
+of="MySeamRule"
 ----
 
 ===== `classification` Element: Child Elements
@@ -70,6 +97,15 @@ _Example:_
    <link href="http://docs.oracle.com/javaee/6/api/javax/ejb/Singleton.html" description="EJB3.1 Singleton Bean"/>
    <link href="http://docs.oracle.com/javaee/6/api/javax/ejb/Startup.html" description="EJB3.1 Startup Bean"/>
 </classification>
+----
+tag:: Provides additional custom information forthe classification.
++
+_Example:_
++
+[source,xml,options="nowrap"]
+----
+<classification classification="Websphere Startup Service" effort="4">
+   <tag>Seam3</tag>
 ----
 
 [[link-syntax]]
