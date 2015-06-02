@@ -40,7 +40,7 @@ _Example:_
 
 ===== `classification` Element: Attributes
 
-title="STRING":: Title the resource as the specified string.
+title="STRING":: Title this resource using the specified string.
 +
 _Example:_
 +
@@ -58,7 +58,7 @@ _Example:_
 effort="2"
 ----
 
-severity="String":: Whether this migration is mandatory or optional
+severity="String":: Whether this classification is mandatory or optional
 +
 _Example:_
 +
@@ -188,15 +188,31 @@ _Example:_
 
 ===== `hint` Element:  Attributes
 
-message="MESSAGE":: A message describing the migration hint
+title="STRING":: Title this hint using the specified string.
 +
 _Example:_
 +
 [source,xml,options="nowrap"]
 ----
-message="See this KnowledgeBase article on the Customer Portal: <some-url>"
-----
+title="JBoss Seam Component Hint"
+----    
 
+severity="String":: Whether this hint is mandatory or optional
++
+_Example:_
++
+[source,xml,options="nowrap"]
+----
+severity="mandatory"
+----
+in="VARIABLE_NAME":: Create a new Hint in the FileLocationModel resolved by the given variable.
++
+_Example:_
++
+[source,xml,options="nowrap"]
+----
+in="Foo"
+----
 effort="NUMBER":: The level of effort assigned to this resource. 
 +
 _Example:_
@@ -208,15 +224,12 @@ effort="2"
 
 ===== `hint` Element: Child Elements
 
+message="MESSAGE":: A message describing the migration hint
+
 link:: Identify or classify links to informational content. See the section on xref:link-syntax[Link Syntax] for details.
 
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-link href="http://java-x.blogspot.com/2009/03/invoking-web-services-through-proxy.html" description="JAX-WS Proxy Password Example"/>
-----
+tag:: Define a custom tag for this `hint`.
+
 
 [[xslt-syntax]]
 ==== XSLT Syntax
