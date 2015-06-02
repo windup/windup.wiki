@@ -58,7 +58,7 @@ _Example:_
 effort="2"
 ----
 
-severity="String":: Whether this classification is mandatory or optional
+severity="STRING":: Whether this classification is mandatory or optional
 +
 _Example:_
 +
