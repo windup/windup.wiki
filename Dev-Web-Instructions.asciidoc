@@ -92,7 +92,7 @@ sftp windup@filemgmt.jboss.org
 sftp> cd www_htdocs/windup/schema/
 
 ### Navigate to the local directory containing the schema
-sftp> lcd /home/username/windup/config-xml/
+sftp> lcd /home/username/windup/config-xml/schema
 
 ### Push the schema to the remote repository
 sftp> put windup-jboss-ruleset.xsd
