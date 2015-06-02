@@ -133,4 +133,4 @@ return ConfigurationBuilder.begin()
      .endIteration()
 );
 ----
-{ProductShortName} source code example: https://github.com/windup/windup/blob/master/config/tests/src/test/java/org/jboss/windup/config/iteration/payload/IterationPayLoadPassTest.java#L183-L202
+{ProductShortName} source code example: https://github.com/windup/windup/blob/master/config/tests/src/test/java/org/jboss/windup/config/iteration/payload/IterationPayLoadPassTest.java#L186-L202
