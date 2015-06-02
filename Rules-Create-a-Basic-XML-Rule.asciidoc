@@ -55,8 +55,8 @@ The following is the basic syntax for XML rules.
 The XML ruleset `metadata` element provides additional information about the ruleset such as a description, the source and target technologies, and add-on dependencies. The metadata also allows for specification of tags, which allow you to provide additional information about a ruleset.
 
 _Example:_
-[source,xml]
---------
+[source,xml,options="nowrap"]
+----
 <ruleset id=”ruleset-id”>
 <metadata>
         <description>
@@ -80,7 +80,7 @@ _Example:_
     <rules>
     </rules>
 </ruleset>
---------
+----
 
 ==== Create the Rule When Condition
 
