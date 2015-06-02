@@ -104,7 +104,7 @@ windup-jboss.xsd  100%   10KB   9.9KB/s   00:00
 sftp> exit
 ----
 
-Use your favorite browser to browse to http://windup.jboss.org/schema/rule-schema_1_0.xsd
+Use your favorite browser to browse to http://windup.jboss.org/schema/windup-jboss.xsd
 
 ==== Additional Help
 
