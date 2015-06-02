@@ -95,9 +95,10 @@ sftp> cd www_htdocs/windup/schema/
 sftp> lcd /home/username/windup/config-xml/
 
 ### Push the schema to the remote repository
-sftp> put rule-schema_1_0.xsd
+sftp> put windup-jboss.xsd
 
-### You should see "Uploading rule-schema_1_0.xsd to /www_htdocs/windup/schema/rule-schema_1_0.xsd" rule-schema_1_0.xsd  100%   10KB   9.9KB/s   00:00    
+### You should see "Uploading  windup-jboss.xsd to /www_htdocs/windup/schema/ windup-jboss.xsd"  
+windup-jboss.xsd  100%   10KB   9.9KB/s   00:00    
 
 ### Exit sftp
 sftp> exit
