@@ -21,7 +21,7 @@ Ruleset and Rule XML elements are covered in more detail here: link:Rules-XML-Ru
 
 Additional details about creating XML rules, with example syntax, can be found here: link:Rules-Create-a-Basic-XML-Rule[Create a Basic XML Rule].
 
-As you create your first rule, refer to the http://windup.jboss.org/schema/rule-schema_1_0.xsd[Rules Schema] for valid XML syntax. 
+As you create your first rule, refer to the http://windup.jboss.org/schema/windup-jboss-ruleset.xsd[Rules Schema] for valid XML syntax. 
 
 ==== Rule Example Description
 
