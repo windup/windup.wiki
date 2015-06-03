@@ -49,12 +49,7 @@ _Example:_
 |title
 |STRING
 a|Title this resource using the specified string.
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-title="JBoss Seam Components"
-----    
+_Example:_ title="JBoss Seam Components"    
 |effort
 |NUMBER
 |The level of effort assigned to this resource. 
