@@ -248,41 +248,36 @@ _Example:_
 
 ===== `xslt` Element:  Attributes
 
-of="STRING":: Create a new transformation for the given reference.
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-of="testVariable_instance"
-----
-    
-description="String":: Sets the description of this XSLTTransformation.
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-description="XSLT Transformed Output"
-----
+[cols="3*", options="header"] 
+|===
+|Attribute Name
+|Type
+|Description
 
-extension="String":: Sets the extension for this XSLTTransformation.
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-extension="-result.html"
-----
+|of
+|STRING
+a|Create a new transformation for the given reference.
 
-template=String:: Sets the XSL template.
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-template="simpleXSLT.xsl"
-----
+_Example:_ of="testVariable_instance"
+
+|description
+|STRING
+a|Sets the description of this XSLTTransformation.
+
+_Example:_ description="XSLT Transformed Output"
+
+|extension
+|STRING
+a|Sets the extension for this XSLTTransformation.
+
+_Example:_ extension="-result.html"
+
+|template
+|STRING
+a|Sets the XSL template.
+
+_Example:_ template="simpleXSLT.xsl"
+|===
 
 ===== `xslt` Element: Child Elements
 
@@ -324,14 +319,18 @@ _Example:_
 ----
 ===== `lineitem` Element:  Attributes
 
-message="MESSAGE":: A lineitem message
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-message="Proprietary code found."
-----
+[cols="3*", options="header"] 
+|===
+|Attribute Name
+|Type
+|Description
+
+|message
+|STRING
+a|A lineitem message
+
+_Example:_ message="Proprietary code found."
+|===
     
 [[iteration-syntax]]
 ==== Iteration Syntax
@@ -370,14 +369,17 @@ _Example:_
 
 ===== `iteration` Element:  Attributes
 
-over="VARIABLE_NAME":: Iterate over the condition identified by this VARIABLE_NAME.
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-over="2"
-----
+[cols="3*", options="header"] 
+|===
+|Attribute Name
+|Type
+|Description
+
+|over
+|VARIABLE_NAME
+a|Iterate over the condition identified by this VARIABLE_NAME.
+
+_Example:_ over="2"
     
 ===== `iteration` Element: Child Elements
 
