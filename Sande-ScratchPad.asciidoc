@@ -74,20 +74,7 @@ _Example:_ description="JBoss Seam components must be replaced"
 a|Create a new classification for the given reference.
 
 _Example:_ of="MySeamRule"
-
 |===
-
-
-
-
-
-
-
-
-
-+
-
-----
 
 ===== `classification` Element: Child Elements
 
@@ -142,6 +129,8 @@ _Example:_
 ----
 
 ===== `link` Element: Attributes
+
+
 
 href="URI":: The URI for the referenced link/.
 +
