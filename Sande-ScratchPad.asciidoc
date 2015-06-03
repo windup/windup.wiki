@@ -49,6 +49,7 @@ _Example:_
 |title
 |STRING
 a|Title this resource using the specified string.
+
 _Example:_ title="JBoss Seam Components"    
 |effort
 |NUMBER
