@@ -53,52 +53,40 @@ a|Title this resource using the specified string.
 _Example:_ title="JBoss Seam Components"    
 |effort
 |NUMBER
-|The level of effort assigned to this resource. 
+a|The level of effort assigned to this resource. 
+
+_Example:_ effort="2"
+
+|severity
+|STRING
+a|Whether this classification is mandatory or optional
+
+_Example:_ severity="mandatory"
+
+|description
+|STRING
+a|Description of this resource
+
+_Example:_ description="JBoss Seam components must be replaced"
+
+|of
+|VARIABLE_NAME
+a|Create a new classification for the given reference.
+
+_Example:_ of="MySeamRule"
+
 |===
 
-title="STRING":: Title this resource using the specified string.
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-title="JBoss Seam Components"
-----    
 
-effort="NUMBER":: The level of effort assigned to this resource. 
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-effort="2"
-----
 
-severity="STRING":: Whether this classification is mandatory or optional
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-severity="mandatory"
-----
 
-description="STRING":: Description of this resource
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-description="JBoss Seam components must be replaced"
-----
 
-of="VARIABLE_NAME":: Create a new classification for the given reference.
+
+
+
+
 +
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-of="MySeamRule"
+
 ----
 
 ===== `classification` Element: Child Elements
