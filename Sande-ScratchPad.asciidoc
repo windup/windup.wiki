@@ -51,6 +51,7 @@ _Example:_
 a|Title this resource using the specified string.
 
 _Example:_ title="JBoss Seam Components"    
+
 |effort
 |NUMBER
 a|The level of effort assigned to this resource. 
@@ -130,25 +131,24 @@ _Example:_
 
 ===== `link` Element: Attributes
 
+[cols="3*", options="header"] 
+|===
+|Attribute Name
+|Type
+|Description
 
+|href
+|URI
+a|The URI for the referenced link.
 
-href="URI":: The URI for the referenced link/.
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-href="https://access.redhat.com/articles/1249423"
-----
-    
-description="URI_DESCRIPTION":: A description for the link. 
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-description="Migrate WebLogic Proprietary Servlet Annotations"
-----
+_Example:_ href="https://access.redhat.com/articles/1249423"
+
+|description
+|STRING
+a|A description for the link. 
+
+_Example:_ description="Migrate WebLogic Proprietary Servlet Annotations"
+|===
 
 [[hint-syntax]]
 ==== Hint Syntax
@@ -181,39 +181,36 @@ _Example:_
 
 ===== `hint` Element:  Attributes
 
-title="STRING":: Title this hint using the specified string.
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-title="JBoss Seam Component Hint"
-----    
+[cols="3*", options="header"] 
+|===
+|Attribute Name
+|Type
+|Description
 
-severity="String":: Whether this hint is mandatory or optional
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-severity="mandatory"
-----
-in="VARIABLE_NAME":: Create a new Hint in the FileLocationModel resolved by the given variable.
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-in="Foo"
-----
-effort="NUMBER":: The level of effort assigned to this resource. 
-+
-_Example:_
-+
-[source,xml,options="nowrap"]
-----
-effort="2"
-----
+|title
+|STRING
+a|Title this hint using the specified string.
+
+_Example:_ title="JBoss Seam Component Hint"
+
+|severity
+|STRING
+a|Whether this hint is mandatory or optional
+
+_Example:_ severity="mandatory"
+
+|in
+|VARIABLE_NAME
+a|Create a new Hint in the FileLocationModel resolved by the given variable.
+
+_Example:_ in="Foo"
+
+|effort
+|NUMBER
+a|The level of effort assigned to this resource. 
+
+_Example:_ effort="2"
+|===
 
 ===== `hint` Element: Child Elements
 
