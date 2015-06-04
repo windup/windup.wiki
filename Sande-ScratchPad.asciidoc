@@ -246,15 +246,15 @@ _Example:_
 <link href="" description="" />
 ----
 
-|tag
+|<tag>
 |Define a custom tag for this `hint`.
 
 _Example:_
-
 [source,xml,options="nowrap"]
 ----
 <tag>Needs review</tag>
 ----
+|===
 
 [[xslt-syntax]]
 ==== XSLT Syntax
@@ -316,14 +316,21 @@ _Example:_ template="simpleXSLT.xsl"
 
 ===== `xslt` Element: Child Elements
 
-xslt-parameter=Map<String,String> :: Specify XSLTTransformation parameters as property value pairs 
-+
+
+[cols="2*", options="header"] 
+|===
+|Child Element
+|Description
+
+|<xslt-parameter>
+a|Specify XSLTTransformation parameters as property value pairs 
+
 _Example:_
-+
 [source,xml,options="nowrap"]
 ----
 <xslt-parameter property="title" value="EJB Transformation"/>
 ----
+|===
 
 [[lineitem-syntax]]
 ==== Lineitem Syntax
@@ -418,6 +425,13 @@ _Example:_ over="2"
     
 ===== `iteration` Element: Child Elements
 
-iteration child elements include a `when` condition, along with the actions `iteration`, `classification`, `hint`, `xslt`, `lineitem`, and `otherwise`.
 
+[cols="2*", options="header"] 
+|===
+|Child Element
+|Description
+
+|<iteration>
+|Child elements include a `when` condition, along with the actions `iteration`, `classification`, `hint`, `xslt`, `lineitem`, and `otherwise`.
+|===
 
