@@ -50,31 +50,56 @@ _Example:_
 |STRING
 a|Title this resource using the specified string.
 
-_Example:_ title="JBoss Seam Components"    
+_Example:_ 
+
+[options="nowrap"]
+----
+title="JBoss Seam Components"    
+----
 
 |effort
 |NUMBER
 a|The level of effort assigned to this resource. 
 
-_Example:_ effort="2"
+_Example:_ 
+
+[options="nowrap"]
+----
+effort="2"
+----
 
 |severity
 |STRING
 a|Whether this classification is mandatory or optional
 
-_Example:_ severity="mandatory"
+_Example:_ 
+
+[options="nowrap"]
+----
+severity="mandatory"
+----
 
 |description
 |STRING
 a|Description of this resource
 
-_Example:_ description="JBoss Seam components must be replaced"
+_Example:_ 
+
+[options="nowrap"]
+----
+description="JBoss Seam components must be replaced"
+----
 
 |of
 |VARIABLE_NAME
 a|Create a new classification for the given reference.
 
-_Example:_ of="MySeamRule"
+_Example:_ 
+
+[options="nowrap"]
+----
+of="MySeamRule"
+----
 |===
 
 ===== `classification` Element: Child Elements
@@ -150,13 +175,24 @@ _Example:_
 |URI
 a|The URI for the referenced link.
 
-_Example:_ href="https://access.redhat.com/articles/1249423"
+_Example:_ 
+
+[options="nowrap"]
+----
+href="https://access.redhat.com/articles/1249423"
+----
 
 |description
 |STRING
 a|A description for the link. 
 
-_Example:_ description="Migrate WebLogic Proprietary Servlet Annotations"
+_Example:_ 
+
+[options="nowrap"]
+----
+description="Migrate WebLogic Proprietary Servlet Annotations"
+----
+
 |===
 
 [[hint-syntax]]
@@ -200,25 +236,46 @@ _Example:_
 |STRING
 a|Title this hint using the specified string.
 
-_Example:_ title="JBoss Seam Component Hint"
+_Example:_ 
+
+[options="nowrap"]
+----
+title="JBoss Seam Component Hint"
+----
 
 |severity
 |STRING
 a|Whether this hint is mandatory or optional
 
-_Example:_ severity="mandatory"
+_Example:_ 
+
+[options="nowrap"]
+----
+severity="mandatory"
+----
 
 |in
 |VARIABLE_NAME
 a|Create a new Hint in the FileLocationModel resolved by the given variable.
 
-_Example:_ in="Foo"
+_Example:_ 
+
+[options="nowrap"]
+----
+in="Foo"
+----
 
 |effort
 |NUMBER
 a|The level of effort assigned to this resource. 
 
-_Example:_ effort="2"
+_Example:_ 
+
+[options="nowrap"]
+----
+effort="2"
+----
+
 |===
 
 ===== `hint` Element: Child Elements
@@ -232,6 +289,7 @@ _Example:_ effort="2"
 a|A message describing the migration hint
 
 _Example:_
+
 [source,xml,options="nowrap"]
 ----
 <message>EJB 2.0 is deprecated</message>
@@ -241,6 +299,7 @@ _Example:_
 a|Identify or classify links to informational content. See the section on xref:link-syntax[Link Syntax] for details.
 
 _Example:_
+
 [source,xml,options="nowrap"]
 ----
 <link href="" description="" />
@@ -250,6 +309,7 @@ _Example:_
 |Define a custom tag for this `hint`.
 
 _Example:_
+
 [source,xml,options="nowrap"]
 ----
 <tag>Needs review</tag>
@@ -293,7 +353,12 @@ _Example:_
 |STRING
 a|Create a new transformation for the given reference.
 
-_Example:_ of="testVariable_instance"
+_Example:_ 
+
+[options="nowrap"]
+----
+of="testVariable_instance"
+----
 
 |description
 |STRING
@@ -305,13 +370,24 @@ _Example:_ description="XSLT Transformed Output"
 |STRING
 a|Sets the extension for this XSLTTransformation.
 
-_Example:_ extension="-result.html"
+_Example:_ 
+
+[options="nowrap"]
+----
+extension="-result.html"
+----
 
 |template
 |STRING
 a|Sets the XSL template.
 
-_Example:_ template="simpleXSLT.xsl"
+_Example:_ 
+
+[options="nowrap"]
+----
+template="simpleXSLT.xsl"
+----
+
 |===
 
 ===== `xslt` Element: Child Elements
@@ -326,6 +402,7 @@ _Example:_ template="simpleXSLT.xsl"
 a|Specify XSLTTransformation parameters as property value pairs 
 
 _Example:_
+
 [source,xml,options="nowrap"]
 ----
 <xslt-parameter property="title" value="EJB Transformation"/>
@@ -371,7 +448,12 @@ _Example:_
 |STRING
 a|A lineitem message
 
-_Example:_ message="Proprietary code found."
+_Example:_ 
+[options="nowrap"]
+----
+message="Proprietary code found."
+----
+
 |===
     
 [[iteration-syntax]]
@@ -421,7 +503,12 @@ _Example:_
 |VARIABLE_NAME
 a|Iterate over the condition identified by this VARIABLE_NAME.
 
-_Example:_ over="2"
+_Example:_ 
+
+[options="nowrap"]
+----
+over="2"
+----
     
 ===== `iteration` Element: Child Elements
 
