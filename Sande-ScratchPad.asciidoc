@@ -58,7 +58,9 @@ _Example:_
 |STRING
 a|An exact regex to match. This is useful to distinguish hard-coded strings.
 
-_Example:_ sourceMatch="log4j.logger"
+_Example:_ 
+
+    sourceMatch="log4j.logger"
 
 |as
 |VARIABLE_NAME
@@ -141,49 +143,65 @@ The following is an example of a rule that tests for an `xmlfile`.
 |XPATH
 a|Match on an XML file condition.
 
-_Example:_ matches="/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']"
+_Example:_ 
+
+    matches="/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']"
    
 |xpathResultMatch
 |XPATH_RESULT_STRING
 a|Return results that match the given regex. 
 
-_Example:_ xpathResultMatch=""
+_Example:_ 
+
+    xpathResultMatch=""
 
 |as
 |VARIABLE_NAME
 a|A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
 
-_Example:_ as="MyEjbRule"
+_Example:_ 
+
+    as="MyEjbRule"
 
 |in
 |PATH_FILTER
 a|Used to filter input files matching this regex (regular expression) naming pattern. Wildcard characters can be used.
 
-_Example:_ in="{*}File1"
+_Example:_ 
+
+    in="{*}File1"
 
 |from
 |VARIABLE_NAME
 a|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
 
-_Example:_ from="MyEjbRule"
+_Example:_ 
+
+    from="MyEjbRule"
 
 |public-id
 |PUBLIC_ID
 |The DTD public-id regex.
 
-_Example:_ public-id="public"
+_Example:_
+
+    _ public-id="public"
 |===
 
 ====== xmlfile Element: Child Elements
 
-namespace:: The namespace to referenced in XML files. This element contains 2 attributes: The `prefix` and the `uri`.
-+
+[cols="2*", options="header"] 
+|===
+|Child Element
+|Description
+
+|<namespace>
+a|The namespace to referenced in XML files. This element contains 2 attributes: The `prefix` and the `uri`.
+
 _Example:_
-+
-[source,xml,options="nowrap"]
-----
-<namespace prefix="abc" uri="http://maven.apache.org/POM/4.0.0"/>
-----
+
+    <namespace prefix="abc" uri="http://maven.apache.org/POM/4.0.0"/>
+|===
 
 [[project-syntax]]
 ==== project Syntax
@@ -215,11 +233,25 @@ The `project` element is used to match against the project as a whole. You can u
 
 ====== project Element Child Elements
 
-artifact:: Subcondition used within `project` to query against project dependencies. This element contains the following attributes: 
+[cols="2*", options="header"] 
+|===
+|Child Element
+|Description
 
-* groupId="PROJECT_GROUP_ID"
-+
-Match on the project `<groupId>` of the dependency
+|<artifact>
+a|Subcondition used within `project` to query against project dependencies. This element contains the following attributes: 
+
+[cols="3*", options="header"] 
+|===
+|Attribute Name
+|Type
+|Description
+
+|groupId
+|PROJECT_GROUP_ID
+|Match on the project `<groupId>` of the dependency
+|===
+|===
 
 * artifactId="PROJECT_ARTIFACT_ID"
 Match on the project `<artifactId>` of the dependency
@@ -231,6 +263,7 @@ Specify the lower version bound of the artifact. For example `2.0.0.Final`
 * toVersion="TO_VERSION"
 +
 Specify the upper version bound of the artifact. For example `2.2.0.Final`
+|===
 
 [[filecontent-syntax]]
 ==== filecontent Syntax
