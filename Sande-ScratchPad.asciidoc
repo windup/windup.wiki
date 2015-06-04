@@ -99,12 +99,14 @@ _Example:_
 ----
 
 |<tag>
-a|Provides additional custom information forthe classification.
+a|Provides additional custom information for the classification.
 
 _Example:_
 
-<classification title="JBoss Seam Components" effort="4">
-   <tag>Seam3</tag>
+[source,xml,options="nowrap"]
+----
+<tag>Seam3</tag>
+----
 |===
 
 [[link-syntax]]
@@ -221,12 +223,38 @@ _Example:_ effort="2"
 
 ===== `hint` Element: Child Elements
 
-message="MESSAGE":: A message describing the migration hint
+[cols="2*", options="header"] 
+|===
+|Child Element
+|Description
 
-link:: Identify or classify links to informational content. See the section on xref:link-syntax[Link Syntax] for details.
+|<message>
+a|A message describing the migration hint
 
-tag:: Define a custom tag for this `hint`.
+_Example:_
+[source,xml,options="nowrap"]
+----
+<message>EJB 2.0 is deprecated</message>
+----
 
+|<link>
+a|Identify or classify links to informational content. See the section on xref:link-syntax[Link Syntax] for details.
+
+_Example:_
+[source,xml,options="nowrap"]
+----
+<link href="" description="" />
+----
+
+|tag
+|Define a custom tag for this `hint`.
+
+_Example:_
+
+[source,xml,options="nowrap"]
+----
+<tag>Needs review</tag>
+----
 
 [[xslt-syntax]]
 ==== XSLT Syntax
@@ -391,3 +419,5 @@ _Example:_ over="2"
 ===== `iteration` Element: Child Elements
 
 iteration child elements include a `when` condition, along with the actions `iteration`, `classification`, `hint`, `xslt`, `lineitem`, and `otherwise`.
+
+
