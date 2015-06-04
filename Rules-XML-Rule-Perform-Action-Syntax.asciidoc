@@ -40,7 +40,7 @@ _Example:_
 
 ===== `classification` Element: Attributes
 
-[cols="3*", options="header"] 
+[cols="1,1,3", options="header"] 
 |===
 |Attribute Name
 |Type
@@ -105,7 +105,7 @@ of="MySeamRule"
 ===== `classification` Element: Child Elements
 
 
-[cols="2*", options="header"] 
+[cols="1,4", options="header"] 
 |===
 |Child Element
 |Description
@@ -165,7 +165,7 @@ _Example:_
 
 ===== `link` Element: Attributes
 
-[cols="3*", options="header"] 
+[cols="1,1,3", options="header"] 
 |===
 |Attribute Name
 |Type
@@ -226,7 +226,7 @@ _Example:_
 
 ===== `hint` Element:  Attributes
 
-[cols="3*", options="header"] 
+[cols="1,1,3", options="header"] 
 |===
 |Attribute Name
 |Type
@@ -280,7 +280,7 @@ effort="2"
 
 ===== `hint` Element: Child Elements
 
-[cols="2*", options="header"] 
+[cols="1,4", options="header"] 
 |===
 |Child Element
 |Description
@@ -343,7 +343,7 @@ _Example:_
 
 ===== `xslt` Element:  Attributes
 
-[cols="3*", options="header"] 
+[cols="1,1,3", options="header"] 
 |===
 |Attribute Name
 |Type
@@ -393,7 +393,7 @@ template="simpleXSLT.xsl"
 ===== `xslt` Element: Child Elements
 
 
-[cols="2*", options="header"] 
+[cols="1,4", options="header"] 
 |===
 |Child Element
 |Description
@@ -438,7 +438,7 @@ _Example:_
 ----
 ===== `lineitem` Element:  Attributes
 
-[cols="3*", options="header"] 
+[cols="1,1,3", options="header"] 
 |===
 |Attribute Name
 |Type
@@ -493,7 +493,7 @@ _Example:_
 
 ===== `iteration` Element:  Attributes
 
-[cols="3*", options="header"] 
+[cols="1,1,3", options="header"] 
 |===
 |Attribute Name
 |Type
@@ -515,7 +515,7 @@ over="2"
 ===== `iteration` Element: Child Elements
 
 
-[cols="2*", options="header"] 
+[cols="1,4", options="header"] 
 |===
 |Child Element
 |Description
