@@ -239,7 +239,10 @@ The `project` element is used to match against the project as a whole. You can u
 |Description
 
 |<artifact>
-a|Subcondition used within `project` to query against project dependencies. This element contains the following attributes: 
+a|Subcondition used within `project` to query against project dependencies. The `artifact` element attributes are described below.
+|===
+
+======= artifact Element Child Elements
 
 [cols="3*", options="header"] 
 |===
@@ -250,23 +253,43 @@ a|Subcondition used within `project` to query against project dependencies. This
 |groupId
 |PROJECT_GROUP_ID
 |Match on the project `<groupId>` of the dependency
-|===
-|===
 
-* artifactId="PROJECT_ARTIFACT_ID"
-Match on the project `<artifactId>` of the dependency
+|artifactId
+|PROJECT_ARTIFACT_ID
+|Match on the project `<artifactId>` of the dependency
 
-* fromVersion="FROM_VERSION"
-+
-Specify the lower version bound of the artifact. For example `2.0.0.Final`
+|fromVersion
+|FROM_VERSION
+|Specify the lower version bound of the artifact. For example `2.0.0.Final`
 
-* toVersion="TO_VERSION"
-+
-Specify the upper version bound of the artifact. For example `2.2.0.Final`
+|toVersion
+|TO_VERSION
+|Specify the upper version bound of the artifact. For example `2.2.0.Final`
 |===
 
 [[filecontent-syntax]]
 ==== filecontent Syntax
 
+===== Summary
+
 Use the `filecontent` element to find strings or text within files, for example, a line in a Properties file. For a better understanding of the `filecontent` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[FileContent] class.
 
+===== Construct a filecontent Element
+
+====== filecontent Element Attributes
+
+[cols="3*", options="header"] 
+|===
+|Attribute Name
+|Type
+|Description
+
+|pattern
+|String
+|
+
+|filename
+|String
+|
+
+|===
