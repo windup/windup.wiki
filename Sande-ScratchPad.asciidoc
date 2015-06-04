@@ -50,10 +50,9 @@ The following is an example of a rule that tests for a `javaclass`.
 a|The package or class name to match on. Wildcard characters can be used.
 
 _Example:_ 
-+
-----
-references="org.apache.commons.{*}"
-----
+
+    references="org.apache.commons.{*}"
+
 
 |sourceMatch
 |STRING
@@ -65,19 +64,25 @@ _Example:_ sourceMatch="log4j.logger"
 |VARIABLE_NAME
 a|A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
 
-_Example:_ as="MyEjbRule"
+_Example:_ 
+
+    as="MyEjbRule"
 
 |in
 |PATH_FILTER
 a|Used to filter input files matching this regex (regular expression) naming pattern. Wildcard characters can be used.
 
-_Example:_ in="{*}File1"
+_Example:_ 
+
+    in="{*}File1"
 
 |from
 |VARIABLE_NAME
 a|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
 
-_Example:_ from="MyEjbRule"
+_Example:_ 
+
+    from="MyEjbRule"
 |===
 
 ====== JavaClass Element Child Elements
@@ -90,7 +95,9 @@ _Example:_ from="MyEjbRule"
 |<location>
 a|The location where the reference was found in a Java class. Location can refer to annotations, field and variable declarations, imports, and methods. For the complete list of valid values, see the JavaDoc for http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/rules/apps/java/scan/ast/TypeReferenceLocation.html[TypeReferenceLocation].
 
-_Example:_   <location>IMPORT</location>
+_Example:_   
+
+    <location>IMPORT</location>
 |===
 
 [[xmlfile-syntax]]
