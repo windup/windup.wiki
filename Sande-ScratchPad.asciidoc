@@ -10,7 +10,7 @@ This section describes the basic construction of XML rules. All XML rules are de
 
 A  ruleset is a group of one or more rules that targets a specific area of migration. This is the basic construct for the `<ruleset>` element.
 
-* **<ruleset id="UNIQUE_RULESET_ID>**: This element defines this as a {ProductName} ruleset and gives it a unique ruleset ID.
+* **<ruleset id="UNIQUE_RULESET_ID>**: This element defines this as a {ProductShortName} ruleset and gives it a unique ruleset ID.
 ** **<metadata>**: Provide metadata about the ruleset.
 *** **<description>**: Description of the ruleset.
 *** **<dependencies/>**: Rule add-ons required by this ruleset.
@@ -25,14 +25,12 @@ A  ruleset is a group of one or more rules that targets a specific area of migra
 
 *** **<file-mapping/>**: Mapa an extension to a graph type  
 *** **<package-mapping/>**: Maps from a package pattern (regular expression) to a organization name.
-
-** **</rules>**
 * **</ruleset>**: 
 
 
 ==== Predefined Rules
 
-{ProductName} provides some predefined rules for more common migration requirements, for example, mapping files from the source platform to target platform. The following is an example of the predefined "XmlFileMappings" rule.
+{ProductShortName} provides some predefined rules for more common migration requirements, for example, mapping files from the source platform to target platform. The following is an example of the predefined "XmlFileMappings" rule.
 
         <?xml version="1.0"?>
         <ruleset xmlns="http://windup.jboss.org/v1/xml" id="XmlFileMappings">
