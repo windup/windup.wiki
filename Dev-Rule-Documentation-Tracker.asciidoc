@@ -7,10 +7,10 @@
 ==== Rule Tracker 
 
 * This page tracks the existing rules. It also tracks JBoss Migration Documentation and Windup KBase article that need rules to point to them.
-+
-https://docs.google.com/spreadsheets/d/1hJCTf5U4XNnN795MuQXgFGHK0aj3ZG6daGpydPq6DdU/edit#gid=0
 
-_(OBSOLETE) The content for the page has been moved to the above spreadsheet and is now obsolete:https://docs.google.com/spreadsheets/d/1XJ1LNqhtT8ijZTFROx5OjezOii8TBDI4Us7M9q1rQLo/edit#gid=0_
+* https://docs.google.com/spreadsheets/d/1hJCTf5U4XNnN795MuQXgFGHK0aj3ZG6daGpydPq6DdU/edit#gid=0
++
+_NOTE: (OBSOLETE) The content for the page has been moved to the above spreadsheet and is now obsolete:https://docs.google.com/spreadsheets/d/1XJ1LNqhtT8ijZTFROx5OjezOii8TBDI4Us7M9q1rQLo/edit#gid=0_
 
 
 The following links provide a list of available {ProductShortName} Kbase articles is located here: 
