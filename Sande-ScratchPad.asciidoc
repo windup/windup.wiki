@@ -25,7 +25,6 @@ A  ruleset is a group of one or more rules that targets a specific area of migra
 
 *** **<file-mapping/>**: Mapa an extension to a graph type  
 *** **<package-mapping/>**: Maps from a package pattern (regular expression) to a organization name.
-* **</ruleset>**: 
 
 
 ==== Predefined Rules
