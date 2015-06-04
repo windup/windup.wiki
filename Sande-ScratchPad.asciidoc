@@ -49,42 +49,32 @@ The following is an example of a rule that tests for a `javaclass`.
 |CLASS_NAME
 a|The package or class name to match on. Wildcard characters can be used.
 
-_Example:_ 
-
-    references="org.apache.commons.{*}"
+_Example:_   references="org.apache.commons.{*}"
 
 
 |sourceMatch
 |STRING
 a|An exact regex to match. This is useful to distinguish hard-coded strings.
 
-_Example:_ 
-
-    sourceMatch="log4j.logger"
+_Example:_   sourceMatch="log4j.logger"
 
 |as
 |VARIABLE_NAME
 a|A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
 
-_Example:_ 
-
-    as="MyEjbRule"
+_Example:_   as="MyEjbRule"
 
 |in
 |PATH_FILTER
 a|Used to filter input files matching this regex (regular expression) naming pattern. Wildcard characters can be used.
 
-_Example:_ 
-
-    in="{*}File1"
+_Example:_   in="{*}File1"
 
 |from
 |VARIABLE_NAME
 a|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
 
-_Example:_ 
-
-    from="MyEjbRule"
+_Example:_   from="MyEjbRule"
 |===
 
 ====== JavaClass Element Child Elements
@@ -97,9 +87,7 @@ _Example:_
 |<location>
 a|The location where the reference was found in a Java class. Location can refer to annotations, field and variable declarations, imports, and methods. For the complete list of valid values, see the JavaDoc for http://windup.github.io/windup/docs/javadoc/latest/org/jboss/windup/rules/apps/java/scan/ast/TypeReferenceLocation.html[TypeReferenceLocation].
 
-_Example:_   
-
-    <location>IMPORT</location>
+_Example:_   <location>IMPORT</location>
 |===
 
 [[xmlfile-syntax]]
@@ -143,49 +131,37 @@ The following is an example of a rule that tests for an `xmlfile`.
 |XPATH
 a|Match on an XML file condition.
 
-_Example:_ 
-
-    matches="/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']"
+_Example:_   matches="/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']"
    
 |xpathResultMatch
 |XPATH_RESULT_STRING
 a|Return results that match the given regex. 
 
-_Example:_ 
-
-    xpathResultMatch=""
+_Example:_   xpathResultMatch=""
 
 |as
 |VARIABLE_NAME
 a|A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
 
-_Example:_ 
-
-    as="MyEjbRule"
+_Example:_   as="MyEjbRule"
 
 |in
 |PATH_FILTER
 a|Used to filter input files matching this regex (regular expression) naming pattern. Wildcard characters can be used.
 
-_Example:_ 
-
-    in="{*}File1"
+_Example:_   in="{*}File1"
 
 |from
 |VARIABLE_NAME
 a|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
 
-_Example:_ 
-
-    from="MyEjbRule"
+_Example:_   from="MyEjbRule"
 
 |public-id
 |PUBLIC_ID
 |The DTD public-id regex.
 
-_Example:_
-
-    _ public-id="public"
+_Example:_   public-id="public"
 |===
 
 ====== xmlfile Element: Child Elements
@@ -198,9 +174,7 @@ _Example:_
 |<namespace>
 a|The namespace to referenced in XML files. This element contains 2 attributes: The `prefix` and the `uri`.
 
-_Example:_
-
-    <namespace prefix="abc" uri="http://maven.apache.org/POM/4.0.0"/>
+_Example:_   <namespace prefix="abc" uri="http://maven.apache.org/POM/4.0.0"/>
 |===
 
 [[project-syntax]]
@@ -286,10 +260,10 @@ Use the `filecontent` element to find strings or text within files, for example,
 
 |pattern
 |String
-|
+|Match the file contents against the provided parameterized string
 
 |filename
 |String
-|
+|Match the file names against the provided parameterized string.
 
 |===
