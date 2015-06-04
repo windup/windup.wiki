@@ -12,3 +12,7 @@ The following links provide a list of available {ProductShortName} Kbase article
 
 * https://access.redhat.com/search/#/?q=tag:%28%22windup%22%29&p=2&srch=any&language=en&documentKind=
 * https://access.redhat.com/taxonomy/tags/windup
+
+The following is a link to Kbase articles that need to be written:
+
+* https://issues.jboss.org/browse/WINDUP-554?jql=project%20%3D%20WINDUP%20AND%20status%20in%20%28Open%2C%20Reopened%29%20AND%20component%20%3D%20Documentation
