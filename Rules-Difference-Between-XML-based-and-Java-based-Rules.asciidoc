@@ -120,7 +120,7 @@ public class DiscoverEjbAnnotationsRuleProvider extends AbstractRuleProvider
 
 ==== Quick Comparison Summary
 
-[cols="3*", options="header"] 
+[cols="3,1,1", options="header"] 
 |===
 |Requirement
 |XML Rule
