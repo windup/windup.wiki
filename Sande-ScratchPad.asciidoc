@@ -306,7 +306,7 @@ _Example:_
 ----
 
 |<tag>
-|Define a custom tag for this `hint`.
+a|Define a custom tag for this `hint`.
 
 _Example:_
 
@@ -509,6 +509,8 @@ _Example:_
 ----
 over="2"
 ----
+
+|===
     
 ===== `iteration` Element: Child Elements
 
