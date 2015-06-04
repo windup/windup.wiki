@@ -28,27 +28,30 @@ XML rules consist of _conditions_ and _actions_ and follow the familiar "if/then
 
 The following is the basic syntax for XML rules.
 
-    <?xml version="1.0"?>
-    <ruleset xmlns="http://windup.jboss.org/v1/xml" id="<unique-rule-identifier">
-        <metadata>
-            <!-- Metadata about the rule including a description, 
-                 source technology, target technology, and any
-                 add-on dependencies -->
-        </metadata>
-        <rules>
-            <rule>
-                <when>
-                    <!-- Test a condition... -->
-                </when>
-                <perform>
-                    <!-- Perform this action when condition is satisfied -->
-                </perform>
-                <otherwise>
-                    <!-- Perform this action when condition is not satisfied -->
-                </otherwise>
-            </rule>
-          <rules>
-        </ruleset>
+[source,xml,options="nowrap"]
+----
+<?xml version="1.0"?>
+<ruleset xmlns="http://windup.jboss.org/v1/xml" id="<unique-rule-identifier">
+    <metadata>
+        <!-- Metadata about the rule including a description, 
+             source technology, target technology, and any
+             add-on dependencies -->
+    </metadata>
+    <rules>
+        <rule>
+            <when>
+                <!-- Test a condition... -->
+            </when>
+            <perform>
+                <!-- Perform this action when condition is satisfied -->
+            </perform>
+            <otherwise>
+                <!-- Perform this action when condition is not satisfied -->
+            </otherwise>
+        </rule>
+    <rules>
+</ruleset>
+----
 
 ==== Create the Ruleset Metadata
 
