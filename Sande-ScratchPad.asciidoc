@@ -96,15 +96,14 @@ _Example:_
 </classification>
 
 
-|tag
+|<tag>
 a|Provides additional custom information forthe classification.
 
 _Example:_
 
-----
 <classification title="JBoss Seam Components" effort="4">
    <tag>Seam3</tag>
-----
+|===
 
 [[link-syntax]]
 ==== Link Syntax
