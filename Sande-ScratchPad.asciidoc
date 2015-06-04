@@ -17,13 +17,9 @@ A  ruleset is a group of one or more rules that targets a specific area of migra
 *** ** <sourceTechnology/>**: Source technology
 *** ** <targetTechnology/>**: Target technology
 ** **<rules>**: This element contains the individual rules.
-*** **<rule id=UNIQUE_RULESET_ID_UNIQUEID>**: This element is defines the rule and gives it a unique ID.
-+ 
-One or more rules can be defined for a ruleset. 
+*** **<rule id=UNIQUE_RULESET_ID_UNIQUEID>**: This element is defines the rule and gives it a unique ID. One or more rules can be defined for a ruleset. 
 See xref:rule-elements[Rule Elements] in the following section for details on how to define `<rule>` elements.
-*** **<rule/>**
-+
-Defines an individual rule.
+**** **<when>**: This element defines the condition or conditions to match on. For a detailed description of the `<when>` child elements conditions, see link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax].
 *** **<file-mapping/>**
 +
 Map an extension to a graph type  
