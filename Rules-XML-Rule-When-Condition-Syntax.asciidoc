@@ -215,7 +215,7 @@ from="MyEjbRule"
 
 |public-id
 |PUBLIC_ID
-|The DTD public-id regex.
+a|The DTD public-id regex.
 
 _Example:_
 
