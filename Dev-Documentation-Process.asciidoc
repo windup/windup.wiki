@@ -85,7 +85,7 @@ The script performs the following steps.
 . Navigates to the _{ProductDocHomeVar}/_ directory and builds the DocBook Customer Portal books. The files are created in the _{ProductDocHomeVar}/build/_ directory.
 
 +
-[cols="2*", options="header"] 
+[cols="1,4", options="header"] 
 |===
 |Windup Guide
 |Command
