@@ -216,7 +216,7 @@ The `project` element is used to match against the project as a whole. You can u
 a|Subcondition used within `project` to query against project dependencies. The `artifact` element attributes are described below.
 |===
 
-======= artifact Element Child Elements
+====== artifact Element Child Elements
 
 [cols="3*", options="header"] 
 |===
