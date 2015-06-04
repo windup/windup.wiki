@@ -90,11 +90,13 @@ a|Provides a link URI and text description for additional information.
 
 _Example:_   
 
+[source,xml,options="nowrap"]
+----
 <classification title="Websphere Startup Service" effort="4">
    <link href="http://docs.oracle.com/javaee/6/api/javax/ejb/Singleton.html" description="EJB3.1 Singleton Bean"/>
    <link href="http://docs.oracle.com/javaee/6/api/javax/ejb/Startup.html" description="EJB3.1 Startup Bean"/>
 </classification>
-
+----
 
 |<tag>
 a|Provides additional custom information forthe classification.
