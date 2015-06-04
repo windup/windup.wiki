@@ -59,7 +59,9 @@ This element can have the following attributes:
 
 |references
 |CLASS_NAME
-a|Match on the fully qualified class name. Wildcards can be specified using [x-]`{*}` syntax.
+a|Match on the fully qualified class name. 
+
+Wildcards can be specified using [x-]`{*}` syntax, for example: references="org.apache.commons.{*}"
 
 _Example:_
 [options="nowrap"]
