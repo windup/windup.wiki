@@ -31,7 +31,7 @@ The following is the basic syntax for XML rules.
 [source,xml,options="nowrap"]
 ----
 <?xml version="1.0"?>
-<ruleset id="unique-ruleset-identifier" xmlns="http://windup.jboss.org/schema/jboss-ruleset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+<ruleset id="unique-ruleset-id" xmlns="http://windup.jboss.org/schema/jboss-ruleset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://windup.jboss.org/schema/jboss-ruleset http://windup.jboss.org/schema/jboss-ruleset/windup-jboss-ruleset.xsd">
     <metadata>
         <!-- Metadata about the rule including a description, 
@@ -39,7 +39,7 @@ The following is the basic syntax for XML rules.
              add-on dependencies -->
     </metadata>
     <rules>
-        <rule>
+        <rule id="unique-ruleset-id-01000">
             <when>
                 <!-- Test a condition... -->
             </when>
@@ -150,6 +150,5 @@ The XML rule `<perform>` element performs the action when the condition is met. 
 |===
 
 The syntax is described in more detail here: link:Rules-XML-Rule-Perform-Action-Syntax[XML Rule - Perform Action Syntax].
-
 
 
