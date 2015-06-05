@@ -95,7 +95,9 @@ The XML rule `<when>` element tests for a condition. The following is a list of 
 |<true>
 |Always match.
 
-|<or>, <and>, and <not>
+a|<or>
+<and>
+<not>
 |These are the standard logical operators.
 
 |<javaclass>
