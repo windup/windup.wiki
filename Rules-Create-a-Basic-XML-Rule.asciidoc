@@ -95,7 +95,12 @@ The XML rule `<when>` element tests for a condition. The following is a list of 
 |<true>
 |Always match.
 
-|<or>, <and>, and <not>
+a|<or>
+
+<and>
+
+<not>
+
 |These are the standard logical operators.
 
 |<javaclass>
@@ -144,4 +149,6 @@ The XML rule `<perform>` element performs the action when the condition is met. 
 |===
 
 The syntax is described in more detail here: link:Rules-XML-Rule-Perform-Action-Syntax[XML Rule - Perform Action Syntax].
+
+
 
