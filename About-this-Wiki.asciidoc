@@ -74,13 +74,13 @@ The following is a brief overview.
         See xref:section-header[Section Header] for more information.
 
 ** To create a link to a section within another page, first create the section anchor in the other page, then create the reference.
-
-    Referenced page:
++
+Anchor within `Execute` page
 
         [[start-windup-in-interactive-mode]]
         ==== Start {ProductShortName} in Interactive Mode
-
-    Reference: 
++
+Reference from `Rules-Create-a-Basic-Java-based-Rule-Add-on` page: 
 
         link:Execute#start-windup-in-interactive-mode[Start {ProductShortName} in Interactive Mode]. 
 
