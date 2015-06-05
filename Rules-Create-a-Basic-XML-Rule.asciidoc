@@ -61,7 +61,7 @@ The XML ruleset `metadata` element provides additional information about the rul
 _Example:_
 [source,xml,options="nowrap"]
 ----
-<ruleset id=”ruleset-id”>
+<ruleset id=”unique-ruleset-id”>
 <metadata>
         <description>
                 This is the description.
