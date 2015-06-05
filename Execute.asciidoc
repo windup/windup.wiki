@@ -114,6 +114,7 @@ To see the complete list of available arguments for the `windup` command, execut
 
     WINDUP_HOME/bin/windup --help
 
+[[Execute#start-windup-in-interactive-mode]]
 ==== Start {ProductShortName} in Interactive Mode
 
 {ProductShortName} can also be run in interactive mode. This mode offers tab completion, which is useful if you need assistance with valid argument values, for example, valid `--source` or `--target` technologies. 
