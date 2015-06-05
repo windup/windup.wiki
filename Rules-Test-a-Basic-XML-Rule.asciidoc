@@ -13,7 +13,7 @@ A {ProductName} rule is installed simply by copying the rule to the appropriate 
 
 * Copy the rule to the {ProductHomeVar}/rules/ directory. link:About-the-HOME-Variable[{ProductHomeVar}] is the directory where you install and run the {ProductName} executable.
 
-* Copy the rule to the `${user.home}/.windup/rules/` directory. The `${user.home}/.windup` is a directory created by {ProductShortName} at first run and contains rules, add-ons, and the {ProductShortName} log.
+* Copy the rule to the `${user.home}/.windup/rules/` directory. This directory is created by {ProductShortName} the first time it is executed and contains rules, add-ons, and the {ProductShortName} log.
 +
 [options="nowrap"]
 ----
