@@ -31,7 +31,7 @@ The following is the basic syntax for XML rules.
 [source,xml,options="nowrap"]
 ----
 <?xml version="1.0"?>
-<ruleset xmlns="http://windup.jboss.org/v1/xml" id="<unique-rule-identifier">
+<ruleset xmlns="http://windup.jboss.org/schema/jboss-ruleset" id="<unique-rule-identifier">
     <metadata>
         <!-- Metadata about the rule including a description, 
              source technology, target technology, and any
