@@ -1,5 +1,5 @@
 [[Rules-Create-Java-Queries]]
-=== Create Java Queries
+=== Java syntax: Creating queries
 
 
 ==== Query for all frames of some Model
