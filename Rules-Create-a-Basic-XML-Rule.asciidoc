@@ -84,7 +84,12 @@ _Example:_
 </ruleset>
 ----
 
-==== Create the Rule When Condition
+==== Create the Rule
+
+Individual rules are contained within a `<rules>` element and consist of one or more conditions and actions.
+
+
+===== Create the Rule When Condition
 
 The XML rule `<when>` element tests for a condition. The following is a list of valid `<when>` conditions.
 
@@ -120,7 +125,7 @@ a|<or>
 
 The specific syntax is dependent on whether you are creating a rule to evaluate Java class, an XML file, a project, or file content and is described in more detail here: link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax]
 
-==== Create the Rule Perform Action
+===== Create the Rule Perform Action
 
 The XML rule `<perform>` element performs the action when the condition is met. Operations allowed in this ection of the rule include the classification of application resources, in-line hints for migration steps, links to migration information, and project lineitem reporting. The following is a list of valid `<peform>` actions.
 
