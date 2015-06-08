@@ -41,6 +41,6 @@ You should see the following result:
 
 ==== Additional Resources
 
-* For more information and examples of how to run {ProductShortName}, see: link:Execute[Execute {ProductShortName}] 
+* More examples of how to run {ProductShortName} are located in the _{ProductName} User Guide_. 
 * Working examples of XML-based rules can be found on GitHub in the https://github.com/windup/windup/[{ProductShortName} source code] GitHub repository and the {ProductShortName} quickstarts https://github.com/windup/windup-quickstarts/[GitHub repository] or https://github.com/windup/windup-quickstarts/releases[latest release ZIP download].
  
