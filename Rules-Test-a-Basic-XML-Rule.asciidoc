@@ -23,8 +23,6 @@ For Windows: "\Documents and Settings\USER_NAME\.windup\rules\"  -or-  "\Users\U
 
 ==== Test the XML Rule
 
-. If you have not started {ProductShortName}, follow the instructions to link:Execute[Execute {ProductShortName}].
-
 . Test the XML rule against your application file by running {ProductShortName} in a terminal.
 +
 The command uses this syntax:
