@@ -46,7 +46,7 @@ Cons:
 * Java rule add-ons require that you write Java code.
 * Writing Java rule add-ons can be complex and require knowledge of {ProductName} internals.
 
-==== Examples
+==== Examples of XML-based and Java Based Rules 
 
 The following is an example of a rule written in XML that classifies Java code:
 
