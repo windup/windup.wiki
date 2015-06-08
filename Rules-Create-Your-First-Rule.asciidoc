@@ -124,7 +124,10 @@ NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XM
 [source,xml,options="nowrap"]
 ----
 <?xml version="1.0"?>
-<ruleset xmlns="http://windup.jboss.org/v1/xml" id="JBoss5-web-class-loading">
+<ruleset id="JBoss5-web-class-loading"
+    xmlns="http://windup.jboss.org/schema/jboss-ruleset" 
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://windup.jboss.org/schema/jboss-ruleset http://windup.jboss.org/schema/jboss-ruleset/windup-jboss-ruleset.xsd">
     <metadata>
         <description>
             This ruleset looks for the class-loading element in a jboss-web.xml file, which is no longer valid in JBoss EAP 6
@@ -133,7 +136,7 @@ NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XM
         <targetTechnology id="eap" versionRange="[6,)"/>
     </metadata>
     <rules>
-        <rule id="JBoss5-web-class-loading_001">
+        <rule id="JBoss5-web-class-loading_1000">
             <when>
                 <xmlfile matches="jboss-web/class-loading" />
             </when>
