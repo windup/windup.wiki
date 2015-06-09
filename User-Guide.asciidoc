@@ -40,7 +40,6 @@ This guide is for engineers, consultants, and others who plan to use {ProductNam
 ==== Appendix
 
 * link:Glossary[Glossary of Terms Used in {ProductName}]
-* link:Rules-Rule-Story-Points[Rule Story Points]
 * link:Optimize-Performance[Optimize Performance]
 
 
