@@ -10,24 +10,14 @@
 [[Core-Development-Guide]]
 === {ProductName} Core Development Guide
 
-This guide is for developers who plan to contribute source code updates
-or core rule add-ons to the {ProductName} project.
 
-==== Overview
+==== Introduction
 
-* link:What-is-it[What is {ProductName}]?
-* link:Features[Features of {ProductShortName}]
-* link:About-Rules[About {ProductShortName} Rules]
-* link:System-Requirements[System Requirements]
-* link:About-the-HOME-Variable[About the {ProductHomeVar} Variable]
+This guide is for developers who plan to contribute to the {ProductName} source code base or provide Java-based rule add-ons.
 
-==== Get Started
+If you are new to {ProductName}, it is recommended that you start with the _{ProductName} User Guide_. It provides detailed information about system requirements and detailed instructions on how to install and execute {ProductShortName}. It also contains tips to optimize performance and provides links to other sources of information about {ProductShortName}.
 
-Before you begin to contribute to {ProductShortName}, take a quick tour to see how to use it.
-
-* link:Install[Install {ProductShortName}]
-* link:Execute[Execute {ProductShortName}]
-* link:Review-the-Report[Review the Report]
+If you would like to contribute custom XML-based rules, see the _{ProductName} Rules Development Guide_.
 
 ==== Prepare Your Development Environment
 
@@ -38,10 +28,11 @@ Now that you've seen {ProductShortName} in action, prepare your development envi
 * link:Dev-Build-from-Source[Build {ProductShortName} from Source]
 * link:Dev-Execute-Built-from-Source[Execute {ProductShortName} Built from Source]
 
-==== Developer Contributing Information
+==== Get Started
 
-* link:Dev-Development-Guidelines-and-Conventions[Developer Guidelines and Conventions]
-* link:Dev-Submit-Code-Updates-to-the-Project[Submit Code Updates to the {ProductShortName} Project]
+Before you begin to contribute to {ProductShortName}, take a quick tour to see how to use it.
+
+TODO: provide a topic: "Dev-Create-Your-First-Java-based-Rule-Add-on"
 
 ==== Understand the {ProductShortName} Architecture and Structure
 
@@ -72,6 +63,12 @@ See the {ProductName} Rules Development Guide for instructions to create XML-bas
 * link:Dev-Debugging-and-Profiling[Debugging and Profiling]
 * link:Dev-Troubleshooting[Troubleshooting]
 
+==== Developer Contributing Information
+
+* link:Dev-Development-Guidelines-and-Conventions[Developer Guidelines and Conventions]
+* link:Dev-Submit-Code-Updates-to-the-Project[Submit Code Updates to the {ProductShortName} Project]
+
+
 ==== Additional Resources
 
 * link:Review-the-Quickstarts[Review the {ProductShortName} Quickstarts]
@@ -82,8 +79,7 @@ See the {ProductName} Rules Development Guide for instructions to create XML-bas
 
 ==== Appendix
 
-* link:Glossary[Glossary of Terms]
+* link:About-the-HOME-Variable[About the {ProductHomeVar} Variable]
 * link:Dev-Project-Information[{ProductShortName} Project Information] - Github
 repository, IRC, Mailing lists, ...
-* link:Optimize-Performance[Optimize {ProductShortName} Performance]
 
