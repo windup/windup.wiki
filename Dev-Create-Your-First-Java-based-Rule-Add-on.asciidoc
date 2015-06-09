@@ -23,6 +23,8 @@ As you create your first rule, refer to the http://windup.github.io/windup/docs/
 
 ==== Rule Example Description
 
+TODO: Replace text from here on down!!!
+
 In this example, you write a rule to discover instances where an application uses proprietary servlet annotations. The rule defines a `jboss-web.xml` file containing a `<class-loading>` element and provide a link to the documentation that describes how to migrate the code. 
 
 ==== Create the Directory Structure for the Rule
