@@ -1,3 +1,8 @@
+:ProductName: Windup
+:ProductShortName: Windup
+
+=== Windup Links
+
 * {ProductName} wiki: https://github.com/windup/windup/wiki
 * {ProductShortName} documentation (generated from the Wiki documentation at the link above): 
 ** http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html[{ProductShortName} User Guide]
