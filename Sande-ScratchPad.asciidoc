@@ -19,9 +19,9 @@ The `EjbBeanUtilsAsyncUsageRuleProvider` class extends `AbstractRuleProvider` an
  
 This method looks for annotations named "com.beanutils.async.AsynchronousMethod". 
 When found, it adds the following text to the report and points the person to the JBoss EAP 6 documentation: 
-+
+....
 "`REMOTE_EJB_CLASS_NAME` uses the Seam @Asynchronous annotation. It is not compatible with JBoss EAP Remote EJBs and should be replaced with the standard Java EE 6 @Asynchronous annotation."
-
+....
 
 These instructions use the following replaceable variables. 
 
