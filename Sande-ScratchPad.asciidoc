@@ -39,13 +39,13 @@ This project requires Java 6.0 (Java SDK 1.6) or later and Maven 3.0 or later.
 == Install Windup
 
 If you have not installed Windup, follow the instructions here:  
-http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html#Install-Windup[download and intall Windup].
+http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html#Install-Windup[Download and Install Windup].
 
 [[configure-maven]]
 == Configure Maven
 
 If you have not yet installed and configured Maven, follow the instructions here:
-http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html#Install-and-Configure-Maven[Install and configure Maven].
+http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html#Install-and-Configure-Maven[Install and Configure Maven].
 
 [[build-the-quickstart-rule]]
 == Build the Quickstart Rule Add-on
@@ -64,7 +64,7 @@ mvn clean install
 [[add-the-quickstart-to-windup]]
 == Add the Quickstart Rule to Windup
 
-Windup adds the rule using the Maven GAV (groupId, artifactId, and version) defined in the quickstart POM file. 
+You add the rule to Windup using its Maven GAV (groupId, artifactId, and version), which is defined in the quickstart POM file. 
 The command takes the following form:
 ----
 WINDUP_HOME/bin/windup --install GROUP_ID:ARTIFACT_ID[,VERSION]
@@ -97,14 +97,14 @@ WINDUP_HOME/bin/windup --install org.jboss.windup.quickstarts:windup-ejb-beanuti
 [[test-the-quickstart-rule-add-on]]
 == Test the Quickstart Rule Add-on
 
-This quickstart provides example files containing the Seam `org.jboss.seam.annotations.async.Asynchronous` annotation to use when testing the quickstart. It is located in the quickstart's `test-files/src_example/` directory.
+This quickstart provides an example file containing the Seam `org.jboss.seam.annotations.async.Asynchronous` annotation to use when testing the quickstart. It is located in the quickstart's `test-files/src_example/` directory.
 
 The command to test the rule add-on uses this syntax:
-+
+
 ----
 windup-migrate-app [--sourceMode true] --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
 ----
-+
+
 To test this quickstart using the `test-files/src_example/` folder provided in the root directory of this quickstart, follow these steps.
 
 . Open a command prompt and navigate to the `QUICKSTART_HOME/rules-java/` directory.
