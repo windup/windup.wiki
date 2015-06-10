@@ -1,101 +1,199 @@
-:ProductName: Windup
-:ProductShortName: Windup
+[[ejb-beanutils-async-java-rule-add-on-that-detects-seam-asynchronous-annotation-in-remote-ejbs]]
+= ejb-beanutils-async: Java Rule Add-on That Detects Seam Asynchronous Annotation in Remote EJBs
 
-[[About-this-Wiki]]
-=== About the {ProductName} Wiki
+Author: Jess Sightler + 
+Level: Intermediate +
+Summary: Windup Java rule add-on that reports on use of the Seam Asynchronous annotation in remote EJBs +
+https://github.com/windup/windup-quickstarts/ +
 
-==== Purpose
+[[what-is-it]]
+== What is it?
 
-This wiki is a place to create {ProductName} documentation in a collaborative manner, a bit wildly, and on the fly. It is intended to reflect the state of the {ProductShortName} source code master branch, however pages may become obsolete as the master changes quickly.
+The Seam `@Asynchronous` annotation is not compatible with remote EJBs in Red Hat JBoss Enterprise Application Platform. 
+This Java rule add-on tests for for use of `org.jboss.seam.annotations.async.Asynchronous` annotations in remote EJBs and reports that it must be replaced with the standard Java EE 6 `@Asynchronous` annotation.
 
-==== Areas of Interest
+[[review-the-quickstart-code]]
+== Review the Quickstart Code
 
-The Wiki pages are divided into the following main areas of interest, which may often overlap. The page names use these prefixes:
+The `EjbBeanUtilsAsyncUsageRuleProvider` class extends `RuleProvider` and overrides the following methods:
 
-* *Dev-: ...*: These pages are of interest to {ProductShortName} core developers.
-* *Rules- ...*: These pages are of interest to rules developers.
-* *User- ...*: These pages that are of interest to {ProductShortName} users.
-* no prefix: These pages that are also of interest to all users.
-
-==== AsciiDoc
-
-This Wiki uses AsciiDoc because it is capable of handling the publishing requirements and structural elements needed to create technical books. If you would like to contribute to the documentation, feel free to use your favorite Wiki language, however, it will ultimately be converted to AsciiDoc.
-
-==== Contributor Guidelines
-
-Please see the https://github.com/windup/windup-documentation/blob/master/CONTRIBUTING.adoc[Contributing Guidelines] for details about how to name pages and use the correct AsciiDoc syntax to make the transition to the final documentation go more smoothly. 
-
-The following is a brief overview.
-
-* Name wiki pages using only letters, numbers and dashes. Do not include spaces, colons, or other special characters in page names.
-
-* Always use the `ProductName` or `ProductShortName` variables when referring to the product name.
-
-* Do not use the product name in page names or in headers. This is because you should always use the variables when referring to the product names and the variables do not work in generated anchors.
-
-* Use the following variables instead of hard-coded values
+* `getConfiguration(GraphContext context)`: This method looks for annotations named "com.beanutils.async.AsynchronousMethod". 
+When found, it adds the following text to the report and points the person to the JBoss EAP 6 documentation: 
 +
-[options="nowrap"]
-----
-{ProductName} - The full product name
-{ProductShortName} - The abbreviated product name
-{ProductVersion} - The current product version
-{ProductDistribution} - The distribution file name
-{ProductHomeVar} - The installation home variable
-{ProductDocHomeVar} - The documentation home variable
-{ProductSrcHomeVar} - The source home variable
-{ProductReleaseVar} - The product release variable
-----
-* Be sure to add a level 3 page heading (===) at the top of each page. When compiled in a book, the Guide name is the top level, chapters are level 2, and the page is level  3. This is the title that appears in the table of contents for the page.
+"`REMOTE_EJB_CLASS_NAME` uses the Seam @Asynchronous annotation. It is not compatible with JBoss EAP Remote EJBs and should be replaced with the standard Java EE 6 @Asynchronous annotation."
 
-        === Review the Quickstarts
+These instructions use the following replaceable variables. 
 
-* At the beginning of each new Wiki page, add an anchor with the exact page name, including the dashes. This generates the correct anchors that are needed when the pages are combined into a book.
+* `WINDUP-HOME`: Replace this variable with the fully qualified path to your Windup installation.
+* `QUICKSTART_HOME`: Replace this variable with the fully qualified path to the root directory of this quickstart.
 
-        [[Page-Name]]
-        === Page Name
+[[system-requirements]]
+== System requirements
 
-* When creating code blocks, use 4 dashes ("----") to begin and end it, and add the "[options="nowrap"]" directive preceding the block, otherwise the code will wrap when the HTML is created.
+The rule this project produces is designed to be run on Windup 2.0 or later.
 
-        [options="nowrap"]
-        ----
-        code goes here...
-        ----
- 
-*   Wiki generates anchors using dashes for spaces. AsciiDoctor generates a leading underscore and underscores for spaces. When referring to another section within the same page, do not use the [x-]`<<section-title-anchor>>` syntax. Instead, create an anchor and use the 'xref:' syntax to provide the link. Replace spaces in the section title with dashes.
+This project requires Java 6.0 (Java SDK 1.6) or later and Maven 3.0 or later.
 
-** Create the anchor at the top of the section using double brackets to force the generation of dashes instead of underscores.
+[[install-windup]]
+== Install Windup
 
-        [[section-header]]
-        ==== Section Header
+If you have not installed Windup, follow the instructions here:  
+http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html#Install-Windup[download and intall Windup].
 
-** Then use the `xref` to create the link within the page.
+[[configure-maven]]
+== Configure Maven
 
-        See xref:section-header[Section Header] for more information.
+If you have not yet installed and configured Maven, follow the instructions here:
+http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html#Install-and-Configure-Maven[Install and configure Maven].
 
-** To create a link to a section within another page, first create the section anchor in the other page, then create the reference.
+[[build-the-quickstart-rule]]
+== Build the Quickstart Rule Add-on
+
+Before Windup can use this rule, it must be compiled and added to the local Maven repository.
+
+. Open a command prompt and navigate to the `QUICKSTART_HOME/rules-java/` directory.
+. Type the following command to compile the quickstart and install it into the local Maven repository:
 +
-Anchor within `Execute` page
+----
+mvn clean install
+----
+. You should see the message `BUILD SUCCESS`
 
-        [[start-windup-in-interactive-mode]]
-        ==== Start {ProductShortName} in Interactive Mode
-+
-Reference from `Rules-Create-a-Basic-Java-based-Rule-Add-on` page: 
 
-        link:Execute#start-windup-in-interactive-mode[Start {ProductShortName} in Interactive Mode]. 
+[[add-the-quickstart-to-windup]]
+== Add the Quickstart Rule to Windup
 
-    
-* In Asciidoctor 1.5.0, the backtick is no longer an inline monospaced literal. This means that the wildcard character (*) within backticks renders as an emphasis tag, resulting in the following build error.
+Windup adds the rule using the Maven GAV (groupId, artifactId, and version) defined in the quickstart POM file. 
+The command takes the following form:
+----
+WINDUP_HOME/bin/windup --install GROUP_ID:ARTIFACT_ID[,VERSION]
+----
+
+To find these values, open the  QUICKSTART_HOME/rules-java/pom.xml file. These values are located near the beginning of the file.
+
+[source,xml]
+----
+<groupId>org.jboss.windup.quickstarts</groupId>
+<artifactId>windup-ejb-beanutils-async-rules-java</artifactId>
+<version>2.3.0-SNAPSHOT</version>
+
+----
+
+Follow these steps to add the rule to Windup.
+
+. Open a command prompt and navigate to the `QUICKSTART_HOME/rules-java/` directory.
+. Type the following command.
 +
-[options="nowrap"]
 ----
-parser error : Opening and ending tag mismatch
+WINDUP_HOME/bin/windup --install org.jboss.windup.quickstarts:windup-ejb-beanutils-async-rules-java,2.3.0-SNAPSHOT
+----
+. You should see the following result.
++
+----
+***SUCCESS*** Addon org.jboss.windup.quickstarts:ejb-beanutils-async:::2.3.0.Final was installed successfully.
+----
+
+[[test-the-quickstart-rule-add-on]]
+== Test the Quickstart Rule Add-on
+
+This quickstart provides example files containing the Seam `org.jboss.seam.annotations.async.Asynchronous` annotation to use when testing the quickstart. It is located in the quickstart's `test-files/src_example/` directory.
+
+The command to test the rule add-on uses this syntax:
++
+----
+windup-migrate-app [--sourceMode true] --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
 ----
 +
-Wildcard characters (*) within tick marks must be preceded by `[x-]`, for example"
+To test this quickstart using the `test-files/src_example/` folder provided in the root directory of this quickstart, follow these steps.
+
+. Open a command prompt and navigate to the `QUICKSTART_HOME/rules-java/` directory.
+. Type the following command to test the rule.
 +
-[source,java,options="nowrap"]
 ----
-[x-]`org.apache.commons.{*}`
+WINDUP_HOME/bin/windup -sourceMode true --input QUICKSTART_HOME/test-files/src_example/ --output QUICKSTART_HOME/windup-reports/ejbbeanutils-rulejava-report --packages org.windup
 ----
-This is described in further detail here: https://github.com/asciidoctor/asciidoctor/issues/1045 
++
+. You should see the following result:
++
+----
+***SUCCESS*** Windup report created: USER_HOME/windup-reports/ejbbeanutils-java/index.html
+              Access it at this URL: file:///USER_HOME/windup-reports/ejbbeanutils-java/index.html
+----
+. For more information about how to run Windup, see: http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html#Execute-Windup[Execute Windup].
+
+[[review-the-quickstart-report]]
+== Review the Quickstart Report
+
+. Open the `USER_HOME/windup-reports/ejbbeanutils-java/index.html` file in a browser.
++
+You are presented with the following Overview page containing the application profiles.
++
+image:../images/windup-report-index-page.png[Overview page] +
+. Click on the `src_example` link.
++
+This opens an detail page showing a total of 9 story points and the list of the relevant files along with the warning messages, links to
+obtain more information, and the estimated story points for each item.
++
+_src/resources/sample-ejb-jar.xml_ shows 0 story points
++
+_org.windup.examples.ejb.BeanUtilsAsyncUsingRemote_ show 9 story points
++
+----
+9 points for References annotation 'org.jboss.seam.annotations.async.Asynchronous'
+----
++
+image:../images/windup-report-overview-page.png[Overview page] +
+. Click on the file links to drill down and find more information.
++
+The *Information* section reports on the matching conditions and provides a link to more information.
++
+This is followed by the source code matching the condition with a detailed message desription.
++
+image:../images/windup-report-detail-page.png[Detail page]
+
+[[remove-the-quickstart-rule-from-windup]]
+== Remove the Quickstart Rule from Windup
+
+Remove the rule from Windup using the `addon-remove` command.
+
+. Start Windup as described above.
+. Type the following command at the Windup prompt:
++
+----
+[windup-distribution-2.3.0.Final]$ addon-remove  
+----
+. Windup responds with a list of installed add-ons.
++
+----
+[0] - org.jboss.forge.furnace.container:cdi,2.12.1.Final
+[1] - org.jboss.windup.quickstarts:ejb-beanutils-async,2.3.0.Final
++
+Installed addons (The installed addons in mutable addon repositories that may be removed): [0-1] 
+----
+. Choose the number of this rule add-on, in this case, type `1` and hit
+enter. Then leave it blank and hit enter to finish. You should see:
++
+----
+***SUCCESS*** Removed addons: org.jboss.windup.quickstarts:ejb-beanutils-async,2.3.0.Final
+----
+. Type `exit` to leave Windup.
+
+[[run-the-arquillian-tests]]
+== Run the Arquillian Tests
+
+This quickstart provides Arquillian tests.
+
+. Open a command prompt and navigate to the root directory of this
+quickstart.
+. Type the following command to run the test goal:
++
+----
+mvn clean test
+----
+. You should see the following results.
++
+----
+Results :
+
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+----
