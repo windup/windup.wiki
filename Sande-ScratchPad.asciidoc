@@ -82,7 +82,7 @@ To find these values, open the  QUICKSTART_HOME/rules-java/pom.xml file. These v
 
 Follow these steps to add the rule to Windup.
 
-. Open a command prompt and navigate to the `QUICKSTART_HOME/rules-java/` directory.
+. Open a command prompt and navigate to the `WINDUP_HOME` directory.
 . Type the following command.
 +
 ----
@@ -125,7 +125,7 @@ WINDUP_HOME/bin/windup -sourceMode true --input QUICKSTART_HOME/test-files/src_e
 [[review-the-quickstart-report]]
 == Review the Quickstart Report
 
-. Open the `USER_HOME/windup-reports/ejbbeanutils-java/index.html` file in a browser.
+. Open the `QUICKSTART_HOME/windup-reports/ejbbeanutils-java/index.html` file in a browser.
 +
 You are presented with the following Overview page containing the application profiles.
 +
@@ -155,24 +155,23 @@ image:../images/windup-report-detail-page.png[Detail page]
 [[remove-the-quickstart-rule-from-windup]]
 == Remove the Quickstart Rule from Windup
 
-Remove the rule from Windup using the `addon-remove` command.
+You remove the rule from Windup using its Maven GAV (groupId, artifactId, and version).
+ 
+The command takes the following form:
+----
+WINDUP_HOME/bin/windup --remove GROUP_ID:ARTIFACT_ID[,VERSION]
+----
 
-. Start Windup as described above.
-. Type the following command at the Windup prompt:
+Follow these steps to remove the rule to Windup.
+
+. Open a command prompt and navigate to the `WINDUP_HOME` directory.
+. Type the following command.
 +
 ----
-[windup-distribution-2.3.0.Final]$ addon-remove  
+WINDUP_HOME/bin/windup --remove org.jboss.windup.quickstarts:windup-ejb-beanutils-async-rules-java,2.3.0-SNAPSHOT
 ----
-. Windup responds with a list of installed add-ons.
-+
-----
-[0] - org.jboss.forge.furnace.container:cdi,2.12.1.Final
-[1] - org.jboss.windup.quickstarts:ejb-beanutils-async,2.3.0.Final
-+
-Installed addons (The installed addons in mutable addon repositories that may be removed): [0-1] 
-----
-. Choose the number of this rule add-on, in this case, type `1` and hit
-enter. Then leave it blank and hit enter to finish. You should see:
+
+. You should see the following response.
 +
 ----
 ***SUCCESS*** Removed addons: org.jboss.windup.quickstarts:ejb-beanutils-async,2.3.0.Final
@@ -184,9 +183,8 @@ enter. Then leave it blank and hit enter to finish. You should see:
 
 This quickstart provides Arquillian tests.
 
-. Open a command prompt and navigate to the root directory of this
-quickstart.
-. Type the following command to run the test goal:
+. Open a command prompt and navigate to the `QUICKSTART_HOME/rules-java/` directory.
+. Type the following command to run the test goal.
 +
 ----
 mvn clean test
