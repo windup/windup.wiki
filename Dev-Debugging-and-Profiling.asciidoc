@@ -10,7 +10,7 @@ Frequently the first step in debugging is to produce more verbose logs. Windup u
 
 Alternatively, you can create a logging.properties file and `export WINDUP_OPTS="-Djava.util.logging.config.file=/path/to/logging.properties"` before running windup. 
 
-On windows, the command would be `set WINDUP_OPTS="-Djava.util.logging.config.file=c:\path\to\logging.properties"`
+On Windows, the command would be `set WINDUP_OPTS="-Djava.util.logging.config.file=c:\path\to\logging.properties"`
 
 ==== Debug the {ProductName} Distribution Runtime
 
