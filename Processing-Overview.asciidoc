@@ -6,11 +6,11 @@
 
 {ProductName} is a rule-based migration tool that allows you to write customized rules to analyze the APIs, technologies, and architectures used by the applications you plan to migrate. The {ProductShortName} tool also executes its own core rules through all phases of the migration process. 
 
-The following is a high level conceptual overview of what happens within {ProductShortName} when you execute the tool against your application or archive.
+The following is a high level conceptual overview of what happens within {ProductShortName} when you execute the tool against an application or archive.
 
-==== Run {ProductShortName} Against Your Application
+==== Run {ProductShortName} Against An Application
 
-Wnen you run the `WINDUP_HOME/bin/windup` command against your application, {ProductShortName} executes its own core rules to process the following types of application input artifacts:
+Wnen you run the `WINDUP_HOME/bin/windup` command against an application, {ProductShortName} executes its own core rules to process the following types of application input artifacts:
 
 * Archive files such as EARs, WARs, JARs
 * Java classes
