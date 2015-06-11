@@ -227,10 +227,10 @@ public Configuration getConfiguration(GraphContext context)
 {
     return ConfigurationBuilder.begin()
         .addRule()
-        .when(JavaClass.references("weblogic.servlet.annotation.WLServlet").at(TypeReferenceLocation.ANNOTATION)
+        .when(JavaClass.references("com.example.proprietary.servlet.annotation.ProprietaryServlet").at(TypeReferenceLocation.ANNOTATION)
         )
         .perform(
-            Classification.as("WebLogic @WLServlet")
+            Classification.as("Proprietary @ProprietaryServlet")
                .with(Link.to("Java EE 6 @WebServlet", "https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/index.html"))
                .withEffort(0)
                .and(Hint.withText("Migrate to Java EE 6 @WebServlet.").withEffort(8))
@@ -297,7 +297,7 @@ The Maven groupId, artifactId, and version are the values you provided when you 
 
 [source,xml]
 ----
-<groupId>org.example.rules</groupId>
+<groupId>com.example.rules</groupId>
 <artifactId>my-custom-rule-provider</artifactId>
 <version>1.0.0-SNAPSHOT</version>
 ----
