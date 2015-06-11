@@ -8,22 +8,11 @@
 
 ==== Logging
 
-Logging is currently broken and will not be fixed any time soon. 
+Windup users JDK logging, to configure, create a logging.properties file and make sure to `export WINDUP_OPTS="-Djava.util.logging.config.file=/path/to/logging.properties"` before running windup. 
 
-See link:Known-Issues[Known Issues] and https://issues.jboss.org/browse/WINDUP-73[WINDUP-73] for the current status.
+On windows, `set WINDUP_OPTS="-Djava.util.logging.config.file=/path/to/logging.properties"`
 
-==== Debugging Exceptions
-
-Exceptions in Surefire reports are broken due to the way Forge wraps
-exceptions and the way Surefire handles them. You need to
-debug or rewrap exceptions using `TestUtil.rewrap(ex)`. 
-
-See link:Known-Issues[Known Issues] and https://issues.jboss.org/browse/WINDUP-197[WINDUP-197] for the current status..
-
-==== Classloading Problems
-
-Configuring dependencies in a Forge-based project can be a little tricky.
-// See link:Dev-Dependencies[Dependencies] for some hints.
+==== Class loading Problems
 
 -----
 Caused by: java.lang.IllegalArgumentException: Type value for model 'org.jboss.windup.rules.files.model.FileReferenceModel' is already registered with model org.jboss.windup.rules.files.model.FileReferenceModel
