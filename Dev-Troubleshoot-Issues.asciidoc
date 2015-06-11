@@ -8,9 +8,11 @@
 
 ==== Logging
 
-Windup users JDK logging, to configure, create a logging.properties file and make sure to `export WINDUP_OPTS="-Djava.util.logging.config.file=/path/to/logging.properties"` before running windup. 
+Windup uses JDK logging, to configure, edit `$WINDUP_HOME/logging.properties`. 
 
-On windows, `set WINDUP_OPTS="-Djava.util.logging.config.file=/path/to/logging.properties"`
+Alternatively, you can create a logging.properties file and `export WINDUP_OPTS="-Djava.util.logging.config.file=/path/to/logging.properties"` before running windup. 
+
+On windows, the command would be `set WINDUP_OPTS="-Djava.util.logging.config.file=c:\path\to\logging.properties"`
 
 ==== Class loading Problems
 
