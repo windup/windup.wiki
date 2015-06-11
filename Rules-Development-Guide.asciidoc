@@ -20,7 +20,7 @@ If you would like to contribute to the {ProductName} source code base or provide
 
 ==== Get Started
 
-* link:Rules-Create-Your-First-Rule[Write Your First Rule]
+* link:Rules-Create-Your-First-Rule[Create Your First Rule]
 
 ==== Create and Test XML Rules
 
@@ -31,7 +31,6 @@ If you would like to contribute to the {ProductName} source code base or provide
 * link:Rules-XML-Rule-Perform-Action-Syntax[XML Rule - Perform Action Syntax]
 * link:Rules-Validate-Rulesets-Against-the-Schema[Validate Rulesets Against the Schema]
 * link:Rules-Test-a-Basic-XML-Rule[Test an XML Rule in {ProductName}]
-
 
 ==== Additional Resources
 
