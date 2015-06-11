@@ -20,10 +20,6 @@ Wnen you run the `WINDUP_HOME/bin/windup` command against your application, {Pro
 
 {ProductShortName} extracts files from archives, decompiles classes, and analyzes the application code. In this phase, it builds a data model and stores component data and relationships in a graph database, which can then be queried and updated as needed by the migration rules and for reporting purposes.
 
-For more information about the phases of rule execution, see link:Rule-Phases[Rule Phases].
-
-For more information about the graph database components, see link:Architectural-Components[{ProductShortName} Architectural Components].
-
 ==== Application Migration
 
 The next step in the process is the execution of the migration rules. In this phase, the rules typically do not execute against the application input files. Instead, they execute against the graph database model. {ProductShortName} rules are independent and decoupled and they communicate with each other using the graph database model. Rules query the graph database to obtain information needed to test the rule condition. They also update the data model with information based on the result of the rule execution. This allows rules to easily interact with other rules and enables the creation of very complex rules.
