@@ -58,10 +58,9 @@ TODO: provide a topic: "Dev-Create-Your-First-Java-based-Rule-Add-on"
 
 See the {ProductName} Rules Development Guide for instructions to create XML-based rules.
 
-==== Debugging and Troubleshooting
+==== Debugging, Profiling, and Logging
 
-* link:Dev-Debugging-and-Profiling[Debugging and Profiling]
-* link:Dev-Troubleshooting[Troubleshooting]
+* link:Dev-Debugging-and-Profiling[Debugging, Profiling, and Logging]
 
 ==== Developer Contributing Information
 
