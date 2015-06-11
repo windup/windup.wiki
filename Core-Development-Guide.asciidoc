@@ -26,7 +26,7 @@ Now that you've seen {ProductShortName} in action, prepare your development envi
 * link:Install-and-Configure-Maven[Install and Configure Maven]
 * link:Dev-Get-the-Source-Code[Get the {ProductShortName} Source Code]
 * link:Dev-Build-from-Source[Build {ProductShortName} from Source]
-* link:Dev-Execute-Built-from-Source[Execute {ProductShortName} Built from Source]
+// I don't think this is needed: * link:Dev-Execute-Built-from-Source[Execute {ProductShortName} Built from Source]
 
 ==== Get Started
 
@@ -50,13 +50,11 @@ TODO: provide a topic: "Dev-Create-Your-First-Java-based-Rule-Add-on"
 
 ==== Create and Test Java Rule Add-ons
 
+This guide focuses on how to create Java-based rule add-ons. For instructions on how to create XML-based rules, see the _{ProductName} Rules Development Guide_.
+
 * link:Rules-Java-based-Rule-Structure[Java-based Rule Structure]
 * link:Rules-Basic-Rule-Execution-Flow-Patterns[Basic Rule Execution Flow Patterns]
 * link:Rules-Create-a-Basic-Java-based-Rule-Add-on[Create a Basic Java-based Rule Add-on]
-
-==== Create and Test XML Rules
-
-See the {ProductName} Rules Development Guide for instructions to create XML-based rules.
 
 ==== Debugging, Profiling, and Logging
 
@@ -68,13 +66,15 @@ See the {ProductName} Rules Development Guide for instructions to create XML-bas
 * link:Dev-Submit-Code-Updates-to-the-Project[Submit Code Updates to the {ProductShortName} Project]
 
 
-==== Additional Resources
+// Lincoln: I'm not sure we need the following section.
 
-* link:Review-the-Quickstarts[Review the {ProductShortName} Quickstarts]
-* link:Get-Involved[Get Involved] - We need your feedback!
-* link:Important Links[Important Links]
-* link:Known-Issues[Known Issues] 
-* link:Report-Issues[Report Issues with {ProductShortName}]
+// ==== Additional Resources
+
+// * link:Review-the-Quickstarts[Review the {ProductShortName} Quickstarts]
+// * link:Get-Involved[Get Involved] - We need your feedback!
+// * link:Rules-Important-Links[Important Links]
+// * link:Known-Issues[Known Issues] 
+// * link:Report-Issues[Report Issues with {ProductShortName}]
 
 ==== Appendix
 
