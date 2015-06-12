@@ -43,7 +43,7 @@ Description: Rule that finds a proprietary annotation and provides recommendatio
 
 . In JBoss Developer Studio, open the project `pom.xml` file and click on the `pom.xml` tab view.
 . The XML below contains the properties, dependencies, and plug-ins needed to build a Java-based rule add-on. Copy it into the `pom.xml` file after the `<description>` and before the final closing `</project>' element.
-
++
 [source,xml,options="nowrap"]
 ----
 <properties>
@@ -191,7 +191,17 @@ Description: Rule that finds a proprietary annotation and provides recommendatio
 
 ==== Create the Rule Provider
 
-In JBoss Developer Studio, select the `src/main/java` directory, right-click, and choose `New` --> `class`
+. In JBoss Developer Studio, select the `src/main/java` directory, right-click, and choose `New` --> `Class`.
+. In the `New Java Class` dialog, enter the following values, and then click `Finish`.
+
+[options="nowrap"]
+----
+Package: com.proprietary.example
+Name: ProprietaryServletAnnotationRuleProvider
+Superclass: org.jboss.windup.config.AbstractRuleProvider
+----
+
+
 
 ==== Create the Directory Structure for the Rule
 
