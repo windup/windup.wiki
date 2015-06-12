@@ -28,7 +28,7 @@ In this example, you write a rule to discover instances where an application Jav
 . Choose `File` --> `New` --> `Maven Project`.
 . Check `Create a simple project (skip archetype selection) and leave `Use the default Workspace location` checked, then click `Next`.
 . In the `New Maven Project` dialog, enter the following values:
-
++
 [options="nowrap"]
 ----
 Group Id: org.jboss.windup.rules.examples
@@ -186,21 +186,46 @@ Description: Rule that finds a proprietary annotation and provides recommendatio
         </plugin>
     </plugins>
 </build>
-
 ----
 
-==== Create the Rule Provider
+==== Create the Rule Provider Class
 
 . In JBoss Developer Studio, select the `src/main/java` directory, right-click, and choose `New` --> `Class`.
-. In the `New Java Class` dialog, enter the following values, and then click `Finish`.
 
+. In the `New Java Class` dialog, enter the following values, and then click `Finish`.
++
 [options="nowrap"]
 ----
 Package: com.proprietary.example
 Name: ProprietaryServletAnnotationRuleProvider
 Superclass: org.jboss.windup.config.AbstractRuleProvider
 ----
++
+This generates the following contents in the ProprietaryServletAnnotationRuleProvider.java file.
++
+[source,java,options="nowrap"]
+----
+package com.proprietary.example;
 
+import org.jboss.windup.config.AbstractRuleProvider;
+import org.jboss.windup.graph.GraphContext;
+import org.ocpsoft.rewrite.config.Configuration;
+
+public class ProprietaryServletAnnotationRuleProvider extends AbstractRuleProvider {
+
+    public Configuration getConfiguration(GraphContext arg0) {
+        // TODO Auto-generated method stub
+        return null;
+    }
+
+}
+
+. Add the following rule metadata annotation after the imports and before the class declaration.
++
+[source,java,options="nowrap"]
+----
+@RuleMetadata(tags = "Java",after = {})
+----
 
 
 ==== Create the Directory Structure for the Rule
