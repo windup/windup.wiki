@@ -198,7 +198,7 @@ Name: ProprietaryServletAnnotationRuleProvider
 Superclass: org.jboss.windup.config.AbstractRuleProvider
 ----
 +
-This generates the following contents in the ProprietaryServletAnnotationRuleProvider.java file.
+This generates the following contents in the `ProprietaryServletAnnotationRuleProvider.java` file.
 +
 [source,java,options="nowrap"]
 ----
@@ -225,139 +225,60 @@ public class ProprietaryServletAnnotationRuleProvider extends AbstractRuleProvid
 @RuleMetadata(tags = "Java",after = {})
 ----
 +
-Click on `x` to the left of the newly added line of code and choose "Import 'RuleMetaData'(org.jboss.windup.config.metadata.RuleMetadata)" to resolve the import error.
+Click on `x` to the left of the newly added line of code and choose "Import 'RuleMetaData'(org.jboss.windup.config.metadata.RuleMetadata)" to resolve the import error. Or if you prefer, manually add the import of `org.jboss.windup.config.metadata.RuleMetadata`.
 
+. Replace the `return null;` within the getConfiguration() method with the following Java code.
++
+[source,java,options="nowrap"]
+----
+return ConfigurationBuilder.begin()
+    .addRule()
+    .when(
+        JavaClass.references("com.example.proprietary.servlet.annotation.ProprietaryServlet").at(TypeReferenceLocation.ANNOTATION)
+    )
+    .perform(
+        Classification.as("Proprietary @ProprietaryServlet")
+           .with(Link.to("Java EE 6 @WebServlet", "http://docs.oracle.com/javaee/6/api/javax/servlet/annotation/package-summary.html"))
+           .withEffort(0)
+           .and(Hint.withText("Replace the proprietary @ProprietaryServlet annotation with the Java EE 6 standard @WebServlet annotation.").withEffort(1))
+    );
+----
+. Add the following imports to resolve the reference errors.
++
+[source,java,options="nowrap"]
+----
+import org.jboss.windup.ast.java.data.TypeReferenceLocation;
+import org.jboss.windup.reporting.config.classification.Classification;
+import org.jboss.windup.reporting.config.Hint;
+import org.jboss.windup.reporting.config.Link;
+import org.jboss.windup.rules.apps.java.condition.JavaClass;
+import org.ocpsoft.rewrite.config.ConfigurationBuilder;
+----
+ 
+==== Create Data to Test the Rule
 
-==== Create the Directory Structure for the Rule
-
-. Create a directory structure to contain your first rule and the data file to use for testing. 
+.In JBoss Developer Studio, select the `src/test/resources` directory, right-click, and choose `New` --> `Class`.
+. In the `New Java Class` dialog, enter the following values, and then click `Finish`.
 +
 [options="nowrap"]
 ----
-$ mkdir -p migration-rules/rules
-$ mkdir -p migration-rules/data
+Package: com.proprietary.example
+Name: MyProprietaryAnnotatonClass
+Superclass: javax.servlet.http.HttpServlet
 ----
-
-. This directory structure will also be used to hold the generated {ProductShortName} reports.
-
-
-==== Create the Rule
-
-. Use your favorite editor or IDE to create an XML file in the `~/migration-rules/rules/` subdirectory named `JBoss5-web-class-loading.windup.xml`. Copy in the following content.
 +
-[source,xml,options="nowrap"]
-----
-<?xml version="1.0"?>
-<ruleset id="UNIQUE_RULESET_ID"
-    xmlns="http://windup.jboss.org/schema/jboss-ruleset" 
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xsi:schemaLocation="http://windup.jboss.org/schema/jboss-ruleset http://windup.jboss.org/schema/jboss-ruleset/windup-jboss-ruleset.xsd">
-    <metadata>
-        <description>
-            <!-- Ruleset Description -->
-        </description>
-        <sourceTechnology id="SOURCE_ID" versionRange="VERSION-RANGE"/>
-        <targetTechnology id="TARGET_ID" versionRange="VERSION-RANGE"/>
-        <tag>Reviewed-2015-05-01</tag>
-    </metadata>
-    <rules>
-        <rule id="UNIQUE_RULE_ID">
-            <when>
-                <!-- Test for a condition here -->
-            </when>
-            <perform>
-                <!-- Perform an action -->
-            </perform>
-        </rule>
-     </rules>
-</ruleset>
-----
-NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XML-based rules, so be sure to use this naming convention, otherwise the rule will not be evaluated!
-
-. Add the unique identifier for the ruleset and rule.
-* Replace the UNIQUE_RULESET_ID with the file name: "JBoss5-web-class-loading"
-* Replace the UNIQUE_RULE_ID with the ruleset ID appended with '_001': "JBoss5-web-class-loading_001"
-. Complete the `when` condition. 
-* Because this rule finds `jboss-web.xml` files containing the `class-loading` element, we use `xmlfile` to evaluate the files. 
-* To match on the `class-loading` element that is a child of `jboss-web`, use the xpath expression "jboss-web/class-loading".
+This generates the following contents in the `MyProprietaryAnnotationClass.java` file.
 +
-[source,xml,options="nowrap"]
+[source,java,options="nowrap"]
 ----
-<when>
-    <xmlfile matches="jboss-web/class-loading" />
-</when>
-----
-. Complete the `perform` action for this rule. 
-* Provide an informative message.
-* Provide a link to documentation that describes the migration details. 
-* Assign a level of effort of "1" to this task.
-+
-[source,xml,options="nowrap"]
-----
-<perform>
-    <iteration>
-        <classification classification="JBoss Web Application Descriptor" effort="0"/>
-        <hint message="The class-loading element is no longer valid in the jboss-web.xml file." effort="1">
-            <link href="https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6" description="Create or Modify Files That Control Class Loading in JBoss EAP 6"/>
-        </hint>
-    </iteration>
-</perform>
-----
-. The rule is now complete and should look like the following example.
-+
-[source,xml,options="nowrap"]
-----
-<?xml version="1.0"?>
-<ruleset id="JBoss5-web-class-loading"
-    xmlns="http://windup.jboss.org/schema/jboss-ruleset" 
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xsi:schemaLocation="http://windup.jboss.org/schema/jboss-ruleset http://windup.jboss.org/schema/jboss-ruleset/windup-jboss-ruleset.xsd">
-    <metadata>
-        <description>
-            This ruleset looks for the class-loading element in a jboss-web.xml file, which is no longer valid in JBoss EAP 6
-        </description>
-        <sourceTechnology id="eap" versionRange="(4,5)"/>
-        <targetTechnology id="eap" versionRange="[6,)"/>
-    </metadata>
-    <rules>
-        <rule id="JBoss5-web-class-loading_1000">
-            <when>
-                <xmlfile matches="jboss-web/class-loading" />
-            </when>
-            <perform>
-                <iteration>
-                    <classification classification="JBoss Web Application Descriptor" effort="0"/>
-                    <hint message="The class-loading element is no longer valid in the jboss-web.xml file." effort="1">
-                        <link href="https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6" description="Create or Modify Files That Control Class Loading in JBoss EAP 6"/>
-                    </hint>
-                </iteration>
-            </perform>
-        </rule>
-     </rules>
-</ruleset>
-----
+package com.proprietary.example;
 
-==== Create Data to Test the Rule
+import javax.servlet.http.HttpServlet;
 
-. Start JBoss Developer Studio.
+public class MyProprietaryAnnotationClass extends HttpServlet {
 
-. Use your favorite editor or IDE to create a `jboss-web.xml` file in the `~/migration-rules/data/` subdirectory. 
-. Copy in the following content.
-+
-[source,xml,options="nowrap"]
+}
 ----
-<!DOCTYPE jboss-web PUBLIC "-//JBoss//DTD Web Application 4.2//EN" "http://www.jboss.org/j2ee/dtd/jboss-web_4_2.dtd">
-<jboss-web>
-    <class-loading java2ClassLoadingCompliance="false">
-        <loader-repository>
-            seam.jboss.org:loader=@projectName@
-            <loader-repository-config>java2ParentDelegation=false</loader-repository-config>
-        </loader-repository>
-    </class-loading>
-</jboss-web>
-----
-
-
 
 
 ==== Install the Rule
