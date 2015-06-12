@@ -7,9 +7,6 @@
 [[Dev-Create-Your-First-Java-based-Rule-Add-on]]
 === Create Your First Java-based Rule Add-on
 
-:toc:
-:toclevels: 3
-
 ==== Overview 
 
 This topic guides you through the process of creating and testing your first java based rule-addon using Red Hat JBoss Developer Studio.
@@ -219,6 +216,7 @@ public class ProprietaryServletAnnotationRuleProvider extends AbstractRuleProvid
     }
 
 }
+----
 
 . Add the following rule metadata annotation after the imports and before the class declaration.
 +
@@ -226,6 +224,8 @@ public class ProprietaryServletAnnotationRuleProvider extends AbstractRuleProvid
 ----
 @RuleMetadata(tags = "Java",after = {})
 ----
++
+Click on `x` to the left of the newly added line of code and choose "Import 'RuleMetaData'(org.jboss.windup.config.metadata.RuleMetadata)" to resolve the import error.
 
 
 ==== Create the Directory Structure for the Rule
