@@ -308,9 +308,45 @@ public class MyProprietaryAnnotationClass extends HttpServlet {
 ==== Compile and Install the Rule in the Local Maven Repository
 
 . In JBoss Developer Studio, select the `proprietary-annotation-example` project, right-click, and choose `Run As` --> `Maven install`.
+. You should see the following result, meaning the rule was successfully installed in your local Maven repository.
++
+[options="nowrap"]
+----
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+----
+
+==== Add the Rule to {ProductShortName}
+
+{ProductShortName} uses the Maven GAV (groupId, artifactId, and version) that is specified in the project POM file to locate the installed rule in the local Maven repository. The command to add the rule to {ProductShortName} uses the following syntax.
+
+[options="nowrap"]
+----
+WINDUP_HOME/bin/windup --install GROUP_ID:ARTIFACT_ID[,VERSION]
+----
+
+. Open a command prompt and navigate to the `WINDUP_HOME` directory.
+. Type the following command.
++
+----
+WINDUP_HOME/bin/windup --install org.jboss.windup.rules.examples:proprietary-annotation-example,1.0.0-SNAPSHOT
+----
+
+. At the following prompt, choose `Y`.
++
+----
+Confirm installation [Y/n]? Y
+----
+
+. You should see the following result.
++
+----
+Installation completed successfully.
+----
+. Type `exit` to exit the Windup console.
 
 
-==== Install the Rule
 
 A {ProductShortName} rule is installed simply by copying the rule to the appropriate folder. 
 
