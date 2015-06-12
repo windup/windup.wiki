@@ -166,20 +166,23 @@ Description: Rule that finds a proprietary annotation and provides recommendatio
 </dependencies>
 
 <build>
-    <resources>
-        <resource>
-            <filtering>false</filtering>
-            <directory>rules</directory>
-        </resource>
-    </resources>
-
     <plugins>
+        <!-- This plugin makes this artifact a Forge addon. -->
         <plugin>
-            <groupId>org.apache.maven.plugins</groupId>
-           	<artifactId>maven-surefire-plugin</artifactId>
-            <configuration>
-                <argLine>-Xms512m -Xmx2048m -XX:MaxPermSize=768m -XX:ReservedCodeCacheSize=128m</argLine>
-           	</configuration>
+            <artifactId>maven-jar-plugin</artifactId>
+            <version>2.5</version>
+            <executions>
+                <execution>
+                    <id>create-forge-addon</id>
+                    <phase>package</phase>
+                    <goals>
+                        <goal>jar</goal>
+                    </goals>
+                    <configuration>
+                        <classifier>forge-addon</classifier>
+                    </configuration>
+                </execution>
+            </executions>
         </plugin>
     </plugins>
 </build>
@@ -347,26 +350,11 @@ Installation completed successfully.
 . Type `exit` to exit the Windup console.
 
 
-
-A {ProductShortName} rule is installed simply by copying the rule to the appropriate folder. 
-
-Copy the `JBoss5-web-class-loading.windup.xml` file to your `${user.home}/.windup/rules/` directory.
-[options="nowrap"]
-----
-For Linux or Mac: ~/.windup/rules/
-For Windows: "\Documents and Settings\USER_NAME\.windup\rules\" or "\Users\USER_NAME\.windup\rules\"
-----
-
-==== Validate the Rule Against the Schema
-
-To validate your XML rule using the {ProductShortName} rule schema, see link:Rules-Validate-Rulesets-Against-the-Schema[Validate Rulesets Against the Schema].
-
-
 ==== Test the Rule
 
 . Open a terminal and navigate to the {ProductHomeVar} directory.
 
-. Type the following command to test the rule in batch mode, passing the test file as an input argument and a directory for the output report.
+. Type the following command to test the rule, passing the test file as an input argument and a directory for the output report.
 +
 [options="nowrap"]
 ----
