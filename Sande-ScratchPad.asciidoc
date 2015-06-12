@@ -23,24 +23,11 @@ As you create your first rule, refer to the http://windup.github.io/windup/docs/
 
 ==== Rule Example Description
 
-TODO: Replace text from here on down!!!
-
 In this example, you write a rule to discover instances where an application uses proprietary servlet annotations. The rule defines a `jboss-web.xml` file containing a `<class-loading>` element and provide a link to the documentation that describes how to migrate the code. 
-
-==== Create the Directory Structure for the Rule
-
-. Create a directory structure to contain your first rule and the data file to use for testing. 
-+
-[options="nowrap"]
-----
-$ mkdir -p migration-rules/rules
-$ mkdir -p migration-rules/data
-----
-
-. This directory structure will also be used to hold the generated {ProductShortName} reports.
 
 ==== Create Data to Test the Rule
 
+. Start JBoss Developer Studio.
 . Use your favorite editor or IDE to create a `jboss-web.xml` file in the `~/migration-rules/data/` subdirectory. 
 . Copy in the following content.
 +
@@ -56,6 +43,41 @@ $ mkdir -p migration-rules/data
     </class-loading>
 </jboss-web>
 ----
+
+
+
+
+==== Create the Maven Project
+
+. Choose `File` --> `New` --> `Maven Project`.
+. Check `Create a simple project (skip archetype selection) and leave `Use the default Workspace location` checked, then click `Next`.
+. In the `New Maven Project` dialog, enter the following values:
+
+[options="nowrap"]
+----
+Group Id: org.jboss.windup.rules.examples
+Artifact Id: proprietary-annotation-example
+Version: 1.0.0-SNAPSHOT
+Packaging: jar
+Name: Proprietary Annotation Example
+Description: Rule that finds a proprietary annotation and provides recommendations
+----
+
+==== Create the Rule Provider
+
+
+==== Create the Directory Structure for the Rule
+
+. Create a directory structure to contain your first rule and the data file to use for testing. 
++
+[options="nowrap"]
+----
+$ mkdir -p migration-rules/rules
+$ mkdir -p migration-rules/data
+----
+
+. This directory structure will also be used to hold the generated {ProductShortName} reports.
+
 
 ==== Create the Rule
 
