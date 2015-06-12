@@ -238,9 +238,19 @@ return ConfigurationBuilder.begin()
     )
     .perform(
         Classification.as("Proprietary @ProprietaryServlet")
-           .with(Link.to("Java EE 6 @WebServlet", "http://docs.oracle.com/javaee/6/api/javax/servlet/annotation/package-summary.html"))
-           .withEffort(0)
-           .and(Hint.withText("Replace the proprietary @ProprietaryServlet annotation with the Java EE 6 standard @WebServlet annotation.").withEffort(1))
+            .with(Link.to("Java EE 6 @WebServlet", "http://docs.oracle.com/javaee/6/api/javax/servlet/annotation/package-summary.html"))
+            .withEffort(0)
+            .and(Hint.withText("Replace the proprietary @ProprietaryServlet annotation with the Java EE 6 standard @WebServlet annotation.").withEffort(1)))
+    .addRule()
+    .when(
+        JavaClass.references("com.example.proprietary.servlet.annotation.ProprietaryInitParam").at(TypeReferenceLocation.ANNOTATION)
+    )
+    .perform(
+        Classification.as("Proprietary @ProprietaryInitParam")
+            .with(Link.to("Java EE 6 @WebInitParam", "http://docs.oracle.com/javaee/6/api/javax/servlet/annotation/package-summary.html"))
+            .withEffort(0)
+            .and(Hint.withText("Replace the proprietary @ProprietaryInitParam annotation with the Java EE 6 standard @WebInitParam annotation.").withEffort(2))
+
     );
 ----
 . Add the following imports to resolve the reference errors.
@@ -279,7 +289,22 @@ public class MyProprietaryAnnotationClass extends HttpServlet {
 
 }
 ----
+. Add the proprietary annotations to the test class data.
++
 
+[source,java,options="nowrap"]
+----
+@ProprietaryServlet (
+​    name = "catalog",
+​    runAs = "SuperEditor"
+​    initParams = { 
+​        @ProprietaryInitParam (name="catalog", value="spring"),
+​        @ProprietaryInitParam (name="language", value="English")
+​     },
+​     mapping = {"/catalog/*"}
+​)
+
+----
 
 ==== Install the Rule
 
