@@ -7,6 +7,9 @@
 [[Dev-Create-Your-First-Java-based-Rule-Add-on]]
 === Create Your First Java-based Rule Add-on
 
+:toc:
+:toclevels: 3
+
 ==== Overview 
 
 This topic guides you through the process of creating and testing your first java based rule-addon using Red Hat JBoss Developer Studio.
@@ -19,29 +22,6 @@ Java-based rule construction is covered in more detail here: link:Rules-Create-a
 ==== Rule Example Description
 
 In this example, you write a rule to discover instances where an application Java file uses proprietary servlet annotations. You also provide a data file and test to validate the rule.
-
-==== Create Data to Test the Rule
-
-. Start JBoss Developer Studio.
-
-. Use your favorite editor or IDE to create a `jboss-web.xml` file in the `~/migration-rules/data/` subdirectory. 
-. Copy in the following content.
-+
-[source,xml,options="nowrap"]
-----
-<!DOCTYPE jboss-web PUBLIC "-//JBoss//DTD Web Application 4.2//EN" "http://www.jboss.org/j2ee/dtd/jboss-web_4_2.dtd">
-<jboss-web>
-    <class-loading java2ClassLoadingCompliance="false">
-        <loader-repository>
-            seam.jboss.org:loader=@projectName@
-            <loader-repository-config>java2ParentDelegation=false</loader-repository-config>
-        </loader-repository>
-    </class-loading>
-</jboss-web>
-----
-
-
-
 
 ==== Create the Maven Project
 
@@ -196,57 +176,6 @@ Description: Rule that finds a proprietary annotation and provides recommendatio
     </resources>
 
     <plugins>
-        <!-- Validate the XML rules against XSD from the windup-config-xml addon. -->
-        <plugin>
-            <groupId>org.apache.maven.plugins</groupId>
-            <artifactId>maven-dependency-plugin</artifactId>
-            <executions>
-                <execution>
-                    <id>Copy current ruleset schema from Windup core.</id>
-                    <goals>
-                        <goal>unpack</goal>
-                    </goals>
-                    <configuration>
-                        <artifactItems>
-                            <artifactItem>
-                                <groupId>org.jboss.windup.config</groupId>
-                                <artifactId>windup-config-xml</artifactId>
-                                <version>${project.version}</version>
-                                <type>jar</type>
-                                <classifier>forge-addon</classifier>
-                                <includes>schema/*.xsd</includes>
-                                <outputDirectory>${project.build.directory}/xsd</outputDirectory>
-                            </artifactItem>
-                        </artifactItems>
-                    </configuration>
-                </execution>
-            </executions>
-        </plugin>
-        <plugin>
-            <groupId>org.codehaus.mojo</groupId>
-            <artifactId>xml-maven-plugin</artifactId>
-            <version>1.0</version>
-            <executions>
-                <execution>
-                    <goals>
-                        <goal>validate</goal>
-                    </goals>
-                    <phase>process-test-resources</phase>
-                </execution>
-            </executions>
-            <configuration>
-                <validationSets>
-                    <validationSet>
-                        <includes>
-                            <include>**/*.windup.xml</include>
-                        </includes>
-                        <dir>rules-reviewed</dir>
-                        <systemId>${project.build.directory}/xsd/schema/windup-jboss-ruleset.xsd</systemId>
-                    </validationSet>
-                </validationSets>
-            </configuration>
-        </plugin>
-
         <plugin>
             <groupId>org.apache.maven.plugins</groupId>
            	<artifactId>maven-surefire-plugin</artifactId>
@@ -261,6 +190,7 @@ Description: Rule that finds a proprietary annotation and provides recommendatio
 
 ==== Create the Rule Provider
 
+In JBoss Developer Studio, select the `src/main/java` directory, right-click, and choose `New` --> `class`
 
 ==== Create the Directory Structure for the Rule
 
@@ -370,6 +300,29 @@ NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XM
      </rules>
 </ruleset>
 ----
+
+==== Create Data to Test the Rule
+
+. Start JBoss Developer Studio.
+
+. Use your favorite editor or IDE to create a `jboss-web.xml` file in the `~/migration-rules/data/` subdirectory. 
+. Copy in the following content.
++
+[source,xml,options="nowrap"]
+----
+<!DOCTYPE jboss-web PUBLIC "-//JBoss//DTD Web Application 4.2//EN" "http://www.jboss.org/j2ee/dtd/jboss-web_4_2.dtd">
+<jboss-web>
+    <class-loading java2ClassLoadingCompliance="false">
+        <loader-repository>
+            seam.jboss.org:loader=@projectName@
+            <loader-repository-config>java2ParentDelegation=false</loader-repository-config>
+        </loader-repository>
+    </class-loading>
+</jboss-web>
+----
+
+
+
 
 ==== Install the Rule
 
