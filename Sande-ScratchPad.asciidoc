@@ -277,7 +277,7 @@ Name: MyProprietaryAnnotatonClass
 Superclass: javax.servlet.http.HttpServlet
 ----
 +
-This generates the following contents in the `MyProprietaryAnnotationClass.java` file.
+This generates the following `MyProprietaryAnnotationClass.java` file.
 +
 [source,java,options="nowrap"]
 ----
@@ -289,7 +289,7 @@ public class MyProprietaryAnnotationClass extends HttpServlet {
 
 }
 ----
-. Add the proprietary annotations to the test class data.
+. Add the proprietary annotations to the test class after the imports and before the class declaration.
 +
 
 [source,java,options="nowrap"]
@@ -303,8 +303,12 @@ public class MyProprietaryAnnotationClass extends HttpServlet {
 ​     },
 ​     mapping = {"/catalog/*"}
 ​)
-
 ----
+
+==== Compile and Install the Rule in the Local Maven Repository
+
+. In JBoss Developer Studio, select the `proprietary-annotation-example` project, right-click, and choose `Run As` --> `Maven install`.
+
 
 ==== Install the Rule
 
