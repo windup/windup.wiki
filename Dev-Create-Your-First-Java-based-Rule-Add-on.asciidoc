@@ -241,7 +241,7 @@ Click on `x` to the left of the newly added line of code and choose "Import 'Rul
 return ConfigurationBuilder.begin()
     .addRule()
     .when(
-        JavaClass.references("com.example.proprietary.servlet.annotation.ProprietaryServlet").at(TypeReferenceLocation.ANNOTATION)
+        JavaClass.references("com.example.proprietary.ProprietaryServlet").at(TypeReferenceLocation.ANNOTATION)
     )
     .perform(
         Classification.as("Proprietary @ProprietaryServlet")
@@ -250,7 +250,7 @@ return ConfigurationBuilder.begin()
             .and(Hint.withText("Replace the proprietary @ProprietaryServlet annotation with the Java EE 6 standard @WebServlet annotation.").withEffort(1)))
     .addRule()
     .when(
-        JavaClass.references("com.example.proprietary.servlet.annotation.ProprietaryInitParam").at(TypeReferenceLocation.ANNOTATION)
+        JavaClass.references("com.example.proprietary.ProprietaryInitParam").at(TypeReferenceLocation.ANNOTATION)
     )
     .perform(
         Classification.as("Proprietary @ProprietaryInitParam")
@@ -362,9 +362,9 @@ Installation completed successfully.
 +
 [options="nowrap"]
 ----
-For Linux:    WINDUP_HOME/bin/windup --sourceMode true --input WORKSPACE_PATH/proprietary-annotation-example/src/test/resources/com/proprietary/example/MyProprietaryAnnotationClass.java --output WORKSPACE_PATH/proprietary-annotation-example/windup-reports
+For Linux:    WINDUP_HOME/bin/windup --sourceMode true --input WORKSPACE_PATH/proprietary-annotation-example/src/test/ --output WORKSPACE_PATH/proprietary-annotation-example/windup-reports
 
-For Windows:  WINDUP_HOME\bin\windup.bat --sourceMode true --input WORKSPACE_PATH\proprietary-annotation-example\src\test\resources\com\proprietary\example\MyProprietaryAnnotationClass.java --output WORKSPACE_PATH\proprietary-annotation-example\windup-reports
+For Windows:  WINDUP_HOME\bin\windup.bat --sourceMode true --input WORKSPACE_PATH\proprietary-annotation-example\src\test\ --output WORKSPACE_PATH\proprietary-annotation-example\windup-reports
 
 ----
 . You should see this result.
