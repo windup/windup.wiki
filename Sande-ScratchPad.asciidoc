@@ -11,15 +11,10 @@
 
 This topic guides you through the process of creating and testing your first java based rule-addon using Red Hat JBoss Developer Studio.
 
-{ProductName} rules use the following familiar rule pattern:
-
-    when(condition)
-        perform(action)
-    otherwise(action)
-
-Java-based rule construction is covered in more detail here: link:Rules-Create-a-Basic-Java-based-Rule-Add-on[Create a Basic Java-based Rule Add-on].
 
 As you create your first rule, refer to the http://windup.github.io/windup/docs/latest/javadoc[{ProductShortName} JavaDoc] for valid syntax. 
+
+Java-based rule construction is covered in more detail here: link:Rules-Create-a-Basic-Java-based-Rule-Add-on[Create a Basic Java-based Rule Add-on].
 
 ==== Rule Example Description
 
