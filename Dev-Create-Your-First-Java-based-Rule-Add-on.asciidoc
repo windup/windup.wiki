@@ -9,7 +9,7 @@
 
 ==== Overview 
 
-This topic guides you through the process of creating and testing your first java based rule-addon using Red Hat JBoss Developer Studio.
+This topic guides you through the process of creating and testing your first {ProductShortName} Java rule-addon using Red Hat JBoss Developer Studio.
 
 As you create your first rule, refer to the http://windup.github.io/windup/docs/latest/javadoc[{ProductShortName} JavaDoc] for valid syntax. 
 
