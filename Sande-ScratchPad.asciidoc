@@ -42,7 +42,8 @@ Description: Rule that finds a proprietary annotation and provides recommendatio
 ==== Configure the Maven POM for {ProductShortName} 
 
 . In JBoss Developer Studio, open the project `pom.xml` file and click on the `pom.xml` tab view.
-. Copy the following XML after the `<description>` and before the final closing `</project>' element.
+. The XML below contains the properties, dependencies, and plug-ins needed to build a Java-based rule add-on. Copy it into the `pom.xml` file after the `<description>` and before the final closing `</project>' element.
+
 [source,xml,options="nowrap"]
 ----
 <properties>
