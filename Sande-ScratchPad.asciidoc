@@ -29,11 +29,13 @@ For Windows:   > WINDUP_HOME\bin\windup.bat --input INPUT_ARCHIVE --output OUTPU
 --output *OUTPUT_REPORT_DIRECTORY* (optional):: This is the fully qualified path to the folder that will contain the the report information produced by {ProductShortName}. 
 +
 * If omitted, the report will be generated in a  *INPUT_ARCHIVE_OR_FOLDER.report* folder. 
-* If the output directory exists, you will see the following error and must specify the `--overwrite` argument to proceed. This forces {ProductShortName} to delete and recreate the folder, so be careful not to specify an output directory that contains important information!
+* If the output directory exists, you will see the following error. 
 +
 ----
 ***ERROR*** Files exist in /home/username/OUTPUT_REPORT_DIRECTORY, but --overwrite not specified. Aborting!
 ----
++
+You must specify the `--overwrite` argument to proceed. This forces {ProductShortName} to delete and recreate the folder.
 +
 WARNING: Be careful not to specify a report output directory that contains important information!
 
