@@ -5,35 +5,7 @@
 [[Execute]]
 === Execute {ProductName}
 
-==== Prerequisites
-
-Before you begin, you must gather the following information.
-
-. The fully qualified path of the application archive or folder you plan to migrate. 
-. The fully qualified path to a folder that will contain the resulting report information.
-* If you do not specify a folder, {ProductShortName} creates one for you at the same level as the application. 
-* If you specify a folder and it does not exist, it is created by {ProductName}. 
-* If you specify a folder and it does exist, you see the following:
-
-** In batch mode, you must specify `--overwrite` or you see the following error. 
-
-    ***ERROR*** Files exist in /home/username/OUTPUT_REPORT_DIRECTORY, but --overwrite not specified. Aborting!
-
-** In interactive mode, you see see the following prompt and can choose whether to overwrite the directory.
-
-    Overwrite all contents of <OUTPUT_DIRECTORY> (anything already in the directory will be deleted)? [y/N] 
-+
-Choose "y" if you want {ProductShortName} to delete and recreate the directory. If you are confident you want to overwrite the output directory, you can specify `--overwrite` on the command line to automatically delete and recreate the directory. 
-+
-WARNING: Be careful not to specify a report output directory that contains important information!
-
-. You must also provide a list of the application packages to be evaluated. 
-
-* In most cases, you are interested only in evaluating the custom application class packages and not the standard Java EE or 3rd party packages. For example, if the _MyCustomApp_ application uses the package `com.mycustomapp`, you provide that package using the `--packages` argument on the command line. It is not necessary to provide the standard Java EE packages, like `java.util` or `javax.ejb`. 
-* While you can provide package names for standard Java EE 3rd party software like `org.apache`, it is usually best not to include them as they should not impact the migration effort.
-* If you omit the `--packages` argument, every package in the application is scanned, resulting in very slow performance. It is best to provide the argument with one or more packages.
-
-. For information about the use of {ProductHomeVar} in the instructions below, see link:About-the-HOME-Variable[About the {ProductHomeVar} Variable].
+These instructions use the replaceable variable `{ProductHomeVar}` to refer to the fully qualified path to your Windup installation. For more information, see link:About-the-HOME-Variable[About the {ProductHomeVar} Variable].
 
 [[run-windup-in-batch-mode]]
 ==== Run {ProductShortName} in Batch Mode 
@@ -52,9 +24,21 @@ For Windows:   > WINDUP_HOME\bin\windup.bat --input INPUT_ARCHIVE --output OUTPU
 . This command can take arbitrary options processed by different add-ons. The list of options in the core {ProductShortName} distribution can be found in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/ConfigurationOption.html[Javadoc]. Most commonly used command line arguments are:
 
 +
---input *INPUT_ARCHIVE_OR_FOLDER*:: This is the fully qualified application archive or source path.
+--input *INPUT_ARCHIVE_OR_FOLDER*:: This is the fully qualified path of the application archive or folder you plan to migrate.
 +
---output *OUTPUT_REPORT_DIRECTORY* (optional):: The fully qualified path to the folder that will contain the the report information produced by {ProductShortName}. If omitted, the report will be generated in a  *INPUT_ARCHIVE_OR_FOLDER.report* folder. If the output directory exists, you will see the error described above and must specify the `--overwrite` argument. This forces {ProductShortName} to delete and recreate the folder, so be careful not to specify an output directory that contains important information!
+--output *OUTPUT_REPORT_DIRECTORY* (optional):: This is the fully qualified path to the folder that will contain the the report information produced by {ProductShortName}. 
++
+* If omitted, the report will be generated in a  *INPUT_ARCHIVE_OR_FOLDER.report* folder. 
+* If the output directory exists, you will see the following error. 
++
+----
+***ERROR*** Files exist in /home/username/OUTPUT_REPORT_DIRECTORY, but --overwrite not specified. Aborting!
+----
++
+You must specify the `--overwrite` argument to proceed. This forces {ProductShortName} to delete and recreate the folder.
++
+WARNING: Be careful not to specify a report output directory that contains important information!
+
 +
 --source (optional):: One or more source technologies, platforms, or frameworks to migrate from.
 +
@@ -65,6 +49,13 @@ For Windows:   > WINDUP_HOME\bin\windup.bat --input INPUT_ARCHIVE --output OUTPU
 --userRulesDirectory (optional):: Points to a directory to load XML rules from. (Search pattern: *.windup.groovy and *.windup.xml)
 +
 --packages *PACKAGE_1*, *PACKAGE_2*, *PACKAGE_N* (optional):: This is a comma-delimited list of the packages to be evaluated by {ProductShortName}.
++
+* In most cases, you are interested only in evaluating the custom application class packages and not the standard Java EE or 3rd party packages. For example, if the _MyCustomApp_ application uses the package `com.mycustomapp`, you provide that package using the `--packages` argument on the command line. 
+* It is not necessary to provide the standard Java EE packages, like `java.util` or `javax.ejb`. 
+* While you can provide package names for standard Java EE 3rd party software like `org.apache`, it is usually best not to include them as they should not impact the migration effort.
++
+WARNING: If you omit the `--packages` argument, every package in the application is scanned, resulting in very slow performance. It is best to provide the argument with one or more packages.
+
 +
 --excludePackages *PACKAGE_1*, *PACKAGE_2*, *PACKAGE_N* (optional):: This is a comma-delimited list of the packages to be excluded by {ProductShortName}.
 +
