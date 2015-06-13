@@ -9,8 +9,6 @@
 This information is provided for new developers who plan to contribute code
 to the {ProductName} open source project. It describes how to build {ProductShortName} from source using an IDE or command line and to extract the {ProductShortName} distribution that is created during the build process.
 
-If you use Linux and are an experienced {ProductShortName} developer looking for a quick refresher, jump to: xref:quick-build-review-for-experienced-developers[Quick Build Review for Experienced Developers].
-
 ==== System Requirements
 
 . Java 1.7.
