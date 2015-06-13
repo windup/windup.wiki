@@ -30,9 +30,7 @@ Now that you've seen {ProductShortName} in action, prepare your development envi
 
 ==== Get Started
 
-Before you begin to contribute to {ProductShortName}, take a quick tour to see how to use it.
-
-TODO: provide a topic: "Dev-Create-Your-First-Java-based-Rule-Add-on"
+* link:Dev-Create-Your-First-Java-based-Rule-Add-on[Create Your First Java-based Rule Add-on]
 
 ==== Understand the {ProductShortName} Architecture and Structure
 
