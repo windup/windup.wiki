@@ -6,13 +6,15 @@
 
 ==== Overview 
 
-If you plan to create Java-based rule add-ons or contribute to the core code base, you must first configure Maven to build the rules or to {ProductName} from source. 
+If you plan to build {ProductShortName} Java-based rule add-ons or contribute to the core source code base, you must first configure Maven.
 
-If you use Red Hat JBoss Developer Studio (8 or above) or Eclipse Luna (4.4) to build Java rule add-ons or the {ProductShortName} code base, you can skip this procedure. These IDEs embed Maven 3.2.1 so you do not need to install it separately. You can also skip this procedure if you plan to use command line and have already downloaded and installed Maven 3.1.1 or later.
+You can skip this procedure if you plan to use Maven command line and have already installed Maven 3.1.1 or later.
+
+You can also skip this procedure if you plan to use Red Hat JBoss Developer Studio (8 or above) or Eclipse Luna (4.4) to build {ProductShortName} Java-based rule add-ons or source code. These IDEs embed Maven 3.2.1 so you do not need to install it separately.
 
 ==== Download and Install Maven
 
-If plan to use the command line and have not yet installed Maven, or if you plan to use Red Hat JBoss Developer Studio 7.1.1 or an older version of Eclipse, you must install Maven 3.1.1. or later.
+If plan to use the command line and have not yet installed Maven, or if you plan to use Red Hat JBoss Developer Studio 7.1.1 or an older version of Eclipse, you must download and install Maven 3.1.1. or later.
 
 . Go to http://maven.apache.org/download.html[Apache Maven Project - Download Maven] and download the latest distribution for your operating system.
 . See the Maven documentation for information on how to download and install Apache Maven for your operating system.
