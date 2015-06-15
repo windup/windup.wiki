@@ -8,7 +8,7 @@
 
 The following is a high level conceptual overview of what happens within {ProductShortName} when you execute the tool against an application or archive.
 
-==== Run {ProductShortName} Against An Application
+==== {ProductShortName} Core Rules
 
 Wnen you run the `WINDUP_HOME/bin/windup` command against an application, {ProductShortName} executes its own core rules to process the following types of application input artifacts:
 
