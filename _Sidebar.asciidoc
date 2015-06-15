@@ -1,7 +1,8 @@
 :ProductName: Windup
 :ProductVersion: 2.2.0-Final
 :ProductDistribution: windup-distribution-2.2.0-Final
-:ProductHomeVar: WINDUP_HOME 
+:ProductHomeVar: WINDUP_HOME
+:ProductDocsURL: http://windup.github.io/windup/docs/latest/html
 
 === Downloads
 https://repository.jboss.org/nexus/service/local/artifact/maven/redirect?r=releases&g=org.jboss.windup&a=windup-distribution&v=LATEST&e=zip&c=offline[Latest {ProductName} ZIP distribution]
@@ -18,9 +19,9 @@ link:./Migration-Planning-Guide[Migration Planning Guide] +
 
 ==== Single-page HTML Format
 
-http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html[{ProductName} User Guide] +
-http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html[{ProductName} Rules Development Guide] +
-http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[{ProductName} Core Development Guide] +
+{ProductDocsURL}/WindupUserGuide.html[{ProductName} User Guide] +
+{ProductDocsURL}/WindupRulesDevelopmentGuide.html[{ProductName} Rules Development Guide] +
+{ProductDocsURL}/WindupCoreDevelopmentGuide.html[{ProductName} Core Development Guide] +
 
 ==== PDF Format
 
