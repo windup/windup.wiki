@@ -2,6 +2,7 @@
 :ProductVersion: 2.2.0-Final
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
+:ProductDocsURL: http://windup.github.io/windup/docs/latest/html
 
 [[Get-Involved]]
 === Get Involved
