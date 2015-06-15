@@ -38,8 +38,10 @@ For Windows:   > WINDUP_HOME\bin\windup.bat --input INPUT_ARCHIVE --output OUTPU
 +
 You must specify the `--overwrite` argument to proceed. This forces {ProductShortName} to delete and recreate the folder.
 +
-WARNING: Be careful not to specify a report output directory that contains important information!
-
+[WARNING]
+====
+Be careful not to specify a report output directory that contains important information!
+====
 +
 --source (optional):: One or more source technologies, servers, platforms, or frameworks to migrate from. 
 +
