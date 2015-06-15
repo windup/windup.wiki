@@ -172,7 +172,7 @@ To validate your XML rule using the {ProductShortName} rule schema, see link:Rul
 
 . Open a terminal and navigate to the {ProductHomeVar} directory.
 
-. Type the following command to test the rule in batch mode, passing the test file as an input argument and a directory for the output report.
+. Type the following command to test the rule in {ProductShortName}, passing the test file as an input argument and a directory for the output report.
 +
 [options="nowrap"]
 ----
