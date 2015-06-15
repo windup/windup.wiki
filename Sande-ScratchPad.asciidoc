@@ -43,8 +43,11 @@ WARNING: Be careful not to specify a report output directory that contains impor
 +
 --source (optional):: One or more source technologies, platforms, or frameworks to migrate from. 
 +
-TIP: For a list of the available `--source` servers or frameworks, use the `--listSourceTechnologies` argument on the `windup` command line, for example: `bin/windup --listSourceTechnologies`
-
+TIP: For a list of the available `--source` servers or frameworks, use the `--listSourceTechnologies` argument on the `windup` command line, for example:
++
+----
+bin/windup --listSourceTechnologies
+----
 ----
 +
 --target (optional):: One or more source technologies, platforms, or frameworks to migrate to.
