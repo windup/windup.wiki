@@ -1,17 +1,16 @@
-:ProductName: Windup
 :ProductShortName: Windup
 :ProductHomeVar: WINDUP_HOME 
 
 :imagesdir: images
 
 [[Rules-Create-Your-First-Rule]]
-=== Create Your First Rule
+=== Create Your First XML Rule
 
 ==== Overview 
 
-This topic guides you through the process of creating and testing your first rule.
+This topic guides you through the process of creating and testing your first {ProductShortName} XML-based rule.
 
-{ProductName} XML-base rules use the following familiar rule pattern:
+{ProductShortName} XML-base rules use the following familiar rule pattern:
 
     when(condition)
         perform(action)
