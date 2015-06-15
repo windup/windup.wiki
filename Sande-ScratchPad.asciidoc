@@ -41,21 +41,31 @@ You must specify the `--overwrite` argument to proceed. This forces {ProductShor
 WARNING: Be careful not to specify a report output directory that contains important information!
 
 +
---source (optional):: One or more source technologies, platforms, or frameworks to migrate from. 
+--source (optional):: One or more source technologies, servers, platforms, or frameworks to migrate from. 
 +
 [TIP]
 ====
-For a list of the available `--source` servers or frameworks, use the `--listSourceTechnologies` argument on the `windup` command line, for example:
+For a list of the available `--source` servers or frameworks, use the `--listSourceTechnologies` argument on the `windup` command line as in the following example.
+[options="nowrap"]
 ----
-    bin/windup --listSourceTechnologies
+bin/windup --listSourceTechnologies
 ----
 ====
 +
---target (optional):: One or more source technologies, platforms, or frameworks to migrate to.
+--target (optional):: One or more source technologies, servers, platforms, or frameworks to migrate to.
++
+[TIP]
+====
+For a list of the available `--target` servers or frameworks, use the `--listTargetTechnologies` argument on the `windup` command line as in the following example.
+[options="nowrap"]
+----
+bin/windup --listTargetTechnologies
+----
+====
 +
 --overwrite (optional):: Specify this optional argument only if you are certain you want to force {ProductShortName} to delete the existing *OUTPUT_REPORT_DIRECTORY* folder. The default value is `false`.
 +
---userRulesDirectory (optional):: Points to a directory to load XML rules from. (Search pattern: *.windup.groovy and *.windup.xml)
+--userRulesDirectory (optional):: The fully qualified path to a user directory containing custom XML rules that should be loaded and executed by {ProductShortName}. The XML rules must use one of the following search patterns:  [x-]`*.windup.groovy` or [x-]`*.windup.xml`.
 +
 --packages *PACKAGE_1*, *PACKAGE_2*, *PACKAGE_N* (optional):: This is a comma-delimited list of the packages to be evaluated by {ProductShortName}.
 +
