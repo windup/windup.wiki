@@ -1,14 +1,15 @@
 :ProductName: Windup
 :ProductShortName: Windup
+:ProductDocsURL: http://windup.github.io/windup/docs/latest/html
 
 [[Rules-Important-Links]]
 === Important Links
 
 * {ProductName} wiki: https://github.com/windup/windup/wiki
 * {ProductShortName} documentation (generated from the Wiki documentation at the link above): 
-** http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html[{ProductShortName} User Guide]
-** http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html[{ProductShortName} Rules Development Guide]
-** http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[{ProductShortName} Core Development Guide]
+** {ProductDocsURL}/WindupUserGuide.html[{ProductShortName} User Guide]
+** {ProductDocsURL}/WindupRulesDevelopmentGuide.html[{ProductShortName} Rules Development Guide]
+** {ProductDocsURL}/WindupCoreDevelopmentGuide.html[{ProductShortName} Core Development Guide]
 ** http://windup.github.io/windup/docs/latest/javadoc[{ProductShortName} Javadoc]
 * {ProductShortName} forums: https://community.jboss.org/en/windup
 ** {ProductShortName} 0.x legacy forums: https://developer.jboss.org/en/windup
