@@ -12,6 +12,14 @@
 +
 _NOTE: (OBSOLETE) The content for the page has been moved to the above spreadsheet and is now obsolete:https://docs.google.com/spreadsheets/d/1XJ1LNqhtT8ijZTFROx5OjezOii8TBDI4Us7M9q1rQLo/edit#gid=0_
 
+==== Existing Migration Guides
+
+* JBoss Migration Guide: https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html
+
+The following guides are NOT published and the topics are in the process of being converted to the KBase articles above.
+
+* WebLogic Migration Guide: http://docbuilder.usersys.redhat.com/13710/
+* WebSphere Migration Guide: http://docbuilder.usersys.redhat.com/22175/
 ==== KBase Articles - Written
 
 The following links provide a list of available {ProductShortName} Kbase articles is located here: 
@@ -27,12 +35,3 @@ The following is a link to the JIRAs (Project: Windup, Component: Documentation)
 
 * https://issues.jboss.org/issues/?filter=12323955
 
-==== Existing Migration Material
-
-* JBoss Migration Guide: https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html
-
-The following guides are NOT published and the topics are in the process of being converted to the KBase articles above.
-
-* WebLogic Migration Guide: http://docbuilder.usersys.redhat.com/13710/
-
-* WebSphere Migration Guide: http://docbuilder.usersys.redhat.com/22175/
