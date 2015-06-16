@@ -1,5 +1,6 @@
 :ProductName: Windup
 :ProductShortName: Windup
+:ProductDocRulesGuideURL: http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
 
 [[Processing-Overview]]
 === {ProductName} Processing Overview
@@ -24,7 +25,7 @@ Wnen you run the `WINDUP_HOME/bin/windup` command against an application, {Produ
 
 The next step in the process is the execution of the migration rules. In this phase, the rules typically do not execute against the application input files. Instead, they execute against the graph database model. {ProductShortName} rules are independent and decoupled and they communicate with each other using the graph database model. Rules query the graph database to obtain information needed to test the rule condition. They also update the data model with information based on the result of the rule execution. This allows rules to easily interact with other rules and enables the creation of very complex rules.
 
-The {ProductShortName} distribution contains a large number of migration rules, but in some cases, you may need to create additional custom rules for your specific implementation. {ProductShortName} is architected to allow you to create Java-based rule addons or XML rules and add easily add them to {ProductShortName}. Custom rule creation is covered in the _{ProductName} Rules Development Guide_.
+The {ProductShortName} distribution contains a large number of migration rules, but in some cases, you may need to create additional custom rules for your specific implementation. {ProductShortName} is architected to allow you to create Java-based rule addons or XML rules and add easily add them to {ProductShortName}. Custom rule creation is covered in the {ProductDocRulesGuideURL}[{ProductName} Rules Development Guide].
 
 ==== Generate Findings Based on the Rule Execution Results
 
