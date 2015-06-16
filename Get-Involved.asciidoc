@@ -1,7 +1,7 @@
 :ProductName: Windup
 :ProductShortName: Windup
-:ProductDocRulesGuideURL: hhttp://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
-:ProductDocCoreGuideURL: hhttp://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html
+:ProductDocRulesGuideURL: http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
+:ProductDocCoreGuideURL: http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html
 
 [[Get-Involved]]
 === Get Involved
