@@ -4,7 +4,7 @@
 [[Dev-Rule-Documentation-Tracker]]
 === Rule Documentation Tracker
 
-==== Rule Tracker 
+==== Rule Tracker Spreadsheet
 
 * This page tracks the existing rules. It also tracks JBoss Migration Documentation and Windup KBase article that need rules to point to them.
 
@@ -21,7 +21,7 @@ The following links provide a list of available {ProductShortName} Kbase article
 
 ==== KBase Articles - Needed
 
-The following is a link to Kbase articles that need to be written:
+The following is a link to the JIRAs (Project: Windup, Component: Documentation) for Kbase articles that need to be written:
 
 * https://issues.jboss.org/issues?jql=project%20%3D%20WINDUP%20AND%20status%20in%20%28Open%2C%20%22Coding%20In%20Progress%22%2C%20Reopened%2C%20%22Pull%20Request%20Sent%22%29%20AND%20component%20%3D%20Documentation%22%29%20AND%20labels%20%3D%20kbase
 
