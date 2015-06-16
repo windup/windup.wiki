@@ -45,7 +45,7 @@ If you only plan to create custom {ProductShortName} Java-based rule add-ons, yo
 
 ==== Create and Test Java Rule Add-ons
 
-This guide focuses on how to create Java-based rule add-ons. For instructions on how to create XML-based rules, see the _{ProductName} Rules Development Guide_.
+This guide focuses on how to create Java-based rule add-ons. For instructions on how to create XML-based rules, see the {ProductDocRulesGuideURL}[{ProductName} Rules Development Guide].
 
 * link:Rules-Java-based-Rule-Structure[Java-based Rule Structure]
 * link:Rules-Basic-Rule-Execution-Flow-Patterns[Basic Rule Execution Flow Patterns]
