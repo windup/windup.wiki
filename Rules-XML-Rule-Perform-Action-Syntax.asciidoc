@@ -70,7 +70,7 @@ effort="2"
 
 |severity
 |STRING
-a|Whether this classification is mandatory or optional
+a|Whether this classification is "mandatory" or "optional"
 
 _Example:_ 
 
@@ -246,7 +246,7 @@ title="JBoss Seam Component Hint"
 
 |severity
 |STRING
-a|Whether this hint is mandatory or optional
+a|Whether this hint is "mandatory" or "optional"
 
 _Example:_ 
 
