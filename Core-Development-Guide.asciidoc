@@ -1,11 +1,6 @@
 :ProductName: Windup
 :ProductShortName: Windup
-:ProductVersion: 2.2.0-Final
-:ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
-:ProductDocHomeVar: WINDUP_DOCUMENTATION_HOME
-:ProductSrcHomeVar: WINDUP_SOURCE_HOME
-:ProductReleaseVar: WINDUP_RELEASE
 
 [[Core-Development-Guide]]
 === {ProductName} Core Development Guide
@@ -15,7 +10,7 @@
 
 This guide is for developers who plan to contribute to the {ProductName} source code base or provide Java-based rule add-ons.
 
-If you are new to {ProductName}, it is recommended that you start with the _{ProductName} User Guide_. It provides detailed information about system requirements and detailed instructions on how to install and execute {ProductShortName}. It also contains tips to optimize performance and provides links to other sources of information about {ProductShortName}.
+If you are new to {ProductShortName}, it is recommended that you start with the _{ProductName} User Guide_. It provides detailed information about system requirements and detailed instructions on how to install and execute {ProductShortName}. It also contains tips to optimize performance and provides links to other sources of information about {ProductShortName}.
 
 If you would like to contribute custom XML-based rules, see the _{ProductName} Rules Development Guide_.
 
@@ -65,16 +60,6 @@ This guide focuses on how to create Java-based rule add-ons. For instructions on
 * link:Dev-Development-Guidelines-and-Conventions[Developer Guidelines and Conventions]
 * link:Dev-Submit-Code-Updates-to-the-Project[Submit Code Updates to the {ProductShortName} Project]
 
-
-// Lincoln: I'm not sure we need the following section.
-
-// ==== Additional Resources
-
-// * link:Review-the-Quickstarts[Review the {ProductShortName} Quickstarts]
-// * link:Get-Involved[Get Involved] - We need your feedback!
-// * link:Rules-Important-Links[Important Links]
-// * link:Known-Issues[Known Issues] 
-// * link:Report-Issues[Report Issues with {ProductShortName}]
 
 ==== Appendix
 
