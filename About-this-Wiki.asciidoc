@@ -42,7 +42,6 @@ The following is a brief overview.
 {ProductVersion} - The current product version
 {ProductDistribution} - The distribution file name
 {ProductHomeVar} - The installation home variable
-{ProductDocHomeVar} - The documentation home variable
 {ProductSrcHomeVar} - The source home variable
 {ProductReleaseVar} - The product release variable
 ----
