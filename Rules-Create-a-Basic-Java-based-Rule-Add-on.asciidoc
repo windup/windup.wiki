@@ -1,5 +1,6 @@
 :ProductName: Windup
 :ProductShortName: Windup
+:ProductDocUserGuideURL: http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html
 
 [[Rules-Create-a-Basic-Java-based-Rule-Add-on]]
 === Create a Basic Java-based Rule Add-on
@@ -284,7 +285,7 @@ mvn clean install
 . You should see the message `BUILD SUCCESS`
 
 [[add-the-rule-to-windup]]
-== Add the Rule to {ProductShortName}
+==== Add the Rule to {ProductShortName}
 
 The command to install the rule in {ProductShortName} uses the Maven GAV (groupId, artifactId, and version) to locate the rule in the Maven repository. The command uses the following syntax:
 
@@ -336,7 +337,7 @@ You should see the following result:
 
     ***SUCCESS*** Windup report created: QUICKSTART_HOME/windup-reports-java/index.html
 
-For more detailed instructions on how to execute {ProductShortName}, see the _{ProductShortName} User Guide_. 
+For more detailed instructions on how to execute {ProductShortName}, see the {ProductDocUserGuideURL}[{ProductShortName} User Guide]. 
 
 ==== Review the Output Report
 
