@@ -12,23 +12,22 @@
 +
 _NOTE: (OBSOLETE) The content for the page has been moved to the above spreadsheet and is now obsolete:https://docs.google.com/spreadsheets/d/1XJ1LNqhtT8ijZTFROx5OjezOii8TBDI4Us7M9q1rQLo/edit#gid=0_
 
-==== Existing Migration Guides
+==== Documentation You Can Refer To
 
 * JBoss Migration Guide: https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html
 
-The following guides are NOT published and the topics are in the process of being converted to the KBase articles above.
+The following links provide a list of available Kbase articles is located here: 
+
+* https://access.redhat.com/taxonomy/tags/windup
+* (Alternate link): https://access.redhat.com/search/#/?q=tag:%28%22windup%22%29&p=2&srch=any&language=en&documentKind=
+
+
+==== KBase Articles - Needed
+
+The following guides are NOT published and the topics are in the process of being converted to the KBase articles. JIRAs need to be created for the ones not yet converted.
 
 * WebLogic Migration Guide: http://docbuilder.usersys.redhat.com/13710/
 * WebSphere Migration Guide: http://docbuilder.usersys.redhat.com/22175/
-
-==== KBase Articles - Written
-
-The following links provide a list of available {ProductShortName} Kbase articles is located here: 
-
-* https://access.redhat.com/search/#/?q=tag:%28%22windup%22%29&p=2&srch=any&language=en&documentKind=
-* https://access.redhat.com/taxonomy/tags/windup
-
-==== KBase Articles - Needed
 
 The following is a link to the JIRAs (Project: Windup, Component: Documentation) for Kbase articles that need to be written:
 
