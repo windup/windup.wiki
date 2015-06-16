@@ -20,6 +20,7 @@ The following guides are NOT published and the topics are in the process of bein
 
 * WebLogic Migration Guide: http://docbuilder.usersys.redhat.com/13710/
 * WebSphere Migration Guide: http://docbuilder.usersys.redhat.com/22175/
+
 ==== KBase Articles - Written
 
 The following links provide a list of available {ProductShortName} Kbase articles is located here: 
