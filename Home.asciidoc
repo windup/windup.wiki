@@ -1,11 +1,8 @@
 :ProductName: Windup
 :ProductShortName: Windup
 :ProductDocUserGuideURL: http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html
-:ProductDocRulesGuideURL: hhttp://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
-:ProductDocCoreGuideURL: hhttp://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html
-
-
-
+:ProductDocRulesGuideURL: http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
+:ProductDocCoreGuideURL: http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html
 
 = Welcome to {ProductName}
 
