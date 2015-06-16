@@ -26,3 +26,13 @@ The following is a link to Kbase articles that need to be written:
 * https://issues.jboss.org/issues?jql=project%20%3D%20WINDUP%20AND%20status%20in%20%28Open%2C%20%22Coding%20In%20Progress%22%2C%20Reopened%2C%20%22Pull%20Request%20Sent%22%29%20AND%20component%20%3D%20Documentation%22%29%20AND%20labels%20%3D%20kbase
 
 * https://issues.jboss.org/issues/?filter=12323955
+
+==== Existing Migration Material
+
+* JBoss Migration Guide: https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html
+
+The following guides are NOT published and the topics are in the process of being converted to the KBase articles above.
+
+* WebLogic Migration Guide: http://docbuilder.usersys.redhat.com/13710/
+
+* WebSphere Migration Guide: http://docbuilder.usersys.redhat.com/22175/
