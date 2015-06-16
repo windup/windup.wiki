@@ -1,6 +1,7 @@
 :ProductName: Windup
 :ProductShortName: Windup
-:ProductDocsURL: http://windup.github.io/windup/docs/latest/html
+:ProductDocRulesGuideURL: hhttp://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
+:ProductDocCoreGuideURL: hhttp://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html
 
 [[Get-Involved]]
 === Get Involved
@@ -18,12 +19,11 @@ To help us make {ProductName} cover most application constructs and server confi
 * You can contribute to the {ProductName} rules repository. 
 ** Write a {ProductName} rule to identify or automate a migration process.
 ** Create a test for the new rule.
-** Fork the `windup-rulesets` Github repository and put the rule therein. 
-** Details are provided in the _{ProductDocsURL}/WindupRulesDevelopmentGuide.html#_fork_and_clone_the_quickstart_github_project[{ProductShortName} Rules Development Guide]_.
+** Details are provided in the _{ProductDocRulesGuideURL}[{ProductShortName} Rules Development Guide]_.
 * You can also contribute to the project source code. 
 ** Create a core rule.
 ** Improve {ProductShortName} performance or efficiency.
-** See the _{ProductDocsURL}/WindupCoreDevelopmentGuide.html[{ProductShortName} Core Development Guide]_ for information about how to configure your environment and set up the project.
+** See the _{ProductDocCoreGuideURL}[{ProductShortName} Core Development Guide]_ for information about how to configure your environment and set up the project.
 
 Any level of involvement is greatly appreciated!
 
