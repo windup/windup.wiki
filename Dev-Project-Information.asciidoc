@@ -2,6 +2,8 @@
 :ProductVersion: 2.2.0-Final
 :ProductDistribution: windup-distribution-2.2.0-Final
 :ProductHomeVar: WINDUP_HOME 
+:ProductDocCoreGuideURL: http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html
+
 
 [[Dev-Project-Information]]
 === {ProductName} Project Information
@@ -10,7 +12,7 @@
 
 The {ProductName} project github repository is located at https://github.com/windup/windup/.
 
-See the _Core-Developer-Guide_ for details on how to contribute to the {ProductName} project source code. 
+For details on how to contribute to the {ProductName} project source code, see the {ProductDocCoreGuideURL}[{ProductName} Core Development Guide].
 
 ==== Documentation
 
