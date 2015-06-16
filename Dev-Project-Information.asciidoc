@@ -1,7 +1,5 @@
 :ProductName: Windup
-:ProductVersion: 2.2.0-Final
-:ProductDistribution: windup-distribution-2.2.0-Final
-:ProductHomeVar: WINDUP_HOME 
+:ProductShortName: Windup
 :ProductDocCoreGuideURL: http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html
 
 
@@ -16,7 +14,7 @@ For details on how to contribute to the {ProductName} project source code, see t
 
 ==== Documentation
 
-The {ProductName} documentation is currently located here in the {ProductName} project https://github.com/windup/windup/wiki/[Wiki].
+The latest {ProductName} documentation is currently located here in the {ProductShortName} project https://github.com/windup/windup/wiki/[Wiki].
 
 For additional information, refer to the {ProductName} http://windup.github.io/windup/docs/javadoc/latest/index.html[Javadoc].
 
