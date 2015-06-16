@@ -6,6 +6,7 @@
 :ProductDocHomeVar: WINDUP_DOCUMENTATION_HOME
 :ProductSrcHomeVar: WINDUP_SOURCE_HOME
 :ProductReleaseVar: WINDUP_RELEASE
+:ProductDocsURL: http://windup.github.io/windup/docs/latest/html
 
 = Welcome to {ProductName}
 
@@ -34,18 +35,18 @@ https://github.com/windup/windup-legacy[windup-legacy] GitHub repository.
 {ProductName} documentation is organized into guides that target specific audiences.
 
 * link:./User-Guide[{ProductName} User Guide] is for engineers, consultants, or others who plan to use
-{ProductName} to migrate applications or other components. For a single page HTML version, see the http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html[{ProductName} User Guide].
-* link:./Rules-Development-Guide[{ProductName} Rules Development Guide] provides details for developers, consultants, and others who plan to create custom rule add-ons for the {ProductName} project. For a single page HTML version, see the http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html[{ProductName} Rules Development Guide].
-* link:./Core-Development-Guide[{ProductName} Core Development Guide] provides information for developers who plan to contribute source code updates or core rule add-ons to the {ProductName} project. For a single page HTML version, see the http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[{ProductName} Core Development Guide].
+{ProductName} to migrate applications or other components. For a single page HTML version, see the {ProductDocsURL}/WindupUserGuide.html[{ProductName} User Guide].
+* link:./Rules-Development-Guide[{ProductName} Rules Development Guide] provides details for developers, consultants, and others who plan to create custom rule add-ons for the {ProductName} project. For a single page HTML version, see the {ProductDocsURL}/WindupRulesDevelopmentGuide.html[{ProductName} Rules Development Guide].
+* link:./Core-Development-Guide[{ProductName} Core Development Guide] provides information for developers who plan to contribute source code updates or core rule add-ons to the {ProductName} project. For a single page HTML version, see the {ProductDocsURL}/WindupCoreDevelopmentGuide.html[{ProductName} Core Development Guide].
 * link:./Migration-Planning-Guide[Migration Planning Guide] is for developers, Project Managers, or IT managers who must 
 interpret the {ProductAbbreviatedName} reports and develop a project plan.
 
 == Additional Resources
 
 * {ProductAbbreviatedName} documentation (generated from the Wiki documentation at the link above): 
-** http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html[{ProductName} User Guide]
-** http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html[{ProductName} Rules Development Guide]
-** http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[{ProductName} Core Development Guide]
+** {ProductDocsURL}/WindupUserGuide.html[{ProductName} User Guide]
+** {ProductDocsURL}/WindupRulesDevelopmentGuide.html[{ProductName} Rules Development Guide]
+** {ProductDocsURL}/WindupCoreDevelopmentGuide.html[{ProductName} Core Development Guide]
 * {ProductName} Javadoc: http://windup.github.io/windup/docs/latest/javadoc[{ProductName} JavaDoc]
 * {ProductName} Forums: https://community.jboss.org/en/windup
 * {ProductName} Issue Tracker: https://issues.jboss.org/browse/WINDUP
