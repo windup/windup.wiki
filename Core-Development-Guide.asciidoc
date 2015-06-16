@@ -1,6 +1,7 @@
 :ProductName: Windup
 :ProductShortName: Windup
 :ProductHomeVar: WINDUP_HOME 
+:ProductDocRulesGuideURL: http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
 
 [[Core-Development-Guide]]
 === {ProductName} Core Development Guide
