@@ -21,7 +21,7 @@ decompiler/::
 This subproject contains an API that wraps calls to the decompiler. 
 {ProductShortName} currently uses only one decompiler: _FernFlower_
 
-To use a different compiler, pass the `-Dwindup.decompiler`argument on the {ProductShortName} command line. For example, to use the _Procyon_ compiler, specify `-Dwindup.decompiler=procyon`.
+To use a different compiler, pass the `-Dwindup.decompiler` argument on the {ProductShortName} command line. For example, to use the _Procyon_ compiler, specify `-Dwindup.decompiler=procyon`.
 
 exec/::
 
