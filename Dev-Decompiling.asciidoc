@@ -1,10 +1,11 @@
 :ProductName: Windup
+:ProductShortName: Windup
 
 [[Dev-Decompiling]]
 === Decompiling
 
 .DRAFT : Needs work!
-
+THIS IS NOT UP TO DATE! There is no DecompilerConfig!
 
 ==== The *Decompiler* API
 
@@ -15,6 +16,9 @@
 * Class files
 
 * The  `DecompilerConfig` should also contain `Filter<String>` (or maybe `Filter<TypeReference>`) to decide whether to decompile the class or not.
+
+The following is not right!
+
 * `windup.ProcyonConfiguration` should extend abstract windup.DecompilerConfig<T>, which would contain the configurables common to all decompilers. In case of Procyon, `outputDir` would be delegated to `procyon.DecompilerSettings`.
 
 ==== Fernflower
