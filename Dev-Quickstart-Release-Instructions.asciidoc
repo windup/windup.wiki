@@ -13,18 +13,16 @@ git checkout master
 git fetch upstream
 git reset –hard upstream/master
 ----
-
 . Create the tag.
 [options="nowrap"] 
 ----
 git tag 2.3.0.Final -m "Tag 2.3.0.Final release" 
 ----
-
 . Push it to your own repository to verify that it looks correct.
 [options="nowrap"] 
 ----
 git push origin HEAD --tags 2.3.0.Final
-
+----
 . If it looks correct, push the tag upstream.
 [options="nowrap"] 
 ----
