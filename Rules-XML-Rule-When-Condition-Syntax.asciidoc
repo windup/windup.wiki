@@ -11,7 +11,7 @@ The following sections describe the more common XML `when` rule conditions.
 * xref:xmlfile-syntax[xmlfile Syntax]
 * xref:project-syntax[project Syntax]
 * xref:filecontent-syntax[filecontent Syntax]
-* xref:file[file Syntax]
+* xref:file-syntax[file Syntax]
 
 [[javaclass-syntax]]
 ==== javaclass Syntax
