@@ -1,15 +1,12 @@
-:ProductName: Windup
-:ProductShortName: Windup
 
-[[Export report in a CSV file]]
-=== Export report in a CSV file
+## Export report in a CSV file
 
 Exporting the report to a CSV file is useful for being able to show the needed effort in spreadsheet tools. Currently, exporting functionality supports exporting all Classifications and Hints generated in the project.
 
-==== Enable exporting functionality
+###  Enable exporting functionality
 To enable exporting of the report into CSV file, run windup with --exportCSV flag. A CSV file will be then created in the output directory.
 
-==== CSV data structure
+###  CSV data structure
 
 CSV data contains this data:
  * Rule Id - ID of the rule that generated the given item
