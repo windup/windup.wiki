@@ -43,7 +43,7 @@ You must specify the `--overwrite` argument to proceed. This forces {ProductShor
 Be careful not to specify a report output directory that contains important information!
 ====
 +
---export (optional):: Export the report data to a flat CSV formatted file on your local file system. 
+--export (optional):: Export the report data to a CSV formatted file on your local file system. {ProductShortName} creates the file in the folder specified by the `--output` argument. 
 +
 --source (optional):: One or more source technologies, servers, platforms, or frameworks to migrate from. 
 +
