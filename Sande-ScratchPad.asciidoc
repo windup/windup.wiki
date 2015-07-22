@@ -15,10 +15,8 @@ To enable export of the report into CSV file, run {ProductShortName} with `--exp
 The CSV output file contains the following data:
 
 Rule Id:: The ID of the rule that generated the given item.
-
-Problem type: "Hint" or "Classification"
-
- * **Title** - The title of the _Classification_ or _Hint_. This field summarizes the item issue.
+Problem type:: "Hint" or "Classification"
+Title:: The title of the _Classification_ or _Hint_. This field summarizes the item issue.
  * **Description** - The description of the issue for the given item.
  * **Links** - Links to additional information about the issue. A link consists of two attributes: a link and a description of the link
  * **Application** - A name of the application for which this item was generated.
