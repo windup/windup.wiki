@@ -91,27 +91,12 @@ _Incomplete Maven Goal Execution_, ignore it and click `OK` to continue.
 
 {ProductShortName} source code consists of 3 projects: 
 
-* https://github.com/windup/windup-rulesets[windup-ruleset]
 * https://github.com/windup/windup[windup]
+* https://github.com/windup/windup-rulesets[windup-ruleset]
 * https://github.com/windup/windup-distribution[windup-distribution]
 
 The `windup-distribution` project has dependencies on the other 2 projects, so you must build the `windup-ruleset` and `windup` projects first. Use the following steps to build the {ProductShortName} distribution.
 
-. Build the https://github.com/windup/windup-rulesets[windup-ruleset] project.
-+
-* Open a command terminal and navigate to the root of the {ProductShortName} Ruleset project directory. 
-+
-[options="nowrap"]
-----
-    cd windup-ruleset/
-----
-+ 
-* Build the project.
-+
-[options="nowrap"]
-----
-mvn clean install
-----
 . Build the https://github.com/windup/windup[windup] project.
 +
 * Open a command terminal and navigate to the root of the windup project directory. 
@@ -134,6 +119,21 @@ mvn clean install
 [options="nowrap"]
 ----
 mvn clean install -DskipTests
+----
+. Build the https://github.com/windup/windup-rulesets[windup-ruleset] project.
++
+* Open a command terminal and navigate to the root of the {ProductShortName} Ruleset project directory. 
++
+[options="nowrap"]
+----
+    cd windup-ruleset/
+----
++ 
+* Build the project.
++
+[options="nowrap"]
+----
+mvn clean install
 ----
 . Build the https://github.com/windup/windup-distribution[windup-distribution] project.
 +
