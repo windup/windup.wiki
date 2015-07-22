@@ -23,6 +23,7 @@ This guide is for engineers, consultants, and others who plan to use {ProductNam
 * link:Install[Install {ProductShortName}]
 * link:Execute[Execute {ProductShortName}]
 * link:Review-the-Report[Review the Report]
+* link:Export_the_Report_to_a_File[Export the Report to a File]
 
 ==== Additional Resources
 
