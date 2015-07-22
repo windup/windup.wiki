@@ -18,7 +18,7 @@ Rule Id:: The ID of the rule that generated the given item.
 Problem type:: "Hint" or "Classification"
 Title:: The title of the _Classification_ or _Hint_. This field summarizes the issue for the given item.
 Description:: The detailed description of the issue for the given item.
-Links:: URLs that provide additional information about the issue. A link consists of two attributes: the link and the description of the link.
+Links:: URLs that provide additional information about the issue. A link consists of two attributes: the link and a description of the link.
 Application:: The name of the application for which this item was generated.
 File Name:: The name of the file for the given item.
 File Path:: The file path of the file for the given item.
