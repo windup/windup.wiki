@@ -33,6 +33,17 @@ The CSV formatted file can be imported and manipulated by spreadsheet software s
 
 To enable export of the report into CSV file, run {ProductShortName} with `--exportCSV` argument. The CSV file will be created in the directory specified by the `--output` argument.
 
+==== Import the CSV File into a Spreadsheet
+
+===== LibreOffice Calc
+
+. Start LibreOffice Calc.
+. Choose `File` --> `Open'.
+. Navigate to the CSV exported file and select it.
+. Under `Separator options, be sure to check `Semicolon`. Keep the rest of the defaults and click `OK`.
+. The data is now ready to analyze in LibreOffice Calc.
+
+
 ====  Overview of the CSV data structure
 
 The CSV formatted output file contains the following data fields:
