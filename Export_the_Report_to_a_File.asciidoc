@@ -25,7 +25,7 @@
 +
 [options="nowrap"]
 ----
-"MyWindupRule";"hint";"Replace the ""foo"" class instances with ""bar""";"Private classes";"MyApp.java"
+"MyWindupRule";"hint";""Replace the ""foo"" class";"Replace the ""foo"" class instances with ""bar""";;"MyApp";"MyApp.java";"home/username/MyApp";"200";"8"
 ----
 
 The CSV formatted file can be imported and manipulated by spreadsheet software such as Microsoft Excel and OpenOffice or LibreOffice Calc. Spreadsheet software provide the ability to sort, analyze, evaluate, and manage the result data from a Windup report.  
