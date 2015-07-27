@@ -1,8 +1,8 @@
 :ProductName: Windup
 :ProductShortName: Windup
 
-[[Export-the-Report-to-a-File]]
-=== Export the Report to a File
+[[Export-the-Report-for-Use-by-Spreadsheet-Programs]]
+=== Export the Report for Use by Spreadsheet Programs 
 
 {ProductShortName} provides the ability to export the report data, including the *Classifications* and *Hints*, to a flat file on your local file system.  The export function currently supports the CSV file format, which presents the report data as fields delimited by a semicolon (;) separator.
 
