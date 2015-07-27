@@ -6,9 +6,9 @@
 
 {ProductShortName} provides the ability to export the report data, including the *Classifications* and *Hints*, to a flat file on your local file system.  The export function currently supports the CSV file format, which presents the report data as fields delimited by a semicolon (;) separator.
 
-{ProductShortName} follows the https://tools.ietf.org/html/rfc4180[Common Format and MIME Type for Comma-Separated Values (CSV) Files] standard for escaping special characters contained within each field in the file. 
+{ProductShortName} follows the https://tools.ietf.org/html/rfc4180[Common Format and MIME Type for Comma-Separated Values (CSV) Files] standard for escaping special characters contained within each field in the file. The exported file has the following characteristics.
 
-.  The file is named with the `.csv' file extension.
+. The file is named with the `.csv' file extension.
 . The first row is a header listing the names of the fields.
 +
 [options="nowrap"]
