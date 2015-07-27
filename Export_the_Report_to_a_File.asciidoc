@@ -41,7 +41,7 @@ To enable export of the report into CSV file, run {ProductShortName} with `--exp
 . Choose `File` --> `Open'.
 . Navigate to the CSV exported file and select it.
 . Under `Separator options, be sure to check `Semicolon`. Keep the rest of the defaults and click `OK`.
-. The data is now ready to analyze in LibreOffice Calc.
+. The data is now ready to analyze in the spreadsheet software.
 
 
 ====  Overview of the CSV data structure
