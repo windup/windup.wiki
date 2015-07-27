@@ -8,6 +8,12 @@
 
 {ProductShortName} follows the https://tools.ietf.org/html/rfc4180[Common Format and MIME Type for Comma-Separated Values (CSV) Files] standard for escaping special characters contained within each field in the file. 
 
+. The first row is a header listing the names of the fields.
++
+[options="nowrap"]
+----
+"Rule Id";"Problem type";"Title";"Description";"Links";"Application";"File Name";"File Path";"Line";"Story points"
+----
 . Each field is enclosed in double quotes (").
 +
 [options="nowrap"]
