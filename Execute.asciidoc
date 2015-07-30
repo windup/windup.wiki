@@ -69,6 +69,10 @@ WINDUP_HOME/bin/windup --listTargetTechnologies
 +
 --overwrite (optional):: Specify this optional argument only if you are certain you want to force {ProductShortName} to delete the existing *OUTPUT_REPORT_DIRECTORY* folder. The default value is `false`.
 +
+--updateRulesets (optional):: Updates the core rulesets distributed with {ProductShortName}. First, it checks for an existence of newer release, and if found, the current rulesets directory is replaced with the new one.
++
+The option can either be used when running {ProductShortName} normally, or it can be used as the only option, in which case {ProductShortName} updates the rulesets and quits.
++
 --userRulesDirectory (optional):: The fully qualified path to a user directory containing custom XML rules that should be loaded and executed by {ProductShortName}. The XML ruleset files must use one of the following extensions:  [x-]`*.windup.groovy` or [x-]`*.windup.xml`.
 +
 --packages *PACKAGE_1*, *PACKAGE_2*, *PACKAGE_N* (optional):: This is a comma-delimited list of the packages to be evaluated by {ProductShortName}.
