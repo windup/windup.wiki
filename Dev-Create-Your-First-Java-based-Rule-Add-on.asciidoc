@@ -326,7 +326,7 @@ public class MyProprietaryAnnotationClass extends HttpServlet {
 
 ==== Add the Rule to {ProductShortName}
 
-{ProductShortName} uses the Maven GAV (groupId, artifactId, and version) that is specified in the project POM file to locate the installed rule in the local Maven repository. The command to add the rule to {ProductShortName} is executed from the WINDUP_HOME directory and uses the following syntax.
+{ProductShortName} uses the Maven GAV (groupId, artifactId, and version) that is specified in the project POM file to locate the installed rule in the local Maven repository. The command to add the rule to {ProductShortName} is executed in a terminal from the WINDUP_HOME directory and uses the following syntax.
 
 [options="nowrap"]
 ----
