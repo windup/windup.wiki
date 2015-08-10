@@ -17,17 +17,8 @@ link:./Migration-Planning-Guide[Migration Planning Guide] +
 
 === Published Guides 
 
-==== Single-page HTML Format
-
-{ProductDocUserGuideURL}[{ProductName} User Guide] +
-{ProductDocRulesGuideURL}[{ProductName} Rules Development Guide] +
-{ProductDocCoreGuideURL}[{ProductName} Core Development Guide] +
-
-==== PDF Format
-
-http://windup.github.io/windup/docs/latest/pdf/WindupUserGuide.pdf[{ProductName} User Guide] +
-http://windup.github.io/windup/docs/latest/pdf/WindupRulesDevelopmentGuide.pdf[{ProductName} Rules Development Guide] +
-http://windup.github.io/windup/docs/latest/pdf/WindupCoreDevelopmentGuide.pdf[{ProductName} Core Development Guide] +
+https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/version-2.3/windup-user-guide[{ProductName} User Guide] +
+https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/version-2.3/windup-rules-development-guide[{ProductName} Rules Development Guide] +
 
 === Developer Materials
 
