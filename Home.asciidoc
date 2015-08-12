@@ -43,8 +43,7 @@ https://github.com/windup/windup-legacy[windup-legacy] GitHub repository.
 ** {ProductDocRulesGuideURL}[{ProductName} Rules Development Guide]
 ** {ProductDocCoreGuideURL}[{ProductName} Core Development Guide]
 * {ProductShortName} Javadoc: http://windup.github.io/windup/docs/latest/javadoc[{ProductName} JavaDoc]
-*  https://access.redhat.com/taxonomy/tags/windup
-[{ProductShortName} Knowledgebase articles on the Customer Portal]
+*  https://access.redhat.com/taxonomy/tags/windup [{ProductShortName} Knowledgebase articles on the Customer Portal]
 * {ProductShortName} Forums: https://community.jboss.org/en/windup
 * {ProductShortName} Issue Tracker: https://issues.jboss.org/browse/WINDUP
 * {ProductShortName} Users Mailing List: windup-users@lists.jboss.org
