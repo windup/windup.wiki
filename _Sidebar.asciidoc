@@ -15,6 +15,12 @@ link:./Rules-Development-Guide[Rules Development Guide] +
 link:./Core-Development-Guide[Core Development Guide] +
 link:./Migration-Planning-Guide[Migration Planning Guide] +
 
+=== Unpublished Pre-Release Preview of the Guides
+
+{ProductDocsURL}/WindupUserGuide.html[{ProductName} User Guide]
+{ProductDocsURL}/WindupRulesDevelopmentGuide.html[{ProductName} Rules Development Guide]
+{ProductDocsURL}/WindupCoreDevelopmentGuide.html[{ProductName} Core Development Guide]
+
 === Published Guides 
 
 https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/version-2.3/windup-user-guide[{ProductName} User Guide] +
