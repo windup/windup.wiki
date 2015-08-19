@@ -17,9 +17,9 @@ link:./Migration-Planning-Guide[Migration Planning Guide] +
 
 === Unpublished Pre-Release Preview of the Guides
 
-{ProductDocsURL}/WindupUserGuide.html[{ProductName} User Guide]
-{ProductDocsURL}/WindupRulesDevelopmentGuide.html[{ProductName} Rules Development Guide]
-{ProductDocsURL}/WindupCoreDevelopmentGuide.html[{ProductName} Core Development Guide]
+http://windup.github.io/windup/docs/latest/pdf/WindupUserGuide.pdf[{ProductName} User Guide] 
+http://windup.github.io/windup/docs/latest/pdf/WindupRulesDevelopmentGuide.pdf[{ProductName} Rules Development Guide]
+http://windup.github.io/windup/docs/latest/pdf/WindupCoreDevelopmentGuide.pdf[{ProductName} Core Development Guide]
 
 === Published Guides 
 
