@@ -176,7 +176,8 @@ _Example:_
 
 [options="nowrap"]
 ----
-xpathResultMatch=""
+<xmlfile matches="//foo/text()"
+  xpathResultMatch="Text from foo."/>
 ----
 
 |as
