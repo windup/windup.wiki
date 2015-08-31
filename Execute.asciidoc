@@ -56,7 +56,7 @@ bin/windup --listSourceTechnologies
 ----
 ====
 +
---target (optional):: One or more source technologies, servers, platforms, or frameworks to migrate to.
+--target:: One or more source technologies, servers, platforms, or frameworks to migrate to. If you do not make this selection, interactive mode will prompt you for a choice.
 +
 [TIP]
 ====
