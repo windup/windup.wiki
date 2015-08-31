@@ -10,7 +10,7 @@ mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -Ddev
 
 * Update `<version.windup>...</version.windup>` in:
   - windup-rulesets
-  - windup-quickstarts (each pom.xml separatedly) - link:wiki/Dev-Quickstart-Release-Instructions[Windup Quickstarts Release Instructions]
+  - windup-quickstarts (each pom.xml separatedly) - link:Dev-Quickstart-Release-Instructions[Windup Quickstarts Release Instructions]
   - windup-distribution
 * Build & upload the distribution ZIP
 * Javadoc to windup/windup, branch gh-pages
