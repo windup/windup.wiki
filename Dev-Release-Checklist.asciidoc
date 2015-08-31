@@ -4,6 +4,10 @@
 === {ProductName} Release Checklist
 
 * Build & upload artifacts
+```
+mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -DdevelopmentVersion=<X.Y.Z+1-SNAPSHOT>
+```
+
 * Update `<version.windup>...</version.windup>` in:
   * windup-rulesets
   * windup-quickstats (each pom.xml separatedly)
