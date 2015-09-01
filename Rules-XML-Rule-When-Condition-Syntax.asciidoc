@@ -226,6 +226,41 @@ public-id="public"
 
 |===
 
+
+====== xmlfile Element: `matches` - Advanced usage: Custom Windup XPath functions
+
+The `matches` attribute may use several built-in custom XPath functions,
+which may have useful side effects, like setting the matched value on the rule variables stack.
+
+This is a brief list of these functions:
+
+
+[cols="1,1,3", options="header"] 
+|===
+|Function
+|Description
+
+|`windup:matches()`
+a|Match a XPath expression against a string, possibly containing Windup variables stack references.
+
+_Example:_
+
+[options="nowrap"]
+----
+matches="windup:matches(@class, '{javaclassname}'"
+----
+ 
+|===
+
+
+
+
+
+
+
+
+
+
 ====== xmlfile Element: Child Elements
 
 [cols="1,4", options="header"] 
