@@ -241,7 +241,7 @@ This is a brief list of these functions:
 |Description
 
 |`windup:matches()`
-a|Match a XPath expression against a string, possibly containing Windup variables stack references.
+a|Match a XPath expression against a string, possibly containing Windup parametrization placeholders.
 
 _Example:_
 
@@ -249,7 +249,7 @@ _Example:_
 ----
 matches="windup:matches(//foo/@class, '{javaclassname}'"
 ----
-This will match all `<foo/>` elements with a `class` attribute and store their value into `javaclassname` for each iteration.
+This will match all `<foo/>` elements with a `class` attribute and store their value into `javaclassname` parameter for each iteration.
 
 
 |===
