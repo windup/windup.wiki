@@ -20,7 +20,7 @@ You can choose from the following:
 OpenJDK
 Oracle Java SE
 ----
-. Maven 3.1.1 or newer
+. Maven 3.2.5 or newer
 +
 If you have not yet installed or configured Maven, see
 link:Install-and-Configure-Maven[Install and Configure Maven] for details.
@@ -41,7 +41,7 @@ Developer Studio 7.1.1] or newer
 * https://www.eclipse.org/downloads/[Eclipse 4.3 (Kepler)] or newer
 
 +
-The IDE must embed Maven 3.1.1 or later. See link:Install-and-Configure-Maven[Install and Configure Maven] for details.
+The IDE must embed Maven 3.2.5 or later. See link:Install-and-Configure-Maven[Install and Configure Maven] for details.
 
 ==== Prerequisites
 
