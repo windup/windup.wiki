@@ -1,16 +1,14 @@
 :ProductName: Windup
-:ProductVersion: 2.2.0-Final
-:ProductDistribution: windup-distribution-2.2.0-Final
-:ProductHomeVar: WINDUP_HOME 
+:ProductShortName: Windup
 
 [[Dev-Execute-Built-from-Source]]
 === Execute {ProductName} (Built from {ProductName} Source)
 
 TODO: This page needs review! Is it still valid or necessary??
 
-These instructions are for {ProductName} core developers who plan to build {ProductName} from source to test code updates. 
+These instructions are for {ProductName} core developers who plan to build {ProductShortName} from source to test code updates. 
 
-* If you are new to the project and not familiar with the procedures to execute {ProductName}, see link:Execute[Execute {ProductName}]. It contains complete step-by-step instructions to execute {ProductName} and also provides command line examples.
+* If you are new to the project and not familiar with the procedures to execute {ProductShortName}, see link:Execute[Execute {ProductName}]. It contains complete step-by-step instructions to execute {ProductShortName} and also provides command line examples.
 
 * Experienced users who need a refresher can follow the steps below.
 +
