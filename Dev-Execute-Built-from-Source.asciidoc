@@ -1,5 +1,7 @@
 :ProductName: Windup
 :ProductShortName: Windup
+:ProductVersion: 2.4.0-Final
+
 
 [[Dev-Execute-Built-from-Source]]
 === Execute {ProductName} (Built from {ProductName} Source)
@@ -46,8 +48,8 @@ export FORGE_HOME=./Forge/
 export PATH=$PATH:$FORGE_HOME/bin
 rm -rf ~/.forge/addons/
 forge -b --install org.jboss.windup:ui,2.0.0-SNAPSHOT
-forge -b --install org.jboss.windup.rules.apps:rules-java,2.0.0-SNAPSHOT
-forge -b --install org.jboss.windup.rules.apps:rules-java-ee,2.0.0-SNAPSHOT
+forge -b --install org.jboss.windup.rules.apps:rules-java,{ProductVersion}
+forge -b --install org.jboss.windup.rules.apps:rules-java-ee,{ProductVersion}
 
 ## Start Forge
 forge
