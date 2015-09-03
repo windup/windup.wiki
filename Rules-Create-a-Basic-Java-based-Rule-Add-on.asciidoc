@@ -1,6 +1,7 @@
 :ProductName: Windup
 :ProductShortName: Windup
 :ProductDocUserGuideURL: http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html
+:ProductVersion: 2.4.0-Final
 
 [[Rules-Create-a-Basic-Java-based-Rule-Add-on]]
 === Create a Basic Java-based Rule Add-on
@@ -23,7 +24,7 @@ Create a new Maven Java Project. The instructions below refer to the project fol
 
 Modify the project `pom.xml` file as follows.
 
-. Add the following properties. Be sure to replace `WINDUP_VERSION` with the current version of {ProductShortName}, for example: `2.2.0.Final`.
+. Add the following properties. Be sure to replace `WINDUP_VERSION` with the current version of {ProductShortName}, for example: {ProductVersion}.
 +
 [source,xml,options="nowrap"]
 ----
