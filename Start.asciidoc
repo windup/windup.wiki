@@ -1,5 +1,6 @@
 :ProductName: Windup
 :ProductShortName: Windup
+:ProductHomeVar: WINDUP_HOME 
 :ProductVersion: 2.4.0-Final
 
 [[Start]]
