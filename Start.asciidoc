@@ -21,7 +21,7 @@ For Windows:  C:\WINDUP_HOME\bin> windup
 +
 [options="nowrap"]
 ----
-Using Windup at /home/username/windup-distribution-{ProductVersion}
+Using Windup at /home/username/windup-distribution-2.4.0-Final
 
  _       ___           __          
 | |     / (_)___  ____/ /_  ______ 
@@ -30,8 +30,8 @@ Using Windup at /home/username/windup-distribution-{ProductVersion}
 |__/|__/_/_/ /_/\__,_/\__,_/ .___/ 
                           /_/      
 
-JBoss Windup, version [ {ProductVersion} ] - JBoss, by Red Hat, Inc. [ http://windup.jboss.org ]
+JBoss Windup, version [ 2.4.0-Final ] - JBoss, by Red Hat, Inc. [ http://windup.jboss.org ]
 
-[windup-distribution-{ProductVersion}]$ 
+[windup-distribution-2.4.0-Final]$ 
 ----
 
