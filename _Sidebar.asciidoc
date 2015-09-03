@@ -15,9 +15,9 @@ https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/versi
 
 === Unpublished Pre-Release Preview of the Guides
 
-http://windup.github.io/windup/docs/latest/pdf/WindupUserGuide.pdf[{ProductName} User Guide] 
-http://windup.github.io/windup/docs/latest/pdf/WindupRulesDevelopmentGuide.pdf[{ProductName} Rules Development Guide]
-http://windup.github.io/windup/docs/latest/pdf/WindupCoreDevelopmentGuide.pdf[{ProductName} Core Development Guide]
+http://windup.github.io/windup/docs/latest/pdf/WindupUserGuide.pdf[{ProductName} User Guide] +
+http://windup.github.io/windup/docs/latest/pdf/WindupRulesDevelopmentGuide.pdf[{ProductName} Rules Development Guide] +
+http://windup.github.io/windup/docs/latest/pdf/WindupCoreDevelopmentGuide.pdf[{ProductName} Core Development Guide] +
 
 === Wiki Guides:
 
