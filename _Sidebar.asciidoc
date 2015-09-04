@@ -1,5 +1,6 @@
 :ProductName: Windup
 :ProductShortName: Windup
+:ProductDocVersion: version-2.3
 :ProductDocUserGuideURL: http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html
 :ProductDocRulesGuideURL: http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
 :ProductDocCoreGuideURL: http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html
@@ -10,8 +11,8 @@ https://github.com/windup/windup-quickstarts/releases[{ProductShortName} Quickst
 
 === Published Guides 
 
-https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/version-2.3/windup-user-guide[{ProductName} User Guide] +
-https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/version-2.3/windup-rules-development-guide[{ProductName} Rules Development Guide] +
+https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/{ProductDocVersion}/windup-user-guide[{ProductName} User Guide] +
+https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/{ProductDocVersion}/windup-rules-development-guide[{ProductName} Rules Development Guide] +
 
 === Unpublished Pre-Release Preview of the Guides
 
