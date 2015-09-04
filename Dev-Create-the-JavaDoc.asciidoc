@@ -8,7 +8,7 @@ The most recent {ProductName} JavaDoc build is located here: http://windup.githu
 
 If you want to build an updated version, use the following procedure to create JavaDoc for {ProductShortName}.
 
-. Check out the master branch for the {ProductShortName} project and be sure to fetch the latest source code.
+. Check out a branch containing the specific release of the {ProductShortName} project. 
 . In {ProductShortName} project root directory, type the following Maven command:
 +
 [options="nowrap"]
