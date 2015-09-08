@@ -5,7 +5,8 @@
 
 Before you begin, you need to perform the following one-time processes:
 
-- Install Git and authenticate GitLab from Git.
+- Install Git and configure Git.
+- Authenticate GitLab from Git.
 - https://help.github.com/articles/fork-a-repo/[Fork] the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository to create your own copy of the repository in GitLab.
 - Clone your forked repository to copy the files to your local machine.
 - Add the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository to your list of remote repositories. 
@@ -29,14 +30,14 @@ If at *ANY TIME* you feel lost or don't know what to do, contact one of the admi
 
 === Fork the Upstream Repository
 
-- Navigate to the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[Upstream] repository.
+- Navigate to the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository.
 - Click the https://gitlab.cee.redhat.com/eap-docs/eap-documentation/fork/new[Fork] link in the upper right corner. 
 - Choose your user account for the location of the forked repository. This creates your own copy of the repository under your own ID in GitLab.
 
 === Clone Your Repository
 
 - Clone your fork to bring your GitLab repository files to your local machine:  
-
++
 [source,bash,options="nowrap"]
 ----
 $ git clone git@gitlab.cee.redhat.com:USERNAME/eap-documentation.git
@@ -44,30 +45,39 @@ $ git clone git@gitlab.cee.redhat.com:USERNAME/eap-documentation.git
 
 More details on link:http://doc.gitlab.com/ee/workflow/forking_workflow.html[forking] and link:http://doc.gitlab.com/ce/gitlab-basics/command-line-commands.html#clone-your-project[cloning], please consult the official link:http://doc.gitlab.com/ce/[Gitlab docs].
 
-== Add Upstream as a Remote
-Once you have your fork checked out and cloned locally, navigate to that directory and add link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[Upstream] as a remote:
+=== Add Upstream as a Remote
+Once you have your fork checked out and cloned locally, navigate to that directory and add link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] as a remote:
 
 - check the current list of remotes:
++
 [source,bash] 
+----
 $ git remote -v
 origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (fetch)
 origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (push)
+----
 
 - add upstream as a remote:
++
 [source,bash]
+----
 $ git remote add upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git
+----
 
 - Verify the new remote has been added:
++
 [source,bash]
+----
 $ git remote -v
 origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (fetch)
 origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (push)
 upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git (fetch)
 upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git (push)
+----
 
+== Continuous Development Processes
 
-
-== Branch from Upstream, Commit Local, and Push to Origin
+=== Branch from Upstream, Commit Local, and Push to Origin
 You should now have a clone of your fork on your local machine and upstream added as a remote.  Lets get to work on committing and bubbling those changes upstream!  The basic process is as follows:
 
 . _fetch_ the latest from upstream
@@ -86,8 +96,8 @@ $ git commit -am "commit message"
 [source,bash]
 $ git push origin HEAD
 
-== Open a Merge Request to Upstream
-If you have changes pushed to Origin (your fork), you'll need to get those into Upstream to get them eventually deployed.  Using the Gitlab web interface:
+=== Open a Merge Request to Upstream
+If you have changes pushed to Origin (your fork), you'll need to get those into upstream to get them eventually deployed.  Using the Gitlab web interface:
 
 . Navigate to your fork (e.g. https://gitlab.cee.redhat.com/zrhoads/eap-documentation)
 . Click on _Merge Requests_ on the left side
@@ -100,9 +110,9 @@ If you have changes pushed to Origin (your fork), you'll need to get those into 
 
 For more details on creating a merge request, please see the link:http://doc.gitlab.com/ce/gitlab-basics/add-merge-request.html[Gitlab documentation].
 
-== Additional Operations
+=== Additional Operations
 
-=== Keeping Origin in Sync with Upstream
+==== Keeping Origin in Sync with Upstream
 To keep your merge request simpler and save yourself a lot of headaches, its a pretty good idea to to keep origin (your fork) in sync with upstream.  Essentially, this involves checking out a branch from origin, rebasing from upstream, and pushing those changes to origin.
 
 To sync updates from upstream to origin:
