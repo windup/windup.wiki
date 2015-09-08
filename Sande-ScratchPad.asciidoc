@@ -1,30 +1,145 @@
-:ProductName: Windup
-:ProductShortName: Windup
+[[JBoss-EAP-Documentation-Contributing-Guide]]
+= JBoss EAP Documentation Contributing Guide
 
-[[Export-the-Report-to-a-File]]
-=== Export report in a CSV file
+== Get Started 
 
-{ProductShortName} provides the ability to export the report data, including the *Classifications* and *Hitns*, to a flat file on your local file system.  The export function currently supports the CSV file format, which presents the report data as fields delimited by a comma separator. The CSV format can then be imported and manipulated by spreadsheet software such as Microsoft Excel and OpenOffice or LibreOffice Calc. Spreadsheet software provide the ability to sort, analyze, evaluate, and manage the result data from a Windup report.  
+Before you begin, you need to perform the following one-time processes:
 
-==== Enable the Export Functionality
+- Install Git and authenticate GitLab from Git.
+- https://help.github.com/articles/fork-a-repo/[Fork] the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository to create your own copy of the repository in GitLab.
+- Clone your forked repository to copy the files to your local machine.
+- Add the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository to your list of remote repositories. 
 
-To enable export of the report into CSV file, run {ProductShortName} with `--exportCSV` argument. The CSV file will be created in the directory specified by the `--output` argument.
+Once you have configured Git and your repositories, you will follow the process below to update the documentation.
 
-====  Overview of the CSV data structure
+- Make your changes, commit, and push to your forked repository.
+- Open a request to merge the changes back to the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository.
 
-The CSV output file contains the following data fields:
-+
-Rule Id:: The ID of the rule that generated the given item.
-Problem type:: "Hint" or "Classification"
-Title:: The title of the _Classification_ or _Hint_. This field summarizes the issue for the given item.
-Description:: The detailed description of the issue for the given item.
-Links:: URLs that provide additional information about the issue. A link consists of two attributes:
-* The link
-* A description of the link
-Application:: The name of the application for which this item was generated.
-File Name:: The name of the file for the given item.
-File Path:: The file path of the file for the given item.
-Line:: The line number on the file for the given item.
-Story points:: The number of story points, which represent the level of effort, assigned to the given item. 
+For more details and background about the repository structure, see this link:https://docs.google.com/presentation/d/1AV-qETM104Nuff43ryPR4hBqfY_knB6rF4ozDE_UXvw/edit#slide=id.gc740769cb_0_5[this doc].
+
+[IMPORTANT]
+If at *ANY TIME* you feel lost or don't know what to do, contact one of the admins (mailto:zrhoads@redhat.com[Zach], mailto:sgilda@redhat.com[Sande], mailto:dmichael@redhat.com[David], mailto:anrobert@redhat.com[Angie]) or start asking questions on the _#eap-docs_ IRC channel.
+
+== One Time Only Processes
+
+===  Install and Configure Git
+
+- https://help.github.com/articles/set-up-git/[Set up Git] to allow command line access to the repositories.
+- Set up https://gitlab.cee.redhat.com/help/ssh/README.md[authentication] to GitLab.
+
+=== Fork the Upstream Repository
+
+- Navigate to the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[Upstream] repository.
+- Click the https://gitlab.cee.redhat.com/eap-docs/eap-documentation/fork/new[Fork] link in the upper right corner. 
+- Choose your user account for the location of the forked repository. This creates your own copy of the repository under your own ID in GitLab.
+
+=== Clone Your Repository
+
+- Clone your fork to bring your GitLab repository files to your local machine:  
+
+[source,bash,options="nowrap"]
+----
+$ git clone git@gitlab.cee.redhat.com:USERNAME/eap-documentation.git
+----
+
+More details on link:http://doc.gitlab.com/ee/workflow/forking_workflow.html[forking] and link:http://doc.gitlab.com/ce/gitlab-basics/command-line-commands.html#clone-your-project[cloning], please consult the official link:http://doc.gitlab.com/ce/[Gitlab docs].
+
+== Add Upstream as a Remote
+Once you have your fork checked out and cloned locally, navigate to that directory and add link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[Upstream] as a remote:
+
+- check the current list of remotes:
+[source,bash] 
+$ git remote -v
+origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (fetch)
+origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (push)
+
+- add upstream as a remote:
+[source,bash]
+$ git remote add upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git
+
+- Verify the new remote has been added:
+[source,bash]
+$ git remote -v
+origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (fetch)
+origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (push)
+upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git (fetch)
+upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git (push)
 
 
+
+== Branch from Upstream, Commit Local, and Push to Origin
+You should now have a clone of your fork on your local machine and upstream added as a remote.  Lets get to work on committing and bubbling those changes upstream!  The basic process is as follows:
+
+. _fetch_ the latest from upstream
+[source,bash]
+$ git fetch upstream
+
+. create a branch locally based on an upstream branch
+[source,bash]
+$ git checkout -b NAME-OF-LOCAL-BRANCH upstream/7.0.x
+
+. do your work and _commit_ locally
+[source,bash]
+$ git commit -am "commit message"
+
+. _push_ your changes to origin (your fork)
+[source,bash]
+$ git push origin HEAD
+
+== Open a Merge Request to Upstream
+If you have changes pushed to Origin (your fork), you'll need to get those into Upstream to get them eventually deployed.  Using the Gitlab web interface:
+
+. Navigate to your fork (e.g. https://gitlab.cee.redhat.com/zrhoads/eap-documentation)
+. Click on _Merge Requests_ on the left side
+. Click the _New Merge Request_ button on the right side
+. Select the source and destination branches:
+.. _USERNAME/eap-documentation_ and your branch for source (e.g. _zrhoads/eap-documentation_ and _myBugFix_)
+.. _eap-docs/eap-documentation_ and the corresponding upstream branch for destination (e.g. _eap-docs/eap-documentation_ and _7.0.x_)
+. Click _Compare Branches_
+. Fill in the details, verify your changes, assign it to an admin, and click _Submit new merge request_
+
+For more details on creating a merge request, please see the link:http://doc.gitlab.com/ce/gitlab-basics/add-merge-request.html[Gitlab documentation].
+
+== Additional Operations
+
+=== Keeping Origin in Sync with Upstream
+To keep your merge request simpler and save yourself a lot of headaches, its a pretty good idea to to keep origin (your fork) in sync with upstream.  Essentially, this involves checking out a branch from origin, rebasing from upstream, and pushing those changes to origin.
+
+To sync updates from upstream to origin:
+
+. _checkout_ the branch from origin you want to sync up (e.g. _7.0.x_)
+[source,bash]
+$ git checkout -b sync-7.0.x origin/7.0.x
+
+. _fetch_ the latest from upstream
+[source,bash]
+$ git fetch upstream
+
+. _rebase_ the latest from upstream onto your branch
+[source,bash]
+$ git rebase upstream/7.0.x
+
+. Resolve any conflicts.  If you have any questions, reach out to one of the admins.
+
+. _push_ the updates to origin (your fork)
+[source,bash]
+$ git push origin HEAD:7.0.x
+
+
+== Additional Guides and Resources
+
+Useful links:
+
+* link:https://mojo.redhat.com/docs/DOC-154514[sgilda mojo doc on git]
+* link:https://mojo.redhat.com/docs/DOC-1027078[sgilda mojo doc on gitlab]
+* link:https://git-scm.com/documentation[git documentation]
+* link:http://doc.gitlab.com/ce/[gitlab docs]
+
+IRC Channel: _#eap-docs_
+
+Admins:
+
+* mailto:zrhoads@redhat.com[Zach] (zrhoads)
+* mailto:sgilda@redhat.com[Sande] (sgilda)
+* mailto:dmichael@redhat.com[David] (dmichael)
+* mailto:anrobert@redhat.com[Angie] (anrobert)
