@@ -14,7 +14,6 @@ Before you begin, you need to perform the following xref:one-time-setup[one-time
 - Add the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository to your list of remote repositories. 
 
 Once you have configured Git and set up your repositories, you will use this xref:continuous-development-process[continuous development process] to update the JBoss EAP documentation at https://gitlab.cee.redhat.com/eap-docs/eap-documentation.
-
 - Make your changes, commit, and push to your forked repository.
 - Open a request to merge the changes back to the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository.
 
@@ -69,14 +68,14 @@ origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (fetch)
 origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (push)
 ----
 
-- add upstream as a remote:
+. add upstream as a remote:
 +
 [source,bash]
 ----
 $ git remote add upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git
 ----
 
-- Verify the new remote has been added:
+. Verify the new remote has been added:
 +
 [source,bash]
 ----
