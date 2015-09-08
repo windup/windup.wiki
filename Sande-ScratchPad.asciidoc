@@ -152,10 +152,10 @@ $ git push origin HEAD:7.0.x
 
 Useful links:
 
-* link:https://mojo.redhat.com/docs/DOC-154514[sgilda mojo doc on git]
-* link:https://mojo.redhat.com/docs/DOC-1027078[sgilda mojo doc on gitlab]
-* link:https://git-scm.com/documentation[git documentation]
-* link:http://doc.gitlab.com/ce/[gitlab docs]
+* link:https://mojo.redhat.com/docs/DOC-154514[Mojo:  Getting Started with GitHub]
+* link:https://mojo.redhat.com/docs/DOC-1027078[Mojo:  Getting Started with GitLab]
+* link:https://git-scm.com/documentation[Git Reference Manual]
+* link:http://doc.gitlab.com/ce/[Gitlab Documentation]
 
 IRC Channel: _#eap-docs_
 
