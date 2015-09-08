@@ -13,7 +13,7 @@ Before you begin, you need to perform the following xref:one-time-setup[one-time
 - Clone your forked repository to copy the files to your local machine.
 - Add the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository to your list of remote repositories. 
 
-Once you have configured Git and set up your repositories, you will use this xref:continuous-development-process] to update the documentation.
+Once you have configured Git and set up your repositories, you will use this xref:continuous-development-process[continuous development process] to update the documentation.
 
 - Make your changes, commit, and push to your forked repository.
 - Open a request to merge the changes back to the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository.
@@ -87,7 +87,7 @@ upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git (fetch)
 upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git (push)
 ----
 
-[[continuous-developement-process]]
+[[continuous-development-process]]
 === Continuous Development Process
 
 ==== Branch from Upstream, Commit Local, and Push to Origin
