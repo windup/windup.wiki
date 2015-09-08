@@ -28,30 +28,39 @@ If at *ANY TIME* you feel lost or don't know what to do, contact one of the admi
 
 ====  Install and Configure Git
 
-- https://help.github.com/articles/set-up-git/[Set up Git] to allow command line access to the repositories.
-- Set up https://gitlab.cee.redhat.com/help/ssh/README.md[authentication] to GitLab.
+. https://help.github.com/articles/set-up-git/[Set up Git] to allow command line access to the repositories.
+. Set up https://gitlab.cee.redhat.com/help/ssh/README.md[authentication] to GitLab.
 
 ==== Fork the Upstream Repository
 
-- Navigate to the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository.
-- Click the https://gitlab.cee.redhat.com/eap-docs/eap-documentation/fork/new[Fork] link in the upper right corner. 
-- Choose your user account for the location of the forked repository. This creates your own copy of the repository under your own ID in GitLab.
+. Navigate to the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository.
+. Click the https://gitlab.cee.redhat.com/eap-docs/eap-documentation/fork/new[Fork] link in the upper right corner. 
+. Choose your user account for the location of the forked repository. This creates your own copy of the repository under your own ID in GitLab.
 
 ==== Clone Your Repository
 
-- Clone your fork to bring your GitLab repository files to your local machine:  
+Clone your fork to bring your GitLab repository files to your local machine.
+
+. Open a terminal and navigate to the directory where you want to create the new repository folder. 
+. Type the following command.
 +
 [source,bash,options="nowrap"]
 ----
 $ git clone git@gitlab.cee.redhat.com:USERNAME/eap-documentation.git
 ----
+. Navigate to the newly created `eap-documentation` folder.
+[source,bash,options="nowrap"]
+----
+$ cd eap-documentation/
+----
 
-More details on link:http://doc.gitlab.com/ee/workflow/forking_workflow.html[forking] and link:http://doc.gitlab.com/ce/gitlab-basics/command-line-commands.html#clone-your-project[cloning], please consult the official link:http://doc.gitlab.com/ce/[Gitlab docs].
+For more details on link:http://doc.gitlab.com/ee/workflow/forking_workflow.html[forking] and link:http://doc.gitlab.com/ce/gitlab-basics/command-line-commands.html#clone-your-project[cloning], please consult the official link:http://doc.gitlab.com/ce/[Gitlab docs].
 
 ==== Add Upstream as a Remote
-Once you have your fork checked out and cloned locally, navigate to that directory and add link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] as a remote:
 
-- check the current list of remotes:
+Once you have your fork checked out and cloned locally, add the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository as a remote:
+
+. Check the current list of remotes:
 +
 [source,bash] 
 ----
@@ -82,21 +91,21 @@ upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git (push)
 === Continuous Development Process
 
 ==== Branch from Upstream, Commit Local, and Push to Origin
-You should now have a clone of your fork on your local machine and upstream added as a remote.  Lets get to work on committing and bubbling those changes upstream!  The basic process is as follows:
+You should now have a clone of your fork on your local machine and upstream added as a remote.  Let's get to work on committing and bubbling those changes upstream!  The basic process is as follows:
 
-. _fetch_ the latest from upstream
+. _Fetch_ the latest from upstream
 [source,bash]
 $ git fetch upstream
 
-. create a branch locally based on an upstream branch
+. Create a local topic branch based on an upstream branch
 [source,bash]
 $ git checkout -b NAME-OF-LOCAL-BRANCH upstream/7.0.x
 
-. do your work and _commit_ locally
+. Do your work and _commit_ locally
 [source,bash]
 $ git commit -am "commit message"
 
-. _push_ your changes to origin (your fork)
+. _Push_ your changes to origin (your fork)
 [source,bash]
 $ git push origin HEAD
 
@@ -121,21 +130,21 @@ To keep your merge request simpler and save yourself a lot of headaches, its a p
 
 To sync updates from upstream to origin:
 
-. _checkout_ the branch from origin you want to sync up (e.g. _7.0.x_)
+. _Checkout_ the branch from origin you want to sync up (e.g. _7.0.x_)
 [source,bash]
 $ git checkout -b sync-7.0.x origin/7.0.x
 
-. _fetch_ the latest from upstream
+. _Fetch_ the latest from upstream
 [source,bash]
 $ git fetch upstream
 
-. _rebase_ the latest from upstream onto your branch
+. _Rebase_ the latest from upstream onto your branch
 [source,bash]
 $ git rebase upstream/7.0.x
 
 . Resolve any conflicts.  If you have any questions, reach out to one of the admins.
 
-. _push_ the updates to origin (your fork)
+. _Push_ the updates to origin (your fork)
 [source,bash]
 $ git push origin HEAD:7.0.x
 
