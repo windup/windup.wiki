@@ -50,4 +50,6 @@ g = TitanFactory.open("Foo.war-report/graph/TitanConfiguration.properties");
 Now you can cast Gremlin queries.
 
 ==== Using special Rexster distribution which works with Titan
-TBD
+
+* Download and unzip https://drive.google.com/a/redhat.com/file/d/0B38Q1IfkPpZnWVRHUmNsM3ExR28/view?usp=sharing
+* TBD
