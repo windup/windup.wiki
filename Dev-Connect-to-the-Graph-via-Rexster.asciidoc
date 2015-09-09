@@ -34,5 +34,6 @@ password: rexster
 On each run, Windup saves a file `graph/TitanConfiguration.properties`, which you can use to connect to with the Gremlin console.
 
 ----
-TBD
+import com.thinkaurelius.titan.core.TitanFactory;
+g = TitanFactory.open("target/reportsW2/WebLogicExamples_wldfdemo-wlnav.war-report/graph/TitanConfiguration.properties");
 ----
