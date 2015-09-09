@@ -35,5 +35,5 @@ On each run, Windup saves a file `graph/TitanConfiguration.properties`, which yo
 
 ----
 import com.thinkaurelius.titan.core.TitanFactory;
-g = TitanFactory.open("target/reportsW2/WebLogicExamples_wldfdemo-wlnav.war-report/graph/TitanConfiguration.properties");
+g = TitanFactory.open("Foo.war-report/graph/TitanConfiguration.properties");
 ----
