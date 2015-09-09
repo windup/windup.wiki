@@ -1,8 +1,7 @@
 :ProductName: Windup
 :ProductShortName: Windup
 
-[[Dev-Connect-to-the-Graph-via-Rexster]]
-=== Connect to the Graph via Rexster
+=== Connect to the Graph via Rexster which runs from within Windup
 
 There is a specific add-on for running Rexster along your graph with 
 groupId *org.jboss.windup.rexster* and *artifactId* Rexster. This addon is by default deployed to each arquillian test within core windup addons. This however happens only if -Dmaven.surefire.debug is set to true . To make it deploy by default in some arbitrary addon, make the addon dependent on the windup-test-harness and it will make the default rexster deployment for you.
@@ -28,4 +27,12 @@ Be sure the Rexster add-on is deployed in Furnace and is accessible on http://lo
 ----
 username: rexster
 password: rexster
+----
+
+=== Connect to the Titan database from outside (even after Windup finishes)
+
+On each run, Windup saves a file `graph/TitanConfiguration.properties`, which you can use to connect to with the Gremlin console.
+
+----
+TBD
 ----
