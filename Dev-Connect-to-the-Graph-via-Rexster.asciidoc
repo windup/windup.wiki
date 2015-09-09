@@ -31,6 +31,8 @@ password: rexster
 
 === Connect to the Titan database from outside (even after Windup finishes)
 
+==== Using the Gremlin Console
+
 On each run, Windup saves a file `graph/TitanConfiguration.properties`, which you can use to connect to with the Gremlin console.
 
 ----
@@ -46,3 +48,6 @@ g = TitanFactory.open("Foo.war-report/graph/TitanConfiguration.properties");
 ...
 ----
 Now you can cast Gremlin queries.
+
+==== Using special Rexster distribution which works with Titan
+TBD
