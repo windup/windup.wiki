@@ -34,6 +34,15 @@ password: rexster
 On each run, Windup saves a file `graph/TitanConfiguration.properties`, which you can use to connect to with the Gremlin console.
 
 ----
-import com.thinkaurelius.titan.core.TitanFactory;
+ondra@lenovo:~/tmp/windup-distribution-2.4.0-SNAPSHOT$ gremlin 
+
+         \,,,/
+         (o o)
+-----oOOo-(_)-oOOo-----
+gremlin> import com.thinkaurelius.titan.core.TitanFactory;
+==>import com.tinkerpop.gremlin.*
+...
 g = TitanFactory.open("Foo.war-report/graph/TitanConfiguration.properties");
+...
 ----
+Now you can cast Gremlin queries.
