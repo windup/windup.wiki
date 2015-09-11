@@ -39,6 +39,8 @@ sftp windup@filemgmt.jboss.org
 
 ==== Push Updates to the Web Site Remote Server
 
+The following example assumes you have modified the `windup.jboss.org/assets/windup.js` file, committed the change, and pushed it to the upstream repository.
+
 . Log into the remote server and navigate to www_htdocs/windup/
 +
 [options="nowrap"]
