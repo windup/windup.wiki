@@ -10,12 +10,12 @@ The http://windup.jboss.org[windup.jboss.org] web site is hosted by Red Hat / JB
 
 The source code for http://windup.jboss.org[windup.jboss.org] is currently located at https://github.com/windup/windup.jboss.org.
 
-. https://github.com/windup/windup.jboss.org./fork[Fork] the windup.jboss.org project. This creates the `windup.jboss.org` project in your own Git with the default remote name 'origin'.
+. https://github.com/windup/windup.jboss.org/fork[Fork] the windup.jboss.org project. This creates the `windup.jboss.org` project in your own Git with the default remote name 'origin'.
 . Clone your fork. This creates and populates a `windup.jboss.org` directory in your local file system.
 +
 [options="nowrap"]
 ----
-git clone https://github.com/<your-username>/windup.git
+git clone https://github.com/<your-username>/windup.jboss.org.git
 ----
 . Navigate to the `windup.jboss.org` directory, then add and fetch the `upstream` repository so you can update your git with any changes.
 +
