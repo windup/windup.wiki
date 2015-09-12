@@ -1,168 +1,88 @@
 [[JBoss-EAP-Documentation-Contributing-Guide]]
 = JBoss EAP Documentation Contributing Guide
 
-== Get Started 
+[[JBoss-EAP-Documentation-Contributing-Guide]]
+= AsciiDoc Guide
 
-=== Overview
+== AsciiDoc Guidelines
 
-Before you begin, you need to perform the following xref:one-time-setup[one-time setup]:
 
-- Install Git and configure Git.
-- Authenticate GitLab from Git.
-- https://help.github.com/articles/fork-a-repo/[Fork] the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository to create your own copy of the repository in GitLab.
-- Clone your forked repository to copy the files to your local machine.
-- Add the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository to your list of remote repositories. 
+* Be sure to add a level 3 page heading (===) at the top of each page. When compiled in a book, the Guide name is the top level, chapters are level 2, and the page is level  3. This is the title that appears in the table of contents for the page.
 
-Once you have configured Git and set up your repositories, you will use this xref:continuous-development-process[continuous development process] to update the JBoss EAP documentation.
+        === Download the ZIP
 
-- Make your changes, commit, and push to your forked repository.
-- Open a request to merge the changes back to the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository.
+* At the beginning of each new Wiki page, add an anchor with the exact page name, including the dashes. This generates the correct anchors that are needed when the pages are combined into a book.
 
-For more details and background about the repository structure, see this link:https://docs.google.com/presentation/d/1AV-qETM104Nuff43ryPR4hBqfY_knB6rF4ozDE_UXvw/edit#slide=id.gc740769cb_0_5[this doc].
+        [[Page-Name]]
+        === Page Name
 
-[IMPORTANT]
-If at *ANY TIME* you feel lost or don't know what to do, contact one of the admins (mailto:zrhoads@redhat.com[Zach], mailto:sgilda@redhat.com[Sande], mailto:dmichael@redhat.com[David], mailto:anrobert@redhat.com[Angie]) or start asking questions on the _#eap-docs_ IRC channel.
+* When creating code blocks, use 4 dashes ("----") to begin and end it, and add the "[options="nowrap"]" directive preceding the block, otherwise the code will wrap when the HTML is created.
 
-[[one-time-setup]]
-=== One-Time Setup
+        [options="nowrap"]
+        ----
+        code goes here...
+        ----
+ 
+* AsciiDoctor generates a leading underscore and underscores for spaces. When referring to another section within the same page, do not use the [x-]`<<section-title-anchor>>` syntax. Instead, create an anchor and use the 'xref:' syntax to provide the link. Replace spaces in the section title with dashes.
 
-====  Install and Configure Git
+** Create the anchor at the top of the section using double brackets to force the generation of dashes instead of underscores.
 
-. https://help.github.com/articles/set-up-git/[Set up Git] to allow command line access to the repositories.
-. Set up https://gitlab.cee.redhat.com/help/ssh/README.md[authentication] to GitLab.
+        [[section-header]]
+        ==== Section Header
 
-==== Fork the Upstream Repository
+** Then use the `xref` to create the link within the page.
 
-. Open a browser and navigate to the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository located at https://gitlab.cee.redhat.com/eap-docs/eap-documentation.
-. Click the https://gitlab.cee.redhat.com/eap-docs/eap-documentation/fork/new[Fork] link in the upper right corner. 
-. Choose your user account for the location of the forked repository. This creates your own copy of the repository under your own ID in GitLab.
+        See xref:section-header[Section Header] for more information.
 
-==== Clone Your Repository
-
-Clone your fork to bring your GitLab repository files to your local machine.
-
-. Open a terminal and navigate to the directory where you want to create the new repository folder. 
-. Type the following command.
+** To create a link to a section within another page, first create the section anchor in the other page, then create the reference.
 +
-[source,bash,options="nowrap"]
-----
-$ git clone git@gitlab.cee.redhat.com:USERNAME/eap-documentation.git
-----
-. Navigate to the newly created `eap-documentation` folder.
-[source,bash,options="nowrap"]
-----
-$ cd eap-documentation/
-----
+Anchor within `Execute` page
 
-For more details on link:http://doc.gitlab.com/ee/workflow/forking_workflow.html[forking] and link:http://doc.gitlab.com/ce/gitlab-basics/command-line-commands.html#clone-your-project[cloning], please consult the official link:http://doc.gitlab.com/ce/[Gitlab docs].
-
-==== Add Upstream as a Remote
-
-Once you have your fork checked out and cloned locally, add the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository as a remote:
-
-. Check the current list of remotes:
+        [[start-jboss-eap]]
+        ==== Start JBoss EAP
 +
-[source,bash] 
-----
-$ git remote -v
-origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (fetch)
-origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (push)
-----
+Reference from another page: 
 
-. add upstream as a remote:
+        link:Execute#start-windup[Start {ProductShortName}]. 
+
+    
+* In Asciidoctor 1.5.0, the backtick is no longer an inline monospaced literal. This means that the wildcard character (*) within backticks renders as an emphasis tag, resulting in the following build error.
 +
-[source,bash]
+[options="nowrap"]
 ----
-$ git remote add upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git
+parser error : Opening and ending tag mismatch
 ----
-
-. Verify the new remote has been added:
 +
-[source,bash]
+Wildcard characters (*) within tick marks must be preceded by `[x-]`, for example"
++
+[source,java,options="nowrap"]
 ----
-$ git remote -v
-origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (fetch)
-origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (push)
-upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git (fetch)
-upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git (push)
+[x-]`org.apache.commons.{*}`
 ----
-
-[[continuous-developement-process]]
-=== Continuous Development Process
-
-==== Branch from Upstream, Commit Local, and Push to Origin
-You should now have a clone of your fork on your local machine and upstream added as a remote.  Let's get to work on committing and bubbling those changes upstream!  The basic process is as follows:
-
-. _Fetch_ the latest from upstream
-[source,bash]
-$ git fetch upstream
-
-. Create a local topic branch based on an upstream branch
-[source,bash]
-$ git checkout -b NAME-OF-LOCAL-BRANCH upstream/7.0.x
-
-. Do your work and _commit_ locally
-[source,bash]
-$ git commit -am "commit message"
-
-. _Push_ your changes to origin (your fork)
-[source,bash]
-$ git push origin HEAD
-
-==== Open a Merge Request to Upstream
-If you have changes pushed to Origin (your fork), you'll need to get those into upstream to get them eventually deployed.  Using the Gitlab web interface:
-
-. Navigate to your fork (e.g. https://gitlab.cee.redhat.com/zrhoads/eap-documentation)
-. Click on _Merge Requests_ on the left side
-. Click the _New Merge Request_ button on the right side
-. Select the source and destination branches:
-.. _USERNAME/eap-documentation_ and your branch for source (e.g. _zrhoads/eap-documentation_ and _myBugFix_)
-.. _eap-docs/eap-documentation_ and the corresponding upstream branch for destination (e.g. _eap-docs/eap-documentation_ and _7.0.x_)
-. Click _Compare Branches_
-. Fill in the details, verify your changes, assign it to an admin, and click _Submit new merge request_
-
-For more details on creating a merge request, please see the link:http://doc.gitlab.com/ce/gitlab-basics/add-merge-request.html[Gitlab documentation].
-
-==== Additional Operations
-
-===== Keeping Origin in Sync with Upstream
-To keep your merge request simpler and save yourself a lot of headaches, its a pretty good idea to to keep origin (your fork) in sync with upstream.  Essentially, this involves checking out a branch from origin, rebasing from upstream, and pushing those changes to origin.
-
-To sync updates from upstream to origin:
-
-. _Checkout_ the branch from origin you want to sync up (e.g. _7.0.x_)
-[source,bash]
-$ git checkout -b sync-7.0.x origin/7.0.x
-
-. _Fetch_ the latest from upstream
-[source,bash]
-$ git fetch upstream
-
-. _Rebase_ the latest from upstream onto your branch
-[source,bash]
-$ git rebase upstream/7.0.x
-
-. Resolve any conflicts.  If you have any questions, reach out to one of the admins.
-
-. _Push_ the updates to origin (your fork)
-[source,bash]
-$ git push origin HEAD:7.0.x
+This is described in further detail here: https://github.com/asciidoctor/asciidoctor/issues/1045 
 
 
-== Additional Guides and Resources
 
-Useful links:
 
-* link:https://mojo.redhat.com/docs/DOC-154514[Mojo:  Getting Started with GitHub]
-* link:https://mojo.redhat.com/docs/DOC-1027078[Mojo:  Getting Started with GitLab]
-* link:https://git-scm.com/documentation[Git Reference Manual]
-* link:http://doc.gitlab.com/ce/[Gitlab Documentation]
 
-IRC Channel: _#eap-docs_
 
-Admins:
+== Important Resources
 
-* mailto:zrhoads@redhat.com[Zach] (zrhoads)
-* mailto:sgilda@redhat.com[Sande] (sgilda)
-* mailto:dmichael@redhat.com[David] (dmichael)
-* mailto:anrobert@redhat.com[Angie] (anrobert)
+== Pandoc Conversion Issues
+
+. Injections to other topics disappear. Search the DocBook XML for occurrences, then find the missing item in the .adoc file and add the appropriate `xref:<filename>[Text]`. For example:
++
+[options="nowrap"]
+----
+For more information, see xref:26695[About the Red Hat JBoss Developer Program]. 
+----
+. Procedures do not convert correctly. There are no step numbers.
+. Some tags disappear, for example <guilabel>, so you must add formatting.
+**    menuchoice
+**    guimenu
+**    guisubmenu
+**    guilabel
+**    firstterm
+**    citetitle
+. Replaceable values and, like <replaceable>EAP_HOME</replaceable> disappear.
+. NOTEs, WARNINGs
