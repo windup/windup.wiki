@@ -125,7 +125,9 @@ You need to change it to:
 +
 [options="nowrap"]
 ----
-image:4698.png[Add a new server - No servers available]
+.Add a new server - No servers available
+image::4698.png[The `Add a New Server` screenshot when no servers are available.]
+
 ----
 
 
