@@ -77,7 +77,7 @@ For more information, see xref:26695[About the Red Hat JBoss Developer Program].
 For example, this tag `<filename><replaceable>EAP_HOME</replaceable>/bin/standalone.xml<filename>` renders as `/bin/standalone.xml'. You must manually find all instances of EAP_HOME in the corresponding legacy DocBook file and make sure it is added to the AsciiDoc file.
 . NOTEs, WARNINGs, and other admonistions are generated as follows.
 +
-[options="nowrap"
+[options="nowrap"]
 ----
 __________________________________________________________________________________________
 *Note*
