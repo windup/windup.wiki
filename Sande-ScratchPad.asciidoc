@@ -3,15 +3,14 @@
 
 == AsciiDoc Hints and Tips
 
-
 * Be sure to add a level 3 page heading (===) at the top of each page. When compiled in a book, the Guide name is the top level, chapters are level 2, and the page is level  3. This is the title that appears in the table of contents for the page.
 
         === Download the ZIP
 
-* At the beginning of each new Wiki page, add an anchor with the page name. Use lowercase letters and replace spaces with underscores. This generates the correct anchors that are needed when the pages are combined into a book.
+* The build generates anchors at the beginning of each page and section using lowercase letters and replacing spaces in the name with underscores. To prevent duplicate anchor names, you can also control the anchor by specifying it explicitly within double brackets.
 
-        [[page_name]]
-        === Page Name
+        [[install-the-product-introduction]]
+        ==== Introduction
 
 * When creating code blocks, use 4 dashes ("----") to begin and end it, and add the "[options="nowrap"]" directive preceding the block, otherwise the code will wrap when the HTML is created.
 
@@ -20,9 +19,9 @@
         code goes here...
         ----
  
-* AsciiDoctor generates a leading underscore and underscores for spaces. When referring to another section within the same page, do not use the [x-]`<<section_title_anchor>>` syntax. Instead, create an anchor and use the 'xref:' syntax to provide the link. Replace spaces in the section title with underscores.
+* When referring to another section within the same page, do not use the [x-]`<<section_title_anchor>>` syntax. Instead, create an anchor and use the 'xref:' syntax to provide the link. Replace spaces in the section title with underscores.
 
-** Create the anchor at the top of the section using double brackets to force the generation of dashes instead of underscores.
+** Create a unique anchor at the top of the section using double brackets.
 
         [[section_header]]
         ==== Section Header
@@ -31,18 +30,17 @@
 
         See xref:section_header[Section Header] for more information.
 
-** To create a link to a section within another page, first create the section anchor in the other page, then create the reference.
+** To create a link to a section within another page, first create the unique section anchor in the other page, then create the reference.
 +
-Anchor within `Execute` page
+Anchor within `Add the JBoss EAP Server to Red Hat JBoss Developer Studio` page
 
-        [[start-jboss-eap]]
-        ==== Start JBoss EAP
+        [[add_the_server]]
+        ==== Add the Server
 +
 Reference from another page: 
 
-        link:Execute#start_windup[Start {ProductShortName}]. 
+        link:add_the_jboss_eap_server_to_red_hat_jboss_developer_studio#add_the_server]. 
 
-    
 * In Asciidoctor 1.5.0, the backtick is no longer an inline monospaced literal. This means that the wildcard character (*) within backticks renders as an emphasis tag, resulting in the following build error.
 +
 [options="nowrap"]
@@ -57,13 +55,6 @@ Wildcard characters (*) within tick marks must be preceded by `[x-]`, for exampl
 [x-]`org.apache.commons.{*}`
 ----
 This is described in further detail here: https://github.com/asciidoctor/asciidoctor/issues/1045 
-
-
-
-
-
-
-== Important Resources
 
 == Pandoc Conversion Issues
 
@@ -85,13 +76,14 @@ For more information, see xref:26695[About the Red Hat JBoss Developer Program].
 . NOTEs, WARNINGs
 Notes are generated as follows:
 [options="nowrap"
-----________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+----
+__________________________________________________________________________________________
 *Note*
 
 this is the note...
-_________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+__________________________________________________________________________________________
 ----
-Change them to:
+Change these to:
 NOTE: this is the note...
 
 . Images generate using the directory and the wrong caption. For example, this DocBook syntax:
@@ -126,4 +118,8 @@ image:4698.png[Add a new server - No servers available]
 
 ==== Important Resources
 
-http://asciidoctor.org/docs/user-manual/
+http://asciidoctor.org/docs/user-manual/[AsciiDoc User Manual]
+
+http://asciidoctor.org/docs/asciidoc-writers-guide/[AsciiDoc Writer's Guide]
+
+http://asciidoctor.org/docs/asciidoc-syntax-quick-reference/[AsciiDoc Syntax Quick Reference]
