@@ -32,12 +32,12 @@
 
 * To create a link to a section within another page, first create the unique section anchor in the other page, then create the reference.
 
-** Anchor within `Add the JBoss EAP Server to Red Hat JBoss Developer Studio` page
+** Example adding an anchor within `Add the JBoss EAP Server to Red Hat JBoss Developer Studio` page
 
         [[add_the_server]]
         ==== Add the Server
 
-** Reference from another page: 
+** Then reference it from another page: 
 
         link:add_the_jboss_eap_server_to_red_hat_jboss_developer_studio#add_the_server]. 
 
@@ -65,7 +65,8 @@ This is described in further detail here: https://github.com/asciidoctor/asciido
 For more information, see xref:26695[About the Red Hat JBoss Developer Program]. 
 ----
 . Procedures do not convert correctly. There are no step numbers.
-. Some tags disappear, for example <guilabel>, so you must add formatting.
+. Some tags disappear, for example <guilabel>, so you must add the backtick (`) for formatting.
+
 **    menuchoice
 **    guimenu
 **    guisubmenu
@@ -73,8 +74,9 @@ For more information, see xref:26695[About the Red Hat JBoss Developer Program].
 **    firstterm
 **    citetitle
 . Replaceable values and, like <replaceable>EAP_HOME</replaceable> disappear.
-. NOTEs, WARNINGs
-Notes are generated as follows:
+For example, this tag `<filename><replaceable>EAP_HOME</replaceable>/bin/standalone.xml<filename>` renders as `/bin/standalone.xml'. You must manually find all instances of EAP_HOME in the corresponding legacy DocBook file and make sure it is added to the AsciiDoc file.
+. NOTEs, WARNINGs, and other admonistions are generated as follows.
++
 [options="nowrap"
 ----
 __________________________________________________________________________________________
@@ -83,10 +85,16 @@ ________________________________________________________________________________
 this is the note...
 __________________________________________________________________________________________
 ----
-Change these to:
++
+These should be changed to:
+[options="nowrap"]
+----
 NOTE: this is the note...
-
-. Images generate using the directory and the wrong caption. For example, this DocBook syntax:
+----
+. Images are generated using the directory path with the alternate image text and no caption. 
++
+This this DocBook syntax:
++
 [source,xml,options="nowrap"]
 ----
 <figure>
@@ -103,13 +111,17 @@ NOTE: this is the note...
 	</mediaobject>
 </figure>
 ----
-Generates this Asciidoc:
++
+Generates this AsciiDoc:
++
 [options="nowrap"]
 ----
 image:images/4698.png[ The Add a New Server screenshot when no servers
 are available. ]
 ----
++
 You need to change it to:
++
 [options="nowrap"]
 ----
 image:4698.png[Add a new server - No servers available]
