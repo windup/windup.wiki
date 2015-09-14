@@ -30,7 +30,7 @@
 
         See xref:section_header[Section Header] for more information.
 
-** To create a link to a section within another page, first create the unique section anchor in the other page, then create the reference.
+* To create a link to a section within another page, first create the unique section anchor in the other page, then create the reference.
 +
 Anchor within `Add the JBoss EAP Server to Red Hat JBoss Developer Studio` page
 
