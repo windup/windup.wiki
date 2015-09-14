@@ -1,19 +1,16 @@
 [[JBoss-EAP-Documentation-Contributing-Guide]]
-= JBoss EAP Documentation Contributing Guide
-
-[[JBoss-EAP-Documentation-Contributing-Guide]]
 = AsciiDoc Guide
 
-== AsciiDoc Guidelines
+== AsciiDoc Hints and Tips
 
 
 * Be sure to add a level 3 page heading (===) at the top of each page. When compiled in a book, the Guide name is the top level, chapters are level 2, and the page is level  3. This is the title that appears in the table of contents for the page.
 
         === Download the ZIP
 
-* At the beginning of each new Wiki page, add an anchor with the exact page name, including the dashes. This generates the correct anchors that are needed when the pages are combined into a book.
+* At the beginning of each new Wiki page, add an anchor with the page name. Use lowercase letters and replace spaces with underscores. This generates the correct anchors that are needed when the pages are combined into a book.
 
-        [[Page-Name]]
+        [[page_name]]
         === Page Name
 
 * When creating code blocks, use 4 dashes ("----") to begin and end it, and add the "[options="nowrap"]" directive preceding the block, otherwise the code will wrap when the HTML is created.
@@ -23,16 +20,16 @@
         code goes here...
         ----
  
-* AsciiDoctor generates a leading underscore and underscores for spaces. When referring to another section within the same page, do not use the [x-]`<<section-title-anchor>>` syntax. Instead, create an anchor and use the 'xref:' syntax to provide the link. Replace spaces in the section title with dashes.
+* AsciiDoctor generates a leading underscore and underscores for spaces. When referring to another section within the same page, do not use the [x-]`<<section_title_anchor>>` syntax. Instead, create an anchor and use the 'xref:' syntax to provide the link. Replace spaces in the section title with underscores.
 
 ** Create the anchor at the top of the section using double brackets to force the generation of dashes instead of underscores.
 
-        [[section-header]]
+        [[section_header]]
         ==== Section Header
 
 ** Then use the `xref` to create the link within the page.
 
-        See xref:section-header[Section Header] for more information.
+        See xref:section_header[Section Header] for more information.
 
 ** To create a link to a section within another page, first create the section anchor in the other page, then create the reference.
 +
@@ -43,7 +40,7 @@ Anchor within `Execute` page
 +
 Reference from another page: 
 
-        link:Execute#start-windup[Start {ProductShortName}]. 
+        link:Execute#start_windup[Start {ProductShortName}]. 
 
     
 * In Asciidoctor 1.5.0, the backtick is no longer an inline monospaced literal. This means that the wildcard character (*) within backticks renders as an emphasis tag, resulting in the following build error.
@@ -86,3 +83,47 @@ For more information, see xref:26695[About the Red Hat JBoss Developer Program].
 **    citetitle
 . Replaceable values and, like <replaceable>EAP_HOME</replaceable> disappear.
 . NOTEs, WARNINGs
+Notes are generated as follows:
+[options="nowrap"
+----________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+*Note*
+
+this is the note...
+_________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+----
+Change them to:
+NOTE: this is the note...
+
+. Images generate using the directory and the wrong caption. For example, this DocBook syntax:
+[source,xml,options="nowrap"]
+----
+<figure>
+	<title>Add a new server - No servers available</title>
+	<mediaobject>
+		<imageobject>
+			<imagedata fileref="images/4698.png" format="PNG" />
+		</imageobject>
+		<textobject>
+			<para>
+				The <guilabel>Add a New Server</guilabel> screenshot when no servers are available.
+			</para>
+		</textobject>
+	</mediaobject>
+</figure>
+----
+Generates this Asciidoc:
+[options="nowrap"]
+----
+image:images/4698.png[ The Add a New Server screenshot when no servers
+are available. ]
+----
+You need to change it to:
+[options="nowrap"]
+----
+image:4698.png[Add a new server - No servers available]
+----
+
+
+==== Important Resources
+
+http://asciidoctor.org/docs/user-manual/
