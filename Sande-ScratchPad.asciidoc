@@ -58,14 +58,16 @@ This is described in further detail here: https://github.com/asciidoctor/asciido
 
 == Pandoc Conversion Issues
 
-. Injections to other topics disappear. Search the DocBook XML for occurrences, then find the missing item in the .adoc file and add the appropriate `xref:<filename>[Text]`. For example:
+. Injections to other topics disappear. Search the DocBook XML for occurrences, then find the missing item in the `.adoc` file and add the appropriate `xref:<anchor>[Text]`. For example:
 +
 [options="nowrap"]
 ----
-For more information, see xref:26695[About the Red Hat JBoss Developer Program]. 
+For more information, see xref:about_the_red_hat_jboss_developer_program[About the Red Hat JBoss Developer Program]. 
 ----
-. Procedures do not convert correctly. The procedure title disappears and there are no step numbers.
-. Some tags disappear and you must add so you must add the backtick (`) to the values to get the correct formatting. For example:  `<firstterm>`, `<citetitle>` just disappear and there are no backticks around the values.
+. Procedures do not convert correctly. The procedure title disappears and there are no step numbers. You must add a section and the numbered lists.
+. Some tags disappear without formatting the tagged value.
+** For some tags, you can simply add the backtick (`) to the value to get the correct formatting. For example:  `<firstterm>`, `<citetitle>` 
+** The <replaceable>EAP_HOME</replaceable> tag and its value disappear. For example, this tag `<filename><replaceable>EAP_HOME</replaceable>/bin/standalone.xml<filename>` renders as `/bin/standalone.xml'. You must manually find all instances of EAP_HOME in the corresponding legacy DocBook file and make sure it is added to the AsciiDoc file.
 . When other tags disappear, for example, `<menuchoice>`, `<guimenu>`, `<guisubmenu>`, and `<guilabel>`, the resulting conversion is a long string of concatenated values. For example, this DocBook XML:
 +
 [source,xml,options="nowrap"]
@@ -78,14 +80,6 @@ Produces this AsciiDoc:
 ----
 Click WindowShow ViewOther....
 ----
-**    menuchoice
-**    guimenu
-**    guisubmenu
-**    guilabel
-+  When the `<menuchoice>` and other `<gui***>` tags disappear, the resulting conversion contatenates the strings. s are strange.  and me, 
-Click <menuchoice><guimenu>Window</guimenu><guisubmenu>Show View</guisubmenu><guimenuitem>Other...</guimenuitem></menuchoice>.
-. Replaceable values and, like <replaceable>EAP_HOME</replaceable> disappear.
-For example, this tag `<filename><replaceable>EAP_HOME</replaceable>/bin/standalone.xml<filename>` renders as `/bin/standalone.xml'. You must manually find all instances of EAP_HOME in the corresponding legacy DocBook file and make sure it is added to the AsciiDoc file.
 . NOTEs, WARNINGs, and other admonistions are generated as follows.
 +
 [options="nowrap"]
