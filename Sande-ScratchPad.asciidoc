@@ -87,6 +87,7 @@ ________________________________________________________________________________
 ----
 +
 These should be changed to:
++
 [options="nowrap"]
 ----
 NOTE: this is the note...
