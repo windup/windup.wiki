@@ -1,9 +1,5 @@
-:toc:
-:toclevels: 3
-:numbered:
-
-[[JBoss-EAP-Documentation-Contributing-Guide]]
-= JBoss EAP Documentation Contributing Guide
+[[sande]]
+= sande
 
 == Overview
 
