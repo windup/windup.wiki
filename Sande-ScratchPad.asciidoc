@@ -1,147 +1,251 @@
-[[JBoss-EAP-Documentation-Contributing-Guide]]
-= AsciiDoc Guide
+:toc:
+:toclevels: 3
+:numbered:
 
-== AsciiDoc Hints and Tips
+[[sande-scratchpad]]
+= Sande Scratchpad
 
-* Be sure to add a level 3 page heading (===) at the top of each page. When compiled in a book, the Guide name is the top level, chapters are level 2, and the page is level  3. This is the title that appears in the table of contents for the page.
+== Overview
 
-        === Download the ZIP
+This document describes the tasks needed to contribute to JBoss EAP documentation.
 
-* The build generates anchors at the beginning of each page and section using lowercase letters and replacing spaces in the name with underscores. To prevent duplicate anchor names, you can also control the anchor by specifying it explicitly within double brackets.
+Before you begin, you need to perform the following one time process to xref:install-and-configure-git[Install and Configure Git].
 
-        [[install-the-product-introduction]]
-        ==== Introduction
+Once you have configured Git and set up your repositories, you will use this xref:documentation-update-process[Documentation Update Process] to update the JBoss EAP documentation.
 
-* When creating code blocks, use 4 dashes ("----") to begin and end it, and add the "[options="nowrap"]" directive preceding the block, otherwise the code will wrap when the HTML is created.
+For more details and background about the repository structure, see this link:https://docs.google.com/presentation/d/1AV-qETM104Nuff43ryPR4hBqfY_knB6rF4ozDE_UXvw/edit#slide=id.gc740769cb_0_5[this doc].
 
-        [options="nowrap"]
-        ----
-        code goes here...
-        ----
+[IMPORTANT]
+If at *ANY TIME* you feel lost or don't know what to do, contact one of the admins (mailto:zrhoads@redhat.com[Zach], mailto:sgilda@redhat.com[Sande], mailto:dmichael@redhat.com[David], mailto:anrobert@redhat.com[Angie]) or start asking questions on the _#eap-docs_ IRC channel.
+
+
+[[install-and-configure-git]]
+== Install and Configure Git
+
+===  Install Git
+
+The Git client allows you to access the `eap-documentation` GitLab repositories from a command line in your local file system.
+
+. https://help.github.com/articles/set-up-git/[Set up Git] to allow command line access to the repositories.
+. Set up https://gitlab.cee.redhat.com/help/ssh/README.md[authentication] to GitLab.
+
+=== Fork the Upstream Repository
+
+ Fork the `eap-documentation` upstream repository to create a copy under your own Git ID in GitLab. This allows you to work on multiple features and push changes to branches in your own GitLab instance so you don't have to worry about losing work. When you are ready, you can request the changes to be merged back into the upstream repository.
  
-* When referring to another section within the same page, do not use the [x-]`<<section_title_anchor>>` syntax. Instead, create an anchor and use the 'xref:' syntax to provide the link. Replace spaces in the section title with underscores.
+. Open a browser and navigate to the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository located at https://gitlab.cee.redhat.com/eap-docs/eap-documentation.
+. Click the https://gitlab.cee.redhat.com/eap-docs/eap-documentation/fork/new[Fork] link in the upper right corner. 
+. Choose your user account for the location of the forked repository. This creates your own copy of the repository under your own ID in GitLab.
 
-** Create a unique anchor at the top of the section using double brackets.
+=== Clone Your Repository
 
-        [[section_header]]
-        ==== Section Header
+Clone your fork to bring your GitLab repository files to your local machine.
 
-** Then use the `xref` to create the link within the page.
-
-        See xref:section_header[Section Header] for more information.
-
-* To create a link to a section within another page, first create the unique section anchor in the other page, then create the reference.
-
-** Example adding an anchor within `Add the JBoss EAP Server to Red Hat JBoss Developer Studio` page
-
-        [[add_the_server]]
-        ==== Add the Server
-
-** Then reference it from another page: 
-
-        link:add_the_jboss_eap_server_to_red_hat_jboss_developer_studio#add_the_server]. 
-
-* In Asciidoctor 1.5.0, the backtick is no longer an inline monospaced literal. This means that the wildcard character (*) within backticks renders as an emphasis tag, resulting in the following build error.
+. Open a terminal and navigate to the directory where you want to create the new repository folder. 
+. Type the following command.
 +
-[options="nowrap"]
+[source,bash,options="nowrap"]
 ----
-parser error : Opening and ending tag mismatch
+$ git clone git@gitlab.cee.redhat.com:USERNAME/eap-documentation.git
 ----
-+
-Wildcard characters (*) within tick marks must be preceded by `[x-]`, for example"
-+
-[source,java,options="nowrap"]
+. Navigate to the newly created `eap-documentation` folder.
+[source,bash,options="nowrap"]
 ----
-[x-]`org.apache.commons.{*}`
+$ cd eap-documentation/
 ----
-This is described in further detail here: https://github.com/asciidoctor/asciidoctor/issues/1045 
 
-== Pandoc Conversion Issues
+For more details on link:http://doc.gitlab.com/ee/workflow/forking_workflow.html[forking] and link:http://doc.gitlab.com/ce/gitlab-basics/command-line-commands.html#clone-your-project[cloning], please consult the official link:http://doc.gitlab.com/ce/[Gitlab docs].
 
-. Injections to other topics disappear. Search the DocBook XML for occurrences, then find the missing item in the `.adoc` file and add the appropriate `xref:<anchor>[Text]`. For example:
-+
-[options="nowrap"]
-----
-For more information, see xref:about_the_red_hat_jboss_developer_program[About the Red Hat JBoss Developer Program]. 
-----
-. Procedures do not convert correctly. The procedure title disappears and there are no step numbers. You must add a section and the numbered lists.
-. Some tags disappear without formatting the tagged value.
+=== Add Upstream as a Remote Repository
 
-** For some tags, for example, `<firstterm>`, `<citetitle>`, you can simply add the backtick [x-](`) to the AsciiDoc value to get the correct formatting. For example:  `<firstterm>Web Services Description Language (WSDL)</firstterm>` , <citetitle>Administration and Configuration Guide</citetitle> 
-** The <replaceable>EAP_HOME</replaceable> tag and its value disappear. For example, this tag `<filename><replaceable>EAP_HOME</replaceable>/bin/standalone.xml<filename>` renders as `/bin/standalone.xml'. You must manually find all instances of EAP_HOME in the corresponding legacy DocBook file and make sure it is added to the AsciiDoc file.
-** When other tags disappear, for example, `<menuchoice>`, `<guimenu>`, `<guisubmenu>`, and `<guilabel>`, the resulting conversion is a long string of concatenated values. For example, this DocBook XML:
-+
-[source,xml,options="nowrap"]
-----
-Click <menuchoice><guimenu>Window</guimenu><guisubmenu>Show View</guisubmenu><guimenuitem>Other...</guimenuitem></menuchoice>.
-----
-+
-Produces this AsciiDoc:
-+
-[options="nowrap"]
-----
-Click WindowShow ViewOther....
-----
-. NOTEs, WARNINGs, and other admonistions are generated as follows.
-+
-[options="nowrap"]
-----
-__________________________________________________________________________________________
-*Note*
+Once you have your fork checked out and cloned locally, add the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository as a remote:
 
-this is the note...
-__________________________________________________________________________________________
-----
+. Check the current list of remotes:
 +
-These should be changed to:
-+
-[options="nowrap"]
+[source,bash] 
 ----
-NOTE: this is the note...
+$ git remote -v
+origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (fetch)
+origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (push)
 ----
-. Images are generated using the directory path with the alternate image text and no caption. 
+
+. add upstream as a remote:
 +
-This this DocBook syntax:
-+
-[source,xml,options="nowrap"]
+[source,bash]
 ----
-<figure>
-	<title>Add a new server - No servers available</title>
-	<mediaobject>
-		<imageobject>
-			<imagedata fileref="images/4698.png" format="PNG" />
-		</imageobject>
-		<textobject>
-			<para>
-				The <guilabel>Add a New Server</guilabel> screenshot when no servers are available.
-			</para>
-		</textobject>
-	</mediaobject>
-</figure>
+$ git remote add upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git
+----
+
+. Verify the new remote has been added:
++
+[source,bash]
+----
+$ git remote -v
+origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (fetch)
+origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (push)
+upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git (fetch)
+upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git (push)
+----
+
+
+[[documentation-update-process]]
+== Documentation Update Process
+
+You should now have a clone of your forked repository on your local machine and added the upstream repository as a remote.  Let's get to work on committing and bubbling those changes upstream!  The basic process is as follows:
+
+* Check out a topic branch from the upstream repository. 
+* Make your updates in the local file system.
+* Commit the changes.
+* Push the changes to your forked repository (origin).
+* Verify the changes are correct by checking the differences.
+* Request a merge back to the upstream master.
+
+=== Create a Topic Branch from the Upstream Repository 
+
+. _Fetch_ the latest from the upstream repository to make sure you are working with the latest code base.
+[source,bash]
+----
+$ git fetch upstream
+----
+
+. Create a local topic branch based on an upstream branch. The branch name should be descriptive, for example, the JIRA, bugzilla, or feature name.
+[source,bash]
+----
+$ git checkout -b TOPIC-BRANCH upstream/master
+---- 
+
+=== Make Your Changes and Add Changed Files
+
+. When you have completed your changes, check the status of your topic branch. The status command tells you the topic branch you are on and lets you know which files have been changed or removed. It also lists any new untracked files you may want to add.
+[source,bash]
+----
+$ git status
 ----
 +
-Generates this AsciiDoc:
+You should see something like the following:
+[source,bash]
+----
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git checkout -- <file>..." to discard changes in working directory)
+
+	modified:   internal-resources/contributor-guide.adoc
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	internal-resources/some-new-test-guide.adoc
+----
+
+. Follow the instructions to add changes, add files, or unstage changes.
+[source,bash]
+----
+$ git add internal-resources/contributor-guide.adoc
+----
+
+=== Commit Your Changes and Push to Your Own Repository
+
+. _Commit_ your changes to your local file system.
+
+[source,bash]
+----
+$ git commit -am "commit message"
+----
+
+. Use Git status to verify all your changes are commited. 
+[source,bash]
+----
+$ git status
+----
 +
-[options="nowrap"]
+You should see this result:
+[source,bash]
 ----
-image:images/4698.png[ The Add a New Server screenshot when no servers
-are available. ]
+nothing to commit, working directory clean
 ----
-+
-You need to change it to:
-+
-[options="nowrap"]
+. _Push_ your changes to your forked repository (origin)
+[source,bash]
 ----
-.Add a new server - No servers available
-image::4698.png[The `Add a New Server` screenshot when no servers are available.]
-
+$ git push origin HEAD
 ----
 
+=== Open a Merge Request to Upstream
 
-==== Important Resources
+After you push your changes to your forked repository (origin), you should verify the changes are correct and then request they be merged back into the upstream repository.  
 
-http://asciidoctor.org/docs/user-manual/[AsciiDoc User Manual]
+Using the GitLab Web interface:
 
-http://asciidoctor.org/docs/asciidoc-writers-guide/[AsciiDoc Writer's Guide]
+. Navigate to your forked repository (e.g. https://gitlab.cee.redhat.com/zrhoads/eap-documentation)
+. Click on _Merge Requests_ on the left side
+. Click the _New Merge Request_ button on the right side
+. Select the source and destination branches:
+.. _USERNAME/eap-documentation_ and your branch for source (e.g. _zrhoads/eap-documentation_ and _myBugFix_)
+.. _eap-docs/eap-documentation_ and the corresponding upstream branch for destination (e.g. _eap-docs/eap-documentation_ and _master_)
+. Click _Compare Branches_
+. Click on the _Changes_ tab to view the changes that were committed. Make sure only the changes you expect are in the commit.
+. Fill in the details about your, assign it to an administrator, and click _Submit new merge request_/
 
-http://asciidoctor.org/docs/asciidoc-syntax-quick-reference/[AsciiDoc Syntax Quick Reference]
+For more details on creating a merge request, see the link:http://doc.gitlab.com/ce/gitlab-basics/add-merge-request.html[GitLab documentation].
+
+=== Additional Operations
+
+=== Keeping Origin in Sync with Upstream
+
+To keep your merge request simpler and save yourself a lot of headaches, its a pretty good idea to to keep origin (your fork) in sync with upstream.  Essentially, this involves checking out a branch from origin, rebasing from upstream, and pushing those changes to origin.
+
+To sync updates from upstream to origin:
+
+. _Checkout_ the branch from origin you want to sync up (e.g. _master_)
+[source,bash]
+$ git checkout -b sync-master origin/master
+
+. _Fetch_ the latest from upstream
+[source,bash]
+$ git fetch upstream
+
+. _Rebase_ the latest from upstream onto your branch
+[source,bash]
+$ git rebase upstream/master
+
+. Resolve any conflicts.  If you have any questions, reach out to one of the admins.
+
+. _Push_ the updates to origin (your fork)
+[source,bash]
+$ git push origin HEAD:master
+
+
+=== Useful Git Commands
+
+[cols="1,1", options="header"] 
+|===
+|Command
+|Description
+
+|git log
+|View the commit log for the local branch
+
+|git status
+|View the files that have changed but are not committed.
+
+|git diff _FILE_NAME_
+|View the changes made to a file.
+
+|===
+
+== Additional Guides and Resources
+
+Useful links:
+
+* link:https://mojo.redhat.com/docs/DOC-154514[Mojo:  Getting Started with GitHub]
+* link:https://mojo.redhat.com/docs/DOC-1027078[Mojo:  Getting Started with GitLab]
+* link:https://git-scm.com/documentation[Git Reference Manual]
+* link:http://doc.gitlab.com/ce/[Gitlab Documentation]
+
+IRC Channel: _#eap-docs_
+
+Admins:
+
+* mailto:zrhoads@redhat.com[Zach] (zrhoads)
+* mailto:sgilda@redhat.com[Sande] (sgilda)
+* mailto:dmichael@redhat.com[David] (dmichael)
+* mailto:anrobert@redhat.com[Angie] (anrobert)
