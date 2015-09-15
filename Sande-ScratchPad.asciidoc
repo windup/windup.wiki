@@ -1,7 +1,3 @@
-:toc:
-:toclevels: 3
-:numbered:
-
 [[sande-scratchpad]]
 = Sande Scratchpad
 
