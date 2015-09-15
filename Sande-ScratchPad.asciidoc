@@ -1,6 +1,5 @@
 [[sande]]
 = sande
-
 [[JBoss-EAP-Documentation-Contributing-Guide]]
 = JBoss EAP Documentation Contributing Guide
 
@@ -8,15 +7,13 @@
 
 This document describes the tasks needed to contribute to JBoss EAP documentation.
 
-Before you begin, you need to perform the following one time process to xref:install-and-configure-git[Install and Configure Git].
+Before you begin, you need to perform the following one time process to xref:install-and-configure-git[install and configure Git].
 
-Once you have configured Git and set up your repositories, you will use this xref:documentation-update-process[Documentation Update Process] to update the JBoss EAP documentation.
-
-You may want to do some xref:additional-operations[additional operations] such as sync up your GitLab repository instance with the official upstream repository. There is also a list of xref:useful-git-commands[useful Git commands]. Feel free to add to this list.
+Once you have configured Git and set up your repositories, you will use this xref:documentation-update-process[documentation update process] to make changes to the JBoss EAP documentation.
 
 After you have completed the previous tasks, you should xref:configure-your-environment-to-build-the-documentation[configure your environment to build the documentation]. This allows you to verify the books build successfully and your changes render as expected.
 
-For more details and background about the GitLab repository structure, see this link:https://docs.google.com/presentation/d/1AV-qETM104Nuff43ryPR4hBqfY_knB6rF4ozDE_UXvw/edit#slide=id.gc740769cb_0_5[this doc].
+For more details and background about the GitLab repository structure, see the link:https://docs.google.com/presentation/d/1AV-qETM104Nuff43ryPR4hBqfY_knB6rF4ozDE_UXvw/edit#slide=id.gc740769cb_0_5[EAP Docs Writing Workflow] document.
 
 [IMPORTANT]
 If at *ANY TIME* you feel lost or don't know what to do, contact one of the admins (mailto:zrhoads@redhat.com[Zach], mailto:sgilda@redhat.com[Sande], mailto:dmichael@redhat.com[David], mailto:anrobert@redhat.com[Angie]) or start asking questions on the _#eap-docs_ IRC channel.
@@ -106,6 +103,8 @@ You should now have a clone of your forked repository on your local machine and 
 * xref:make-your-changes-and-add-them-to-git[Make your changes and add them to Git]
 * xref:commit-your-changes-and-push-them-to-your-own-repository[Commit your changes and push them to your own repository]
 * xref:verify-your-changes-and-open-a-merge-request-to-upstream[Verify your changes and open a merge request to upstream]
+
+You may want to do some xref:additional-operations[additional operations] such as sync up your GitLab repository instance with the official upstream repository. There is also a list of xref:useful-git-commands[useful Git commands]. Feel free to add to this list.
 
 [[checkout-a-topic-branch-from-the-upstream-repository]]
 === Checkout a Topic Branch from the Upstream Repository 
