@@ -306,6 +306,7 @@ scripts/buildGuides.sh
 ----
 +
 The script builds 2 versions for each guide:
+
 * An HTML version using AsciiDoc
 * An epub/PDF/HTML version using ccutil
 . You can also build a book manually. Navigate to the eap-documentation/docs/ folder.
