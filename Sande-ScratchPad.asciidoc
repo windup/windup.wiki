@@ -1,5 +1,9 @@
-[[sande-scratchpad]]
-= Sande Scratchpad
+:toc:
+:toclevels: 3
+:numbered:
+
+[[JBoss-EAP-Documentation-Contributing-Guide]]
+= JBoss EAP Documentation Contributing Guide
 
 == Overview
 
@@ -20,22 +24,22 @@ If at *ANY TIME* you feel lost or don't know what to do, contact one of the admi
 
 ===  Install Git
 
-The Git client allows you to access the `eap-documentation` GitLab repositories from a command line in your local file system.
+The Git client allows you to access the `eap-documentation` GitLab repository from a command line in your local file system.
 
 . https://help.github.com/articles/set-up-git/[Set up Git] to allow command line access to the repositories.
 . Set up https://gitlab.cee.redhat.com/help/ssh/README.md[authentication] to GitLab.
 
 === Fork the Upstream Repository
 
-Fork the `eap-documentation` upstream repository to create a copy under your own Git ID in GitLab. This allows you to work on multiple features and push changes to branches in your own GitLab instance so you don't have to worry about losing work. When you are ready, you can request the changes to be merged back into the upstream repository.
+Fork the `eap-documentation` upstream repository to create a copy under your own GitLab ID. This allows you to work on multiple features and push changes to branches in your own GitLab instance so you don't have to worry about losing work. When you are ready, you can request the changes to be merged back into the upstream repository.
  
 . Open a browser and navigate to the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository located at https://gitlab.cee.redhat.com/eap-docs/eap-documentation.
 . Click the https://gitlab.cee.redhat.com/eap-docs/eap-documentation/fork/new[Fork] link in the upper right corner. 
-. Choose your user account for the location of the forked repository. This creates your own copy of the repository under your own ID in GitLab.
+. Choose your user account for the location of the forked repository. This creates your own copy of the repository under your own GitLab ID.
 
-=== Clone Your Repository
+=== Clone Your Forked Repository
 
-Clone your fork to bring your GitLab repository files to your local machine.
+Clone your forked repository to bring your GitLab repository files to your local machine. Your forked repository is now the `origin` repository for your local files.
 
 . Open a terminal and navigate to the directory where you want to create the new repository folder. 
 . Type the following command.
@@ -45,18 +49,19 @@ Clone your fork to bring your GitLab repository files to your local machine.
 $ git clone git@gitlab.cee.redhat.com:USERNAME/eap-documentation.git
 ----
 . Navigate to the newly created `eap-documentation` folder.
++
 [source,bash,options="nowrap"]
 ----
 $ cd eap-documentation/
 ----
 
-For more details on link:http://doc.gitlab.com/ee/workflow/forking_workflow.html[forking] and link:http://doc.gitlab.com/ce/gitlab-basics/command-line-commands.html#clone-your-project[cloning], please consult the official link:http://doc.gitlab.com/ce/[Gitlab docs].
+For more information about link:http://doc.gitlab.com/ee/workflow/forking_workflow.html[forking] and link:http://doc.gitlab.com/ce/gitlab-basics/command-line-commands.html#clone-your-project[cloning], consult the official link:http://doc.gitlab.com/ce/[Gitlab documentation].
 
-=== Add Upstream as a Remote Repository
+=== Add the Upstream as a Remote Repository
 
 Once you have your fork checked out and cloned locally, add the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository as a remote:
 
-. Check the current list of remotes:
+. List the current list of remote repositories:
 +
 [source,bash] 
 ----
@@ -65,14 +70,14 @@ origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (fetch)
 origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (push)
 ----
 
-. add upstream as a remote:
+. Add the upstream as a remote repository and fetch its contents. This allows you to check out and work with the latest source code.
 +
 [source,bash]
 ----
-$ git remote add upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git
+$ git remote add upstream -f git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git
 ----
 
-. Verify the new remote has been added:
+. Verify the new remote was added:
 +
 [source,bash]
 ----
@@ -82,43 +87,53 @@ origin git@gitlab.cee.redhat.com:zrhoads/eap-documentation.git (push)
 upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git (fetch)
 upstream git@gitlab.cee.redhat.com:eap-docs/eap-documentation.git (push)
 ----
-
+. Use the follwoing command any time you need to fetch the latest source code locally.
++
+[source,bash]
+----
+$ git fetch upstream
+----
 
 [[documentation-update-process]]
 == Documentation Update Process
 
 You should now have a clone of your forked repository on your local machine and added the upstream repository as a remote.  Let's get to work on committing and bubbling those changes upstream!  The basic process is as follows:
 
-* Check out a topic branch from the upstream repository. 
-* Make your updates in the local file system.
-* Commit the changes.
-* Push the changes to your forked repository (origin).
-* Verify the changes are correct by checking the differences.
-* Request a merge back to the upstream master.
+. xref:checkout-a-topic-branch-from-the-upstream-repository[Checkout a topic branch from the upstream repository]
+. xref:make-your-changes-and-add-them-to-git[Make your changes and add them to Git]
+. xref:commit-your-changes-and-push-them-to-your-own-repository[Commit your changes and push them to your own repository]
+. xref:verify-your-changes-and-open-a-merge-request-to-upstream[Verify your changes and open a merge request to upstream]
 
-=== Create a Topic Branch from the Upstream Repository 
+
+
+[[checkout-a-topic-branch-from-the-upstream-repository]]
+=== Checkout a Topic Branch from the Upstream Repository 
 
 . _Fetch_ the latest from the upstream repository to make sure you are working with the latest code base.
++
 [source,bash]
 ----
 $ git fetch upstream
 ----
-
 . Create a local topic branch based on an upstream branch. The branch name should be descriptive, for example, the JIRA, bugzilla, or feature name.
++
 [source,bash]
 ----
 $ git checkout -b TOPIC-BRANCH upstream/master
 ---- 
 
-=== Make Your Changes and Add Changed Files
+[[make-your-changes-and-add-them-to-git]]
+=== Make Your Changes and Add Them to Git
 
 . When you have completed your changes, check the status of your topic branch. The status command tells you the topic branch you are on and lets you know which files have been changed or removed. It also lists any new untracked files you may want to add.
++
 [source,bash]
 ----
 $ git status
 ----
 +
 You should see something like the following:
++
 [source,bash]
 ----
 Changes not staged for commit:
@@ -132,40 +147,44 @@ Untracked files:
 
 	internal-resources/some-new-test-guide.adoc
 ----
-
 . Follow the instructions to add changes, add files, or unstage changes.
++
 [source,bash]
 ----
 $ git add internal-resources/contributor-guide.adoc
 ----
 
-=== Commit Your Changes and Push to Your Own Repository
+[[commit-your-changes-and-push-them-to-your-own-repository]]
+=== Commit Your Changes and Push Them to Your Own Repository
 
 . _Commit_ your changes to your local file system.
-
++
 [source,bash]
 ----
 $ git commit -am "commit message"
 ----
-
 . Use Git status to verify all your changes are commited. 
++
 [source,bash]
 ----
 $ git status
 ----
 +
 You should see this result:
++
 [source,bash]
 ----
 nothing to commit, working directory clean
 ----
 . _Push_ your changes to your forked repository (origin)
++
 [source,bash]
 ----
 $ git push origin HEAD
 ----
 
-=== Open a Merge Request to Upstream
+[[verify-your-changes-and-open-a-merge-request-to-upstream]]
+=== Verify Your Changes and Open a Merge Request to Upstream
 
 After you push your changes to your forked repository (origin), you should verify the changes are correct and then request they be merged back into the upstream repository.  
 
@@ -245,3 +264,4 @@ Admins:
 * mailto:sgilda@redhat.com[Sande] (sgilda)
 * mailto:dmichael@redhat.com[David] (dmichael)
 * mailto:anrobert@redhat.com[Angie] (anrobert)
+
