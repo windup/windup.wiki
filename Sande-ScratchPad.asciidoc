@@ -166,7 +166,7 @@ $ git add internal-resources/some-new-test-guide.adoc
 ----
 $ git commit -am "commit message"
 ----
-. Use Git status to verify all your changes are commited. 
+. Use Git `status` to verify all your changes are commited. 
 +
 [source,bash]
 ----
@@ -193,8 +193,8 @@ After you push your changes to your forked repository (origin), you should verif
 
 Using the GitLab Web interface:
 
-. Navigate to your forked repository (e.g. https://gitlab.cee.redhat.com/zrhoads/eap-documentation)
-. Click on _Merge Requests_ on the left side
+. Navigate to your forked repository, for example, https://gitlab.cee.redhat.com/zrhoads/eap-documentation.
+. Click _Merge Requests_ on the left side
 . Click the _New Merge Request_ button on the right side
 . Select the source and destination branches:
 .. _USERNAME/eap-documentation_ and your branch for source (e.g. _zrhoads/eap-documentation_ and _myBugFix_)
@@ -210,7 +210,7 @@ For more details on creating a merge request, see the link:http://doc.gitlab.com
 
 ==== Keeping Origin in Sync with Upstream
 
-While you should never work in the `master` branch, you may want to sync the `master` branch in your forked repository to mirror that of the `master` branch in the upstream repository`. You can do that by checking out a branch from origin, rebasing from upstream, and pushing those changes to the origin `master` branch as follows.
+While you should never work in the `master` branch, you may want to sync the `master` branch in your forked repository to mirror that of the `master` branch in the `upstream` repository. You can do that using either of the following procedures.
 
 ===== Use the Rebase Method
 
@@ -227,7 +227,7 @@ $ git checkout -b sync-master origin/master
 [source,bash]
 ----
 $ git fetch upstream
-====
+----
 . _Rebase_ the latest from upstream onto your branch
 +
 [source,bash]
@@ -241,6 +241,7 @@ $ git rebase upstream/master
 ----
 $ git push origin HEAD:master
 ----
+WARNING: This method overwrites the master branch of your forked repository, so use it only if you do NOT have code you need to preserve.
 
 ===== Use the Reset Hard Method
 
