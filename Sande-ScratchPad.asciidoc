@@ -27,7 +27,7 @@ The Git client allows you to access the `eap-documentation` GitLab repositories 
 
 === Fork the Upstream Repository
 
- Fork the `eap-documentation` upstream repository to create a copy under your own Git ID in GitLab. This allows you to work on multiple features and push changes to branches in your own GitLab instance so you don't have to worry about losing work. When you are ready, you can request the changes to be merged back into the upstream repository.
+Fork the `eap-documentation` upstream repository to create a copy under your own Git ID in GitLab. This allows you to work on multiple features and push changes to branches in your own GitLab instance so you don't have to worry about losing work. When you are ready, you can request the changes to be merged back into the upstream repository.
  
 . Open a browser and navigate to the link:https://gitlab.cee.redhat.com/eap-docs/eap-documentation[upstream] repository located at https://gitlab.cee.redhat.com/eap-docs/eap-documentation.
 . Click the https://gitlab.cee.redhat.com/eap-docs/eap-documentation/fork/new[Fork] link in the upper right corner. 
