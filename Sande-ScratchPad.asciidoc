@@ -1,6 +1,9 @@
 [[sande]]
 = sande
 
+[[JBoss-EAP-Documentation-Contributing-Guide]]
+= JBoss EAP Documentation Contributing Guide
+
 == Overview
 
 This document describes the tasks needed to contribute to JBoss EAP documentation.
@@ -9,7 +12,11 @@ Before you begin, you need to perform the following one time process to xref:ins
 
 Once you have configured Git and set up your repositories, you will use this xref:documentation-update-process[Documentation Update Process] to update the JBoss EAP documentation.
 
-For more details and background about the repository structure, see this link:https://docs.google.com/presentation/d/1AV-qETM104Nuff43ryPR4hBqfY_knB6rF4ozDE_UXvw/edit#slide=id.gc740769cb_0_5[this doc].
+You may want to do some xref:additional-operations[additional operations] such as sync up your GitLab repository instance with the official upstream repository. There is also a list of xref:useful-git-commands[useful Git commands]. Feel free to add to this list.
+
+After you have completed the previous tasks, you should xref:configure-your-environment-to-build-the-documentation[configure your environment to build the documentation]. This allows you to verify the books build successfully and your changes render as expected.
+
+For more details and background about the GitLab repository structure, see this link:https://docs.google.com/presentation/d/1AV-qETM104Nuff43ryPR4hBqfY_knB6rF4ozDE_UXvw/edit#slide=id.gc740769cb_0_5[this doc].
 
 [IMPORTANT]
 If at *ANY TIME* you feel lost or don't know what to do, contact one of the admins (mailto:zrhoads@redhat.com[Zach], mailto:sgilda@redhat.com[Sande], mailto:dmichael@redhat.com[David], mailto:anrobert@redhat.com[Angie]) or start asking questions on the _#eap-docs_ IRC channel.
@@ -95,12 +102,10 @@ $ git fetch upstream
 
 You should now have a clone of your forked repository on your local machine and added the upstream repository as a remote.  Let's get to work on committing and bubbling those changes upstream!  The basic process is as follows:
 
-. xref:checkout-a-topic-branch-from-the-upstream-repository[Checkout a topic branch from the upstream repository]
-. xref:make-your-changes-and-add-them-to-git[Make your changes and add them to Git]
-. xref:commit-your-changes-and-push-them-to-your-own-repository[Commit your changes and push them to your own repository]
-. xref:verify-your-changes-and-open-a-merge-request-to-upstream[Verify your changes and open a merge request to upstream]
-
-
+* xref:checkout-a-topic-branch-from-the-upstream-repository[Checkout a topic branch from the upstream repository]
+* xref:make-your-changes-and-add-them-to-git[Make your changes and add them to Git]
+* xref:commit-your-changes-and-push-them-to-your-own-repository[Commit your changes and push them to your own repository]
+* xref:verify-your-changes-and-open-a-merge-request-to-upstream[Verify your changes and open a merge request to upstream]
 
 [[checkout-a-topic-branch-from-the-upstream-repository]]
 === Checkout a Topic Branch from the Upstream Repository 
@@ -111,12 +116,14 @@ You should now have a clone of your forked repository on your local machine and 
 ----
 $ git fetch upstream
 ----
-. Create a local topic branch based on an upstream branch. The branch name should be descriptive, for example, the JIRA, bugzilla, or feature name.
+. Create a local topic branch based on an upstream branch. The topic branch name should be descriptive, for example, the JIRA, bugzilla, or feature name.
 +
 [source,bash]
 ----
-$ git checkout -b TOPIC-BRANCH upstream/master
+$ git checkout -b TOPIC_BRANCH_NAME upstream/master
 ---- 
++
+NOTE: You can check out multiple topic branches and work on multiple features at one time, with no impact on each other.
 
 [[make-your-changes-and-add-them-to-git]]
 === Make Your Changes and Add Them to Git
@@ -148,6 +155,7 @@ Untracked files:
 [source,bash]
 ----
 $ git add internal-resources/contributor-guide.adoc
+$ git add internal-resources/some-new-test-guide.adoc
 ----
 
 [[commit-your-changes-and-push-them-to-your-own-repository]]
@@ -198,34 +206,74 @@ Using the GitLab Web interface:
 
 For more details on creating a merge request, see the link:http://doc.gitlab.com/ce/gitlab-basics/add-merge-request.html[GitLab documentation].
 
-=== Additional Operations
+[[additional-operations]]
+== Additional Operations
 
-=== Keeping Origin in Sync with Upstream
+==== Keeping Origin in Sync with Upstream
 
-To keep your merge request simpler and save yourself a lot of headaches, its a pretty good idea to to keep origin (your fork) in sync with upstream.  Essentially, this involves checking out a branch from origin, rebasing from upstream, and pushing those changes to origin.
+While you should never work in the `master` branch, you may want to sync the `master` branch in your forked repository to mirror that of the `master` branch in the upstream repository`. You can do that by checking out a branch from origin, rebasing from upstream, and pushing those changes to the origin `master` branch as follows.
 
-To sync updates from upstream to origin:
+===== Use the Rebase Method
+
+This method rebases any changes upstream into your master.
 
 . _Checkout_ the branch from origin you want to sync up (e.g. _master_)
++
 [source,bash]
+----
 $ git checkout -b sync-master origin/master
-
+----
 . _Fetch_ the latest from upstream
++
 [source,bash]
+----
 $ git fetch upstream
-
+====
 . _Rebase_ the latest from upstream onto your branch
++
 [source,bash]
+----
 $ git rebase upstream/master
-
+----
 . Resolve any conflicts.  If you have any questions, reach out to one of the admins.
-
 . _Push_ the updates to origin (your fork)
++
 [source,bash]
+----
 $ git push origin HEAD:master
+----
 
+===== Use the Reset Hard Method
 
-=== Useful Git Commands
+The method just replaces your `master` branch with the upstream `master`.
+
+. _Checkout_ the master branch
++
+[source,bash]
+----
+$ git checkout master
+----
+. _Fetch_ the latest code from upstream.
++
+[source,bash]
+----
+$ git fetch upstream
+----
+. Reset it to the upstream `master`
++
+[source,bash]
+----
+$ git reset --hard upstream/master
+====
+. _Push the chagnes back to your forked repository (origin).
++
+[source,bash]
+----
+$ git push -f origin HEAD
+----
+
+[[useful-git-commands]]
+== Useful Git Commands
 
 [cols="1,1", options="header"] 
 |===
@@ -242,6 +290,36 @@ $ git push origin HEAD:master
 |View the changes made to a file.
 
 |===
+
+== Configure Your Environment to Build Documentation
+
+When you make changes to the documentation, it is a good idea to do a local test build to verify the book builds successfully and renders as you expect. This section describes that process.
+
+. Follow these instructions to install `ccutil`: https://gitlab.cee.redhat.com/docs2drupal-dev/documentation-templates/blob/master/user-guide/ccutil-install.adoc
+ 
+. To build the books, navigate to the root folder of the GitLab eap-documentation folder and type:
++
+[source,bash]
+----
+scripts/buildGuides.sh
+----
++
+The script builds 2 versions for each guide:
+* An HTML version using AsciiDoc
+* An epub/PDF/HTML version using ccutil
+. You can also build a book manually. Navigate to the eap-documentation/docs/ folder.
+* To build using AsciiDoctor, type:
++
+[source,bash]
+----
+asciidoctor -t -dbook -a toc -o ../html/GUIDE_NAME.html GUIDE_NAME.adoc
+----
+* To build using ccutil, type:
++
+[source,bash]
+----
+ccutil compile --lang en_US --main-file GUIDE_NAME.adoc
+----
 
 == Additional Guides and Resources
 
@@ -260,4 +338,3 @@ Admins:
 * mailto:sgilda@redhat.com[Sande] (sgilda)
 * mailto:dmichael@redhat.com[David] (dmichael)
 * mailto:anrobert@redhat.com[Angie] (anrobert)
-
