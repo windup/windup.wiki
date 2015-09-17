@@ -94,12 +94,6 @@ windup.js                                        100% 1316     1.3KB/s   00:00
 
 [options="nowrap"]
 ----
-### Navigate to your local cloned windup.jboss.org directory
-cd ~/windup.jboss.org/
-
-### Fetch the latest and check out a branch to work in
-git fetch upstream
-git checkout -b update-schema upstream/master
 
 ### sftp into the remote repository
 sftp windup@filemgmt.jboss.org
