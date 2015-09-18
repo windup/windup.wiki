@@ -6,7 +6,7 @@
 
 = Welcome to {ProductName}
 
-_NOTE: {ProductName} is still under development. 
+_NOTE: {ProductName} is an automated application migration and assessent tool.
 If you want to contribute or participate in developer discussions, join us on
 the irc.freenode.net #windup channel or subscribe to the https://lists.jboss.org/mailman/listinfo/windup-dev[windup-dev
 mailing list]._
