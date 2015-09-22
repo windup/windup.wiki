@@ -54,15 +54,15 @@ The https://github.com/windup/windup-documentation/tree/master/scripts/windupDoc
 
 The script performs the following steps.
 
-. Copies the {ProductName} wiki pages to the _{ProductDocHomeVar}/docs/_ directory, renaming them with the `.adoc` extension.
+. Copies the {ProductName} wiki pages to the _{ProductDocHomeVar}/docs/topics/_ directory, renaming them with the `.adoc` extension.
 
-. Makes sure each guide includes all pages that are referenced by pages within it. Scripts are provided to search for links within each individual guide. They navigate to the _{ProductDocHomeVar}/docs/_ directory and search using the following command:
+. Copies the images from the wiki to the docs/images and html/images folder.
 
-    grep 'link:[A-Z]' `find . -name '*.adoc'`.
-
-. Replaces each `link:` to external pages with an `xref:` using the following command.
+. Replaces each `link:` to external pages with an `xref:` in the docs/topics/ folder using the following command.
 
     find . -name '*.adoc' -print | xargs sed -i 's/link:/xref:/g'
+
+. Copies the backup copy of the top level docs used to build the latest HTML and PDF versions back into the docs/topics/ folder
 
 . Navigates to the _{ProductDocHomeVar}/_ directory and builds the books. The single page HTML files are created in the _{ProductDocHomeVar}/html/_ directory.
 
@@ -73,33 +73,23 @@ The script performs the following steps.
 |Command
 
 |Windup User Guide
-|asciidoctor -t -dbook -a toc -o html/WindupUserGuide.html docs/Windup-User-Guide.adoc
+|asciidoctor -t -dbook -a toc -o html/WindupUserGuide.html docs/topics/Windup-User-Guide.adoc
 
 |Windup Rules Development Guide
-|asciidoctor -t -dbook -a toc -o html/WindupRulesDevelopmentGuide.html docs/Windup-Rules-Development-Guide.adoc
+|asciidoctor -t -dbook -a toc -o html/WindupRulesDevelopmentGuide.html docs/topics/Windup-Rules-Development-Guide.adoc
 
 |Windup Core Development Guide
-|asciidoctor -t -dbook -a toc -o html/WindupCoreDevelopmentGuide.html docs/Windup-Core-Development-Guide.adoc
+|asciidoctor -t -dbook -a toc -o html/WindupRulesDevelopmentGuide.html docs/topics/Windup-Rules-Development-Guide.adoc
 |===
 
-. Navigates to the _{ProductDocHomeVar}/_ directory and builds the DocBook Customer Portal books. The files are created in the _{ProductDocHomeVar}/build/_ directory.
+. Navigates to each _{ProductDocHomeVar}/<guide-subdirectory>_ directory and builds the DocBook Customer Portal books using the following command.
 
 +
-[cols="1,4", options="header"] 
-|===
-|Windup Guide
-|Command
-
-|Windup User Guide
-|ccutil compile --lang en_US --main-file ~/windup-documentation/docs/Windup-User-Guide.adoc
-
-|Windup Rules Development Guide
-|ccutil compile --lang en_US --main-file ~/windup-documentation/docs/Windup-Rules-Development-Guide.adoc
-
-|Windup Core Development Guide
-|ccutil compile --lang en_US --main-file ~/windup-documentation/docs/Windup-Core-Development-Guide.adoc
-|===
-
+----
+ccutil compile --lang en_US --main-file master.adoc
+----
++
+The files are created in the _{ProductDocHomeVar}/<guide-subdirectory>/build/_ directory.
 
 ==== Publish the HTML Docs for Access at GitHub IO
 
