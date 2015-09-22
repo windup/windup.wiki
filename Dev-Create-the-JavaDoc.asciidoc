@@ -9,8 +9,13 @@ The most recent {ProductName} JavaDoc build is located here: http://windup.githu
 If you want to build an updated version, use the following procedure to create JavaDoc for {ProductShortName}.
 
 . For each of the 3 {ProductShortName} projects, check out a branch containing the specific release of the {ProductShortName} you want to build. 
+
+* {ProductShortName} core code base (windup): https://github.com/windup/windup
+* {ProductShortName} XML-based rulesets (windup-rulesets): https://github.com/windup/windup-rulesets
+* {ProductShortName} distribution (windup-distribution): https://github.com/windup/windup-distribution
+
 . Build each of the projects as described here: link:Dev-Build-from-Source[Build {ProductName} from Source] 
-. In `windup` project root directory, type the following Maven command:
+. In `windup` core project root directory, type the following Maven command:
 +
 [options="nowrap"]
 ----
