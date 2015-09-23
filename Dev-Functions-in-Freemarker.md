@@ -34,7 +34,8 @@ http://windup.github.io/windup/docs/latest/javadoc/
 * [`IterableHasContent`](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/reporting/freemarker/IterableHasContent.html)
 * [`ProjectModelSha1Archive`](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/reporting/freemarker/ProjectModelSha1Archive.html)
 
-
+<!---
 http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/(.*)/([A-Z].*)\.java:public class (.*) implements WindupFreeMarkerMethod
 
 * [`$2`](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/$1/$2\.html)
+-->
