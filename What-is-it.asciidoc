@@ -1,6 +1,8 @@
 :ProductName: Windup
 :ProductShortName: Windup
 
+:imagesdir: images
+
 [[What-is-it]]
 === What is {ProductName}?
 
