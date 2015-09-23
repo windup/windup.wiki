@@ -5,10 +5,6 @@ Custom Functions available in Freemarker
 
 See [javadoc for the current list](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/freemarker/WindupFreeMarkerMethod.html).
 
-`markdownToHtml()`
-
-http://windup.github.io/windup/docs/latest/javadoc/
-
 * [`GetAllFreeMarkerDirectivesMethod`](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/freemarker/GetAllFreeMarkerDirectivesMethod.html)
 * [`GetAllFreeMarkerMethodsMethod`](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/freemarker/GetAllFreeMarkerMethodsMethod.html)
 * [`GetTagsFromFileClassificationsAndHints`](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/freemarker/GetTagsFromFileClassificationsAndHints.html)
@@ -19,7 +15,7 @@ http://windup.github.io/windup/docs/latest/javadoc/
 * [`GetEffortForFile`](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/freemarker/GetEffortForFile.html)
 * [`GetEffortForProjectMethod`](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/freemarker/GetEffortForProjectMethod.html)
 * [`IsRulePhaseMethod`](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/freemarker/IsRulePhaseMethod.html)
-* [`MarkdownToHtmlMethod`](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/freemarker/MarkdownToHtmlMethod.html)
+* `markdownToHtml()` [`MarkdownToHtmlMethod`](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/freemarker/MarkdownToHtmlMethod.html)
 * [`ProjectModelToApplicationIndexMethod`](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/freemarker/ProjectModelToApplicationIndexMethod.html)
 * [`ProjectModelToOrganizationsMethod`](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/freemarker/ProjectModelToOrganizationsMethod.html)
 * [`SortFilesByPathMethod`](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/freemarker/SortFilesByPathMethod.html)
