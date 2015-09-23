@@ -1,6 +1,6 @@
 .DRAFT
 
-Custom Functions available in Freemarker
+Custom functions available in Freemarker
 =============
 
 See [javadoc for the current list](http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/freemarker/WindupFreeMarkerMethod.html).
