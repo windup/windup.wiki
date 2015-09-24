@@ -14,7 +14,7 @@ These instructions use the replaceable variable `{ProductHomeVar}` to refer to t
 ==== Run {ProductShortName}  
 
 . Open a terminal and navigate to the {ProductHomeVar} directory. 
-. Run {ProductShortName} against the application using the appropriate syntax.
+. Run {ProductShortName} against the application using the appropriate command.
 +
 See xref:command-line-arguments[{ProductShortName} Command Line Arguments] below for a detailed description of the available command line arguments. 
 
