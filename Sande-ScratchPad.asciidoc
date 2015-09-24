@@ -22,7 +22,7 @@ For Linux:     $ bin/windup --input INPUT_ARCHIVE --output OUTPUT_REPORT --packa
 For Windows:   > bin\windup.bat --input INPUT_ARCHIVE --output OUTPUT_REPORT --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
 ----
 
-. This command takes arbitrary options processed by different add-ons. The list of options in the core {ProductShortName} distribution can be found in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/ConfigurationOption.html[Javadoc]. The {ProductShortName} command line arguments are:
+. This command takes command line arguments that are processed by the add-ons. The list of options in the core {ProductShortName} distribution can be found in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/ConfigurationOption.html[Javadoc]. The {ProductShortName} command line arguments are:
 
 +
 --input *INPUT_ARCHIVE_OR_FOLDER*:: This is the fully qualified path of the application archive or folder you plan to migrate. This argument is required.
