@@ -135,26 +135,29 @@ bin/windup --updateRulesets
 +
 --batchMode (optional):: Specifies that Windup should be run in a non-interactive mode without prompting for confirmation. This mode takes the default values for any parameters not passed in via the command line.
 
-. To override the default _Fernflower_ decompiler, pass the `-Dwindup.decompiler` argument on the command line. For example, to use the _Procyon_ compiler, use the following syntax:
+. Run {ProductShortName} against the application using the appropriate syntax.
+
+* To evaluate an application archive, use the following syntax:
 +
 [options="nowrap"]
 ----
-bin/windup -Dwindup.decompiler=procyon INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
+bin/windup --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N --target eap
 ----
 
-. To evaluate an application archive, use the following syntax:
+* To run {ProductShortName} against application source code, add the `--sourceMode` argument:
 +
 [options="nowrap"]
 ----
-bin/windup --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
+bin/windup  --sourceMode --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
 ----
-+
-To run {ProductShortName} against application source code, you must add the `--sourceMode` argument:
+
+* To override the default _Fernflower_ decompiler, pass the `-Dwindup.decompiler` argument on the command line. For example, to use the _Procyon_ compiler, use the following syntax:
 +
 [options="nowrap"]
 ----
-bin/windup  --sourceMode --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
+bin/windup -Dwindup.decompiler=procyon --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
 ----
+
 +
 See xref:command-examples[{ProductShortName} Command Examples] below for concrete examples of commands that use source code directories and archives located in the {ProductShortName} GitHub repository.
 
@@ -172,11 +175,11 @@ WARNING: Depending on the size of the application and the hardware {ProductShort
 The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the supporting information for the report:
 
         OUTPUT_REPORT_DIRECTORY/
-            graph/
-            renderedGraph/
-            reports/
-            stats/
-            index.html
+        ├── archives/
+        ├── graph/
+        ├── reports/
+        ├── stats/
+        ├── index.html
 
 . For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
 
