@@ -15,7 +15,13 @@ These instructions use the replaceable variable `{ProductHomeVar}` to refer to t
 
 . Open a terminal and navigate to the {ProductHomeVar} directory. 
 . Run {ProductShortName} against the application using the appropriate syntax.
-* The basic command to run {ProductShortName} uses the following syntax.
++
+[IMPORTANT]
+====
+See xref:command-line-arguments[{ProductShortName} Command Line Arguments] for a detailed description of each command line arguments 
+====
++
+The basic command to run {ProductShortName} uses the following syntax.
 +
 [options="nowrap"]
 ----
@@ -23,7 +29,6 @@ For Linux:     $ bin/windup --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPO
 For Windows:   > bin\windup.bat --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
 ----
 +
-See xref:command-line-arguments[{ProductShortName} Command Line Argument] for a detailed description of each command line argument.here: 
 
 * To evaluate an application archive, use the following syntax:
 +
