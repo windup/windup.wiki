@@ -47,25 +47,12 @@ Be careful not to specify a report output directory that contains important info
 +
 --userIgnorePath (optional):: {ProductShortName} looks for file names matching the pattern `*windup-ignore.txt` to identify files that should be ignored. By default, it looks for these files in the `~/.windup/ignore/` and `WINDUP_HOME/ignore/` directories, but this option allows you to create files with this pattern name in a different directory. 
 +
---includeTags (optional):: Limit processing to rules that contain the specified tags. If this option is not specified, all tags are processed. To specify multiple tags, list the tags delimited by spaces, for example:
+--excludeTags (optional):: Do not process rules that contain the specified tags. If this option is not specified, all tags are processed. To specify multiple tags, list the tags delimited by spaces, for example:
 +
 [options="nowrap"]
 ----
---includeTags jbdc transactions
+--excludeTags SOAP JAX-RPC
 ----
-+
---exportCSV (optional):: Export the report data to a CSV formatted file on your local file system. {ProductShortName} creates the file in the folder specified by the `--output` argument. The CSV file can be imported into your favorite spreadsheet program for data manipulation and analysis. For details, see link:Export-the-Report-for-Use-by-Spreadsheet-Programs[Export the Report for Use by Spreadsheet Programs].
-+
---source (optional):: One or more source technologies, servers, platforms, or frameworks to migrate from. 
-+
-[TIP]
-====
-For the list of the available `--source` servers or frameworks, use the `--listSourceTechnologies` argument on the `windup` command line as in the following example.
-[options="nowrap"]
-----
-bin/windup --listSourceTechnologies
-----
-====
 +
 --target:: One or more source technologies, servers, platforms, or frameworks to migrate to. If you do not make this selection, interactive mode will prompt you for a choice.
 +
@@ -79,6 +66,36 @@ bin/windup --listTargetTechnologies
 ====
 +
 --overwrite (optional):: Specify this optional argument only if you are certain you want to force {ProductShortName} to delete the existing *OUTPUT_REPORT_DIRECTORY* folder. The default value is `false`.
++
+--includeTags (optional):: Limit processing to rules that contain the specified tags. If this option is not specified, all tags are processed. To specify multiple tags, list the tags delimited by spaces, for example:
++
+[options="nowrap"]
+----
+--includeTags jbdc transactions
+----
++
+--exportCSV (optional):: Export the report data to a CSV formatted file on your local file system. {ProductShortName} creates the file in the folder specified by the `--output` argument. The CSV file can be imported into your favorite spreadsheet program for data manipulation and analysis. For details, see link:Export-the-Report-for-Use-by-Spreadsheet-Programs[Export the Report for Use by Spreadsheet Programs].
++
+--sourceMode (optional):: This argument is optional and is only required if the application to be evaluated contains source files rather than compiled binaries. The default value is `false`.
++
+--additionalClassPath (optional):: Use this option to add additional files or directories to the classpath. For example:
++
+----
+--additionalClassPath MyClasses.jar com/mycompany/
+----
++
+--offline (optional):: If specified, process offline and do not fetch information from the internet.
++
+--source (optional):: One or more source technologies, servers, platforms, or frameworks to migrate from. 
++
+[TIP]
+====
+For the list of the available `--source` servers or frameworks, use the `--listSourceTechnologies` argument on the `windup` command line as in the following example.
+[options="nowrap"]
+----
+bin/windup --listSourceTechnologies
+----
+====
 +
 --batchMode (optional):: Specifies that Windup should be run in a non-interactive mode that will not prompt for anything. This will take the default values for any parameters not passed in via the command line. The default value is 'false'.
 +
@@ -103,8 +120,6 @@ WARNING: If you omit the `--packages` argument, every package in the application
 
 +
 --excludePackages *PACKAGE_1*, *PACKAGE_2*, *PACKAGE_N* (optional):: This is a comma-delimited list of the packages to be excluded by {ProductShortName}.
-+
---sourceMode (optional):: This argument is optional and is only required if the application to be evaluated contains source files rather than compiled binaries. The default value is `false`.
 
 +
 --additionalClasspath JAR_OR_DIRECTORY (optional):: This argument is optional and will add an additional jar to the classpath of the given application. This will assist in determining class reachability for the application itself. The parameter can be specified multiple times.
