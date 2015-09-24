@@ -12,15 +12,16 @@
 
 When you execute {ProductName}, the report is generated in the `OUTPUT_REPORT_DIRECTORY` you specify for the `--output` argument in the command line. This output directory contains the following files and subdirectories:
 
-* `index.html`: This is the landing page for the report.
 * `archives/`: Contains the archives extracted from the application
 * `graph/`: Contains binary graph database files
 * `reports/`: This directory contains the generated HTML report files
 * `stats/`: Contains {ProductShortName} performance statistics
+* `index.html`: This is the landing page for the report
+* OPTIONAL_EXPORT.csv: This is the optional exported CVS file
 
 The examples below use the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[test-files/jee-example-app-1.0.0.ear] located in the {ProductShortName} GitHub source repository for input and specify the `com.acme` and `org.apache` package name prefixes to scan. For example:
 
-        WINDUP_HOME/bin/windup --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --packages com.acme org.apache
+        WINDUP_HOME/bin/windup --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --target eap --packages com.acme org.apache
 
 ==== Open the Report
 
@@ -33,7 +34,7 @@ Use your favorite browser to open the `index.html` file located in the output re
 image:report-index-page.png[Report Index Page, 500]
 ====
 
-This page lists the applications that were processed along with the technologies that were encountered.
+This page lists the application that was processed along with the technologies that were encountered.
 
 Click on the link under the *Name* column to view the {ProductShortName} application report page.
 
