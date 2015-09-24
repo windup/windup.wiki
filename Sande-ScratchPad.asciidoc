@@ -60,7 +60,7 @@ bin/windup --listSourceTechnologies
 ====
 
 +
---target TARGET_1 TARGET_2:: One or more source technologies, servers, platforms, or frameworks to migrate to. If you do not make this selection, interactive mode will prompt you for a choice.
+--target TARGET_1 TARGET_2 (optional):: One or more targe technologies, servers, platforms, or frameworks to migrate to. If not specified, the target technology defaults to `eap`.
 +
 [TIP]
 ====
@@ -72,7 +72,7 @@ bin/windup --listTargetTechnologies
 ====
 
 +
---packages *PACKAGE_1*, *PACKAGE_2*, *PACKAGE_N* (optional):: This is a comma-delimited list of the packages to be evaluated by {ProductShortName}.
+--packages *PACKAGE_1* *PACKAGE_2* *PACKAGE_N* (optional):: This is a space delimited list of the packages to be evaluated by {ProductShortName}.
 +
 * In most cases, you are interested only in evaluating the custom application class packages and not the standard Java EE or 3rd party packages. For example, if the _MyCustomApp_ application uses the package `com.mycustomapp`, you provide that package using the `--packages` argument on the command line. 
 * It is not necessary to provide the standard Java EE packages, like `java.util` or `javax.ejb`. 
@@ -133,7 +133,7 @@ bin/windup --updateRulesets
 ====
 
 +
---batchMode (optional):: Specifies that Windup should be run in a non-interactive mode without prompting for confirmation. This mode takes the default values for any parameters not passed in via the command line. The default value is 'false'.
+--batchMode (optional):: Specifies that Windup should be run in a non-interactive mode without prompting for confirmation. This mode takes the default values for any parameters not passed in via the command line.
 
 . To override the default _Fernflower_ decompiler, pass the `-Dwindup.decompiler` argument on the command line. For example, to use the _Procyon_ compiler, use the following syntax:
 +
