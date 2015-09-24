@@ -22,7 +22,7 @@ For Linux:     $ bin/windup --input INPUT_ARCHIVE --output OUTPUT_REPORT --packa
 For Windows:   > bin\windup.bat --input INPUT_ARCHIVE --output OUTPUT_REPORT --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
 ----
 
-. This command takes arbitrary options processed by different add-ons. The list of options in the core {ProductShortName} distribution can be found in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/ConfigurationOption.html[Javadoc]. Most commonly used command line arguments are:
+. This command takes arbitrary options processed by different add-ons. The list of options in the core {ProductShortName} distribution can be found in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/ConfigurationOption.html[Javadoc]. The {ProductShortName} command line arguments are:
 
 +
 --input *INPUT_ARCHIVE_OR_FOLDER*:: This is the fully qualified path of the application archive or folder you plan to migrate.
@@ -78,15 +78,21 @@ bin/windup --listTargetTechnologies
 +
 --sourceMode (optional):: This argument is optional and is only required if the application to be evaluated contains source files rather than compiled binaries. The default value is `false`.
 +
---additionalClassPath (optional):: Use this option to add additional files or directories to the classpath. For example:
+--additionalClassPath (optional):: Use this option to add additional JAR files or directories to the classpath. For example:
 +
 ----
 --additionalClassPath MyClasses.jar com/mycompany/
 ----
+
 +
---offline (optional):: If specified, process offline and do not fetch information from the internet.
+--excludePackages *PACKAGE_1* *PACKAGE_2* *PACKAGE_N* (optional):: This is a space-delimited list of the packages to be excluded by {ProductShortName}.
+
+
 +
---source (optional):: One or more source technologies, servers, platforms, or frameworks to migrate from. 
+--offline (optional):: If specified, do all processing offline and do not fetch information from the internet.
+
++
+--source SOURCE_1 SOURCE2 (optional):: One or more source technologies, servers, platforms, or frameworks to migrate from. 
 +
 [TIP]
 ====
@@ -96,6 +102,15 @@ For the list of the available `--source` servers or frameworks, use the `--listS
 bin/windup --listSourceTechnologies
 ----
 ====
++
+--packages *PACKAGE_1*, *PACKAGE_2*, *PACKAGE_N* (optional):: This is a comma-delimited list of the packages to be evaluated by {ProductShortName}.
++
+* In most cases, you are interested only in evaluating the custom application class packages and not the standard Java EE or 3rd party packages. For example, if the _MyCustomApp_ application uses the package `com.mycustomapp`, you provide that package using the `--packages` argument on the command line. 
+* It is not necessary to provide the standard Java EE packages, like `java.util` or `javax.ejb`. 
+* While you can provide package names for standard Java EE 3rd party software like `org.apache`, it is usually best not to include them as they should not impact the migration effort.
++
+WARNING: If you omit the `--packages` argument, every package in the application is scanned, resulting in very slow performance. It is best to provide the argument with one or more packages.
+
 +
 --batchMode (optional):: Specifies that Windup should be run in a non-interactive mode that will not prompt for anything. This will take the default values for any parameters not passed in via the command line. The default value is 'false'.
 +
@@ -109,20 +124,6 @@ To update the rulesets without analyzing an application, pass only this argument
 bin/windup --updateRulesets
 ----
 ====
-+
---packages *PACKAGE_1*, *PACKAGE_2*, *PACKAGE_N* (optional):: This is a comma-delimited list of the packages to be evaluated by {ProductShortName}.
-+
-* In most cases, you are interested only in evaluating the custom application class packages and not the standard Java EE or 3rd party packages. For example, if the _MyCustomApp_ application uses the package `com.mycustomapp`, you provide that package using the `--packages` argument on the command line. 
-* It is not necessary to provide the standard Java EE packages, like `java.util` or `javax.ejb`. 
-* While you can provide package names for standard Java EE 3rd party software like `org.apache`, it is usually best not to include them as they should not impact the migration effort.
-+
-WARNING: If you omit the `--packages` argument, every package in the application is scanned, resulting in very slow performance. It is best to provide the argument with one or more packages.
-
-+
---excludePackages *PACKAGE_1*, *PACKAGE_2*, *PACKAGE_N* (optional):: This is a comma-delimited list of the packages to be excluded by {ProductShortName}.
-
-+
---additionalClasspath JAR_OR_DIRECTORY (optional):: This argument is optional and will add an additional jar to the classpath of the given application. This will assist in determining class reachability for the application itself. The parameter can be specified multiple times.
 
 . To override the default _Fernflower_ decompiler, pass the `-Dwindup.decompiler` argument on the command line. For example, to use the _Procyon_ compiler, use the following syntax:
 +
