@@ -14,15 +14,76 @@ These instructions use the replaceable variable `{ProductHomeVar}` to refer to t
 ==== Run {ProductShortName}  
 
 . Open a terminal and navigate to the {ProductHomeVar} directory. 
-. The command to run {ProductShortName} uses the following syntax.
+. Run {ProductShortName} against the application using the appropriate syntax.
+* The basic command to run {ProductShortName} uses the following syntax.
 +
 [options="nowrap"]
 ----
-For Linux:     $ bin/windup --input INPUT_ARCHIVE --output OUTPUT_REPORT --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
-For Windows:   > bin\windup.bat --input INPUT_ARCHIVE --output OUTPUT_REPORT --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
+For Linux:     $ bin/windup --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
+For Windows:   > bin\windup.bat --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
+----
++
+See xref:command-line-arguments[{ProductShortName} Command Line Argument] for a detailed description of each command line argument.here: 
+
+* To evaluate an application archive, use the following syntax:
++
+[options="nowrap"]
+----
+bin/windup --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N --target eap
 ----
 
-. This command takes command line arguments that are processed by the add-ons. The list of options in the core {ProductShortName} distribution can be found in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/ConfigurationOption.html[Javadoc]. The {ProductShortName} command line arguments are:
+* To run {ProductShortName} against application source code, add the `--sourceMode` argument:
++
+[options="nowrap"]
+----
+bin/windup  --sourceMode --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
+----
+
+* To override the default _Fernflower_ decompiler, pass the `-Dwindup.decompiler` argument on the command line. For example, to use the _Procyon_ compiler, use the following syntax:
++
+[options="nowrap"]
+----
+bin/windup -Dwindup.decompiler=procyon --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
+----
+
++
+See xref:command-examples[{ProductShortName} Command Examples] below for concrete examples of commands that use source code directories and archives located in the {ProductShortName} GitHub repository.
+
+. You should see the following result upon completion of the command:
++
+[options="nowrap"]
+----
+**SUCCESS*** Windup report created: PATH_TO_REPORTS/index.html
+              Access it at this URL: file:///home/username/PATH_TO_REPORTS/index.html
+----
++
+WARNING: Depending on the size of the application and the hardware {ProductShortName} is running on, this command can take a very long time. For tips on how to improve performance, see link:Optimize-Performance[Optimize {ProductShortName} Performance].
+
+.  Open the `OUTPUT_REPORT_DIRECTORY/index.html` file in a browser to access the report.
+The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the supporting information for the report:
+
+        OUTPUT_REPORT_DIRECTORY/
+        ├── archives/
+        ├── graph/
+        ├── reports/
+        ├── stats/
+        ├── index.html
+
+. For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
+
+
+==== {ProductShortName} Help
+
+To see the complete list of available arguments for the `windup` command, open a terminal, navigate to the WINDUP_HOME directory, and execute the following command:
+
+    bin/windup --help
+
+[[command-line-arguments]]
+==== {ProductShortName} Command Line Arguments
+
+The  {ProductShortName} command takes a variety command line arguments that are processed by the add-ons. The list of options in the core {ProductShortName} distribution can be found in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/ConfigurationOption.html[Javadoc]. 
+
+The {ProductShortName} command line arguments are:
 
 +
 --input *INPUT_ARCHIVE_OR_FOLDER*:: This is the fully qualified path of the application archive or folder you plan to migrate. This argument is required.
@@ -135,60 +196,6 @@ bin/windup --updateRulesets
 +
 --batchMode (optional):: Specifies that Windup should be run in a non-interactive mode without prompting for confirmation. This mode takes the default values for any parameters not passed in via the command line.
 
-. Run {ProductShortName} against the application using the appropriate syntax.
-
-* To evaluate an application archive, use the following syntax:
-+
-[options="nowrap"]
-----
-bin/windup --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N --target eap
-----
-
-* To run {ProductShortName} against application source code, add the `--sourceMode` argument:
-+
-[options="nowrap"]
-----
-bin/windup  --sourceMode --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
-----
-
-* To override the default _Fernflower_ decompiler, pass the `-Dwindup.decompiler` argument on the command line. For example, to use the _Procyon_ compiler, use the following syntax:
-+
-[options="nowrap"]
-----
-bin/windup -Dwindup.decompiler=procyon --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
-----
-
-+
-See xref:command-examples[{ProductShortName} Command Examples] below for concrete examples of commands that use source code directories and archives located in the {ProductShortName} GitHub repository.
-
-. You should see the following result upon completion of the command:
-+
-[options="nowrap"]
-----
-**SUCCESS*** Windup report created: PATH_TO_REPORTS/index.html
-              Access it at this URL: file:///home/username/PATH_TO_REPORTS/index.html
-----
-+
-WARNING: Depending on the size of the application and the hardware {ProductShortName} is running on, this command can take a very long time. For tips on how to improve performance, see link:Optimize-Performance[Optimize {ProductShortName} Performance].
-
-.  Open the `OUTPUT_REPORT_DIRECTORY/index.html` file in a browser to access the report.
-The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the supporting information for the report:
-
-        OUTPUT_REPORT_DIRECTORY/
-        ├── archives/
-        ├── graph/
-        ├── reports/
-        ├── stats/
-        ├── index.html
-
-. For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
-
-
-==== {ProductShortName} Help
-
-To see the complete list of available arguments for the `windup` command, open a terminal, navigate to the WINDUP_HOME directory, and execute the following command:
-
-    bin/windup --help
 
 [[command-examples]]
 ==== {ProductShortName} Command Examples
