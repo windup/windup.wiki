@@ -17,7 +17,7 @@ When you execute {ProductName}, the report is generated in the `OUTPUT_REPORT_DI
 * `reports/`: This directory contains the generated HTML report files
 * `stats/`: Contains {ProductShortName} performance statistics
 * `index.html`: This is the landing page for the report
-* OPTIONAL_EXPORT.csv: This is the optional exported CVS file
+* `OPTIONAL_EXPORT.csv`: This is the optional exported CVS file
 
 The examples below use the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[test-files/jee-example-app-1.0.0.ear] located in the {ProductShortName} GitHub source repository for input and specify the `com.acme` and `org.apache` package name prefixes to scan. For example:
 
