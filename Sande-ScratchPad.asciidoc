@@ -60,7 +60,7 @@ bin/windup --listSourceTechnologies
 ====
 
 +
---target TARGET_1 TARGET_2 (optional):: One or more targe technologies, servers, platforms, or frameworks to migrate to. If not specified, the target technology defaults to `eap`.
+--target TARGET_1 TARGET_2 (optional):: One or more targe technologies, servers, platforms, or frameworks to migrate to. If you do not specify this option, you are prompted to select a target, with the default target value of `eap`.
 +
 [TIP]
 ====
@@ -99,7 +99,7 @@ bin/windup --listTag
 --excludeTags TAG_1 TAG_2 (optional):: Do not process rules that contain the specified tags. If this option is not specified, all tags are processed.
 
 +
---userRulesDirectory CUSTOM_RULES_DIRECTORY (optional):: The fully qualified path to a user directory containing custom XML rules that should be loaded and executed by {ProductShortName}. The XML ruleset files must use one of the following extensions:  [x-]`*.windup.groovy` or [x-]`*.windup.xml`.
+--userRulesDirectory CUSTOM_RULES_DIRECTORY (optional):: By default, {ProductShortName} looks for rules in the `${user.home}/.windup/rules/` directory. This option allows you to provide the fully qualified path to a user directory containing custom XML rules that should be loaded and executed by {ProductShortName}. The XML ruleset files must use one of the following extensions:  [x-]`*.windup.groovy` or [x-]`*.windup.xml`.
 
 +
 --userIgnorePath CUSTOM_IGNORE_DIRECTORY (optional):: {ProductShortName} looks for file names matching the pattern `*windup-ignore.txt` to identify files that should be ignored. By default, it looks for these files in the `~/.windup/ignore/` and `WINDUP_HOME/ignore/` directories, but this option allows you to create files with this pattern name in a different directory. 
