@@ -83,9 +83,7 @@ To see the complete list of available arguments for the `windup` command, open a
 [[command-line-arguments]]
 ==== {ProductShortName} Command Line Arguments
 
-The  {ProductShortName} command takes a number of command line arguments that are processed by the various add-ons. The list of options in the core {ProductShortName} distribution can be found in the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/ConfigurationOption.html[Javadoc]. 
-
-The {ProductShortName} command line arguments are:
+The following is a detailed description of the available {ProductShortName} command line arguments.
 
 --input *INPUT_ARCHIVE_OR_FOLDER*:: This is the fully qualified path of the application archive or folder you plan to migrate. This argument is required.
 
