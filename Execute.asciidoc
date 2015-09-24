@@ -70,6 +70,7 @@ The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the suppor
         ├── reports/
         ├── stats/
         ├── index.html
+        ├── OPTIONAL_EXPORT.csv
 
 . For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
 
