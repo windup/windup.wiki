@@ -47,6 +47,10 @@ Be careful not to specify a report output directory that contains important info
 +
 --userIgnorePath (optional):: {ProductShortName} looks for file names matching the pattern `*windup-ignore.txt` to identify files that should be ignored. By default, it looks for these files in the `~/.windup/ignore/` and `WINDUP_HOME/ignore/` directories, but this option allows you to create files with this pattern name in a different directory. 
 +
+--includeTags (optional):: Limit processing to rules that contain the specified tags. If this option is not specified, all tags are processed. To specify multiple tags, list the tags delimited by spaces, for example:
++
+--includeTags jbdc transactions
++
 --exportCSV (optional):: Export the report data to a CSV formatted file on your local file system. {ProductShortName} creates the file in the folder specified by the `--output` argument. The CSV file can be imported into your favorite spreadsheet program for data manipulation and analysis. For details, see link:Export-the-Report-for-Use-by-Spreadsheet-Programs[Export the Report for Use by Spreadsheet Programs].
 +
 --source (optional):: One or more source technologies, servers, platforms, or frameworks to migrate from. 
