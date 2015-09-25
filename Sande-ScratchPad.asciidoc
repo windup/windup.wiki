@@ -1,204 +1,159 @@
 :ProductName: Windup
 :ProductShortName: Windup
-:ProductHomeVar: WINDUP_HOME 
-
-[[Execute]]
-=== Execute {ProductName}
-
-[[overview]]
-==== Overview 
-
-These instructions use the replaceable variable `{ProductHomeVar}` to refer to the fully qualified path to your {ProductShortName} installation. For more information, see link:About-the-HOME-Variable[About the {ProductHomeVar} Variable].
-
-[[run-windup]]
-==== Run {ProductShortName}  
-
-. Open a terminal and navigate to the {ProductHomeVar} directory. 
-. Run {ProductShortName} against the application using the appropriate command.
-+
-See xref:command-line-arguments[{ProductShortName} Command Line Arguments] below for a detailed description of the available command line arguments. 
-
-* The basic command to run {ProductShortName} uses the following syntax.
-+
-[options="nowrap"]
-----
-For Linux:     $ bin/windup --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
-For Windows:   > bin\windup.bat --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
-----
-+
-
-* To evaluate an application archive, use the following syntax:
-+
-[options="nowrap"]
-----
-bin/windup --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N --target eap
-----
-
-* To run {ProductShortName} against application source code, add the `--sourceMode` argument:
-+
-[options="nowrap"]
-----
-bin/windup  --sourceMode --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
-----
-
-* To override the default _Fernflower_ decompiler, pass the `-Dwindup.decompiler` argument on the command line. For example, to use the _Procyon_ compiler, use the following syntax:
-+
-[options="nowrap"]
-----
-bin/windup -Dwindup.decompiler=procyon --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
-----
-
-+
-See xref:command-examples[{ProductShortName} Command Examples] below for concrete examples of commands that use source code directories and archives located in the {ProductShortName} GitHub repository.
-
-. You should see the following result upon completion of the command:
-+
-[options="nowrap"]
-----
-**SUCCESS*** Windup report created: PATH_TO_REPORTS/index.html
-              Access it at this URL: file:///home/username/PATH_TO_REPORTS/index.html
-----
-+
-WARNING: Depending on the size of the application and the hardware {ProductShortName} is running on, this command can take a very long time. For tips on how to improve performance, see link:Optimize-Performance[Optimize {ProductShortName} Performance].
-
-.  Open the `OUTPUT_REPORT_DIRECTORY/index.html` file in a browser to access the report.
-The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the supporting information for the report:
-
-        OUTPUT_REPORT_DIRECTORY/
-        ├── archives/
-        ├── graph/
-        ├── reports/
-        ├── stats/
-        ├── index.html
-
-. For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
+:ProductDocRulesGuideURL: http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
 
 
-==== {ProductShortName} Help
+[[Review-the-Report]]
+=== Review the Report
 
-To see the complete list of available arguments for the `windup` command, open a terminal, navigate to the WINDUP_HOME directory, and execute the following command:
+:imagesdir: images
 
-    bin/windup --help
+==== About the Report
 
-[[command-line-arguments]]
-==== {ProductShortName} Command Line Arguments
+When you execute {ProductName}, the report is generated in the `OUTPUT_REPORT_DIRECTORY` you specify for the `--output` argument in the command line. This output directory contains the following files and subdirectories:
 
-The following is a detailed description of the available {ProductShortName} command line arguments.
+* `archives/`: Contains the archives extracted from the application
+* `graph/`: Contains binary graph database files
+* `reports/`: This directory contains the generated HTML report files
+* `stats/`: Contains {ProductShortName} performance statistics
+* `index.html`: This is the landing page for the report
+* `OPTIONAL_EXPORTED_CSV_FILE.csv`: This is the optional exported CVS file
 
---input *INPUT_ARCHIVE_OR_FOLDER*:: This is the fully qualified path of the application archive or folder you plan to migrate. This argument is required.
+The report examples below use the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[test-files/jee-example-app-1.0.0.ear] located in the {ProductShortName} GitHub source repository for input and specify the `com.acme` and `org.apache` package name prefixes to scan. For example:
 
---output *OUTPUT_REPORT_DIRECTORY* (optional):: This is the fully qualified path to the folder that will contain the the report information produced by {ProductShortName}. 
-+
-* If omitted, the report will be generated in a  *INPUT_ARCHIVE_OR_FOLDER.report* folder. 
-* If the output directory exists, you will see the following error. 
-+
-----
-***ERROR*** Files exist in /home/username/OUTPUT_REPORT_DIRECTORY, but --overwrite not specified. Aborting!
-----
-+
-You must specify the `--overwrite` argument to proceed. This forces {ProductShortName} to delete and recreate the folder.
-+
-[WARNING]
+        WINDUP_HOME/bin/windup --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --target eap --packages com.acme org.apache
+
+==== Open the Report
+
+Use your favorite browser to open the `index.html` file located in the output report directory. You should see something like the following:
+
+
 ====
-Be careful not to specify a report output directory that contains important information!
+*_{ProductShortName} Report: Overview_*
+
+image:report-index-page.png[Report Index Page, 500]
 ====
 
---sourceMode (optional):: If specified, indicates the application to be evaluated contains source files rather than compiled binaries.
+This page lists the application that was processed along with the technologies that were encountered.
 
---source SOURCE_1 SOURCE_2 (optional):: A space delimited list of one or more source technologies, servers, platforms, or frameworks to migrate from. 
+Click on the link under the *Name* column to view the {ProductShortName} application report page.
+
+==== Report Sections
+
+===== Application Report Page
+
+====== Overview
+
+The first section of the application report page summarizes the entire application migration effort by technology type both graphically and in list format. 
+
+====== Application Messages
+
+This is followed by the `Application Messages` section, which contains useful information about migration requirements for the application, such as the need to replace deprecated libraries or the need to resolve potential class loading issues.
+
+====
+.{ProductShortName} Report: Overview and Application Messages
+
+image:report-application-overview.png[Report Summary Page, 500]
+====
+
+
+The report continues to  grap. It displays a summary by t graphically and in list form by application artifact for each file that is analyzed.
+
+* The file name
+* The file type
+* A list of issues, if any, that were found in the file
+* The estimated total _Story Points_ to migrate the file. _Story Points_ are covered in more detail in the {ProductDocRulesGuideURL}[{ProductName} Rules Development Guide].
+
 +
-[TIP]
-====
-For the list of the available `--source` servers or frameworks, use the `--listSourceTechnologies` argument on the `windup` command line as in the following example.
-[options="nowrap"]
-----
-bin/windup --listSourceTechnologies
-----
-====
+NOTE: The estimated Story Points change as new rules are added to {ProductShortName}. The values here may not match what you see when you test this application.
 
---target TARGET_1 TARGET_2 (optional):: A space delimited list of one or more target technologies, servers, platforms, or frameworks to migrate to. If you do not specify this option, you are prompted to select a target. The default target technology is `eap`.
-+
-[TIP]
+In the following  {ProductShortName} Application Report example, the migration of the *JEE Example App* EAR is assigned a total of 34 story points. A pie chart shows the breakdown of story points by package. This is followed by a section for each of the archives contained in the EAR. It provides the total of the story points assigned to the archive and lists the files contained in archive along with the warnings and story point assigned to each file.
+
 ====
-For the list of the available `--target` servers or frameworks, use the `--listTargetTechnologies` argument on the `windup` command line as in the following example.
-[options="nowrap"]
-----
-bin/windup --listTargetTechnologies
-----
+*_{ProductShortName} Report: Application Report_*
+
+image:report-javaee-ear-summary.png[Report Summary Page, 500]
 ====
 
---packages *PACKAGE_1* *PACKAGE_2* *PACKAGE_N* (optional):: A space delimited list of the packages to be evaluated by {ProductShortName}.
-+
-* In most cases, you are interested only in evaluating custom application class packages and not standard Java EE or 3rd party packages. For example, if the _MyCustomApp_ application uses the package `com.mycustomapp`, you provide that package using the `--packages` argument on the command line. 
-* It is not necessary to provide the standard Java EE packages, like `java.util` or `javax.ejb`. 
-* While you can provide package names for standard Java EE 3rd party software like `org.apache`, it is usually best not to include them as they should not impact the migration effort.
-+
-WARNING: If you omit the `--packages` argument, every package in the application is scanned, which can impact performance. It is best to provide this argument with one or more packages.
+===== Archive Analysis Sections
 
---overwrite (optional):: Specify this argument only if you are certain you want to force {ProductShortName} to delete the existing *OUTPUT_REPORT_DIRECTORY* folder. If you do not specify this argument and the `--output` folder exists, you are prompted to choose whether to overwrite the contents.
+Each archive summary begins with a total of the story points assigned to its migration, followed by a table detailing the changes required for each file in the archive. The report contains the following columns.
 
---includeTags TAG_1 TAG_2 (optional):: Limit processing to rules that contain the specified tags. If this option is not specified, all tags are processed. Multiple tags are delimited by spaces.
-+
-[TIP]
+Name:: 
+The name of the file being analyzed
+
+Technology::
+The type of file being analyzed. For example:
+* Java Source
+* Decompiled Java File
+* Manifest
+* Properties
+* EJB XML
+* Spring XML
+* Web XML
+* Hibernate Cfg
+* Hibernate Mapping
+
+Issues:: Warnings about areas of code that need review or changes.
+
+Estimated Story Points:: Level of effort required for migrating the file.
+
+The following is an example of the archive analysis summary section of a {ProductShortName} Report. The following is an the analysis of the `WINDUP_SOURCE/test-files/jee-example-app-1.0.0.ear/jee-example-services.jar`.
+
 ====
-For the list of the available tags, use the `--listTags` argument on the `windup` command line as in the following example.
-[options="nowrap"]
-----
-bin/windup --listTag
-----
-====
+*_{ProductShortName} Report: Application Report (jee-example-app-1.0.0.ear/jee-example-services.jar)_*
 
---excludeTags TAG_1 TAG_2 (optional):: Do not process rules that contain the specified tags. If this option is not specified, all tags are processed.
-
---userRulesDirectory CUSTOM_RULES_DIRECTORY (optional):: By default, {ProductShortName} looks for rules in the `${user.home}/.windup/rules/` directory. This option allows you to provide the fully qualified path to a user directory containing additional custom XML rules that should be loaded and executed by {ProductShortName}. The XML ruleset files must use one of the following extensions:  [x-]`*.windup.groovy` or [x-]`*.windup.xml`.
-
---userIgnorePath CUSTOM_IGNORE_DIRECTORY (optional):: {ProductShortName} looks for file names matching the pattern `*windup-ignore.txt` to identify files that should be ignored. By default, it looks for these files in the `~/.windup/ignore/` and `WINDUP_HOME/ignore/` directories, but this option allows you to create files with this pattern name in a different directory. 
-
---exportCSV (optional):: Export the report data to a CSV formatted file on your local file system. {ProductShortName} creates the file in the folder specified by the `--output` argument. The CSV file can be imported into your favorite spreadsheet program for data manipulation and analysis. For details, see link:Export-the-Report-for-Use-by-Spreadsheet-Programs[Export the Report for Use by Spreadsheet Programs].
-
---additionalClassPath JAR_OR_DIRECTORY_1 JAR_OR_DIRECTORY_2 (optional):: Use this option to add additional JAR files or directories to the classpath. For example:
-+
-----
---additionalClassPath MyClasses.jar com/mycompany/
-----
-
---excludePackages *PACKAGE_1* *PACKAGE_2* *PACKAGE_N* (optional):: This is a space-delimited list of the packages to be excluded by {ProductShortName}.
-
---offline (optional):: If specified, do all processing offline and do not fetch information from the internet.
-
---updateRulesets (optional):: Update the core rulesets distributed with {ProductShortName}. It first checks for the existence of newer release, and if found, replaces the current rulesets directory with the new one.
-+
-[TIP]
-====
-To update the rulesets without analyzing an application, pass only this argument on the `windup` command line as in the following example.
-[options="nowrap"]
-----
-bin/windup --updateRulesets
-----
+image:report-javaee-ear-03-services-jar.png[Report Archive Page, 500]
 ====
 
---batchMode (optional):: Specifies that Windup should be run in a non-interactive mode without prompting for confirmation. This mode takes the default values for any parameters not passed in via the command line.
+===== File Analysis Pages
 
-[[command-examples]]
-==== {ProductShortName} Command Examples
+The analysis of the `jee-example-services.jar` lists the files in the JAR and the warnings and story points assigned to each one. Notice the `com.acme.anvil.listener.AnvilWebLifecycleListener` file, at the time of this test, has 6 warnings and is assigned 16 story points. Click on the file to see the detail. 
 
-The following examples report against applications located in the {ProductShortName} source https://github.com/windup/windup/tree/master/test-files[test-files] directory.
+* The *Information* section provides a summary of the story points and notes that the file was decompiled by {ProductShortName}. 
+* This is followed by the file source code listing. Warnings appear in the file at the point where  migration is required. 
 
-===== Source Code Example
 
-The following command runs against the https://github.com/windup/windup/tree/master/test-files/seam-booking-5.2[seam-booking-5.2] application source code. It evaluates all `org.jboss.seam` packages and creates a folder named 'seam-booking-report' in the `/home/username/windup-reports/` directory to contain the reporting output.
+In this example, warnings appear at the import of `weblogic.application.ApplicationLifecycleEvent` and report that the class is proprietary to WebLogic and must be removed.
 
-   bin/windup --sourceMode --input /home/username/windup-source/test-files/seam-booking-5.2/ --output /home/username/windup-reports/seam-booking-report --target eap --packages org.jboss.seam
+====
+*_{ProductShortName} Report: Source Report - Part 1_*
 
-===== Archive Example
+image:report-javaee-ear-file-detail-part1.png[File Detail - Part 1, 500]
+====
 
-The following command runs against the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[jee-example-app-1.0.0.ear] EAR archive. It evaluates all `com.acme` and `org.apache` packages and creates a folder named 'jee-example-app-1.0.0.ear-report' in the `/home/username/windup-reports/` directory to contain the reporting output.
+Later in the code, warnings appear for the creation of the InitialContext and for the object name when registering and unregistering an MBeans
 
-    bin/windup  --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --target eap --packages com.acme org.apache
+====
+*_{ProductShortName} Report: Source Report - Part 2_*
 
-===== {ProductShortName} Quickstart Examples
+image:report-javaee-ear-file-detail-part2.png[File Detail - Part 2, 500]
+==== 
 
-For more concrete examples, see the {ProductShortName} quickstarts located on GitHub here: https://github.com/windup/windup-quickstarts. If you prefer, you can download the https://github.com/windup/windup-quickstarts/releases/[latest release] ZIP or TAR  distribution of the quickstarts.
+==== Additional Reports
 
-The quickstarts provide examples of Java-based and XML-based rules you can run and test using {ProductShortName}. The README instructions provide a step-by-step guide to run the quickstart example. You can also look through the code examples and use them as a starting point for creating your own rules.
+Explore the {ProductShortName} `OUTPUT_REPORT_DIRECTORY/reports` folder to find additional reporting information.
 
+===== Rule Provider Execution Report
+
+The `OUTPUT_REPORT_DIRECTORY/reports/windup_ruleproviders.html` page provides the list of rule providers that executed when running the {ProductShortName} migration command against the application.
+
+====
+*_{ProductShortName} Report: Rule Provider Report_*
+
+image:report-javaee-ear-ruleprovider.png[RuleProvider Report, 500]
+====
+
+===== Rule Provider Execution Report
+
+The `OUTPUT_REPORT_DIRECTORY/reports/windup_ruleproviders.html` page provides the list of rule providers that executed when running the {ProductShortName} migration command against the application.
+
+===== Individual File Analysis Reports
+
+You can directly access the the file analysis report pages described above by browsing for them by name in the `OUTPUT_REPORT_DIRECTORY/reports/` directory. Because the same common file names can exist in multiple archives, for example "manifest.mf" or "web.xml", {ProductShortName} adds a unique numeric suffix to each report file name.
+
+====
+*_{ProductShortName} Report: Report Directory List_*
+
+image:report-directory-file-list.png[Report Directory File List, 500]
+====
