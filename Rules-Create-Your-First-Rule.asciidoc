@@ -71,7 +71,7 @@ $ mkdir -p migration-rules/data
         <description>
             <!-- Ruleset Description -->
         </description>
-        <sourceTechnology id="SOURCE_ID" versionRange="VERSIO_RANGE"/>
+        <sourceTechnology id="SOURCE_ID" versionRange="VERSION_RANGE"/>
         <targetTechnology id="TARGET_ID" versionRange="VERSION_RANGE"/>
         <tag>Reviewed-2015-05-01</tag>
     </metadata>
