@@ -12,20 +12,16 @@
 
 When you execute {ProductName}, the report is generated in the `OUTPUT_REPORT_DIRECTORY` you specify for the `--output` argument in the command line. This output directory contains the following files and subdirectories:
 
-* `archives/`: Contains the archives extracted from the application
-* `graph/`: Contains binary graph database files
-* `reports/`: This directory contains the generated HTML report files
-* `stats/`: Contains {ProductShortName} performance statistics
-* `index.html`: This is the landing page for the report
-* `OPTIONAL_EXPORTED_CSV_FILE.csv`: This is the optional exported CVS file
-
-        OUTPUT_REPORT_DIRECTORY/
-        ├── index.html          (landing page for the report)
-        ├── EXPORT_FILE.csv     (optional export of data in CSV format)
-        ├── archives/           (archives extracted from the application)
-        ├── graph/              (binary graph database files generated during the run) 
-        ├── reports/            (generated HTML reports)
-        ├── stats/              (performance statistics)
+[options="nowrap"]
+----
+OUTPUT_REPORT_DIRECTORY/
+├── index.html          (landing page for the report)
+├── EXPORT_FILE.csv     (optional export of data in CSV format)
+├── archives/           (archives extracted from the application)
+├── graph/              (binary graph database files generated during the run) 
+├── reports/            (generated HTML reports)
+├── stats/              (performance statistics)
+----
 
 The report examples below are a result of analyzing the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[test-files/jee-example-app-1.0.0.ear] located in the {ProductShortName} core https://github.com/windup/windup/[GitHub source repository]. The example {ProductShortName} command  specifies the `com.acme` and `org.apache` package name prefixes to scan. For example:
 
