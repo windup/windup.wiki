@@ -23,7 +23,7 @@ OUTPUT_REPORT_DIRECTORY/
 ├── stats/              (performance statistics)
 ----
 
-The report examples below are a result of analyzing the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[test-files/jee-example-app-1.0.0.ear] located in the {ProductShortName} core https://github.com/windup/windup/[GitHub source repository]. The example {ProductShortName} command  specifies the `com.acme` and `org.apache` package name prefixes to scan. For example:
+The report examples shown are a result of analyzing `com.acme` and `org.apache` packages in the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[test-files/jee-example-app-1.0.0.ear] application, which is located in the {ProductShortName} core https://github.com/windup/windup/[GitHub source repository], using the  using the following command.
 
 [options="nowrap"]
 ----
@@ -70,7 +70,6 @@ The first section of the application report page summarizes the entire applicati
 
 In the following example, the "JEE Example App" is assigned 102 story points related to 10 different technologies. It also displays one application message.
 
-+
 NOTE: The estimated Story Points change as new rules are added to {ProductShortName}. The values here may not match what you see when you test this application.
 
 ====
