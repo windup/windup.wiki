@@ -37,7 +37,7 @@ Use your favorite browser to open the `index.html` file located in the output re
 ====
 *_{ProductShortName} Report: Index Page_*
 
-image:report-index-page.png[Report Index Page, 500]
+image:report-jee-example-index-page.png[Report Index Page, 500]
 ====
 
 This page lists the application that was processed along with the technologies that were encountered. It also provides links to the following additional reports.
@@ -75,7 +75,7 @@ NOTE: The estimated Story Points change as new rules are added to {ProductShortN
 ====
 .{ProductShortName} Report: Overview and Application Messages
 
-image:report-application-overview.png[Report Overview and Application Messages, 500]
+image:report-jee-example-application-overview.png[Report Overview and Application Messages, 500]
 ====
 
 ====== Archive Analysis Sections
@@ -122,7 +122,7 @@ In this example, warnings appear at various import statements, declarations, and
 ====
 *_{ProductShortName} Report: Source Report - Part 1_*
 
-image:report-source-file-detail-part1.png[File Detail - Part 1, 500]
+image:report-jee-example-source-1.png[File Detail - Part 1, 500]
 ====
 
 Later in the source code, warnings appear for the creation of the InitialContext and for JNDI lookup names.
@@ -130,7 +130,7 @@ Later in the source code, warnings appear for the creation of the InitialContext
 ====
 *_{ProductShortName} Report: Source Report - Part 2_*
 
-image:report-source-file-detail-part2.png[File Detail - Part 2, 500]
+image:report-jee-example-source-2.png[File Detail - Part 2, 500]
 ==== 
 
 
@@ -166,7 +166,7 @@ This report provides the list of rule providers that executed when running the {
 ====
 *_{ProductShortName} Report: Rule Provider Report_*
 
-image:report-javaee-ear-ruleprovider.png[RuleProvider Report, 500]
+image:report-jee-eaxmple-ruleprovider.png[RuleProvider Report, 500]
 ====
 
 [[review-the-report-freemarker-report]]
