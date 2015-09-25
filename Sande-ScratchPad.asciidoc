@@ -107,7 +107,7 @@ The following is an example of the archive analysis summary section of a {Produc
 image:report-jee-example-services-jar.png[Report Archive Detail, 500]
 ====
 
-===== File Analysis Pages
+====== File Analysis Pages
 
 The analysis of the `jee-example-services.jar` lists the files in the JAR and the warnings and story points assigned to each one. Notice the `com.acme.anvil.listener.AnvilWebLifecycleListener` file, at the time of this test, has 23 warnings and is assigned 21 story points. Click on the file to see the detail. 
 
@@ -127,7 +127,6 @@ Later in the source code, warnings appear for the creation of the InitialContext
 *{ProductShortName} Report: Source Report - Part 2*
 image:report-jee-example-source-2.png[File Detail - Part 2, 500]
 ==== 
-
 
 [[review-the-report-rule-provider-executions-report]]
 ===== Rule Provider Execution Report
