@@ -35,7 +35,7 @@ WINDUP_HOME/bin/windup --input /home/username/windup-source/test-files/jee-examp
 Use your favorite browser to open the `index.html` file located in the output report directory. You should see something like the following:
 
 ====
-*_{ProductShortName} Report: Index Page_*
+*{ProductShortName} Report: Index Page*
 
 image:report-jee-example-index-page.png[Report Index Page, 600]
 ====
@@ -73,7 +73,7 @@ In the following example, the "JEE Example App" is assigned 102 story points rel
 NOTE: The estimated Story Points change as new rules are added to {ProductShortName}. The values here may not match what you see when you test this application.
 
 ====
-.{ProductShortName} Report: Overview and Application Messages
+*{ProductShortName} Report: Overview and Application Messages*
 
 image:report-jee-example-application-overview.png[Report Overview and Application Messages, 500]
 ====
@@ -105,7 +105,7 @@ _Story Points_ are covered in more detail in the {ProductDocRulesGuideURL}[{Prod
 The following is an example of the archive analysis summary section of a {ProductShortName} Report. The following is an the analysis of the `WINDUP_SOURCE/test-files/jee-example-app-1.0.0.ear/jee-example-services.jar`.
 
 ====
-*_{ProductShortName} Report: Archive Detail_*
+*{ProductShortName} Report: Archive Detail*
 
 image:report-jee-example-services-jar.png[Report Archive Detail, 500]
 ====
@@ -120,7 +120,7 @@ The analysis of the `jee-example-services.jar` lists the files in the JAR and th
 In this example, warnings appear at various import statements, declarations, and method calls. Each warning describes the issue and the action that should be taken.
 
 ====
-*_{ProductShortName} Report: Source Report - Part 1_*
+*{ProductShortName} Report: Source Report - Part 1*
 
 image:report-jee-example-source-1.png[File Detail - Part 1, 500]
 ====
@@ -128,7 +128,7 @@ image:report-jee-example-source-1.png[File Detail - Part 1, 500]
 Later in the source code, warnings appear for the creation of the InitialContext and for JNDI lookup names.
 
 ====
-*_{ProductShortName} Report: Source Report - Part 2_*
+*{ProductShortName} Report: Source Report - Part 2*
 
 image:report-jee-example-source-2.png[File Detail - Part 2, 500]
 ==== 
@@ -164,7 +164,7 @@ This report provides the list of rule providers that executed when running the {
 |===
 
 ====
-*_{ProductShortName} Report: Rule Provider Report_*
+*{ProductShortName} Report: Rule Provider Report*
 
 image:report-jee-example-ruleprovider.png[RuleProvider Report, 500]
 ====
@@ -175,7 +175,7 @@ image:report-jee-example-ruleprovider.png[RuleProvider Report, 500]
 Access this report from the `Windup FreeMarker Methods` link on the initial index page. This report lists all the registered functions and directives that were used to build the report. It is useful if you plan to build your own custom report or for debugging purposes.
 
 ====
-*_{ProductShortName} Report: FreeMarker Functions and Directives_*
+*{ProductShortName} Report: FreeMarker Functions and Directives*
 
 image:report-jee-example-freemarker.png[FreeMarker Functions and Directives, 500]
 ====
@@ -186,7 +186,7 @@ image:report-jee-example-freemarker.png[FreeMarker Functions and Directives, 500
 Access the feedback form by clicking on the `Send Feedback` link on the initial index page. The form allows you to rate the product, talk about what you like and what needs to be improved. You can also attach a file.
 
 ====
-*_Send Feedback Form_*
+*Send Feedback Form*
 
 image:report-jee-example-send-feedback.png[Form to send feedback, 500]
 ====
