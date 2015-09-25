@@ -197,7 +197,7 @@ For Windows:  WINDUP_HOME\bin\windup.bat --sourceMode --input migration-rules\da
 +
 image:CreateYourFirstRule-ReportOverview.png[Overview, 500]
 
-* Drill down into the _Application Report_ detail by clicking on the "data" link. This report displays the *Name* of the file, "jboss-web.xml", the warning "seam.jboss.org:loader=@projectName@ java2ParentDelegation=false" in the *Issues* column, and displays "1" *Estimated Story Points", as expected.
+* Drill down into the _Application Report_ detail by clicking on the "data" link under the `Name` column. This report displays the *Name* of the file, "jboss-web.xml", the warning "seam.jboss.org:loader=@projectName@ java2ParentDelegation=false" in the *Issues* column, and displays "1" *Estimated Story Points", as expected.
 +
 image:CreateYourFirstRule-ReportApplication.png[Overview, 500]
 
