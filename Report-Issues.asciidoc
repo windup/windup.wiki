@@ -27,9 +27,9 @@ If you do not yet have a JIRA account, create one using the following procedure.
 
 * *Project*:  
 +
-For core Windup issues, choose _Windup (WINDUP)_.
+For core Windup issues, choose _Windup: (WINDUP)_.
 + 
-For problems with Windup rules, choose _Windup rules (WINDUPRULES)_.
+For issues with Windup rules, choose: _Windup rules (WINDUPRULES)_.
 
 * *Issue Type*:  _Bug_
 
