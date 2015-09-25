@@ -17,8 +17,8 @@ When you execute {ProductName}, the report is generated in the `OUTPUT_REPORT_DI
 OUTPUT_REPORT_DIRECTORY/
 ├── index.html          (landing page for the report)
 ├── EXPORT_FILE.csv     (optional export of data in CSV format)
-├── archives/           (archives extracted from the application)
-├── graph/              (binary graph database files generated during the run) 
+├── archives/           (archives extracted from the application, for information only)
+├── graph/              (binary graph database files generated during the run, for information only) 
 ├── reports/            (generated HTML reports)
 ├── stats/              (performance statistics)
 ----
