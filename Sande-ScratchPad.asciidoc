@@ -27,84 +27,58 @@ The report examples below use the https://github.com/windup/windup/blob/master/t
 
 Use your favorite browser to open the `index.html` file located in the output report directory. You should see something like the following:
 
-*_{ProductShortName} Report: Overview_*
-image::report-index-page.png[Report Index Page, 500]
+====
+*_{ProductShortName} Report: Index Page_*
+
+image:report-index-page.png[Report Index Page, 500]
+====
 
 This page lists the application that was processed along with the technologies that were encountered.
 
 Click on the link under the *Name* column to view the {ProductShortName} application report page.
 
-==== Report Sections
+==== Application Report Page
 
-===== Application Report Page
+===== Overview and Application Messages
 
-====== Overview
+The first section of the application report page summarizes the entire application migration effort by technology type both graphically and in list format. This is followed by `Application Messages`, which contains useful information about migration requirements for the application, such as the need to replace deprecated libraries or the need to resolve potential class loading issues.
 
-The first section of the application report page summarizes the entire application migration effort by technology type both graphically and in list format. 
-
-====== Application Messages
-
-This is followed by the `Application Messages` section, which contains useful information about migration requirements for the application, such as the need to replace deprecated libraries or the need to resolve potential class loading issues.
-
-====
-.{ProductShortName} Report: Overview and Application Messages
-
-image:report-application-overview.png[Report Summary Page, 500]
-====
-
-
-The report continues to  grap. It displays a summary by t graphically and in list form by application artifact for each file that is analyzed.
-
-* The file name
-* The file type
-* A list of issues, if any, that were found in the file
-* The estimated total _Story Points_ to migrate the file. _Story Points_ are covered in more detail in the {ProductDocRulesGuideURL}[{ProductName} Rules Development Guide].
+In the following example, the "JEE Example App" is assigned 102 story points related to 10 different technologies. It also displays one application message.
 
 +
 NOTE: The estimated Story Points change as new rules are added to {ProductShortName}. The values here may not match what you see when you test this application.
 
-In the following  {ProductShortName} Application Report example, the migration of the *JEE Example App* EAR is assigned a total of 34 story points. A pie chart shows the breakdown of story points by package. This is followed by a section for each of the archives contained in the EAR. It provides the total of the story points assigned to the archive and lists the files contained in archive along with the warnings and story point assigned to each file.
-
 ====
-*_{ProductShortName} Report: Application Report_*
+.{ProductShortName} Report: Overview and Application Messages
 
-image:report-javaee-ear-summary.png[Report Summary Page, 500]
+image:report-application-overview.png[Report Overview and Application Messages, 500]
 ====
 
 ===== Archive Analysis Sections
 
-Each archive summary begins with a total of the story points assigned to its migration, followed by a table detailing the changes required for each file in the archive. The report contains the following columns.
+Depending on whether you run {ProductShortName} against source or compiled code, the report next provides details by file, or by file within each archive. Each archive summary begins with a total of the story points assigned to its migration, followed by a table detailing the changes required for each file in the archive. The report contains the following columns.
 
 Name:: 
 The name of the file being analyzed
 
 Technology::
-The type of file being analyzed. For example:
-* Java Source
-* Decompiled Java File
-* Manifest
-* Properties
-* EJB XML
-* Spring XML
-* Web XML
-* Hibernate Cfg
-* Hibernate Mapping
+The type of file being analyzed, for example: Java Source, Decompiled Java File, Manifest, Properties, EJB XML, Spring XML, Web XML, Hibernate Cfg, Hibernate Mapping
 
 Issues:: Warnings about areas of code that need review or changes.
 
-Estimated Story Points:: Level of effort required for migrating the file.
+Estimated Story Points:: Level of effort required to migrate the file. _Story Points_ are covered in more detail in the {ProductDocRulesGuideURL}[{ProductName} Rules Development Guide].
 
 The following is an example of the archive analysis summary section of a {ProductShortName} Report. The following is an the analysis of the `WINDUP_SOURCE/test-files/jee-example-app-1.0.0.ear/jee-example-services.jar`.
 
 ====
-*_{ProductShortName} Report: Application Report (jee-example-app-1.0.0.ear/jee-example-services.jar)_*
+*_{ProductShortName} Report: Archive Detail_*
 
-image:report-javaee-ear-03-services-jar.png[Report Archive Page, 500]
+image:report-jee-example-services-jar.png[Report Archive Detail, 500]
 ====
 
 ===== File Analysis Pages
 
-The analysis of the `jee-example-services.jar` lists the files in the JAR and the warnings and story points assigned to each one. Notice the `com.acme.anvil.listener.AnvilWebLifecycleListener` file, at the time of this test, has 6 warnings and is assigned 16 story points. Click on the file to see the detail. 
+The analysis of the `jee-example-services.jar` lists the files in the JAR and the warnings and story points assigned to each one. Notice the `com.acme.anvil.listener.AnvilWebLifecycleListener` file, at the time of this test, has 23 warnings and is assigned 21 story points. Click on the file to see the detail. 
 
 * The *Information* section provides a summary of the story points and notes that the file was decompiled by {ProductShortName}. 
 * This is followed by the file source code listing. Warnings appear in the file at the point where  migration is required. 
