@@ -27,7 +27,6 @@ The report examples below use the https://github.com/windup/windup/blob/master/t
 
 Use your favorite browser to open the `index.html` file located in the output report directory. You should see something like the following:
 
-+
 . {ProductShortName} Report: Overview
 image:report-index-page.png[Report Index Page, 500]
 
