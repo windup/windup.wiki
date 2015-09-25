@@ -67,7 +67,7 @@ The following is an example of a rule written in XML that classifies Java code:
             </when>
             <perform>
                 <iteration>
-                    <classification classification="JPA Entity" effort="0"/>
+                    <classification title="JPA Entity" effort="0"/>
                 </iteration>
             </perform>
         </rule>
