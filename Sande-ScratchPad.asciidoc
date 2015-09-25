@@ -70,15 +70,24 @@ image:report-application-overview.png[Report Overview and Application Messages, 
 
 Depending on whether you run {ProductShortName} against source or compiled code, the report next provides details by file, or by file within each archive. Each archive summary begins with a total of the story points assigned to its migration, followed by a table detailing the changes required for each file in the archive. The report contains the following columns.
 
-Name:: 
-The name of the file being analyzed
+[cols="1,3", options="header"] 
+|===
+| Column Name
+| Description
 
-Technology::
-The type of file being analyzed, for example: Java Source, Decompiled Java File, Manifest, Properties, EJB XML, Spring XML, Web XML, Hibernate Cfg, Hibernate Mapping
+| Name 
+| The name of the file being analyzed.
 
-Issues:: Warnings about areas of code that need review or changes.
+| Technology
+| The type of file being analyzed, for example: Java Source, Decompiled Java File, Manifest, Properties, EJB XML, Spring XML, Web XML, Hibernate Cfg, Hibernate Mapping
 
-Estimated Story Points:: Level of effort required to migrate the file. _Story Points_ are covered in more detail in the {ProductDocRulesGuideURL}[{ProductName} Rules Development Guide].
+| Issues
+| Warnings about areas of code that need review or changes.
+
+| Estimated Story Points
+a| Level of effort required to migrate the file.
+_Story Points_ are covered in more detail in the {ProductDocRulesGuideURL}[{ProductName} Rules Development Guide].
+|====
 
 The following is an example of the archive analysis summary section of a {ProductShortName} Report. The following is an the analysis of the `WINDUP_SOURCE/test-files/jee-example-app-1.0.0.ear/jee-example-services.jar`.
 
