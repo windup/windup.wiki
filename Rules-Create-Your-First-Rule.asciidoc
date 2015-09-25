@@ -94,6 +94,7 @@ NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XM
 * Replace the `UNIQUE_RULE_ID` with the ruleset ID appended with '_001': "JBoss5-web-class-loading_001"
 . Add the source and target technologies.
 * Replace the sourceTechnology `SOURCE_ID` with: "eap"
+* Replace the targetTechnology `TARGET_ID` with: "eap"
 * Replace the sourceTechnology `VERSION_RANGE` with: "(4,5)"
 * Replace the targetTechnology `VERSION_RANGE` with: "[6,)"
 . Complete the `when` condition. 
@@ -115,9 +116,9 @@ NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XM
 ----
 <perform>
     <iteration>
-        <classification classification="JBoss Web Application Descriptor" effort="0"/>
+        <classification title="JBoss Web Application Descriptor" effort="0"/>
         <hint message="The class-loading element is no longer valid in the jboss-web.xml file." effort="1">
-            <link href="https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6" description="Create or Modify Files That Control Class Loading in JBoss EAP 6"/>
+            <link href="https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6" title="Create or Modify Files That Control Class Loading in JBoss EAP 6"/>
         </hint>
     </iteration>
 </perform>
@@ -145,9 +146,9 @@ NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XM
             </when>
             <perform>
                 <iteration>
-                    <classification classification="JBoss Web Application Descriptor" effort="0"/>
+                    <classification title="JBoss Web Application Descriptor" effort="0"/>
                     <hint message="The class-loading element is no longer valid in the jboss-web.xml file." effort="1">
-                        <link href="https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6" description="Create or Modify Files That Control Class Loading in JBoss EAP 6"/>
+                        <link href="https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6" title="Create or Modify Files That Control Class Loading in JBoss EAP 6"/>
                     </hint>
                 </iteration>
             </perform>
