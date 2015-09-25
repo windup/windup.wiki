@@ -23,7 +23,7 @@ OUTPUT_REPORT_DIRECTORY/
 ├── stats/              (performance statistics)
 ----
 
-The report examples shown are a result of analyzing `com.acme` and `org.apache` packages in the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[test-files/jee-example-app-1.0.0.ear] application, which is located in the {ProductShortName} core https://github.com/windup/windup/[GitHub source repository], using the  using the following command.
+The report examples shown are a result of analyzing `com.acme` and `org.apache` packages in the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[test-files/jee-example-app-1.0.0.ear] application, which is located in the {ProductShortName} core source repository. The report was generated using the  using the following command.
 
 [options="nowrap"]
 ----
