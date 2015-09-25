@@ -71,8 +71,8 @@ $ mkdir -p migration-rules/data
         <description>
             <!-- Ruleset Description -->
         </description>
-        <sourceTechnology id="SOURCE_ID" versionRange="VERSION-RANGE"/>
-        <targetTechnology id="TARGET_ID" versionRange="VERSION-RANGE"/>
+        <sourceTechnology id="SOURCE_ID" versionRange="VERSIO_RANGE"/>
+        <targetTechnology id="TARGET_ID" versionRange="VERSION_RANGE"/>
         <tag>Reviewed-2015-05-01</tag>
     </metadata>
     <rules>
@@ -90,8 +90,12 @@ $ mkdir -p migration-rules/data
 NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XML-based rules, so be sure to use this naming convention, otherwise the rule will not be evaluated!
 
 . Add the unique identifier for the ruleset and rule.
-* Replace the UNIQUE_RULESET_ID with the file name: "JBoss5-web-class-loading"
-* Replace the UNIQUE_RULE_ID with the ruleset ID appended with '_001': "JBoss5-web-class-loading_001"
+* Replace the `UNIQUE_RULESET_ID` with the file name: "JBoss5-web-class-loading"
+* Replace the `UNIQUE_RULE_ID` with the ruleset ID appended with '_001': "JBoss5-web-class-loading_001"
+. Add the source and target technologies.
+* Replace the sourceTechnology `SOURCE_ID` with: "eap"
+* Replace the sourceTechnology `VERSION_RANGE` with: "(4,5)"
+* Replace the targetTechnology `VERSION_RANGE` with: "[6,)"
 . Complete the `when` condition. 
 * Because this rule finds `jboss-web.xml` files containing the `class-loading` element, we use `xmlfile` to evaluate the files. 
 * To match on the `class-loading` element that is a child of `jboss-web`, use the xpath expression "jboss-web/class-loading".
@@ -176,8 +180,8 @@ To validate your XML rule using the {ProductShortName} rule schema, see link:Rul
 +
 [options="nowrap"]
 ----
-For Linux:    WINDUP_HOME/bin/windup --sourceMode --input ~/migration-rules/data --output ~/migration-rules/reports
-For Windows:  WINDUP_HOME\bin\windup.bat --sourceMode --input migration-rules\data --output migration-rules\reports
+For Linux:    WINDUP_HOME/bin/windup --sourceMode --input ~/migration-rules/data --output ~/migration-rules/reports --source eap --target eap
+For Windows:  WINDUP_HOME\bin\windup.bat --sourceMode --input migration-rules\data --output migration-rules\reports --source eap --target eap
 ----
 . You should see this result.
 +
