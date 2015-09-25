@@ -36,7 +36,6 @@ Use your favorite browser to open the `index.html` file located in the output re
 
 ====
 *{ProductShortName} Report: Index Page*
-
 image:report-jee-example-index-page.png[Report Index Page, 600]
 ====
 
