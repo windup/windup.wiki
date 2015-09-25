@@ -73,7 +73,7 @@ NOTE: The estimated Story Points change as new rules are added to {ProductShortN
 
 ====
 *{ProductShortName} Report: Overview and Application Messages*
-image:report-jee-example-application-overview.png[Report Overview and Application Messages, 500]
+image:report-jee-example-application-overview.png[Report Overview and Application Messages, 600]
 ====
 
 ====== Archive Analysis Sections
@@ -104,7 +104,7 @@ The following is an example of the archive analysis summary section of a {Produc
 
 ====
 *{ProductShortName} Report: Archive Detail*
-image:report-jee-example-services-jar.png[Report Archive Detail, 500]
+image:report-jee-example-services-jar.png[Report Archive Detail, 600]
 ====
 
 ====== File Analysis Pages
@@ -118,14 +118,14 @@ In this example, warnings appear at various import statements, declarations, and
 
 ====
 *{ProductShortName} Report: Source Report - Part 1*
-image:report-jee-example-source-1.png[File Detail - Part 1, 500]
+image:report-jee-example-source-1.png[File Detail - Part 1, 600]
 ====
 
 Later in the source code, warnings appear for the creation of the InitialContext and for JNDI lookup names.
 
 ====
 *{ProductShortName} Report: Source Report - Part 2*
-image:report-jee-example-source-2.png[File Detail - Part 2, 500]
+image:report-jee-example-source-2.png[File Detail - Part 2, 600]
 ==== 
 
 [[review-the-report-rule-provider-executions-report]]
@@ -159,7 +159,7 @@ This report provides the list of rule providers that executed when running the {
 
 ====
 *{ProductShortName} Report: Rule Provider Report*
-image:report-jee-example-ruleprovider.png[RuleProvider Report, 500]
+image:report-jee-example-ruleprovider.png[RuleProvider Report, 600]
 ====
 
 [[review-the-report-freemarker-report]]
@@ -169,7 +169,7 @@ Access this report from the `Windup FreeMarker Methods` link on the initial inde
 
 ====
 *{ProductShortName} Report: FreeMarker Functions and Directives*
-image:report-jee-example-freemarker.png[FreeMarker Functions and Directives, 500]
+image:report-jee-example-freemarker.png[FreeMarker Functions and Directives, 600]
 ====
 
 [[review-the-report-send-feedback]]
@@ -179,6 +179,6 @@ Access the feedback form by clicking on the `Send Feedback` link on the initial 
 
 ====
 *Send Feedback Form*
-image:report-jee-example-send-feedback.png[Form to send feedback, 500]
+image:report-jee-example-send-feedback.png[Form to send feedback, 600]
 ====
 
