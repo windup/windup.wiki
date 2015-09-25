@@ -140,19 +140,29 @@ image:report-source-file-detail-part2.png[File Detail - Part 2, 500]
 
 This report provides the list of rule providers that executed when running the {ProductShortName} migration command against the application. The report contains the following columns.
 
-Rule-ID:: 
-The ID of the Rule
+[cols="1,3", options="header"] 
+|===
+| Column Name
+| Description
 
-Rule::
-The Java code for the rule
+| Rule-ID
+| The Rule ID
 
-Statistics:: Statistics behind the graph
+| Rule
+| The Java code for the rule
 
-Status?:: Whether the rule execute or not
+| Statistics
+| Statistics behind the graph
 
-Result?:: Whether the execution was successful or not
+| Status?
+| Whether the rule execute or not
 
-Failure Cause:: The reason for an execution failure 
+| Result?
+| Whether the execution was successful or not
+
+| Failure Cause
+| The reason for an execution failure 
+|===
 
 ====
 *_{ProductShortName} Report: Rule Provider Report_*
