@@ -42,11 +42,28 @@ image:report-index-page.png[Report Index Page, 500]
 
 This page lists the application that was processed along with the technologies that were encountered. It also provides links to additional reports.
 
+[cols="1,3", options="header"] 
+|===
+| Report
+| How to Access the Report
+
+| xref:review-the-report-application-report[Application Report]
+| Click on the link under the `Name` column to view this report.
+
+| xref:review-the-report-rule-provider-executions-report[Rule Provider Executions Report]
+| Click on the `All Rules` link at the bottom of the index page. 
+
+| xref:review-the-report-freemarker-report[Windup Freemarker Functions and Directives Report]
+| Click on the `Windup FreeMarker Methods` link at the bottom of the index page. 
+
+| xref:review-the-report-send-feedback[Send Feedback Form]
+| Click on the `Send Feedback` link at the bottom of the index page.
+|===
+
 * Click on the link under the `Name` column to view the xref:review-the-report-application-report[Application Report].
 * Click on the `All Rules` link to view the xref:review-the-report-rule-provider-executions-report[Rule Provider Executions] report.
 * Click on the `Windup FreeMarker Methods` link to view the xref:review-the-report-freemarker-report[Windup Freemarker Functions and Directives Report]
 * Click on the `Send Feedback` link to xref:review-the-report-send-feedback[open a form] that allows you to provide feedback to the {ProductShortName} team. 
-==== Send Feedback
 
 [[review-the-report-application-report]]
 ===== Application Report
