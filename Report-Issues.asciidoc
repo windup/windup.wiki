@@ -25,7 +25,7 @@ If you do not yet have a JIRA account, create one using the following procedure.
 
 2. Choose the following options and click the `Next` button.
 
-* *Project*:  
+* *Project* 
 +
 For core Windup issues, choose _Windup: (WINDUP)_.
 + 
