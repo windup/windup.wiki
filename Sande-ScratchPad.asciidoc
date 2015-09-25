@@ -33,7 +33,7 @@ WINDUP_HOME/bin/windup --input /home/username/windup-source/test-files/jee-examp
 ==== Access the Reports
 
 Use your favorite browser to open the `index.html` file located in the output report directory. You should see something like the following:
-
++
 ====
 *{ProductShortName} Report: Index Page*
 image:report-jee-example-index-page.png[Report Index Page, 600]
