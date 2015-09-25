@@ -49,9 +49,9 @@ This page lists the application that was processed along with the technologies t
 ==== Send Feedback
 
 [[review-the-report-application-report]]
-==== Application Report
+===== Application Report
 
-===== Overview and Application Messages
+====== Overview and Application Messages
 
 The first section of the application report page summarizes the entire application migration effort by technology type both graphically and in list format. This is followed by `Application Messages`, which contains useful information about migration requirements for the application, such as the need to replace deprecated libraries or the need to resolve potential class loading issues.
 
@@ -66,7 +66,7 @@ NOTE: The estimated Story Points change as new rules are added to {ProductShortN
 image:report-application-overview.png[Report Overview and Application Messages, 500]
 ====
 
-===== Archive Analysis Sections
+====== Archive Analysis Sections
 
 Depending on whether you run {ProductShortName} against source or compiled code, the report next provides details by file, or by file within each archive. Each archive summary begins with a total of the story points assigned to its migration, followed by a table detailing the changes required for each file in the archive. The report contains the following columns.
 
@@ -88,7 +88,7 @@ The following is an example of the archive analysis summary section of a {Produc
 image:report-jee-example-services-jar.png[Report Archive Detail, 500]
 ====
 
-==== File Analysis Pages
+===== File Analysis Pages
 
 The analysis of the `jee-example-services.jar` lists the files in the JAR and the warnings and story points assigned to each one. Notice the `com.acme.anvil.listener.AnvilWebLifecycleListener` file, at the time of this test, has 23 warnings and is assigned 21 story points. Click on the file to see the detail. 
 
@@ -113,7 +113,7 @@ image:report-source-file-detail-part2.png[File Detail - Part 2, 500]
 
 
 [[review-the-report-rule-provider-executions-report]]
-==== Rule Provider Execution Report
+===== Rule Provider Execution Report
 
 This report provides the list of rule providers that executed when running the {ProductShortName} migration command against the application. The report contains the following columns.
 
@@ -138,7 +138,7 @@ image:report-javaee-ear-ruleprovider.png[RuleProvider Report, 500]
 ====
 
 [[review-the-report-freemarker-report]]
-==== Windup FreeMarker Functions and Directives
+===== Windup FreeMarker Functions and Directives Report
 
 Access this report from the `Windup FreeMarker Methods` link on the initial index page. This report lists all the registered functions and directives that were used to build the report. It is useful if you plan to build your own custom report or for debugging purposes.
 
@@ -149,7 +149,7 @@ image:report-jee-example-freemarker.png[FreeMarker Functions and Directives, 500
 ====
 
 [[review-the-report-send-feedback]]
-==== Send Feedback
+===== Send Feedback Form
 
 Access the feedback form by clicking on the `Send Feedback` link on the initial index page. The form allows you to rate the product, talk about what you like and what needs to be improved. You can also attach a file.
 
