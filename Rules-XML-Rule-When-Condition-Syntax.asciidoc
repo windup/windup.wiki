@@ -232,9 +232,6 @@ public-id="public"
 The `matches` attribute may use several built-in custom XPath functions,
 which may have useful side effects, like setting the matched value on the rule variables stack.
 
-This is a brief list of these functions:
-
-
 [cols="1,1", options="header"] 
 |===
 |Function
