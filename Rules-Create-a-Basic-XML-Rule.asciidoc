@@ -133,7 +133,7 @@ The specific syntax is dependent on whether you are creating a rule to evaluate 
 
 ===== Create the Rule Perform Action
 
-The XML rule `<perform>` element performs the action when the condition is met. Operations allowed in this ection of the rule include the classification of application resources, in-line hints for migration steps, links to migration information, and project lineitem reporting. The following is a list of valid `<peform>` actions.
+The XML rule `<perform>` element performs the action when the condition is met. Operations allowed in this section of the rule include the classification of application resources, in-line hints for migration steps, links to migration information, and project lineitem reporting. The following is a list of valid `<peform>` actions.
 
 [cols="1,4", options="header"] 
 |===
