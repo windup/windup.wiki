@@ -55,7 +55,7 @@ _Example:_
 ----
 references="org.apache.commons.{*}"
 ----
-|sourceMatch
+|matchesSource
 |STRING
 a|An exact regex to match. This is useful to distinguish hard-coded strings.
 
