@@ -29,7 +29,7 @@ Pros:
 Cons:
 
 * XML rules only support a simple subset of conditions and operations.
-* XML rules do not provide for direct custom graph data manipulation.
+* XML rules do not provide for direct custom graph data manipulation. This is only important if you need to modify graph data for generation of custom reports.
 * XML rules do not support the ability to create custom reports.
 
 ==== Pros and Cons of Java-based Rules
