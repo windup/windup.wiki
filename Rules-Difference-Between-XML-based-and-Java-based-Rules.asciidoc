@@ -143,8 +143,8 @@ public class DiscoverEjbAnnotationsRuleProvider extends AbstractRuleProvider
 |Yes
 
 |Simple deployment?
-|No
 |Yes
+|No
 
 |Supports custom reports?
 |No
