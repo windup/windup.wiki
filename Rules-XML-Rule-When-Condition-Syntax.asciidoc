@@ -208,7 +208,7 @@ in="{*}File1"
 
 |from
 |VARIABLE_NAME
-a|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME.  (Optional)
+a|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. (Optional)
 
 _Example:_
 
@@ -385,7 +385,7 @@ as="MyEjbRule"
 
 |from
 |VARIABLE_NAME
-a|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
+a|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. (Optional)
 
 _Example:_
 
@@ -431,7 +431,7 @@ as="MyEjbRule"
 
 |from
 |VARIABLE_NAME
-a|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME.
+a|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. (Optional)
  
 _Example:_
 
