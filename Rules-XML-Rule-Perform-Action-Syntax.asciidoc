@@ -19,7 +19,7 @@ The following sections describe the more common XML rule perform actions.
 
 ===== Summary 
 
-The `classification` element is used to identify or classify application resources. It provides a level of effort and can also provide links to additional information about how to migrate this resource classification. For a better understanding of the `classification` action, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/config/classification/Classification.html[Classification] class.
+The `classification` element is used to identify or classify application resources that match the rule. It provides title that is displayed in the report, a level of effort, and it can also provide links to additional information about how to migrate this resource classification. For a better understanding of the `classification` action, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/reporting/config/classification/Classification.html[Classification] class.
 
 The following is an example of a rule that classifies a resource as a WebLogic EAR application deployment descriptor file.
 
