@@ -52,7 +52,7 @@ The following is an example of a rule that tests for WebLogic-specific Apache XM
 |CLASS_NAME
 a|The package or class name to match on. Wildcard characters can be used.
 
-TIP: For performance reasons, you should not start the reference with wildcard characters. For example, use "weblogic.apache.xml.{*}" instead of "{web*}.apache.xml.{*}".  
+IMPORTANT: For performance reasons, you should not start the reference with wildcard characters. For example, use [x-]"weblogic.apache.xml.{*}" instead of [x-]"{web*}.apache.xml.{*}".  
 
 _Example:_
 [options="nowrap"]
