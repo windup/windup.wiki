@@ -59,7 +59,7 @@ The following is the basic syntax for XML rules.
 
 ==== Create the Ruleset Metadata
 
-The XML ruleset `metadata` element provides additional information about the ruleset such as a description, the source and target technologies, and add-on dependencies. The metadata also allows for specification of tags, which allow you to provide additional information about a ruleset.
+The XML ruleset `metadata` element provides additional information about the ruleset such as a description, the source and target technologies, and add-on dependencies. The metadata also allows for specification of tags, which allow you to provide additional information about a ruleset. For more information about ruleset metadata, see link:Rules-XML-Rule-Construction[XML Rule Construction].
 
 _Example:_
 [source,xml,options="nowrap"]
