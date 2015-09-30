@@ -1,185 +1,406 @@
-:ProductName: Windup
-:ProductShortName: Windup
-:ProductDocRulesGuideURL: http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
+[[Rules-XML-Rule-When-Condition-Syntax]]
+=== XML Rule - When Condition Syntax
 
+Conditions allowed in the `when` portion of a rule must extend http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/config/operation/GraphOperation.html[GraphOperation] and currently include evaluation of Java classes, XML files, projects, and file content. Because XML rules are modeled after the Java-based rule add-ons, links to JavaDocs for the related Java classes are provided for a better understanding of how they behave. 
 
-[[Review-the-Report]]
-=== Review the Report
+The complete XML rule schema is located here: http://windup.jboss.org/schema/windup-jboss-ruleset.xsd
 
-:imagesdir: images
+The following sections describe the more common XML `when` rule conditions. 
 
-==== About the Report
+* xref:javaclass-syntax[javaclass Syntax]
+* xref:xmlfile-syntax[xmlfile Syntax]
+* xref:project-syntax[project Syntax]
+* xref:filecontent-syntax[filecontent Syntax]
+* xref:file-syntax[file Syntax]
 
-When you execute {ProductName}, the report is generated in the `OUTPUT_REPORT_DIRECTORY` you specify for the `--output` argument in the command line. This output directory contains the following files and subdirectories:
+[[javaclass-syntax]]
+==== javaclass Syntax
+
+===== Summary 
+
+Use the `javaclass` element to find imports, methods, variable declarations, annotations, class implementations, and other items related to Java classes. For a better understanding of the `javaclass` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] class.
+
+The following is an example of a rule that tests for WebLogic-specific Apache XML `javaclass` packages.
+[source,xml,options="nowrap"]
+----
+<rule id="weblogic-03000">
+    <when>
+        <javaclass references="weblogic.apache.xml.{*}" />
+    </when>
+    <perform>
+        <hint title="WebLogic Specific Apache XML Package" effort="1" severity="mandatory">
+            <message>
+                Code using this package should be replaced with code using the org.apache.xml package from [Apache
+                Xerces](http://xerces.apache.org/).
+            </message>
+        </hint>
+    </perform>
+</rule>
+----
+
+===== Construct a javaclass Element
+
+====== javaclass Element Attributes
+
+[cols="1,1,3", options="header"] 
+|===
+|Attribute Name
+|Type
+|Description
+
+|references
+|CLASS_NAME
+a|The package or class name to match on. Wildcard characters can be used.
+
+NOTE: For performance reasons, you should not start the reference with wildcard characters. For example, use "weblogic.apache.xml.{*}" instead of "{web*}.apache.xml.{*}".  
+
+_Example:_
+[options="nowrap"]
+----
+references="weblogic.apache.xml.{*}"
+----
+|matchesSource
+|STRING
+a|An exact regex to match. This is useful to distinguish hard-coded strings.
+
+_Example:_
 
 [options="nowrap"]
 ----
-OUTPUT_REPORT_DIRECTORY/
-├── index.html          (landing page for the report)
-├── EXPORT_FILE.csv     (optional export of data in CSV format)
-├── archives/           (archives extracted from the application, for information only)
-├── graph/              (binary graph database files generated during the run, for information only) 
-├── reports/            (generated HTML reports)
-├── stats/              (performance statistics)
+sourceMatch="log4j.logger"
 ----
 
-The report examples shown are a result of analyzing `com.acme` and `org.apache` packages in the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[test-files/jee-example-app-1.0.0.ear] application, which is located in the {ProductShortName} core source repository. The report was generated using the  using the following command.
+|as
+|VARIABLE_NAME
+a|A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
+
+_Example:_
 
 [options="nowrap"]
 ----
-WINDUP_HOME/bin/windup --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --target eap --packages com.acme org.apache
+as="MyEjbRule"
 ----
 
-==== Access the Reports
+|in
+|PATH_FILTER
+a|Used to filter input files matching this regex (regular expression) naming pattern. Wildcard characters can be used.
 
-Use your favorite browser to open the `index.html` file located in the output report directory. You should see something like the following:
+_Example:_
+[options="nowrap"]
 
-====
-*{ProductShortName} Report: Index Page*
-image:report-jee-example-index-page.png[Report Index Page, 600]
-====
+----
+in="{*}File1"
+----
 
-This page lists the application that was processed along with the technologies that were encountered. It also provides links to the following additional reports.
+|from
+|VARIABLE_NAME
+a|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
 
-[cols="1,3", options="header"] 
-|===
-| Report
-| How to Access the Report
+_Example:_
 
-| xref:review-the-report-application-report[Application Report]
-| Click on the link under the `Name` column to view this report.
+[options="nowrap"]
+----
+from="MyEjbRule"
+----
 
-| xref:review-the-report-rule-provider-executions-report[Rule Provider Executions Report]
-| Click on the `All Rules` link at the bottom of the index page. 
-
-| xref:review-the-report-freemarker-report[Windup Freemarker Functions and Directives Report]
-| Click on the `Windup FreeMarker Methods` link at the bottom of the index page. 
-
-| xref:review-the-report-send-feedback[Send Feedback Form]
-| Click on the `Send Feedback` link at the bottom of the index page to open a form that allows you to provide feedback to the {ProductShortName} team. .
 |===
 
+====== JavaClass Element Child Elements
 
-[[review-the-report-application-report]]
-===== Application Report
-
-====== Overview and Application Messages
-
-The first section of the application report page summarizes the entire application migration effort by technology type both graphically and in list format. This is followed by the `Application Messages` section, which contains useful information about general migration requirements for the application, such as the need to replace deprecated libraries or the need to resolve potential class loading issues.
-
-In the following example, the "JEE Example App" is assigned 102 story points related to 10 different technologies. It also displays one application message.
-
-NOTE: The estimated Story Points change as new rules are added to {ProductShortName}. The values here may not match what you see when you test this application.
-
-====
-*{ProductShortName} Report: Overview and Application Messages*
-image:report-jee-example-application-overview.png[Report Overview and Application Messages, 500]
-====
-
-====== Archive Analysis Sections
-
-Depending on whether you run {ProductShortName} against source or compiled code, the report next provides details by file, or by file within each archive. Each archive summary begins with a total of the story points assigned to its migration, followed by a table detailing the changes required for each file in the archive. The report contains the following columns.
-
-[cols="1,3", options="header"] 
+[cols="1,4", options="header"] 
 |===
-| Column Name
-| Description
+|Child Element
+|Description
 
-| Name 
-| The name of the file being analyzed.
+|<location>
+a|The location where the reference was found in a Java class. Location can refer to annotations, field and variable declarations, imports, and methods. For the complete list of valid values, see the JavaDoc for http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/ast/java/data/TypeReferenceLocation.html[TypeReferenceLocation].
 
-| Technology
-| The type of file being analyzed, for example: Java Source, Decompiled Java File, Manifest, Properties, EJB XML, Spring XML, Web XML, Hibernate Cfg, Hibernate Mapping
+_Example:_
 
-| Issues
-| Warnings about areas of code that need review or changes.
+[source,xml,options="nowrap"]
+----
+<location>IMPORT</location>
+----
 
-| Estimated Story Points
-a| Level of effort required to migrate the file.
-
-_Story Points_ are covered in more detail in the {ProductDocRulesGuideURL}#Rules-Rule-Story-Points[{ProductName} Rules Development Guide].
 |===
 
-The following is an example of the archive analysis summary section of a {ProductShortName} Report. The following is an the analysis of the `WINDUP_SOURCE/test-files/jee-example-app-1.0.0.ear/jee-example-services.jar`.
+[[xmlfile-syntax]]
+==== xmlfile Syntax
 
-====
-*{ProductShortName} Report: Archive Detail*
-image:report-jee-example-services-jar.png[Report Archive Detail, 500]
-====
+===== Summary 
 
-====== File Analysis Pages
+Use the `xmlfile` element to find information in XML files. For a better understanding of the `xmlfile` condition, see the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/xml/condition/XmlFile.html[XmlFile] JavaDoc.
 
-The analysis of the `jee-example-services.jar` lists the files in the JAR and the warnings and story points assigned to each one. Notice the `com.acme.anvil.listener.AnvilWebLifecycleListener` file, at the time of this test, has 23 warnings and is assigned 21 story points. Click on the file to see the detail. 
+The following is an example of a rule that tests for an `xmlfile`.
+[source,xml,options="nowrap"]
+----
+<rule id="UNIQUE_RULE_ID">
+    <when>
+        <xmlfile matches="/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']">
+            <namespace prefix="w" uri="http://java.sun.com/xml/ns/javaee"/>
+        </xmlfile>
+    </when>
+    <perform>
+        <hint title="Title for Hint from XML">
+            <message>Container Auth</message>
+        </hint>
+        <xslt description="Example XSLT Conversion" extension="-converted-example.xml" 
+              template="/exampleconversion.xsl"/>
+    </perform>
+</rule>
+----
 
-* The *Information* section provides a summary of the story points and notes that the file was decompiled by {ProductShortName}. 
-* This is followed by the file source code listing. Warnings appear in the file at the point where  migration is required. 
+===== Construct an xmlfile Element
 
-In this example, warnings appear at various import statements, declarations, and method calls. Each warning describes the issue and the action that should be taken.
 
-====
-*{ProductShortName} Report: Source Report - Part 1*
-image:report-jee-example-source-1.png[File Detail - Part 1, 500]
-====
+====== xmlfile Element: Attributes
 
-Later in the source code, warnings appear for the creation of the InitialContext and for JNDI lookup names.
-
-====
-*{ProductShortName} Report: Source Report - Part 2*
-image:report-jee-example-source-2.png[File Detail - Part 2, 500]
-==== 
-
-[[review-the-report-rule-provider-executions-report]]
-===== Rule Provider Execution Report
-
-This report provides the list of rule providers that executed when running the {ProductShortName} migration command against the application. The report contains the following columns.
-
-[cols="1,3", options="header"] 
+[cols="1,1,3", options="header"] 
 |===
-| Column Name
-| Description
+|Attribute Name
+|Type
+|Description
 
-| Rule-ID
-| The Rule ID
+|matches
+|XPATH
+a|Match on an XML file condition.
 
-| Rule
-| The Java code for the rule
+_Example:_
 
-| Statistics
-| Statistics behind the graph
+[options="nowrap"]
+----
+matches="/w:web-app/w:resource-ref/w:res-auth[text() = 'Container']"
+----
+   
+|xpathResultMatch
+|XPATH_RESULT_STRING
+a|Return results that match the given regex. 
 
-| Status?
-| Whether the rule execute or not
+_Example:_
 
-| Result?
-| Whether the execution was successful or not
+[options="nowrap"]
+----
+<xmlfile matches="//foo/text()"
+  xpathResultMatch="Text from foo."/>
+----
 
-| Failure Cause
-| The reason for an execution failure 
+|as
+|VARIABLE_NAME
+a|A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
+
+_Example:_
+
+[options="nowrap"]
+----
+as="MyEjbRule"
+----
+
+|in
+|PATH_FILTER
+a|Used to filter input files matching this regex (regular expression) naming pattern. Wildcard characters can be used.
+
+_Example:_
+
+[options="nowrap"]
+----
+in="{*}File1"
+----
+
+|from
+|VARIABLE_NAME
+a|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
+
+_Example:_
+
+[options="nowrap"]
+----
+from="MyEjbRule"
+----
+
+|public-id
+|PUBLIC_ID
+a|The DTD public-id regex.
+
+_Example:_
+
+[options="nowrap"]
+----
+public-id="public"
+----
+
 |===
 
-====
-*{ProductShortName} Report: Rule Provider Report*
-image:report-jee-example-ruleprovider.png[RuleProvider Report, 500]
-====
 
-[[review-the-report-freemarker-report]]
-===== Windup FreeMarker Functions and Directives Report
+====== xmlfile Element: `matches` - Advanced usage: Custom Windup XPath functions
 
-Access this report from the `Windup FreeMarker Methods` link on the initial index page. This report lists all the registered functions and directives that were used to build the report. It is useful if you plan to build your own custom report or for debugging purposes.
+The `matches` attribute may use several built-in custom XPath functions,
+which may have useful side effects, like setting the matched value on the rule variables stack.
 
-====
-*{ProductShortName} Report: FreeMarker Functions and Directives*
-image:report-jee-example-freemarker.png[FreeMarker Functions and Directives, 500]
-====
+[cols="1,1", options="header"] 
+|===
+|Function
+|Description
 
-[[review-the-report-send-feedback]]
-===== Send Feedback Form
+|`windup:matches()`
+a|Match a XPath expression against a string, possibly containing Windup parametrization placeholders.
 
-Access the feedback form by clicking on the `Send Feedback` link on the initial index page. The form allows you to rate the product, talk about what you like and what needs to be improved. You can also attach a file.
+_Example:_
 
-====
-*Send Feedback Form*
-image:report-jee-example-send-feedback.png[Form to send feedback, 500]
-====
+[options="nowrap"]
+----
+matches="windup:matches(//foo/@class, '{javaclassname}'"
+----
+This will match all `<foo/>` elements with a `class` attribute and store their value into `javaclassname` parameter for each iteration.
 
 
+|===
+
+
+
+
+
+
+
+
+
+
+===== xmlfile Element: Child Elements
+
+[cols="1,4", options="header"] 
+|===
+|Child Element
+|Description
+
+|<namespace>
+a|The namespace referenced in XML files. This element contains 2 attributes: The `prefix` and the `uri`.
+
+_Example:_
+
+[source,xml,options="nowrap"]
+----
+<namespace prefix="abc" uri="http://maven.apache.org/POM/4.0.0"/>
+----
+
+|===
+
+[[project-syntax]]
+==== project Syntax
+
+===== Summary 
+
+Use the `project` element to query for the project charateristics. For a better understanding of the `project` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/condition/Project.html[Project] class.
+
+The following is an example of a rule that checks for a junit dependency version between 2.0.0.Final and 2.2.0.Final.
+[source,xml,options="nowrap"]
+----
+<rule id="UNIQUE_RULE_ID">
+    <when>
+        <project>
+            <artifact groupId="junit" artifactId="junit" from="2.0.0.Final" to="2.2.0.Final"/>
+        </project>
+    </when>
+    <perform>
+        <lineitem message="The project uses junit with the version between 2.0.0.Final and 2.2.0.Final"/>
+    </perform>
+</rule>
+----
+
+===== Construct a project Element
+
+====== project Element Attributes
+
+The `project` element is used to match against the project as a whole. You can use this condition to query for dependencies of the project. It does not have any attributes itself.
+
+====== project Element Child Elements
+
+[cols="1,4", options="header"] 
+|===
+|Child Element
+|Description
+
+|<artifact>
+a|Subcondition used within `project` to query against project dependencies. The `artifact` element attributes are described below.
+|===
+
+====== artifact Element Attributes
+
+[cols="1,1,3", options="header"] 
+|===
+|Attribute Name
+|Type
+|Description
+
+|groupId
+|PROJECT_GROUP_ID
+|Match on the project `<groupId>` of the dependency
+
+|artifactId
+|PROJECT_ARTIFACT_ID
+|Match on the project `<artifactId>` of the dependency
+
+|fromVersion
+|FROM_VERSION
+|Specify the lower version bound of the artifact. For example `2.0.0.Final`
+
+|toVersion
+|TO_VERSION
+|Specify the upper version bound of the artifact. For example `2.2.0.Final`
+|===
+
+[[filecontent-syntax]]
+==== filecontent Syntax
+
+===== Summary
+
+Use the `filecontent` element to find strings or text within files, for example, a line in a Properties file. For a better understanding of the `filecontent` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/FileContent.html[FileContent] class.
+
+===== Construct a filecontent Element
+
+====== filecontent Element Attributes
+
+[cols="1,1,3", options="header"] 
+|===
+|Attribute Name
+|Type
+|Description
+
+|pattern
+|String
+|Match the file contents against the provided parameterized string
+
+|filename
+|String
+|Match the file names against the provided parameterized string.
+
+|===
+
+
+[[file-syntax]]
+==== file Syntax
+
+===== Summary
+
+Use the `file` element to find the existence of files with a specific name, for example, a ' ibm-webservices-ext.xmi' file. For a better understanding of the `file` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/files/condition/File.html[File] class.
+
+===== Construct a file Element
+
+====== file Element Attributes
+
+[cols="1,1,3", options="header"] 
+|===
+|Attribute Name
+|Type
+|Description
+
+|filename
+|String
+|Match the file names against the provided parameterized string.
+
+|as
+|VARIABLE_NAME
+|A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
+|from
+|VARIABLE_NAME
+|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
+
+|===
