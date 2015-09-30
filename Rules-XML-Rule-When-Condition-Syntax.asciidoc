@@ -374,13 +374,25 @@ Use the `filecontent` element to find strings or text within files, for example,
 
 |as
 |VARIABLE_NAME
-|A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
+a|A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
+
+_Example:_
+
+[options="nowrap"]
+----
+as="MyEjbRule"
+----
 
 |from
 |VARIABLE_NAME
-|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
+a|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
 
+_Example:_
 
+[options="nowrap"]
+----
+from="MyEjbRule"
+----
 
 |===
 
@@ -408,10 +420,24 @@ Use the `file` element to find the existence of files with a specific name, for 
 
 |as
 |VARIABLE_NAME
-|A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
+a|A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
+
+_Example:_
+
+[options="nowrap"]
+----
+as="MyEjbRule"
+----
 
 |from
 |VARIABLE_NAME
-|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
+a|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME.
+ 
+_Example:_
+
+[options="nowrap"]
+----
+from="MyEjbRule"
+----
 
 |===
