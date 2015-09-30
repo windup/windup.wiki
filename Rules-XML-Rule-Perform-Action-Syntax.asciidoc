@@ -58,8 +58,8 @@ title="JBoss Seam Components"
 ----
 
 |effort
-|NUMBER
-a|The level of effort assigned to this resource. 
+|BYTE
+a|The level of effort assigned to this resource. (Optional)
 
 _Example:_ 
 
@@ -70,7 +70,7 @@ effort="2"
 
 |severity
 |STRING
-a|Whether this classification is "mandatory" or "optional"
+a|Whether this classification is "mandatory" or "optional". (Optional)
 
 _Example:_ 
 
@@ -81,7 +81,7 @@ severity="mandatory"
 
 |of
 |VARIABLE_NAME
-a|Create a new classification for the given reference.
+a|Create a new classification for the given reference. (Optional)
 
 _Example:_ 
 
@@ -246,7 +246,7 @@ title="JBoss Seam Component Hint"
 
 |severity
 |STRING
-a|Whether this hint is "mandatory" or "optional"
+a|Whether this hint is "mandatory" or "optional". (Optional)
 
 _Example:_ 
 
@@ -257,7 +257,7 @@ severity="mandatory"
 
 |in
 |VARIABLE_NAME
-a|Create a new Hint in the FileLocationModel resolved by the given variable.
+a|Create a new Hint in the FileLocationModel resolved by the given variable. (Optional)
 
 _Example:_ 
 
@@ -267,8 +267,8 @@ in="Foo"
 ----
 
 |effort
-|NUMBER
-a|The level of effort assigned to this resource. 
+|BYTE
+a|The level of effort assigned to this resource.  (Optional)
 
 _Example:_ 
 
@@ -353,7 +353,7 @@ _Example:_
 
 |of
 |STRING
-a|Create a new transformation for the given reference.
+a|Create a new transformation for the given reference. (Optional)
 
 _Example:_ 
 
@@ -364,7 +364,7 @@ of="testVariable_instance"
 
 |title
 |STRING
-a|Sets the title for this XSLTTransformation.
+a|Sets the title for this XSLTTransformation in the report.
 
 _Example:_ 
 
@@ -394,6 +394,10 @@ _Example:_
 ----
 template="simpleXSLT.xsl"
 ----
+
+|effort
+|BYTE
+| The level of effort required for the tranformation. (Optional)
 
 |===
 
