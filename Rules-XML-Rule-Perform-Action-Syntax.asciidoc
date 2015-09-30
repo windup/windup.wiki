@@ -514,7 +514,7 @@ _Example:_
 
 [options="nowrap"]
 ----
-over="2"
+over="jboss-app"
 ----
 
 |===
