@@ -20,18 +20,20 @@ The following sections describe the more common XML `when` rule conditions.
 
 Use the `javaclass` element to find imports, methods, variable declarations, annotations, class implementations, and other items related to Java classes. For a better understanding of the `javaclass` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] class.
 
-The following is an example of a rule that tests for a `javaclass`.
+The following is an example of a rule that tests for WebLogic-specific Apache XML `javaclass` packages.
 [source,xml,options="nowrap"]
 ----
-<rule id="UNIQUE_RULE_ID">
+<rule id="weblogic-03000">
     <when>
-        <javaclass references="org.jboss.ws.api.annotation.WebContext" in="org/jboss/{*}" as="webcontextclasses">
-            <location>IMPORT</location>
-            <location>TYPE</location>
-        </javaclass>
+        <javaclass references="weblogic.apache.xml.{*}" />
     </when>
     <perform>
-        <hint message="WebContext is deprecated." effort="0"/>
+        <hint title="WebLogic Specific Apache XML Package" effort="1" severity="mandatory">
+            <message>
+                Code using this package should be replaced with code using the org.apache.xml package from [Apache
+                Xerces](http://xerces.apache.org/).
+            </message>
+        </hint>
     </perform>
 </rule>
 ----
@@ -50,10 +52,12 @@ The following is an example of a rule that tests for a `javaclass`.
 |CLASS_NAME
 a|The package or class name to match on. Wildcard characters can be used.
 
+TIP: For performance reasons, you should not start the reference with wildcard characters. For example, use "weblogic.apache.xml.{*}" instead of "{web*}.apache.xml.{*}".  
+
 _Example:_
 [options="nowrap"]
 ----
-references="org.apache.commons.{*}"
+references="weblogic.apache.xml.{*}"
 ----
 |matchesSource
 |STRING
