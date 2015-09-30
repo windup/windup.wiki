@@ -288,7 +288,7 @@ _Example:_
 
 ===== Summary 
 
-Use the `project` element to query for the project charateristics. For a better understanding of the `project` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/condition/Project.html[Project] class.
+Use the `project` element to query the Maven POM file for the project charateristics. For a better understanding of the `project` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/project/condition/Project.html[Project] class.
 
 The following is an example of a rule that checks for a junit dependency version between 2.0.0.Final and 2.2.0.Final.
 [source,xml,options="nowrap"]
@@ -309,7 +309,7 @@ The following is an example of a rule that checks for a junit dependency version
 
 ====== project Element Attributes
 
-The `project` element is used to match against the project as a whole. You can use this condition to query for dependencies of the project. It does not have any attributes itself.
+The `project` element is used to match against the project's Maven POM file. You can use this condition to query for dependencies of the project. It does not have any attributes itself.
 
 ====== project Element Child Elements
 
@@ -372,6 +372,16 @@ Use the `filecontent` element to find strings or text within files, for example,
 |String
 |Match the file names against the provided parameterized string.
 
+|as
+|VARIABLE_NAME
+|A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
+
+|from
+|VARIABLE_NAME
+|Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
+
+
+
 |===
 
 
@@ -399,6 +409,7 @@ Use the `file` element to find the existence of files with a specific name, for 
 |as
 |VARIABLE_NAME
 |A variable name assigned to the rule so that it can be used as a reference in later processing. See the `from` attribute below.
+
 |from
 |VARIABLE_NAME
 |Begin the search query with the filtered result from a previous search identified by its `as` VARIABLE_NAME. 
