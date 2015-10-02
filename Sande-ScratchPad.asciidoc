@@ -5,7 +5,7 @@
 
 == Create the Directory Structure
 
-. Fetch the latest source from the upstream repository
+. Fetch the latest source from the `upstream` repository
 +
 [source,options="nowrap"]
 ----
@@ -17,7 +17,7 @@ git fetch upstream
 ----
 git checkout -b add-migration-guide upstream/master
 ----
-. Navigate to the docs/ directory and create the new structure.
+. Navigate to the `docs/` directory and create a folder for the new guide.
 +
 [source,options="nowrap"]
 ----
@@ -55,7 +55,7 @@ mkdir migration-guide
 :toclevels: 3
 :numbered:
 
-:imagesdir: images
+:imagesdir: topics/images
 
 = Migration Guide
 
