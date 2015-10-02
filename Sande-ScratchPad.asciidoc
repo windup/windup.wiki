@@ -1,8 +1,6 @@
 [[How-to-Create-a-New-Guide]]
 = How to Create a New Guide
 
-== Introduction
-
 == Create the Directory Structure
 
 . Fetch the latest source from the `upstream` repository
