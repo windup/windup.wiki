@@ -1,24 +1,107 @@
-[[about-the-use-of-eap-home-in-this-document]]
-=== About the Use of EAP_HOME in this Document
+[[How to Create a New Guide]]
+= How to Create a New Guide
 
-In this document, the variable `EAP_HOME` is used to denote the path to the Red Hat JBoss Enterprise Application Platform 7 installation. Replace this variable with the actual path to your JBoss EAP 7 installation.
+== Introduction
 
-* If you installed JBoss EAP using the ZIP, the install directory is the path you specified when you ran the command.
-  
-* If you installed JBoss EAP using the RPM, the install directory is `/var/lib/jbossas/`.
+== Create the Directory Structure
 
-* If you used the installer to install JBoss EAP, the default path for EAP7_HOME is ${user.home}/EAP-7.0.0.
+. Fetch the latest source from the upstream repository
 +
+[source,options="nowrap"]
 ----
-For Linux: /home/USER_NAME/EAP-7.0.0/
-For Windows: "C:\Users\USER_NAME\EAP-7.0.0\"
+git fetch upstream
 ----
-
-* If you used the JBoss Developer Studio installer to install and configure the JBoss EAP Server, the default path for `EAP_HOME` is ${user.home}/jbdevstudio/runtimes/jboss-eap.
+. Check out a topic branch to work in.
 +
+[source,options="nowrap"]
 ----
-For Linux: /home/USER_NAME/jbdevstudio/runtimes/jboss-eap/
-For Windows: "C:\Users\USER_NAME\jbdevstudio\runtimes\jboss-eap" or "C:\Documents and Settings\USER_NAME\jbdevstudio\runtimes\jboss-eap\" 
+git checkout -b add-migration-guide upstream/master
 ----
+. Navigate to the docs/ directory and create the new structure.
+[source,options="nowrap"]
++
+[source,options="nowrap"]
+----
+cd docs/
+mkdir migration-guide
+----
+. Navigate to the new new folder, and create a `master-docinfo.adoc` file with the following content.
++
+[source,xml,options="nowrap"]
+----
+<title>Migration Guide</title>
+<productname>Red Hat JBoss Enterprise Application Platform</productname>
+<productnumber>7.0.Alpha</productnumber>
+<!--
+<mediaobject>
+    <imageobject>
+        <imagedata fileref="images/Logotype_RHJB_MigrationToolkit_CMYK_Black-small.png" format="PNG" />
+     </imageobject>
+</mediaobject>
+--> 
+<subtitle>For Use with Red Hat JBoss Enterprise Application Platform 7</subtitle>
+<abstract>
+    <para>This book is a guide to migrating your application from previous versions of Red Hat JBoss Enterprise Application Platform. </para>
+</abstract>
+<authorgroup>
+    <orgname>Red Hat Customer Content Services </orgname>
+</authorgroup>
+<xi:include href="Common_Content/Legal_Notice.xml" xmlns:xi="http://www.w3.org/2001/XInclude" />
+----
+. Within the new folder, create a `master.adoc` file with the following content.
++
+[source,xml,options="nowrap"]
+----
+:toc:
+:toclevels: 3
+:numbered:
 
-* The `JBOSS_HOME` environment variable, which is used in scripts, continues to work as it has in the past.
+:imagesdir: images
+
+= Migration Guide
+
+== Chapter 1
+
+// Include any topics using the following syntax:
+// include::topics/<TOPIC_NAME>.adoc[tabsize=4]
+
+== Chapter 2
+
+// Include any topics using the following syntax:
+// include::topics/<TOPIC_NAME>.adoc[tabsize=4]
+
+== Chapter 3
+
+// Include any topics using the following syntax:
+// include::topics/<TOPIC_NAME>.adoc[tabsize=4]
+
+== Appendix
+
+// Include any topics using the following syntax:
+// include::topics/<TOPIC_NAME>.adoc[tabsize=4]
+
+----
+. Still within the guide directory, add a symbolic link to the `docs/topics/` directory.
++
+[source,xml,options="nowrap"]
+----
+ln -s ../topics topics
+
+== Populate the Guide 
+
+The content and topics are defined in the guide's master.adoc file, which is similar to the content spec that used in PressGang. 
+
+. The guide name uses the single equal sign "=" for the top level heading.
+[source,options="nowrap"]
+----
+= Migration Guide
+----
+. Start by laying out the chapter titles and adding them to the master.adoc file using the double equal (==) for a second level heading.
+[source,options="nowrap"]
+----
+== Introduction
+----
+. Add existing topics only as needed. 
+* Topics are generated using triple equal sign (===), third level headings. If you need to define sections, you will need to modify the topic headings to use 4 or more equal signs (====), so usually it is better to avoid section names if possible.
+* If you decide you want to use an existing topic, copy it from the legacy-topics/asciidoc/ directory to the docs/topics/ directory and follow the instructions in the internal-resources/asciidoc-guide.adoc
+
