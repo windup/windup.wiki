@@ -1,4 +1,4 @@
-[[How to Create a New Guide]]
+[[How-to-Create-a-New-Guide]]
 = How to Create a New Guide
 
 == Introduction
