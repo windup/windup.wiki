@@ -1,7 +1,7 @@
 [[about-the-use-of-eap-home-in-this-document]]
 === About the Use of EAP_HOME in this Document
 
-In this document, the variable`EAP_HOME`   is used to denote the path to the Red Hat JBoss Enterprise Application Platform 7 installation. Replace this variable with the actual path to your JBoss EAP 7 installation.
+In this document, the variable `EAP_HOME` is used to denote the path to the Red Hat JBoss Enterprise Application Platform 7 installation. Replace this variable with the actual path to your JBoss EAP 7 installation.
 
 * If you installed JBoss EAP using the ZIP, the install directory is the path you specified when you ran the command.
   
