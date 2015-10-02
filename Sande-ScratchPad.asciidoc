@@ -31,13 +31,6 @@ mkdir migration-guide
 <title>Migration Guide</title>
 <productname>Red Hat JBoss Enterprise Application Platform</productname>
 <productnumber>7.0.Alpha</productnumber>
-<!--
-<mediaobject>
-    <imageobject>
-        <imagedata fileref="images/Logotype_RHJB_MigrationToolkit_CMYK_Black-small.png" format="PNG" />
-     </imageobject>
-</mediaobject>
---> 
 <subtitle>For Use with Red Hat JBoss Enterprise Application Platform 7</subtitle>
 <abstract>
     <para>This book is a guide to migrating your application from previous versions of Red Hat JBoss Enterprise Application Platform. </para>
