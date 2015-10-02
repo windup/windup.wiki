@@ -18,7 +18,6 @@ git fetch upstream
 git checkout -b add-migration-guide upstream/master
 ----
 . Navigate to the docs/ directory and create the new structure.
-[source,options="nowrap"]
 +
 [source,options="nowrap"]
 ----
@@ -86,7 +85,6 @@ mkdir migration-guide
 [source,xml,options="nowrap"]
 ----
 ln -s ../topics topics
-----
 
 == Populate the Guide 
 
