@@ -86,6 +86,7 @@ mkdir migration-guide
 [source,xml,options="nowrap"]
 ----
 ln -s ../topics topics
+----
 
 == Populate the Guide 
 
