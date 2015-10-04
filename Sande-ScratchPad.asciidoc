@@ -11,7 +11,7 @@ It also describes how to create the `master.doc`, which corresponds to the conte
 
 Review the internal resource, "AsciiDoc Guide", for information about issues that need to be fixed in the legacy asciidoc files.
 
-== Process Used to Port the Getting Started Guided
+== Process Used to Port the Getting Started Guide
 
 . Checkout a topic branch to work in.
 . Create the directory structure for the Getting Started Guide. See 'Create a New Guide' for details. 
@@ -28,7 +28,8 @@ Continue to create the `master.adoc`, `master-docinfo.xml`, and create the requi
 * Then open the `docs/getting-started/master.adoc` file.
 * For each `Chapter: CHAPTER_NAME' in the content spec, add a `== CHAPTER_NAME` in the master.adoc file.
 * For each topic in the content spec, add an include::topics/TOPIC_ID.adoc[tabsize=4]
-
+. The following table shows the content spec and corresponding master.adoc content.
++
 [cols="1,1", options="header"] 
 |===
 | Content Spec
