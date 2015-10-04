@@ -148,12 +148,7 @@ index 24f0e19..065a92f 100644
 +
 [source,options="nowrap"]
 ----
-. Run the following command to launch the GUI installation program:
-+
-[options="nowrap"]
-----
 java -jar jboss-devstudio-VERSION.jar
-----
 ----
 
 == Build the Guides
