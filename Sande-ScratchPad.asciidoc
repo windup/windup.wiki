@@ -145,6 +145,7 @@ index 24f0e19..065a92f 100644
                                 <note>
 ---- 
 * Make the update directly in the `docs/topics/TOPIC_ID` file. This file has already been cleaned up and it is safer than copying the Pandoc generated file and repeating the process.
++
 [source,options="nowrap"]
 ----
 . Run the following command to launch the GUI installation program:
