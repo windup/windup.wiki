@@ -137,5 +137,14 @@ To run the scripts, navigate to the root directory and type the following comman
 $ scripts/buildGuides.sh
 ----
 
+[NOTE]
+====
+You will see the following warnings and errors. They are expected and you can ignore them.
+
+    WARNING: Image missing: tmp/en-US/xml/images/IMAGE_NAME.png
+    RelaxNG Validation failed for '/home/username/path-to-doc/build/tmp/en-US/xml/master.xml': 
+    IGNORING: Validation is broken, see BZ #1097495
+====
+
 The `ccutil` build catches most compile errors. Be sure to resolve any issues before you issue a merge request.
 
