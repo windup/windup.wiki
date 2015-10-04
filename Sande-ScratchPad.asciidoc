@@ -3,14 +3,15 @@
 
 == Introduction
 
-This reference describes how to port and existing JBoss EAP guide from PressGang to GitLab. 
-It describes the process used to port the Getting Started Guide Alpha 7. 
-Be sure to review the "Create a New Guide' located in this folder to understand the new directory structure. 
-It also describes how to create the master.doc, which corresponds to the content specification in PressGang, 
-how to layout chapter and topic headings, and how to use the topics generated from the legacy DocBook XML topics.
-Review the "AsciiDoc Guide" for information about issues that need to be fixed in the legacy asciidoc files.
+This reference describes how to port an existing JBoss EAP guide from PressGang to GitLab. 
+It describes the process that was used to port the Getting Started Guide Alpha 7. 
 
-This reference describes the process used to port the Getting Started Guide Alpha 7.
+Be sure to review the internal resource, "Create a New Guide", to understand the new directory structure. 
+It also describes how to create the `master.doc`, which corresponds to the content specification in PressGang, how to layout chapter and topic headings, and how to use the topics generated from the legacy DocBook XML topics.
+
+Review the internal resource, "AsciiDoc Guide", for information about issues that need to be fixed in the legacy asciidoc files.
+
+== Process Used to Port the Getting Started Guided
 
 . Checkout a topic branch to work in.
 . Create the directory structure for the Getting Started Guide. See 'Create a New Guide' for details. 
