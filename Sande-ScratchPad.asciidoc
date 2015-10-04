@@ -73,12 +73,13 @@ Continue to create the `master.adoc`, `master-docinfo.xml`, and create the requi
 Work is continuing in PressGang, so it is important to find changes made in PressGang and apply them in GitLab. 
 
 . Navigate to the root directory and run the command to update the legacy content.
++
 [source,options="nowrap"]
 ----
 $ scripts/processPressgangTopics.sh
 ----
-
 . Use the Git diff command to get the list of modified files.
++
 [source,options="nowrap"]
 ----
 $ git diff
