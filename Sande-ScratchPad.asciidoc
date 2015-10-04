@@ -77,6 +77,7 @@ Work is continuing in PressGang, so it is important to find changes made in Pres
 ----
 $ scripts/processPressgangTopics.sh
 ----
+
 . Use the Git diff command to get the list of modified files.
 [source,options="nowrap"]
 ----
