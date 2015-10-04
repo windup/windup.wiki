@@ -30,9 +30,9 @@ Continue to create the `master.adoc`, `master-docinfo.xml`, and create the requi
 * For each topic in the content spec, add an include::topics/TOPIC_ID.adoc[tabsize=4]
 . The following table shows the content spec and corresponding master.adoc content.
 +
-[cols="1,1", options="header"] 
+[cols="2*", options="header"] 
 |===
-| Content Spec
+| Content Spec 23087
 | master.adoc
 
 | Chapter: Introduction
@@ -61,5 +61,100 @@ Continue to create the `master.adoc`, `master-docinfo.xml`, and create the requi
 
 | JBoss EAP Installation Prerequisites [44697]
 | include::topics/44697.adoc[tabsize=4]
+|===
 
-. Check to see if topics added to the master.adoc file have already been copied to the `docs/topics/` directory and cleaned up. 
+. Check to see if each topic included in the master.adoc file has already been copied to the `docs/topics/` directory and cleaned up. 
+* If the `.adoc` file already exists in the `docs/topics/` directory, someone has already cleaned it up. Do NOT copy the legacy-topics/asciidoc version over it or you will lose all the edits. You only need to see if the topic has been updated in PressGang and manually modify it to synchronize the changes.
+* If the `.adoc` file does NOT exist in the `docs/topics/` directory, copy the topic from the `legacy-topics/asciidoc` directory to the `docs/topics/' directory. Then edit the topic to clean up any Pandoc issues. See the "Asciidoc Guide" for details.
+
+== Synchronize Topics Changed in PressGang
+
+Work is continuing in PressGang, so it is important to find changes made in PressGang and apply them in GitLab. 
+
+. Run the `scripts/processPressgangTopics.sh` script from the root directory.
+. Run the `git diff` command to get the list of modified files.
+. Find the `Changes not staged for commit` for modified files in the `legacy-topics/asciidoc/` directory, for example:
++
+----
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git checkout -- <file>..." to discard changes in working directory)
+
+	modified:   legacy-topics/asciidoc/11727.adoc
+	modified:   legacy-topics/asciidoc/13604.adoc
+	modified:   legacy-topics/asciidoc/14175.adoc
+	modified:   legacy-topics/asciidoc/26682.adoc
+	modified:   legacy-topics/asciidoc/26710.adoc  <---
+	modified:   legacy-topics/asciidoc/2772.adoc
+	modified:   legacy-topics/asciidoc/28310.adoc
+	modified:   legacy-topics/asciidoc/28311.adoc
+	modified:   legacy-topics/asciidoc/28315.adoc
+	modified:   legacy-topics/asciidoc/28316.adoc
+	modified:   legacy-topics/asciidoc/28317.adoc
+  modified:   legacy-topics/asciidoc/28318.adoc
+	modified:   legacy-topics/asciidoc/28319.adoc
+	modified:   legacy-topics/asciidoc/28321.adoc
+	modified:   legacy-topics/asciidoc/28322.adoc
+	modified:   legacy-topics/asciidoc/28323.adoc
+	modified:   legacy-topics/asciidoc/31276.adoc
+	modified:   legacy-topics/asciidoc/41738.adoc
+	modified:   legacy-topics/asciidoc/41740.adoc
+	modified:   legacy-topics/asciidoc/41742.adoc
+	modified:   legacy-topics/asciidoc/42076.adoc
+	modified:   legacy-topics/asciidoc/42746.adoc
+	modified:   legacy-topics/asciidoc/4310.adoc
+	modified:   legacy-topics/asciidoc/44654.adoc
+	modified:   legacy-topics/asciidoc/44655.adoc
+	modified:   legacy-topics/asciidoc/44661.adoc
+	modified:   legacy-topics/asciidoc/44665.adoc
+	modified:   legacy-topics/asciidoc/44685.adoc
+	modified:   legacy-topics/asciidoc/44704.adoc <--
+	modified:   legacy-topics/asciidoc/44713.adoc
+	modified:   legacy-topics/asciidoc/44724.adoc
+	modified:   legacy-topics/asciidoc/44764.adoc
+	modified:   legacy-topics/asciidoc/44806.adoc <--
+	modified:   legacy-topics/asciidoc/44823.adoc <---
+	modified:   legacy-topics/asciidoc/44827.adoc
+	modified:   legacy-topics/asciidoc/44834.adoc <--
+	modified:   legacy-topics/asciidoc/4698.adoc
+	modified:   legacy-topics/asciidoc/4765.adoc
+	modified:   legacy-topics/asciidoc/5053.adoc
+	modified:   legacy-topics/asciidoc/5524.adoc
+	modified:   legacy-topics/asciidoc/5698.adoc
+	modified:   legacy-topics/asciidoc/5709.adoc
+----
+. If the modified topic has already been used in a guide, an updated version will be located in the `docs/topics/` directory. 
+. For each modified file that has already been cleaned up and added to the `docs/topics/` directory, you must make the change to the topic in that directory.
+* It is easier to see what has changed in the original DocBook source file, so run `git diff legacy-topics/docbook/TOPIC_ID.xml` version of the file. You should see something like the following.
++
+[source,options="nowrap"]
+----
+$ git diff legacy-topics/docbook-xml/26710.xml
+diff --git a/legacy-topics/docbook-xml/26710.xml b/legacy-topics/docbook-xml/26710.xml
+index 24f0e19..065a92f 100644
+--- a/legacy-topics/docbook-xml/26710.xml
++++ b/legacy-topics/docbook-xml/26710.xml
+@@ -10,7 +10,7 @@
+                <step>
+                        <para>
+                                Run the following command to launch the GUI installation program: 
+-                               <screen>java -jar jbdevstudio-<replaceable>build_version</replaceable>.jar</screen>
++                               <screen>java -jar jboss-devstudio-<replaceable>build_version</replaceable>.jar</screen>
+                        </para>
+                        <para>
+                                <note>
+---- 
+* Make the update directly in the `docs/topics/TOPIC_ID` file. This file has already been cleaned up and it is safer than copying the Pandoc generated file and repeating the process.
+[source,options="nowrap"]
+----
+. Run the following command to launch the GUI installation program:
++
+[options="nowrap"]
+----
+java -jar jboss-devstudio-VERSION.jar
+----
+----
+
+== Build the Guides
+
+
