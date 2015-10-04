@@ -6,15 +6,15 @@
 This reference describes how to port an existing JBoss EAP guide from PressGang to GitLab. 
 It describes the process that was used to port the Getting Started Guide Alpha 7. 
 
-Be sure to review the internal resource, "Create a New Guide", to understand the new directory structure. 
+Be sure to review the internal resource, *Create a New Guide*, to understand the new directory structure. 
 It also describes how to create the `master.doc`, which corresponds to the content specification in PressGang, how to layout chapter and topic headings, and how to use the topics generated from the legacy DocBook XML topics.
 
-Review the internal resource, "AsciiDoc Guide", for information about issues that need to be fixed in the legacy asciidoc files.
+Review the internal resource, *AsciiDoc Guide*, for information about issues that need to be fixed in the legacy asciidoc files.
 
 == Process Used to Port the Getting Started Guide
 
 . Checkout a topic branch to work in.
-. Create the directory structure for the Getting Started Guide. See 'Create a New Guide' for details. 
+. Create the directory structure for the *Getting Started Guide*. See *Create a New Guide* for details. 
 +
 [source,options="nowrap"]
 ----
@@ -93,44 +93,9 @@ Changes not staged for commit:
 	modified:   legacy-topics/asciidoc/13604.adoc
 	modified:   legacy-topics/asciidoc/14175.adoc
 	modified:   legacy-topics/asciidoc/26682.adoc
-	modified:   legacy-topics/asciidoc/26710.adoc  <---
-	modified:   legacy-topics/asciidoc/2772.adoc
+	modified:   legacy-topics/asciidoc/26710.adoc
 	modified:   legacy-topics/asciidoc/28310.adoc
 	modified:   legacy-topics/asciidoc/28311.adoc
-	modified:   legacy-topics/asciidoc/28315.adoc
-	modified:   legacy-topics/asciidoc/28316.adoc
-	modified:   legacy-topics/asciidoc/28317.adoc
-  modified:   legacy-topics/asciidoc/28318.adoc
-	modified:   legacy-topics/asciidoc/28319.adoc
-	modified:   legacy-topics/asciidoc/28321.adoc
-	modified:   legacy-topics/asciidoc/28322.adoc
-	modified:   legacy-topics/asciidoc/28323.adoc
-	modified:   legacy-topics/asciidoc/31276.adoc
-	modified:   legacy-topics/asciidoc/41738.adoc
-	modified:   legacy-topics/asciidoc/41740.adoc
-	modified:   legacy-topics/asciidoc/41742.adoc
-	modified:   legacy-topics/asciidoc/42076.adoc
-	modified:   legacy-topics/asciidoc/42746.adoc
-	modified:   legacy-topics/asciidoc/4310.adoc
-	modified:   legacy-topics/asciidoc/44654.adoc
-	modified:   legacy-topics/asciidoc/44655.adoc
-	modified:   legacy-topics/asciidoc/44661.adoc
-	modified:   legacy-topics/asciidoc/44665.adoc
-	modified:   legacy-topics/asciidoc/44685.adoc
-	modified:   legacy-topics/asciidoc/44704.adoc <--
-	modified:   legacy-topics/asciidoc/44713.adoc
-	modified:   legacy-topics/asciidoc/44724.adoc
-	modified:   legacy-topics/asciidoc/44764.adoc
-	modified:   legacy-topics/asciidoc/44806.adoc <--
-	modified:   legacy-topics/asciidoc/44823.adoc <---
-	modified:   legacy-topics/asciidoc/44827.adoc
-	modified:   legacy-topics/asciidoc/44834.adoc <--
-	modified:   legacy-topics/asciidoc/4698.adoc
-	modified:   legacy-topics/asciidoc/4765.adoc
-	modified:   legacy-topics/asciidoc/5053.adoc
-	modified:   legacy-topics/asciidoc/5524.adoc
-	modified:   legacy-topics/asciidoc/5698.adoc
-	modified:   legacy-topics/asciidoc/5709.adoc
 ----
 . If the modified topic has already been used in a guide, an updated version will be located in the `docs/topics/` directory. 
 . For each modified file that has already been cleaned up and added to the `docs/topics/` directory, you must make the change to the topic in that directory.
@@ -163,7 +128,7 @@ java -jar jboss-devstudio-VERSION.jar
 
 == Build the Guides
 
-A `scripts/buildGuides.sh` script is provided to build and test the guides. Before you can run this script, be sure to install `ccutil`. This is documented in the `Contributor Guide`.
+A `scripts/buildGuides.sh` script is provided to build and test the guides. Before you can run this script, be sure to install `ccutil`. This is documented in the *Contributor Guide*.
 
 To run the scripts, navigate to the root directory and type the following command.
 
