@@ -193,7 +193,7 @@ For Windows:  bin\windup.bat --sourceMode --input migration-rules\data --output 
 
 ----
 . Access the report at ~/migration-rules/reports/index.html to be sure it provides the expected results. 
-* The _Overview_ page displays the *Name* of the input folder, "data", along with the  *Effort* of "2 Story Points". Since this new rule reports only 1 story point, this means {ProductShortName} matched on another rule. This is explained later in this section.
+* The _Overview_ page displays the *Name* of the input folder, "data", along with the  *Effort* of "2 Story Points". Since this new rule reports only 1 story point, this means {ProductShortName} matched on another rule in addition to the one written for this exercise.
 +
 image:CreateYourFirstRule-ReportOverview.png[Overview, 500]
 
