@@ -131,7 +131,7 @@ image:report-jee-example-source-2.png[File Detail - Part 2, 600]
 [[review-the-report-rule-provider-executions-report]]
 ===== Rule Provider Execution Report
 
-This report provides the list of rule providers that executed when running the {ProductShortName} migration command against the application. The report contains the following columns.
+As stated above,access this report by clicking on the `All Rules` link at the bottom of the index page.This report provides the list of rule providers that executed when running the {ProductShortName} migration command against the application. The report contains the following columns.
 
 [cols="1,3", options="header"] 
 |===
@@ -165,7 +165,7 @@ image:report-jee-example-ruleprovider.png[RuleProvider Report, 600]
 [[review-the-report-freemarker-report]]
 ===== Windup FreeMarker Functions and Directives Report
 
-Access this report from the `Windup FreeMarker Methods` link on the initial index page. This report lists all the registered functions and directives that were used to build the report. It is useful if you plan to build your own custom report or for debugging purposes.
+Access this report by clicking on the `Windup FreeMarker Methods` link on the initial index page. This report lists all the registered functions and directives that were used to build the report. It is useful if you plan to build your own custom report or for debugging purposes.
 
 ====
 *{ProductShortName} Report: FreeMarker Functions and Directives*
