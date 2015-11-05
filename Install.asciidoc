@@ -4,7 +4,6 @@
 [[Install]]
 === Install {ProductName}
 
-. Download the latest https://www.jboss.org/download-manager/file/jboss-migrationtoolkit-windup-2.4.0.GA.zip[{ProductShortName} ZIP distribution].
+. Download the latest http://windup.jboss.org/download.html[{ProductShortName} ZIP distribution].
 
 . Extract the ZIP file in to a directory of your choice. 
-
