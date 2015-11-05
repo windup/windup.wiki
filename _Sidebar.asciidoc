@@ -6,7 +6,7 @@
 :ProductDocCoreGuideURL: http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html
 
 === Downloads
-https://www.jboss.org/download-manager/file/jboss-migrationtoolkit-windup-2.4.0.GA.zip[Latest {ProductName} ZIP distribution] +
+http://windup.jboss.org/download.html[Latest {ProductName} ZIP distribution] +
 https://github.com/windup/windup-quickstarts/releases[{ProductShortName} Quickstarts]
 
 === Published Guides 
