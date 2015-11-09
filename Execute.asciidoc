@@ -90,7 +90,7 @@ The following is a detailed description of the available {ProductShortName} comm
 +
 When used in combination with the following arguments, the file input type is evaluated as follows.
 +
-[[input_file_argument_description_table]]
+[[input-file-argument-description-table]]
 .Input File Argument Description Table
 [cols="1,2,2,2",options="header"]
 |====
@@ -126,9 +126,9 @@ However, if you specify the `--overwrite` argument, {ProductShortName} will proc
 Be careful not to specify a report output directory that contains important information!
 ====
 
---sourceMode (optional):: If specified, indicates the application to be evaluated contains source files rather than compiled binaries. See the the xref:input_file_argument_description[Input File Argument Description Table] above for details.
+--sourceMode (optional):: If specified, indicates the application to be evaluated contains source files rather than compiled binaries. See the the xref:input-file-argument-description-table[Input File Argument Description Table] above for details.
 
---unzippedFile:: If specified, indicates the directory contains source files for a single application or directory entries for multiple applications. See the the xref:input_file_argument_description[Input File Argument Description Table] above for details.
+--unzippedFile:: If specified, indicates the directory contains source files for a single application or directory entries for multiple applications. See the the xref:input-file-argument-description-table[Input File Argument Description Table] above for details.
 
 --source SOURCE_1 SOURCE_2 (optional):: A space delimited list of one or more source technologies, servers, platforms, or frameworks to migrate from. 
 +
