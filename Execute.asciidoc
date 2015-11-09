@@ -86,7 +86,29 @@ To see the complete list of available arguments for the `windup` command, open a
 
 The following is a detailed description of the available {ProductShortName} command line arguments.
 
---input *INPUT_ARCHIVE_OR_FOLDER*:: This is the fully qualified path of the application archive or folder you plan to migrate. This argument is required.
+--input *INPUT_ARCHIVE_OR_FOLDER*:: Each input argument is a fully qualified path to a file or directory containing one or more applications to be migrated. This argument is required. 
++
+When used in combination with the following arguments, the file input type is evaluated as follows.
++
+[[input_file_argument_description_table]]
+.Input File Argument Description Table
+[cols="1,2,2,2",options="header"]
+|====
+| Input File Type
+| -- unzippedInput argument
+| -- sourceMode argument
+| Neither argument specified
+
+| DIR
+| Directory evaluated as a single application
+| Directory evaluated as a single application
+| Each directory entry is evaluated as a single application
+
+| FILE
+| Argument is ignored and the file is evaluated as a single application.
+| The file is evaluated as a compressed project.
+| The file is evaluated as a single application.
+|====
 
 --output *OUTPUT_REPORT_DIRECTORY* (optional):: This is the fully qualified path to the folder that will contain the the report information produced by {ProductShortName}. 
 +
@@ -104,7 +126,9 @@ However, if you specify the `--overwrite` argument, {ProductShortName} will proc
 Be careful not to specify a report output directory that contains important information!
 ====
 
---sourceMode (optional):: If specified, indicates the application to be evaluated contains source files rather than compiled binaries.
+--sourceMode (optional):: If specified, indicates the application to be evaluated contains source files rather than compiled binaries. See the the xref:input_file_argument_description[Input File Argument Description Table] above for details.
+
+--unzippedFile:: If specified, indicates the directory contains source files for a single application or directory entries for multiple applications. See the the xref:input_file_argument_description[Input File Argument Description Table] above for details.
 
 --source SOURCE_1 SOURCE_2 (optional):: A space delimited list of one or more source technologies, servers, platforms, or frameworks to migrate from. 
 +
