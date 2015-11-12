@@ -23,10 +23,10 @@ See xref:command-line-arguments[{ProductShortName} Command Line Arguments] below
 [options="nowrap"]
 ----
 For Linux:
-$ bin/windup --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY \
+$ bin/windup --input INPUT_ARCHIVE_OR_DIRECTORY ... --output OUTPUT_REPORT_DIRECTORY \
    --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
 For Windows:
-> bin\windup.bat --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY
+> bin\windup.bat --input INPUT_ARCHIVE_OR_FOLDER ... --output OUTPUT_REPORT_DIRECTORY
     --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
 ----
 +
@@ -35,7 +35,7 @@ For Windows:
 +
 [options="nowrap"]
 ----
-bin/windup --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY 
+bin/windup --input INPUT_ARCHIVE_OR_DIRECTORY --output OUTPUT_REPORT_DIRECTORY 
   --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N --target eap
 ----
 
@@ -43,7 +43,7 @@ bin/windup --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY
 +
 [options="nowrap"]
 ----
-bin/windup  --sourceMode --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY
+bin/windup  --sourceMode --input INPUT_ARCHIVE_OR_DIRECTORY --output OUTPUT_REPORT_DIRECTORY
   --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
 ----
 
@@ -51,7 +51,7 @@ bin/windup  --sourceMode --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_
 +
 [options="nowrap"]
 ----
-bin/windup -Dwindup.decompiler=procyon --input INPUT_ARCHIVE_OR_FOLDER --output OUTPUT_REPORT_DIRECTORY 
+bin/windup -Dwindup.decompiler=procyon --input INPUT_ARCHIVE_OR_DIRECTORY --output OUTPUT_REPORT_DIRECTORY 
   --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
 ----
 
@@ -93,7 +93,7 @@ To see the complete list of available arguments for the `windup` command, open a
 
 The following is a detailed description of the available {ProductShortName} command line arguments.
 
---input *INPUT_ARCHIVE_OR_FOLDER*:: Each input argument is a fully qualified path to a file or directory containing one or more applications to be migrated. This argument is required. 
+--input *INPUT_ARCHIVE_OR_DIRECTORY* [...]:: Each input argument is a fully qualified path to a file or directory containing one or more applications to be migrated. This argument is required. Multiple paths are separated by a space. The argument might appear multiple times in the command.
 +
 When used in combination with the following arguments, the file input type is evaluated as follows.
 +
@@ -106,7 +106,7 @@ When used in combination with the following arguments, the file input type is ev
 | -- sourceMode argument
 | Neither argument specified
 
-| DIR
+| DIRECTORY
 | Directory evaluated as a single application
 | Directory evaluated as a single application
 | Each directory entry is evaluated as a single application
