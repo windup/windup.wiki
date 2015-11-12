@@ -102,7 +102,7 @@ When used in combination with the following arguments, the file input type is ev
 [cols="1,2,2,2",options="header"]
 |====
 | Input File Type
-| -- unzippedInput argument
+| -- explodedApp argument
 | -- sourceMode argument
 | Neither argument specified
 
@@ -135,7 +135,7 @@ Be careful not to specify a report output directory that contains important info
 
 --sourceMode (optional):: If specified, indicates the application to be evaluated contains source files rather than compiled binaries. See the the xref:input-file-argument-description-table[Input File Argument Description Table] above for details.
 
---unzippedInput:: If specified, indicates the directory contains source files for a single application or directory entries for multiple applications. See the the xref:input-file-argument-description-table[Input File Argument Description Table] above for details.
+--explodedApp:: If specified, indicates the directory contains source files for a single application or directory entries for multiple applications. See the the xref:input-file-argument-description-table[Input File Argument Description Table] above for details.
 
 --source SOURCE_1 SOURCE_2 (optional):: A space delimited list of one or more source technologies, servers, platforms, or frameworks to migrate from. 
 +
