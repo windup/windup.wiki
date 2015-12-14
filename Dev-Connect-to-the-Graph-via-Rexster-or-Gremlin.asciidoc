@@ -89,8 +89,9 @@ expect ">"
 send "g = TitanFactory.open('$RESULT_DIR/$CONFIG_SUBPATH');
 "
 expect ">"
-send "
+send "g.log.setLevel(ch.qos.logback.classic.Level.INFO);
 "
+expect ">"
 # turn it back over to interactive user
 interact
 EOF
