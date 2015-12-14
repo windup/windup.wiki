@@ -56,4 +56,45 @@ Now you can cast Gremlin queries.
 ==== Using special Rexster distribution which works with Titan
 
 * Download and unzip https://drive.google.com/a/redhat.com/file/d/0B38Q1IfkPpZnWVRHUmNsM3ExR28/view?usp=sharing
-* TBD
+* then run the `bin/gremlin.sh`
+
+Here is an example script to run it, import the necessary classes and load the graph (edit for your paths):
+
+[source,bash]
+-----------
+
+
+RESULT_DIR="$1"
+CONFIG_SUBPATH="graph/TitanConfiguration.properties"
+
+if [ "" = "$RESULT_DIR" ]; then
+    RESULT_DIR="/tmp/Windup/resJee"
+fi
+
+if [ ! -d "$RESULT_DIR" ]; then
+    echo "Given report directory does not exist: $RESULT_DIR"
+    exit;
+fi
+if [ ! -d "$RESULT_DIR/$CONFIG_SUBPATH" ]; then
+    echo "No Titan config in given report directory: $RESULT_DIR/$CONFIG_SUBPATH"
+fi
+
+
+cat << EOF > ./script.tmp
+spawn gremlin
+expect ">"
+send "import com.thinkaurelius.titan.core.TitanFactory;
+"
+expect ">"
+send "g = TitanFactory.open('$RESULT_DIR/$CONFIG_SUBPATH');
+"
+expect ">"
+send "
+"
+# turn it back over to interactive user
+interact
+EOF
+
+expect ./script.tmp
+-----------
+
