@@ -30,6 +30,7 @@
 
 ## PostReportGenerationPhase
 * GenerateIndexPageRuleProvider - GenerateIndexPageRuleProvider_1
+  * Creates the "Application List" page using `index.ftl`.
 * CreateSourceReportRuleProvider - CreateSourceReportRuleProvider_1
 * AttachApplicationReportsToIndexRuleProvider - AttachApplicationReportsToIndexRuleProvider_1
 
