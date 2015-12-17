@@ -3,7 +3,10 @@
 
 ## PreReportGenerationPhase
 * CreateApplicationReportIndexRuleProvider - CreateApplicationReportIndexRuleProvider_1
-  * For each input path, creates an index that can be used to register reports related to each application on that input.
+  * For each input path, creates an index that can be used to register reports related to each application on that input:
+    * `WindupConfigurationModel.getInputPaths() -> FileModel#getProjectModel()`
+      * -> attach `ApplicationReportIndexModel`
+        * -> fill that with this `Project` and it's children `Project`s
 * Resolve Links to Server Documentation - Resolve Links to Server Documentation_1
 
 ## ReportGenerationPhase
