@@ -3,6 +3,7 @@
 
 ## PreReportGenerationPhase
 * CreateApplicationReportIndexRuleProvider - CreateApplicationReportIndexRuleProvider_1
+  * For each input path, creates an index that can be used to register reports related to each application on that input.
 * Resolve Links to Server Documentation - Resolve Links to Server Documentation_1
 
 ## ReportGenerationPhase
