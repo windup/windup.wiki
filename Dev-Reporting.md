@@ -1,10 +1,37 @@
 # Reporting
 
 ```
-[393/420] PreReportGenerationPhase - CreateApplicationReportIndexRuleProvider - CreateApplicationReportIndexRuleProvider_1
-[394/420] PreReportGenerationPhase - Resolve Links to Server Documentation - Resolve Links to Server Documentation_1
-[395/420] ReportGenerationPhase - CreateJavaApplicationOverviewReportRuleProvider - CreateJavaApplicationOverviewReportRuleProvider_1
-[396/420] ReportGenerationPhase - CreateUnparsableFilesReportRuleProvider - CreateUnparsableFilesReportRuleProvider_1
+## PreReportGenerationPhase
+CreateApplicationReportIndexRuleProvider - CreateApplicationReportIndexRuleProvider_1
+Resolve Links to Server Documentation - Resolve Links to Server Documentation_1
+## ReportGenerationPhase
+CreateJavaApplicationOverviewReportRuleProvider - CreateJavaApplicationOverviewReportRuleProvider_1
+## ReportGenerationPhase
+CreateUnparsableFilesReportRuleProvider - CreateUnparsableFilesReportRuleProvider_1
+CreateJavaIgnoredFilesReportRuleProvider - CreateJavaIgnoredFilesReportRuleProvider_1
+CreateStaticIPAddressReportRuleProvider - CreateStaticIPAddressReportRuleProvider_1
+CreateAboutWindupReportRuleProvider - CreateAboutWindupReportRuleProvider_1
+CreateFreeMarkerMethodReportRuleProvider - CreateWindupFreeMarkerFunctionReport
+CreateMigrationIssuesReportRuleProvider - CreateMigrationIssuesReportRuleProvider_1
+ExportCSVFileRuleProvider - ExportCSVFileRuleProvider_1
+Create Spring Bean Report - Create Spring Bean Report_1
+Create Remote Service Report - Create Remote Service Report_1
+Create Server Resources Report - Create Server Resources Report_1
+Create JBPM Report - Create JBPM Report_1
+Create JPA Report - Create JPA Report_1
+Create Hibernate Report - Create Hibernate Report_1
+Create EJB Report - Create EJB Report_1
+## PostReportGenerationPhase
+GenerateIndexPageRuleProvider - GenerateIndexPageRuleProvider_1
+CreateSourceReportRuleProvider - CreateSourceReportRuleProvider_1
+AttachApplicationReportsToIndexRuleProvider - AttachApplicationReportsToIndexRuleProvider_1
+## ReportRenderingPhase - CssJsResourceRenderingRuleProvider - CssJsResourceRenderingRuleProvider_1
+RenderReportRuleProvider - RenderReportRuleProvider_1
+RenderReportRuleProvider - RenderReportRuleProvider_2
+## PostFinalizePhase - DeleteWorkDirsAtTheEndRuleProvider - DeleteWorkDirsAtTheEndRuleProvider_1
+DeleteWorkDirsAtTheEndRuleProvider - DeleteWorkDirsAtTheEndRuleProvider_2
+ExecutionTimeReportRuleProvider - ExecutionTimeReportRuleProvider_1
+RenderRuleProviderReportRuleProvider - RenderRuleProviderReportRuleProvider_1
 ```
 
 * `RenderReportRuleProvider`
