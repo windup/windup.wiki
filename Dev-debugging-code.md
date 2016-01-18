@@ -1,3 +1,4 @@
+SoutPipe for Gremlin queries debugging
 
     private static class SoutPipe implements PipeFunction
     {
