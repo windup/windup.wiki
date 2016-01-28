@@ -1,5 +1,6 @@
+:ProductName: Windup
 :ProductShortName: Windup
-:ProductDistribution: windup-distribution-2.4.0-Final
+:ProductDistribution: windup-distribution-2.5.0-Final
 :ProductHomeVar: WINDUP_HOME 
 
 
