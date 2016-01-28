@@ -2,8 +2,8 @@ topics/templates/document-attributes.adoc[]
 
 //:ProductName: Windup
 //:ProductShortName: Windup
-//:ProductVersion: 2.4.0-Final
-//:ProductDistribution: windup-distribution-2.4.0-Final
+//:ProductVersion: 2.5.0-Final
+//:ProductDistribution: windup-distribution-2.5.0-Final
 //:ProductHomeVar: WINDUP_HOME 
 
 

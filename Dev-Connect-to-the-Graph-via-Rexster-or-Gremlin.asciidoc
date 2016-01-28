@@ -20,7 +20,7 @@ As previously stated, Rexster is usually deployed by default along your with tes
 @Deployment
     @Dependencies({
                 ....
-                @AddonDependency(name = "org.jboss.windup.rexster:windup-rexster", version = "2.4.0-SNAPSHOT", imported=false),
+                @AddonDependency(name = "org.jboss.windup.rexster:windup-rexster", version = "2.5.0-SNAPSHOT", imported=false),
                 ....
     })
 ----
@@ -42,7 +42,7 @@ password: rexster
 On each run, Windup saves a file `graph/TitanConfiguration.properties`, which you can use to connect to with the Gremlin console.
 
 ----
-ondra@lenovo:~/tmp/windup-distribution-2.4.0-SNAPSHOT$ gremlin 
+ondra@lenovo:~/tmp/windup-distribution-2.5.0-SNAPSHOT$ gremlin 
 
          \,,,/
          (o o)
