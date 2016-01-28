@@ -1,4 +1,4 @@
-include::topics/templates/document-attributes.adoc[]
+topics/templates/document-attributes.adoc[]
 
 //:ProductName: Windup
 //:ProductShortName: Windup
