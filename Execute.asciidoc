@@ -192,7 +192,7 @@ bin/windup --listTag
 
 --exportCSV (optional):: Export the report data to a CSV formatted file on your local file system. {ProductShortName} creates the file in the directory specified by the `--output` argument. The CSV file can be imported into your favorite spreadsheet program for data manipulation and analysis. For details, see link:Export-the-Report-for-Use-by-Spreadsheet-Programs[Export the Report for Use by Spreadsheet Programs].
 
---additionalClassPath JAR_OR_DIRECTORY_1 JAR_OR_DIRECTORY_2 (optional):: Use this option to add additional JAR files or directories to the classpath so that they are available to be used for decompilation and other analysis. Example:
+--additionalClassPath JAR_OR_DIRECTORY_1 JAR_OR_DIRECTORY_2 (optional):: Use this option to add additional JAR files or directories to the classpath so they are available for decompilation or other analysis. For example:
 +
 ----
 --additionalClassPath MyClasses.jar com/mycompany/
