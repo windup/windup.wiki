@@ -133,6 +133,8 @@ However, if you specify the `--overwrite` argument, {ProductShortName} will proc
 Be careful not to specify a report output directory that contains important information!
 ====
 
+--overwrite (optional):: Specify this argument only if you are certain you want to force {ProductShortName} to delete the existing *OUTPUT_REPORT_DIRECTORY* directory. If you do not specify this argument and the `--output` directory exists, you are prompted to choose whether to overwrite the contents.
+
 --sourceMode (optional):: If used, indicates the application to be evaluated contains source files rather than compiled binaries. See the the xref:input-file-argument-description-table[Input File Argument Description Table] above for details.
 
 --explodedApp (optional):: If used, indicates the directory contains source files for a single application or directory entries for multiple applications. See the the xref:input-file-argument-description-table[Input File Argument Description Table] above for details.
@@ -169,7 +171,6 @@ WARNING: If you omit the `--packages` argument, every package in the application
 --excludePackages *PACKAGE_1* *PACKAGE_2* *PACKAGE_N* (optional):: This is a space-delimited list of the packages to be excluded by {ProductShortName}.
 
 
---overwrite (optional):: Specify this argument only if you are certain you want to force {ProductShortName} to delete the existing *OUTPUT_REPORT_DIRECTORY* directory. If you do not specify this argument and the `--output` directory exists, you are prompted to choose whether to overwrite the contents.
 
 --includeTags TAG_1 TAG_2 (optional):: Limit processing to rules that contain the specified tags. If this option is not specified, all tags are processed. Multiple tags are delimited by spaces.
 
