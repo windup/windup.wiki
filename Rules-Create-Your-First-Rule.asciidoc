@@ -6,6 +6,7 @@
 [[Rules-Create-Your-First-Rule]]
 === Create Your First XML Rule
 
+[discrete]
 ==== Overview 
 
 This topic guides you through the process of creating and testing your first {ProductShortName} XML-based rule.
@@ -22,10 +23,12 @@ Additional details about creating XML rules, with example syntax, can be found h
 
 As you create your first rule, refer to the http://windup.jboss.org/schema/windup-jboss-ruleset.xsd[Rules Schema] for valid XML syntax. 
 
+[discrete]
 ==== Rule Example Description
 
 In this example, you write a rule to discover instances where an application defines a `jboss-web.xml` file containing a `<class-loading>` element and provide a link to the documentation that describes how to migrate the code. 
 
+[discrete]
 ==== Create the Directory Structure for the Rule
 
 . Create a directory structure to contain your first rule and the data file to use for testing. 
@@ -38,6 +41,7 @@ $ mkdir -p migration-rules/data
 
 . This directory structure will also be used to hold the generated {ProductShortName} reports.
 
+[discrete]
 ==== Create Data to Test the Rule
 
 . Use your favorite editor or IDE to create a `jboss-web.xml` file in the `~/migration-rules/data/` subdirectory. 
@@ -56,6 +60,7 @@ $ mkdir -p migration-rules/data
 </jboss-web>
 ----
 
+[discrete]
 ==== Create the Rule
 
 . Use your favorite editor or IDE to create an XML file in the `~/migration-rules/rules/` subdirectory named `JBoss5-web-class-loading.windup.xml`. Copy in the following content.
@@ -177,6 +182,7 @@ NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XM
 </ruleset>
 ----
 
+[discrete]
 ==== Install the Rule
 
 A {ProductShortName} rule is installed simply by copying the rule to the appropriate folder. 
@@ -188,11 +194,13 @@ For Linux or Mac: ~/.windup/rules/
 For Windows: "\Documents and Settings\USER_NAME\.windup\rules\" or "\Users\USER_NAME\.windup\rules\"
 ----
 
+[discrete]
 ==== Validate the Rule Against the Schema
 
 To validate your XML rule using the {ProductShortName} rule schema, see link:Rules-Validate-Rulesets-Against-the-Schema[Validate Rulesets Against the Schema].
 
 
+[discrete]
 ==== Test the Rule
 
 . Open a terminal and navigate to the {ProductHomeVar} directory.
@@ -212,6 +220,10 @@ For Windows:  bin\windup.bat --sourceMode --input migration-rules\data --output 
               Access it at this URL: file:///home/your-username/migration-rules/reports/index.html
 
 ----
+
+[discrete]
+==== Review the Report
+
 . Access the report at ~/migration-rules/reports/index.html to be sure it provides the expected results. 
 * The _Overview_ page displays the *Name* of the input folder, "data", along with the  *Effort* of "1 Story Points".
 +
