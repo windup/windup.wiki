@@ -100,8 +100,8 @@ NOTE: The incidents and estimated _Story Points_ change as new rules are added t
 
 
 
-.{ProductShortName} Report: Overview and Application Messages
-image::report-jee-example-application-overview.png[Report Overview and Application Messages, 600]
+.{ProductShortName} Report - Overview and Application Messages
+image:report-jee-example-application-overview.png[Report Overview and Application Messages, 600]
 
 ====== Report Index
 
