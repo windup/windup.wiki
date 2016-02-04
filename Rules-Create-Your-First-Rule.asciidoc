@@ -213,22 +213,22 @@ For Windows:  bin\windup.bat --sourceMode --input migration-rules\data --output 
 
 ----
 . Access the report at ~/migration-rules/reports/index.html to be sure it provides the expected results. 
-* This page lists the applications that were processed by the command. This page displays the name of the input folder, *data*, along with the  *Effort* of "1 Story Points".
+* The _Overview_ page displays the *Name* of the input folder, "data", along with the  *Effort* of "1 Story Points".
 +
 .Application List
 image:CreateYourFirstRule-ReportOverview.png[Overview, 500]
 
-* Drill down into the _Report Index_ detail by clicking on the *data* link under the *Name* column. This report page summarizes the application migration effort and provides links to additional reports.
-
-Click on the *Application Details* link to view the application report. This report displays a link for the name of the file, "jboss-web.xml", along with 3 warnings under *Issues* and 1 *Story Points*.
-** JBoss Web XML
-** JBoss Web Application Descriptor
-** JBoss Web XML class-loading element is no longer valid
+* Click on the "data" link under the `Name` column to see the _Report Index_ page and review the migration summary. 
 +
-.Application Details Report
+.ReportIndex
 image:CreateYourFirstRule-ReportApplication.png[Overview, 500]
 
-* Drill down into _Source Report_ file detail by clicking on the "jboss-web.xml" file link. This report provides information about the file and summarizes the story points. It also highlights the `<class-loading>` line in the `jboss-web.xml` file, provides the message "The class-loading element is no longer valid in the jboss-web.xml file.", and provides a link to the https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6[Create or Modify Files That Control Class Loading in JBoss EAP 6] topic in the JBoss EAP 6 Migration Guide. Click on the link to be sure the link is valid.
+* Click on the *Application Details* link to view the application report. This report displays a link for the name of the file, "jboss-web.xml", along with warnings and 1 *Story Points*.
++
+.Application Details Report
+image:CreateYourFirstRule-ReportApplicationDetails.png[Overview, 500]
+
+* Drill down into _Source Report_ file detail by clicking on the *jboss-web.xml* file link. This report provides information about the file and summarizes the story points. It also highlights the `<class-loading>` line in the `jboss-web.xml` file, provides the message "The class-loading element is no longer valid in the jboss-web.xml file.", and provides a link to the https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/6.4/html-single/Migration_Guide/index.html#Create_or_Modify_Files_That_Control_Class_Loading_in_JBoss_Enterprise_Application_Platform_6[Create or Modify Files That Control Class Loading in JBoss EAP 6] topic in the JBoss EAP 6 Migration Guide. Click on the link to be sure the link is valid.
 +
 image:CreateYourFirstRule-ReportSource.png[Overview, 500]
 
