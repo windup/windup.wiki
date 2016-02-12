@@ -14,7 +14,7 @@ This is the description of how is is configured.
 ==== Procedure To Set It Up
 
 . Get a RHN account. Your organization should give you one.
-. Add your keys to OpenStack
+. Add your keys to the instance
 . Login to the machine - user is `cloud-user`
 . `sudo su -`
 . `subscription-manager register --auto-attach`
