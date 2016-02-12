@@ -3,14 +3,13 @@
 [[Dev-Jenkins-Setup]]
 === Jenkins Setup
 
-The {ProductName} team has a Jenkins instance on OpenStack.
+The {ProductName} team has a Jenkins instance in a VM on Wonka.
 
-This is the description of how to set it up.
+This is the description of how is is configured.
 
 ==== Requirements
 
-* Instance size: c3.mxlarge or bigger
-* System: RHEL 7 GA Guest
+* System: RHEL 7 Server
 
 ==== Procedure To Set It Up
 
