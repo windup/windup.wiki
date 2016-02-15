@@ -11,7 +11,7 @@ Shared Data Model:: {ProductName} creates a shared data model graph that provide
 
 * It enables complex rule interaction, allowing rules to pass findings to other rules.
 * It enables 3rd-party plug-ins to interact with other plug-ins, rules and reports.
-* The findings in data graph model can be searched and queried during rule execution and used for reporting purposes.
+* The findings in the data graph model can be searched and queried during rule execution and used for reporting purposes.
 
 Extensibility::
 
@@ -19,7 +19,7 @@ Extensibility::
 
 * It provides a plug-in API to inject other applications into {ProductName}.
 * It enables 3rd-parties to create simple POJO plug-ins that can interact with the data graph.
-* Means we don’t have to invent everything. Users with domain knowledge can implement their own rules.
+* Means we do not have to invent everything. Users with domain knowledge can implement their own rules.
 
 Better Rules::
 
@@ -28,7 +28,7 @@ Better Rules::
 * XML-based rules are simple to write and and easy to implement.
 * Java-based rule add-ons are based on  http://ocpsoft.org/rewrite/[OCPsoft Rewrite] and provide greater flexibility and power creating when rules.
 * Rules can now be nested to handle more complex situations. This means you can nest simple statements rather than use complex XPATH or REGEX expressions.
-*Rules can be linked using and/or statements
+* Rules can be linked using and/or statements.
 
 Work Estimation:: 
 
@@ -38,6 +38,6 @@ Better Reporting::
 
 {ProductName}  reports are now targeted for specific audiences.
 
-* Project Management - Reports detail the type of work and estimation of effort to complete the tasks.
+* Project Management: Reports detail the type of work and estimation of effort to complete the tasks.
 * Developers: Reports provide hints and suggested code changes by class or file.
 
