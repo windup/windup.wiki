@@ -20,6 +20,10 @@ Estimating the _level of effort_ for the _story points_ for a rule can be tricky
 |Story Points
 |Description
 
+|Information
+|0
+|An informational warning with very low or no priority for migration.
+
 |Trivial
 |1
 |The migration is a trivial change or a simple library swap with no or minimal API changes.
