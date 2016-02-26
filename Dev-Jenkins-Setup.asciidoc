@@ -5,7 +5,7 @@
 
 The {ProductName} team has a Jenkins instance in a VM on Wonka.
 
-This is the description of how is is configured.
+This is the description of how it is configured.
 
 ==== Requirements
 
