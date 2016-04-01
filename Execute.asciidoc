@@ -217,6 +217,12 @@ bin/windup --updateRulesets
 
 --batchMode (optional):: Specifies that {ProductShortName} should be run in a non-interactive mode without prompting for confirmation. This mode takes the default values for any parameters not passed in via the command line.
 
+--enableClassNotFoundAnalysis (optional):: Enables analysis of Java files that are not available on the Classpath. This should be left off if some classes will be unavailable at analysis time.
+
+--enableTattletale (optional):: Enables Tattletale embedded processing and Windup will generate a report a Tattletale report for each application.
+
+--enableCompatibleFilesReport (optional):: Enables generation of 'Compatible Files' report. Due to processing all files without found issues, this report may take a long time for large applications.
+
 [[command-examples]]
 ==== {ProductShortName} Command Examples
 
