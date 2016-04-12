@@ -29,7 +29,7 @@ A  ruleset is a group of one or more rules that targets a specific area of migra
 
 ==== Predefined Rules
 
-{ProductShortName} provides some predefined rules for more common migration requirements, for example, mapping files from the source platform to target platform. The following is an example of the predefined "XmlFileMappings" rule.
+{ProductShortName} provides some predefined rules for common migration requirements, for example, mapping files extensions to a particular file type. The following is an example of the predefined "XmlFileMappings" rule.
 
 [source,xml,options="nowrap"]
 ----
