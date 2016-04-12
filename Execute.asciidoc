@@ -185,7 +185,7 @@ When one or more tags are specified here, then only rules with these tags will b
 For the list of the available tags, use the `--listTags` argument on the `windup` command line as in the following example.
 [options="nowrap"]
 ----
-bin/windup --listTag
+bin/windup --listTags
 ----
 ====
 
