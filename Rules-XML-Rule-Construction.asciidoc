@@ -16,6 +16,7 @@ A  ruleset is a group of one or more rules that targets a specific area of migra
 *** **<dependencies/>**: Rule add-ons required by this ruleset.
 *** ** <sourceTechnology/>**: Source technology
 *** ** <targetTechnology/>**: Target technology
+*** ** <overrideProvider>true|false</overrideProvider>**: Indicates that this ruleset will override any rules with the same ID within the core set of rules. Both the ruleset id and the rule id must match a rule in the core ruleset for this to work. If this is not specified, the default is "false".
 ** **<rules>**: This element contains the individual rules.
 *** **<rule id="UNIQUE_RULESET_ID_UNIQUE_RULE_ID">**: This element defines the rule and gives it a unique ID. One or more rules can be defined for a ruleset. 
 **** **<when>**: This element defines the condition or conditions to match on. For a detailed description of the elements allowed in a `<when>`, see link:Rules-XML-Rule-When-Condition-Syntax[XML Rule - When Condition Syntax].
