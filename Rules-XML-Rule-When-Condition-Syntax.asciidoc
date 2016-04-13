@@ -67,7 +67,7 @@ _Example:_
 
 [options="nowrap"]
 ----
-sourceMatch="log4j.logger"
+matchesSource="log4j.logger"
 ----
 
 |as
