@@ -19,3 +19,15 @@ mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -Ddev
 * Mark the version as released in Jira https://issues.jboss.org/plugins/servlet/project-config/WINDUP/versions
 * Push the unresolved issues to the next version
 * Roll out the barrels & celebrate
+
+------
+
+    REL=6.0
+    DEV=6.1-SNAPSHOT
+    mvn release:prepare release:perform \
+    -DskipTests -Darguments=-DskipTests -Dgwt.compiler.skip=true -Dmvn.test.skip=true -Dfurnace.dot.skip \
+    -DreleaseVersion=$REL \
+    -Dtag=$REL \
+    -DdevelopmentVersion=$DEV
+
+
