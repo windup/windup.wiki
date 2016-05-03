@@ -12,6 +12,7 @@ mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -Ddev
   - windup-rulesets
   - windup-quickstarts (each pom.xml separatedly) - link:Dev-Quickstart-Release-Instructions[Windup Quickstarts Release Instructions]
   - windup-distribution
+  - nexus-repository-indexer
 * Build & upload the distribution ZIP
 * Javadoc to windup/windup, branch gh-pages
 * HTML single-page docs to windup/windup, branch gh-pages
