@@ -1,5 +1,3 @@
-:ProductName: Windup
-
 # Windup Release Checklist
 
 * [Compile a list of "what's new in Windup <X.Y.Z>"](https://github.com/windup/windup/wiki/What's-new-in-Windup--and-Release-notes) [put to front as we should review that before releasing]
