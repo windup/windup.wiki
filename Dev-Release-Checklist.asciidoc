@@ -12,6 +12,7 @@ mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -Ddev
   - `windup-rulesets`
   - `windup-quickstarts` (each `pom.xml` separatedly) - link:Dev-Quickstart-Release-Instructions[Windup Quickstarts Release Instructions]
   - `windup-distribution`
+  - `windup-maven-plugin`
   - `nexus-repository-indexer`
 * Release & upload a new version of `nexus-repository-indexer` to have a fresh Maven index next time [optional?]
 * Build & upload the distribution ZIP
