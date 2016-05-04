@@ -7,7 +7,7 @@ mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -Ddev
 ```
 * Update `<version.windup>...</version.windup>` manually or with `mvn versions:update-property -Dproperty=version.windup -DnewVersion=<new_windup_version>` in:
   - `windup-rulesets`
-  - `windup-quickstarts` (each `pom.xml` separatedly) - link:Dev-Quickstart-Release-Instructions[Windup Quickstarts Release Instructions]
+  - `windup-quickstarts` (each `pom.xml` separatedly) - [Windup Quickstarts Release Instructions](Dev-Quickstart-Release-Instructions)
   - `windup-distribution`
   - `windup-maven-plugin`
   - `nexus-repository-indexer`
