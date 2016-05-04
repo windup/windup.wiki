@@ -18,7 +18,7 @@ mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -Ddev
 * Verify the distribution ZIP - download and run against some big app
 * PR: Announce to mailing lists (`windup-users@lists.jboss.org`, `jboss-migration@redhat.com`)
 * PR: Create a short video about what's new
-* Jira: Mark the version as released in Jira https://issues.jboss.org/plugins/servlet/project-config/WINDUP/versions
+* Jira: Mark the link:https://issues.jboss.org/plugins/servlet/project-config/WINDUP/versions[version as released]
 * Jira: Push the unresolved issues to the next version
 * Pub: Roll out the barrels & celebrate
 
