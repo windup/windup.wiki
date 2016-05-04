@@ -28,7 +28,7 @@ mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -Ddev
 * Pub: Roll out the barrels & celebrate
 
 
-==== Release Maven command example
+#### Release Maven command example
 
     REL=6.0
     DEV=6.1-SNAPSHOT
