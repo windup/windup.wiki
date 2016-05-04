@@ -25,7 +25,7 @@ mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -Ddev
   - A link to the "How to use" documentation
   - A link to the "What's new" video (if already created)
   - A link to release notes
-* Jira: Mark the link:https://issues.jboss.org/plugins/servlet/project-config/WINDUP/versions[version as released]
+* Jira: Mark the version as released - link:https://issues.jboss.org/plugins/servlet/project-config/WINDUP/versions[WINDUP], link:https://issues.jboss.org/plugins/servlet/project-config/WINDUPRULE/versions[WINDUPRULE]
 * Jira: Push the unresolved issues to the next version
 * Pub: Roll out the barrels & celebrate
 
