@@ -1,7 +1,6 @@
 :ProductName: Windup
 
-[[Dev-Release-Checklist]]
-=== {ProductName} Release Checklist
+# {ProductName} Release Checklist
 
 * link:https://github.com/windup/windup/wiki/What's-new-in-Windup--and-Release-notes[Compile a list of "what's new in Windup <X.Y.Z>"] [put to front as we should review that before releasing]
 * Build & upload artifacts
