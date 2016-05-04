@@ -8,7 +8,7 @@
 ```
 mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -DdevelopmentVersion=<X.Y.Z+1-SNAPSHOT>
 ```
-* Update `<version.windup>...</version.windup>` in:
+* Update `<version.windup>...</version.windup>` manually or with `mvn versions:update-property -Dproperty=version.windup -DnewVersion=<new_windup_version>` in:
   - `windup-rulesets`
   - `windup-quickstarts` (each `pom.xml` separatedly) - link:Dev-Quickstart-Release-Instructions[Windup Quickstarts Release Instructions]
   - `windup-distribution`
@@ -19,7 +19,7 @@ mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -Ddev
 * HTML single-page docs to `windup/windup`, branch `gh-pages`
 * Verify the distribution ZIP - download and run against some big app
 * PR: Create a short video about what's new
-* PR: Announce the release to mailing lists (`windup-users@lists.jboss.org`, `jboss-migration@redhat.com`), including:
+* PR: Announce the release to mailing lists (`windup-users@lists.jboss.org`, `jboss-announce@redhat.com`, `jboss-migration@redhat.com`), including:
   - What's new
   - A link to the download
   - A link to the "How to use" documentation
