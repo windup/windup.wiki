@@ -1,8 +1,8 @@
 :ProductName: Windup
 
-# {ProductName} Release Checklist
+# Windup Release Checklist
 
-* link:https://github.com/windup/windup/wiki/What's-new-in-Windup--and-Release-notes[Compile a list of "what's new in Windup <X.Y.Z>"] [put to front as we should review that before releasing]
+* [Compile a list of "what's new in Windup <X.Y.Z>"](https://github.com/windup/windup/wiki/What's-new-in-Windup--and-Release-notes) [put to front as we should review that before releasing]
 * Build & upload artifacts
 ```
 mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -DdevelopmentVersion=<X.Y.Z+1-SNAPSHOT>
