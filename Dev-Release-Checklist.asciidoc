@@ -3,7 +3,7 @@
 [[Dev-Release-Checklist]]
 === {ProductName} Release Checklist
 
-* Compile a list of "what's new in Windup <X.Y.Z>" [put to front as we should review that before release]
+* link:https://github.com/windup/windup/wiki/What's-new-in-Windup--and-Release-notes[Compile a list of "what's new in Windup <X.Y.Z>"] [put to front as we should review that before release]
 * Build & upload artifacts
 ```
 mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -DdevelopmentVersion=<X.Y.Z+1-SNAPSHOT>
