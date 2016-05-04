@@ -14,7 +14,7 @@ mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -Ddev
   - `windup-distribution`
   - `windup-maven-plugin`
   - `nexus-repository-indexer`
-* Release & upload a new version of `nexus-repository-indexer` to have a fresh Maven index next time [optional?]
+* [optional] Release & upload a new version of `nexus-repository-indexer` to have a fresh Maven index next time
 * Build & upload the distribution ZIP
 * Javadoc to `windup/windup`, branch `gh-pages`
 * HTML single-page docs to `windup/windup`, branch `gh-pages`
