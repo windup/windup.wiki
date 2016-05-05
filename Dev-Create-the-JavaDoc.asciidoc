@@ -25,3 +25,22 @@ mvn validate -PjavadocDist
 . If you want to add the JavaDoc to the latest published release, copy this folder to a backup location and then see link:Dev-Documentation-Process[Documentation Process] for instructions.
 
 NOTE: To cross-link with 3rd-party libraries, see https://issues.jboss.org/browse/WINDUP-422[WINDUP-422] and http://stackoverflow.com/questions/27392535/javadoc-how-to-make-it-link-the-dependencies-maven-project.
+
+=== The script
+
+mvn clean
+git checkout 2.5.0.Final ## Current release tag
+mvn validate -PjavadocDist
+mv target/apidocs/ ..
+mvn clean
+git checkout gh-pages
+git pull upstream gh-pages
+rm docs/latest  ## A soft link
+cd docs
+mkdir -p 2.5.0.Final/javadoc/
+ln -s 2.5.0.Final/ latest
+cd ..
+mv ../apidocs/* docs/latest/javadoc
+rm -rf ../apidocs/
+git add docs
+git commit -m "Added 2.5.0.Final javadoc"
