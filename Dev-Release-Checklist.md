@@ -27,13 +27,16 @@ mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -Ddev
 * Jira: Push the unresolved issues to the next version
 * Pub: Roll out the barrels & celebrate
 
+#### Release Maven command example
+
+For `windup-core`, there's a release script at `build/release_windup.sh`.
 
 #### Release Maven command example
 
     REL=6.0
     DEV=6.1-SNAPSHOT
     mvn release:prepare release:perform \
-    -DskipTests -Darguments=-DskipTests -Dgwt.compiler.skip=true -Dmvn.test.skip=true -Dfurnace.dot.skip \
+    -DskipTests -Darguments=-DskipTests -Dmvn.test.skip=true -Dfurnace.dot.skip \
     -DreleaseVersion=$REL \
     -Dtag=$REL \
     -DdevelopmentVersion=$DEV
