@@ -47,4 +47,6 @@ rm -rf ../apidocs/
 git add docs
 git commit -m "Add $VER javadoc"
 git push upstream gh-pages
+sleep 300  ## Takes a while before the new gh-pages gets propagated.
+firefox http://windup.github.io/windup/docs/latest/javadoc/
 ------------------------
