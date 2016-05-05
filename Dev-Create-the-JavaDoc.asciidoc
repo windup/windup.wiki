@@ -28,6 +28,7 @@ NOTE: To cross-link with 3rd-party libraries, see https://issues.jboss.org/brows
 
 === The script
 
+------------------------
 VER=2.5.0.Final
 mvn clean
 git checkout $VER ## Current release tag
@@ -46,3 +47,4 @@ rm -rf ../apidocs/
 git add docs
 git commit -m "Add $VER javadoc"
 git push upstream gh-pages
+------------------------
