@@ -122,6 +122,49 @@ _Example:_
 <location>IMPORT</location>
 ----
 
+|<annotation-literal>
+a|Match on literal values inside of annotations.
+
+The below example would match on `@MyAnnotation(myvalue="test")`.
+
+[source,xml,options="nowrap"]
+----
+<javaclass references="org.package.MyAnnotation">
+    <location>ANNOTATION</location>
+    <annotation-literal name="myvalue" pattern="test"/>
+</javaclass>
+----
+
+|<annotation-type>
+a|Match on a particular annotation type. You can supply subconditions to be matched against the annotation elements.
+
+The below example would match on a `Calendar` field declaration annotated with `@MyAnnotation(myvalue="test")`.
+
+[source,xml,options="nowrap"]
+----
+<javaclass references="java.util.Calendar">
+    <location>FIELD_DECLARATION</location>
+    <annotation-type pattern="org.package.MyAnnotation">
+        <annotation-literal name="myvalue" pattern="test"/>
+    </annotation-type>
+</javaclass>
+----
+
+|<annotation-list>
+a|Match on an item in an array within an annotation. If an array index is not specified, the condition will be matched if it applies to any item in the array. You can supply subconditions to be matched against this element. 
+
+The below example would match on `@MyAnnotation(mylist={"one","two"})`.
+
+[source,xml,options="nowrap"]
+----
+<javaclass references="org.package.MyAnnotation" >
+    <location>ANNOTATION</location>
+    <annotation-list name="mylist">
+        <annotation-literal pattern="two"/>
+    </annotation-list>
+</javaclass>
+----
+
 |===
 
 [[xmlfile-syntax]]
