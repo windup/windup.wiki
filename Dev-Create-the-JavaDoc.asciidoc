@@ -28,8 +28,9 @@ NOTE: To cross-link with 3rd-party libraries, see https://issues.jboss.org/brows
 
 === The script
 
+VER=2.5.0.Final
 mvn clean
-git checkout 2.5.0.Final ## Current release tag
+git checkout $VER ## Current release tag
 mvn validate -PjavadocDist
 mv target/apidocs/ ..
 mvn clean
@@ -37,10 +38,11 @@ git checkout gh-pages
 git pull upstream gh-pages
 rm docs/latest  ## A soft link
 cd docs
-mkdir -p 2.5.0.Final/javadoc/
-ln -s 2.5.0.Final/ latest
+mkdir -p $VER/javadoc/
+ln -s $VER/ latest
 cd ..
 mv ../apidocs/* docs/latest/javadoc
 rm -rf ../apidocs/
 git add docs
-git commit -m "Added 2.5.0.Final javadoc"
+git commit -m "Add $VER javadoc"
+git push upstream gh-pages
