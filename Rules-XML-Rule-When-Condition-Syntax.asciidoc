@@ -14,13 +14,13 @@ The following sections describe the more common XML `when` rule conditions.
 * xref:file-syntax[file Syntax]
 
 [[javaclass-syntax]]
-==== javaclass Syntax
+==== <javaclass> Syntax
 
 ===== Summary 
 
-Use the `javaclass` element to find imports, methods, variable declarations, annotations, class implementations, and other items related to Java classes. For a better understanding of the `javaclass` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] class.
+Use the `<javaclass>` element to find imports, methods, variable declarations, annotations, class implementations, and other items related to Java classes. For a better understanding of the `<javaclass>` condition, see the JavaDoc for the http://windup.github.io/windup/docs/latest/javadoc/org/jboss/windup/rules/apps/java/condition/JavaClass.html[JavaClass] class.
 
-The following is an example of a rule that tests for WebLogic-specific Apache XML `javaclass` packages.
+The following is an example of a rule that tests for WebLogic-specific Apache XML `<javaclass>` packages.
 [source,xml,options="nowrap"]
 ----
 <rule id="weblogic-03000">
@@ -38,9 +38,9 @@ The following is an example of a rule that tests for WebLogic-specific Apache XM
 </rule>
 ----
 
-===== Construct a javaclass Element
+===== Construct a <javaclass> Element
 
-====== javaclass Element Attributes
+====== <javaclass> Element Attributes
 
 [cols="1,1,3", options="header"] 
 |===
