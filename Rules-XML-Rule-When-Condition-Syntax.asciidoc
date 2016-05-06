@@ -7,11 +7,11 @@ The complete XML rule schema is located here: http://windup.jboss.org/schema/win
 
 The following sections describe the more common XML `when` rule conditions. 
 
-* xref:javaclass-syntax[javaclass Syntax]
-* xref:xmlfile-syntax[xmlfile Syntax]
-* xref:project-syntax[project Syntax]
-* xref:filecontent-syntax[filecontent Syntax]
-* xref:file-syntax[file Syntax]
+* xref:javaclass-syntax[<javaclass> condition syntax]
+* xref:xmlfile-syntax[<xmlfile> condition syntax]
+* xref:project-syntax[<project> condition syntax]
+* xref:filecontent-syntax[<filecontent> condition syntax]
+* xref:file-syntax[<file> condition syntax]
 
 [[javaclass-syntax]]
 ==== <javaclass> Syntax
