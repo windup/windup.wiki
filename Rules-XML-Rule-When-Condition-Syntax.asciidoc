@@ -105,7 +105,7 @@ in="{*}File1"
 
 |===
 
-====== JavaClass Element Child Elements
+====== <javaclass> Element Child Elements
 
 [cols="1,4", options="header"] 
 |===
