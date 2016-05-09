@@ -150,7 +150,8 @@ with wildcards, discovering available packages in input)
 tree like structure)
  * Added/Fixed core migration rules
 
-Jira "what's new" report replacement 
+
+#### Jira "what's new" report replacement 
 
     (WINDUP-\d+)\s+\n\n(.*)
     <a href="https://issues.jboss.org/browse/$1">$1</a> $2
