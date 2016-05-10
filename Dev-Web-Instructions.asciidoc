@@ -1,3 +1,8 @@
+=== OBSOLETE ===
+
+This page is now moved to README.md:
+https://github.com/windup/site-windup.jboss.org/blob/master/README.md
+
 :ProductName: Windup
 :ProductShortName: Windup
 
