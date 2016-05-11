@@ -6,6 +6,14 @@
 
 ## 2.5.0.Final
 
+### Highlights
+
+* Significantly faster analysis for large applications
+* New rules for JBoss EAP 6 to 7 upgrades
+* Ability to override and disable existing rules
+* Improved layouts and presentation for all reports
+* Updated Maven plugin, showcased in a new quickstart
+
 
 ### Features
 
@@ -140,16 +148,7 @@
 * [WINDUP-604](https://issues.jboss.org/browse/WINDUP-604) Read JMS Pool Configurations from Vendor Specific EJB
 * [WINDUP-540](https://issues.jboss.org/browse/WINDUP-540) Report improvements suggestions from the UX team
 
-
- * CLI user experience changes (bootstrap help faster, packages can be
-with wildcards, discovering available packages in input)
- * added VisualAge Generator generated classes into ignored packages
- * Updated Maven plugin with showcasing it in new Quickstart
- * Migration issues report rework
- * Enhanced of all reports layouts to be more user friendly (graphs,
-tree like structure)
- * Added/Fixed core migration rules
-
+***
 
 #### Jira "what's new" report replacement 
 
