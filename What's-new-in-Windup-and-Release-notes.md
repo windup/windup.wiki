@@ -1,8 +1,9 @@
 # What's new in Windup releases
 
-## 2.6.0.Final [under development]
+## 2.6.0 [under development]
 
-* **"Mavenized" application** - A stub of Maven project structure - `pom.xml` files with dependencies.
+* **"Mavenization"** utility for quickly creating a stub Maven project structure with POMs and dependencies
+* **Effort estimate corrections** to de-duplicate incident counts and story points for issues in shared libraries 
 
 ## 2.5.0.Final
 
