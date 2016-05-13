@@ -124,7 +124,7 @@ NOTE: {ProductShortName} identifies files with the `.windup.xml` extension as XM
 ----
 . Complete the `perform` action for this rule. 
 * Add a classification and descriptive title.
-* Assign a level of effort of "1" to this task.
+* Assign a level of effort of `1` to this task.
 * Provide a hint with an informative message and a link to documentation that describes the migration details. 
 +
 [source,xml,options="nowrap"]
@@ -210,9 +210,8 @@ For Windows:  bin\windup.bat --sourceMode --input migration-rules\data --output 
 +
 [options="nowrap"]
 ----
-***SUCCESS*** Windup report created: /home/your-username/migration-rules/reports/index.html
+Windup report created: /home/your-username/migration-rules/reports/index.html
               Access it at this URL: file:///home/your-username/migration-rules/reports/index.html
-
 ----
 
 [discrete]
@@ -220,17 +219,17 @@ For Windows:  bin\windup.bat --sourceMode --input migration-rules\data --output 
 
 Access the report at ~/migration-rules/reports/index.html to be sure it provides the expected results. 
 
-. The _Overview_ page displays the *Name* of the input folder, "data", along with the  *Effort* of "1 Story Points".
+. The *Overview* page displays the name of the application or input folder, `data` in this case, along with the associated technology and story points.
 +
 .Application List
 image:CreateYourFirstRule-ReportApplicationList.png[Overview, 500]
 
-. Click on the "data" link under the `Name` column to see the _Report Index_ page and review the migration summary. 
+. Click on the link under the *Name* column to see the *Report Index* page and review the migration summary. 
 +
 .ReportIndex
 image:CreateYourFirstRule-ReportApplication.png[Overview, 500]
 
-. Click on the *Application Details* link to view the application report. This report displays a link for the name of the file, "jboss-web.xml", along with warnings and 1 *Story Points*.
+. Click on the *Application Details* link to view the application report. This report displays a link for the name of the file, `jboss-web.xml`, along with warnings and a story point of `1`.
 +
 .Application Details Report
 image:CreateYourFirstRule-ReportApplicationDetails.png[Overview, 500]
