@@ -17,12 +17,12 @@ A  ruleset is a group of one or more rules that targets a specific area of migra
     <dependencies/> <!-- The rule add-ons required by this ruleset. -->
     <sourceTechnology/> <!-- The source technology. -->
     <targetTechnology/> <!-- The target technology. -->
-    <overrideRules/> <!-- Indicates that rules in this ruleset override existing rules. --> <1>
+    <overrideRules/> <!-- Indicates rule overriding. --> <1>
   <rules> <!-- Contains one or more individual rules. -->
     <rule id="UNIQUE_RULE_ID"> <!-- Defines a rule with a unique ID. --> <2>
       <when/> <!-- The conditions to match on. --> <3>
-      <perform/> <!-- The action to be performed when the rule condition is matched. --> <4>
-      <otherwise/> <!-- The action to be performed when the rule condition is not matched. --> <5>
+      <perform/> <!-- The action to perform when the condition is matched. --> <4>
+      <otherwise/> <!-- The action to perform when the condition is not matched. --> <5>
       <where/> <!-- Matches on a string pattern. --> 
     <file-mapping/> <!-- Maps an extension to a graph type. -->
     <package-mapping/> <!-- Maps a package pattern to a organization name. -->
