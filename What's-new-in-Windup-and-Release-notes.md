@@ -4,6 +4,7 @@
 
 * **"Mavenization"** utility for quickly creating a stub Maven project structure with POMs and dependencies
 * **Effort estimate corrections** to de-duplicate incident counts and story points for issues in shared libraries 
+* **Victims plugin** which recognizes artefacts which contain known security vulnerabilities.
 
 ## 2.5.0.Final
 
