@@ -41,8 +41,6 @@ See xref:command-examples[{ProductShortName} Command Examples] below for concret
 [[command-examples]]
 ==== {ProductShortName} Command Examples
 
-//The following examples report against applications located in the {ProductShortName} source https://github.com/windup/windup/tree/master/test-files[test-files] directory.
-
 [discrete]
 ===== Running {ProductShortName} on Source Code
 
@@ -70,13 +68,7 @@ To override the default _Fernflower_ decompiler, pass the `-Dwindup.decompiler` 
 
 [source,options="nowrap"]
 ----
-WINDUP_HOME/bin/windup -Dwindup.decompiler=procyon --input INPUT_ARCHIVE_OR_DIRECTORY --output OUTPUT_REPORT_DIRECTORY
-  --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
-----
-
-[source,options="nowrap"]
-----
-WINDUP_HOME/bin/windup -Dwindup.decompiler=procyon --input INPUT_ARCHIVE_OR_DIRECTORY --output OUTPUT_REPORT_DIRECTORY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
+WINDUP_HOME/bin/windup -Dwindup.decompiler=procyon --input INPUT_ARCHIVE_OR_DIRECTORY --output OUTPUT_REPORT_DIRECTORY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2
 ----
 
 
