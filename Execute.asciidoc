@@ -2,110 +2,95 @@
 :ProductShortName: Windup
 :ProductHomeVar: WINDUP_HOME 
 
+[[execute]]
 === Execute {ProductName}
 
-==== Overview 
+These instructions use the link:About-the-HOME-Variable[{ProductHomeVar}] replaceable variable to refer to the fully qualified path to your {ProductShortName} installation.
 
-These instructions use the replaceable variable `{ProductHomeVar}` to refer to the fully qualified path to your {ProductShortName} installation. For more information, see link:About-the-HOME-Variable[About the {ProductHomeVar} Variable].
+[[run-windup]]
+==== Run {ProductShortName}
 
+Use the following steps to run Windup against your application.
 
-==== Quick Example on how to run {ProductShortName}
-
-The following examples report against applications located in the {ProductShortName} source https://github.com/windup/windup/tree/master/test-files[test-files] directory.
-
-===== Running {ProductShortName} on a project with a source code
-
-The following command runs against the https://github.com/windup/windup/tree/master/test-files/seam-booking-5.2[seam-booking-5.2] application source code. It evaluates all `org.jboss.seam` packages and creates a directory named 'seam-booking-report' in the `/home/username/windup-reports/` directory to contain the reporting output.
-
-   bin/windup --sourceMode --input /home/username/windup-source/test-files/seam-booking-5.2/ --output /home/username/windup-reports/seam-booking-report --target eap --packages org.jboss.seam
-
-===== Running {ProductShortName} on an application archive (e.g. an EAR file)  
-
-The following command runs against the https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[jee-example-app-1.0.0.ear] EAR archive. It evaluates all `com.acme` and `org.apache` packages and creates a directory named 'jee-example-app-1.0.0.ear-report' in the `/home/username/windup-reports/` directory to contain the reporting output.
-
-    bin/windup  --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear/ --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --target eap --packages com.acme org.apache
-
-
-==== How to Run {ProductShortName}
-
-. Open a terminal and navigate to the {ProductHomeVar} directory. 
-. Run {ProductShortName} against the application using the appropriate command.
+. Open a terminal and navigate to the `WINDUP_HOME/bin` directory.
+. Execute the `windup` script, or `windup.bat` for Windows, and specify the appropriate arguments.
 +
-See xref:command-line-arguments[{ProductShortName} Command Line Arguments] below for a detailed description of the available command line arguments. 
-
-* The basic command to run {ProductShortName} uses the following syntax.
-+
-[options="nowrap"]
+[source,options="nowrap"]
 ----
-For Linux:
-$ bin/windup --input INPUT_ARCHIVE_OR_DIRECTORY ... --output OUTPUT_REPORT_DIRECTORY \
-   --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
-For Windows:
-> bin\windup.bat --input INPUT_ARCHIVE_OR_DIRECTORY ... --output OUTPUT_REPORT_DIRECTORY
-    --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
+$ ./windup --input /path/to/jee-example-app-1.0.0.ear --output /path/to/output --target eap --packages com.acme org.apache
 ----
 +
-
-* To evaluate an application archive, use the following syntax:
+At a minimum, you must specify the input archive or directory (`--input`) and the target technology (`--target`). Use the `--sourceMode` argument to run Windup against application source code. See xref:command-line-arguments[{ProductShortName} Command-Line Arguments] for a detailed description of all available command-line arguments.
 +
-[options="nowrap"]
-----
-bin/windup --input INPUT_ARCHIVE_OR_DIRECTORY --output OUTPUT_REPORT_DIRECTORY 
-  --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
-----
-
-* To run {ProductShortName} against application source code, add the `--sourceMode` argument:
+WARNING: Depending on the size of the application and the hardware Windup is running on, this command can take a very long time. It is recommended to specify one or more packages to evaluate. For additional tips on how to improve performance, see link:Optimize-Performance[Optimize {ProductShortName} Performance].
 +
-[options="nowrap"]
-----
-bin/windup  --sourceMode --input INPUT_ARCHIVE_OR_DIRECTORY --output OUTPUT_REPORT_DIRECTORY
-  --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
-----
-
-* To override the default _Fernflower_ decompiler, pass the `-Dwindup.decompiler` argument on the command line. For example, to use the _Procyon_ compiler, use the following syntax:
+You will see the following message in the terminal upon completion:
 +
-[options="nowrap"]
-----
-bin/windup -Dwindup.decompiler=procyon --input INPUT_ARCHIVE_OR_DIRECTORY --output OUTPUT_REPORT_DIRECTORY 
-  --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N 
-----
-
-+
-See xref:command-examples[{ProductShortName} Command Examples] below for concrete examples of commands that use source code directories and archives located in the {ProductShortName} GitHub repository.
-
-. You should see the following result upon completion of the command:
-+
-[options="nowrap"]
 ----
 Windup report created: PATH_TO_REPORTS/index.html
               Access it at this URL: file:///PATH_TO_REPORTS/index.html
 ----
+
+. Review the report.
 +
-WARNING: Depending on the size of the application and the hardware {ProductShortName} is running on, this command can take a very long time. For tips on how to improve performance, see link:Optimize-Performance[Optimize {ProductShortName} Performance].
+Navigate to the output directory and open the `index.html` file in a web browser. See the link:Review-the-Report[Review the Report] section for more details on evaluating report data.
 
-.  Open the `OUTPUT_REPORT_DIRECTORY/index.html` file in a browser to access the report.
-The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the supporting information for the report:
+See xref:command-examples[{ProductShortName} Command Examples] below for concrete examples of commands that use source code directories and archives located in the Windup GitHub repository. 
 
-        OUTPUT_REPORT_DIRECTORY/
-        ├── archives/
-        ├── graph/
-        ├── mavenized/
-        ├── reports/
-        ├── stats/
-        ├── index.html
-        ├── OPTIONAL_EXPORTED_CSV_FILE.csv
 
-. For details on how to evaluate the report data, see link:Review-the-Report[Review the Report].
+[[command-examples]]
+==== {ProductShortName} Command Examples
+
+//The following examples report against applications located in the {ProductShortName} source https://github.com/windup/windup/tree/master/test-files[test-files] directory.
+
+[discrete]
+===== Running {ProductShortName} on Source Code
+
+The following command runs against the {ProductShortName} https://github.com/windup/windup/tree/master/test-files/seam-booking-5.2[seam-booking-5.2] test application source code. It evaluates all `org.jboss.seam` packages and creates a directory named 'seam-booking-report' in the `/home/username/windup-reports/` directory to contain the reporting output.
+
+[source,options="nowrap"]
+----
+WINDUP_HOME/bin/windup --sourceMode --input /home/username/windup-source/test-files/seam-booking-5.2/ --output /home/username/windup-reports/seam-booking-report --target eap --packages org.jboss.seam
+----
+
+[discrete]
+===== Running {ProductShortName} on an Application Archive
+
+The following command runs against the {ProductShortName} https://github.com/windup/windup/blob/master/test-files/jee-example-app-1.0.0.ear[jee-example-app-1.0.0.ear] test EAR archive. It evaluates all `com.acme` and `org.apache` packages and creates a directory named 'jee-example-app-1.0.0.ear-report' in the `/home/username/windup-reports/` directory to contain the reporting output.
+
+[source,options="nowrap"]
+----
+WINDUP_HOME/bin/windup  --input /home/username/windup-source/test-files/jee-example-app-1.0.0.ear --output /home/username/windup-reports/jee-example-app-1.0.0.ear-report --target eap --packages com.acme org.apache
+----
+
+[discrete]
+===== Override {ProductShortName} Properties
+
+To override the default _Fernflower_ decompiler, pass the `-Dwindup.decompiler` argument on the command line. For example, to use the _Procyon_ compiler, use the following syntax:
+
+[source,options="nowrap"]
+----
+WINDUP_HOME/bin/windup -Dwindup.decompiler=procyon --input INPUT_ARCHIVE_OR_DIRECTORY --output OUTPUT_REPORT_DIRECTORY
+  --source SOURCE_TECHNOLOGY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
+----
+
+[source,options="nowrap"]
+----
+WINDUP_HOME/bin/windup -Dwindup.decompiler=procyon --input INPUT_ARCHIVE_OR_DIRECTORY --output OUTPUT_REPORT_DIRECTORY --target TARGET_TECHNOLOGY --packages PACKAGE_1 PACKAGE_2 PACKAGE_N
+----
 
 
 ==== {ProductShortName} Help
 
 To see the complete list of available arguments for the `windup` command, open a terminal, navigate to the WINDUP_HOME directory, and execute the following command:
 
-    bin/windup --help
+[source, options="nowrap"]
+----
+WINDUP_HOME/bin/windup --help
+----
 
 [[command-line-arguments]]
-==== {ProductShortName} Command Line Arguments
+==== {ProductShortName} Command-Line Arguments
 
 The following is a detailed description of the available {ProductShortName} command line arguments.
 
@@ -169,7 +154,7 @@ Be careful not to specify a report output directory that contains important info
 For the list of the available `--source` servers or frameworks, use the `--listSourceTechnologies` argument on the `windup` command line as in the following example.
 [options="nowrap"]
 ----
-bin/windup --listSourceTechnologies
+WINDUP_HOME/bin/windup --listSourceTechnologies
 ----
 ====
 
@@ -180,7 +165,7 @@ bin/windup --listSourceTechnologies
 For the list of the available `--target` servers or frameworks, use the `--listTargetTechnologies` argument on the `windup` command line as in the following example.
 [options="nowrap"]
 ----
-bin/windup --listTargetTechnologies
+WINDUP_HOME/bin/windup --listTargetTechnologies
 ----
 ====
 
@@ -206,7 +191,7 @@ When one or more tags are specified here, then only rules with these tags will b
 For the list of the available tags, use the `--listTags` argument on the `windup` command line as in the following example.
 [options="nowrap"]
 ----
-bin/windup --listTags
+WINDUP_HOME/bin/windup --listTags
 ----
 ====
 
@@ -231,7 +216,7 @@ bin/windup --listTags
 To update the rulesets without analyzing an application, pass only this argument on the `windup` command line as in the following example.
 [options="nowrap"]
 ----
-bin/windup --updateRulesets
+WINDUP_HOME/bin/windup --updateRulesets
 ----
 ====
 
