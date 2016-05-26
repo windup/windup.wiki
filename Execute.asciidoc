@@ -89,6 +89,7 @@ The following subdirectories in the `OUTPUT_REPORT_DIRECTORY` contain the suppor
         OUTPUT_REPORT_DIRECTORY/
         ├── archives/
         ├── graph/
+        ├── mavenized/
         ├── reports/
         ├── stats/
         ├── index.html
