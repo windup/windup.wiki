@@ -9,7 +9,7 @@
 These instructions use the replaceable variable `{ProductHomeVar}` to refer to the fully qualified path to your {ProductShortName} installation. For more information, see link:About-the-HOME-Variable[About the {ProductHomeVar} Variable].
 
 
-==== Example on how to run {ProductShortName}
+==== Quick Example on how to run {ProductShortName}
 
 The following examples report against applications located in the {ProductShortName} source https://github.com/windup/windup/tree/master/test-files[test-files] directory.
 
