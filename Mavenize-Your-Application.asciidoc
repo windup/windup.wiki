@@ -57,11 +57,11 @@ The following modules are listed in the root POM for the example `jee-example-ap
 [source,xml,options="nowrap"]
 ----
 <modules>
+  <module>jee-example-app-bom</module>
   <module>jee-example-services2-jar</module>
   <module>jee-example-services-jar</module>
   <module>jee-example-web-war</module>
   <module>jee-example-app-ear</module>
-  <module>jee-example-app-bom</module>
 </modules>
 ----
 
