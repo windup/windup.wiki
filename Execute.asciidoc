@@ -64,7 +64,7 @@ WINDUP_HOME/bin/windup  --input /home/username/windup-source/test-files/jee-exam
 [discrete]
 ===== Override {ProductShortName} Properties
 
-To override the default _Fernflower_ decompiler, pass the `-Dwindup.decompiler` argument on the command line. For example, to use the _Procyon_ compiler, use the following syntax:
+To override the default _Fernflower_ decompiler, pass the `-Dwindup.decompiler` argument on the command line. For example, to use the _Procyon_ decompiler, use the following syntax:
 
 [source,options="nowrap"]
 ----
