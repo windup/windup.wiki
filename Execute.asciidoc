@@ -2,7 +2,7 @@
 :ProductShortName: Windup
 :ProductHomeVar: WINDUP_HOME 
 
-[[execute]]
+[[Execute]]
 === Execute {ProductName}
 
 These instructions use the link:About-the-HOME-Variable[{ProductHomeVar}] replaceable variable to refer to the fully qualified path to your {ProductShortName} installation.
