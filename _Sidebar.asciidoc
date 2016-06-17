@@ -26,8 +26,8 @@ http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[
 
 === Wiki Guides:
 
-link:./User-Guide[User Guide] +
-link:./Rules-Development-Guide[Rules Development Guide] +
+//link:./User-Guide[User Guide] +
+//link:./Rules-Development-Guide[Rules Development Guide] +
 link:./Core-Development-Guide[Core Development Guide] +
 link:./Migration-Planning-Guide[Migration Planning Guide] +
 
