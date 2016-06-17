@@ -3,8 +3,11 @@
 :ProductHomeVar: WINDUP_HOME 
 
 [[Rules-Development-Guide]]
-=== Rules Development Guide
+=== Windup Rules Development Guide
 
+The Windup Rules Development Guide can now be found on the Red Hat Customer Portal at https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/.
+
+////
 ==== Introduction
 
 This guide is for engineers, consultants, and others who plan to create custom XML-based rules for {ProductName}. 
@@ -38,5 +41,5 @@ If you would like to contribute to the {ProductName} source code base or provide
 * link:Rules-Rule-Story-Points[Rule Story Points]
 * link:About-the-HOME-Variable[About the {ProductHomeVar} Variable]
 
-
+////
 
