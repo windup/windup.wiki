@@ -17,9 +17,7 @@ mailing list].
 
 == About {ProductShortName}
 
-{ProductShortName} is a tool used to simplify Java application migrations. It is the 
-sequel to the original Windup 0.7.x, which has moved to the 
-https://github.com/windup/windup-legacy[windup-legacy] GitHub repository.
+{ProductShortName} is a tool used to simplify Java application migrations.
 
 * link:What-is-it[What is {ProductShortName}?] 
 * http://windup.jboss.org/download.html[Download Latest {ProductName} Release]
@@ -32,9 +30,9 @@ https://github.com/windup/windup-legacy[windup-legacy] GitHub repository.
 
 {ProductName} documentation is organized into guides that target specific audiences.
 
-* link:./User-Guide[{ProductName} User Guide] is for engineers, consultants, or others who plan to use
+* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/version-2.5/windup-user-guide/[{ProductName} User Guide] is for engineers, consultants, or others who plan to use
 {ProductName} to migrate applications or other components.
-* link:./Rules-Development-Guide[{ProductName} Rules Development Guide] provides details for developers, consultants, and others who plan to create custom rule add-ons for the {ProductName} project.
+* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/version-2.5/windup-rules-development-guide/[{ProductName} Rules Development Guide] provides details for developers, consultants, and others who plan to create custom rule add-ons for the {ProductName} project.
 * link:./Core-Development-Guide[{ProductName} Core Development Guide] provides information for developers who plan to contribute source code updates or core rule add-ons to the {ProductName} project.
 * link:./Migration-Planning-Guide[Migration Planning Guide] is for developers, Project Managers, or IT managers who must interpret the {ProductShortName} reports and develop a project plan.
 
@@ -55,3 +53,5 @@ https://github.com/windup/windup-legacy[windup-legacy] GitHub repository.
 ** {ProductShortName} Developers: windup-dev@lists.jboss.org
 ** {ProductShortName} Commits: windup-commits@lists.jboss.org
 * {ProductShortName} on Twitter: https://twitter.com/jbosswindup[@JBossWindup], https://twitter.com/search?q=%23windup%20OR%20%23jboss%20AND%20%23migration&src=typd[#windup OR #jboss AND #migration]
+* Legacy Windup 0.7.x GitHub repository: https://github.com/windup/windup-legacy[windup-legacy]
+
