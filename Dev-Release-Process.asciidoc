@@ -15,3 +15,4 @@ mvn release:prepare release:perform -DreleaseVersion=X -Dtag=Y -DdevelopmentVers
 . Release http://github.com/windup/windup-rulesets
 . Release http://github.com/windup/windup-distribution
 . Release http://github.com/windup/windup-maven-plugin
+. Release http://github.com/windup/windup-quickstarts - https://github.com/windup/windup/wiki/Dev-Quickstart-Release-Instructions[Details here]
