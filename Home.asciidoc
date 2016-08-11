@@ -30,9 +30,9 @@ mailing list].
 
 {ProductName} documentation is organized into guides that target specific audiences.
 
-* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/2.6/windup-user-guide/[{ProductName} User Guide] is for engineers, consultants, or others who plan to use
+* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/2.7/single/windup-user-guide[{ProductName} User Guide] is for engineers, consultants, or others who plan to use
 {ProductName} to migrate applications or other components.
-* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/2.6/windup-rules-development-guide/[{ProductName} Rules Development Guide] provides details for developers, consultants, and others who plan to create custom rule add-ons for the {ProductName} project.
+* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/2.7/single/windup-rules-development-guide[{ProductName} Rules Development Guide] provides details for developers, consultants, and others who plan to create custom rule add-ons for the {ProductName} project.
 * link:./Core-Development-Guide[{ProductName} Core Development Guide] provides information for developers who plan to contribute source code updates or core rule add-ons to the {ProductName} project.
 * link:./Migration-Planning-Guide[Migration Planning Guide] is for developers, Project Managers, or IT managers who must interpret the {ProductShortName} reports and develop a project plan.
 
