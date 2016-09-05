@@ -310,7 +310,7 @@ Follow these steps to add the rule to Windup.
 . Type the following command, replacing the example rule GAV values with your project values.
 +
 ----
-WINDUP_HOME/bin/windup --install org.example.rules:my-custom-rule-provider,1.0.0-SNAPSHOT
+WINDUP_HOME/bin/windup --install org.example.rules:my-custom-rule-provider:1.0.0-SNAPSHOT
 ----
 . At the following prompt, choose `Y`.
 +
