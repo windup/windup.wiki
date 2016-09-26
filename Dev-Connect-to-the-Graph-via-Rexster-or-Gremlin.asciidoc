@@ -35,9 +35,9 @@ username: rexster
 password: rexster
 ----
 
-==== Connect to the Titan Database Eternally (even after Windup finishes)
+=== Connect to the Titan Database Eternally (even after Windup finishes)
 
-===== Using the Gremlin Console
+==== Using the Gremlin Console
 
 On each run, Windup saves a file `graph/TitanConfiguration.properties`, which you can use to connect to with the Gremlin console.
 
@@ -55,8 +55,9 @@ Now you can cast Gremlin queries.
 
 ==== Using special Rexster distribution which works with Titan
 
-* Download and unzip https://drive.google.com/a/redhat.com/file/d/0B38Q1IfkPpZnWVRHUmNsM3ExR28/view?usp=sharing
-* then run the `bin/gremlin.sh`
+* Download and unzip the [Rexster dist by Jess](https://drive.google.com/a/redhat.com/file/d/0B38Q1IfkPpZnWVRHUmNsM3ExR28/view?usp=sharing)
+* `cd rexster-server-titan`
+* then run `bin/gremlin.sh`
 
 Here is an example script to run it, import the necessary classes and load the graph (edit for your paths):
 
