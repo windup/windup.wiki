@@ -114,6 +114,7 @@ After that, you may do Gremlin queries like this:
 
 [source,java]
 ----------------------
-> g.V().has('w:vertextype', 'ProjectModel').as('prj').in('fileToProjectModel').has('parseError').as('file').table().iterator()
+> WT = "w:winduptype"
+> g.V().has(WT, 'ProjectModel').as('prj').in('fileToProjectModel').has('parseError').as('file').table().iterator()
 ----------------------
 
