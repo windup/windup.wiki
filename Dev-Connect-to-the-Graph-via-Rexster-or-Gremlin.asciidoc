@@ -57,12 +57,17 @@ Now you can cast Gremlin queries.
 
 * Download and unzip the [Rexster dist by Jess](https://drive.google.com/a/redhat.com/file/d/0B38Q1IfkPpZnWVRHUmNsM3ExR28/view?usp=sharing)
 * `cd rexster-server-titan`
-* then run `bin/gremlin.sh`
+* `bin/rexster.sh &`
+* `cd ../rexster-console-2.5.0`
+* `bin/rexster-console.sh`
+* `g = rexster.getGraph("titan")`
+  * Matches with `<graph-name>titan</graph-name>` in the config
 
 
 ==== Using special Gremlin distribution
 
 * Downloadable zip pending, TBD Ondra
+* then run `bin/gremlin.sh`
 
 Here is an example script to run it, import the necessary classes and load the graph (edit for your paths):
 
