@@ -59,6 +59,11 @@ Now you can cast Gremlin queries.
 * `cd rexster-server-titan`
 * then run `bin/gremlin.sh`
 
+
+==== Using special Gremlin distribution
+
+* Downloadable zip pending, TBD Ondra
+
 Here is an example script to run it, import the necessary classes and load the graph (edit for your paths):
 
 [source,bash]
