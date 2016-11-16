@@ -28,6 +28,7 @@ http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[
 
 //link:./User-Guide[User Guide] +
 //link:./Rules-Development-Guide[Rules Development Guide] +
+link:http://htmlpreview.github.io/?https://github.com/windup/windup-documentation/blob/master/docs/windup-plugin-guide/windup-eclipse-plugin-guide-early-access.html[Windup Eclipse Plugin Guide] +
 link:./Core-Development-Guide[Core Development Guide] +
 link:./Migration-Planning-Guide[Migration Planning Guide] +
 
