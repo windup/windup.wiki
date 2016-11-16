@@ -26,15 +26,17 @@ mailing list].
 * link:Known-Issues[Known Issues] - Review the known issues to find out how to work around problems.
 * link:Report-Issues[Report Issues] - If you run into any problems executing {ProductName} or understanding the instructions, please report it so we can make it better. (https://issues.jboss.org/browse/WINDUP[Quick link to Jira])
 
+== What's New with Windup?
+
+The alpha version of the {ProductShortName} Eclipse plugin is now available! See the http://htmlpreview.github.io/?https://github.com/windup/windup-documentation/blob/master/docs/windup-plugin-guide/windup-eclipse-plugin-guide-early-access.html[{ProductName} Eclipse Plugin Guide] for basic installation instructions.
+
 == {ProductName} Guides
 
-{ProductName} documentation is organized into guides that target specific audiences.
-
-* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/2.7/single/windup-user-guide[{ProductName} User Guide] is for engineers, consultants, or others who plan to use
-{ProductName} to migrate applications or other components.
-* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/2.7/single/windup-rules-development-guide[{ProductName} Rules Development Guide] provides details for developers, consultants, and others who plan to create custom rule add-ons for the {ProductName} project.
-* link:./Core-Development-Guide[{ProductName} Core Development Guide] provides information for developers who plan to contribute source code updates or core rule add-ons to the {ProductName} project.
-* link:./Migration-Planning-Guide[Migration Planning Guide] is for developers, Project Managers, or IT managers who must interpret the {ProductShortName} reports and develop a project plan.
+* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/2.7/single/windup-user-guide[{ProductName} User Guide]: Use {ProductName} to migrate applications or other components.
+* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/2.7/single/windup-rules-development-guide[{ProductName} Rules Development Guide]: Create custom rule add-ons for the {ProductName} project.
+* link:http://htmlpreview.github.io/?https://github.com/windup/windup-documentation/blob/master/docs/windup-plugin-guide/windup-eclipse-plugin-guide-early-access.html[{ProductName} Eclipse Plugin Guide (Early access)]: Integrate {ProductName} into Eclipse to assist with making the updates identified by {ProductName} directly in project source code.
+* link:./Core-Development-Guide[{ProductName} Core Development Guide]: Contribute source code updates or core rule add-ons to the {ProductName} project.
+* link:./Migration-Planning-Guide[Migration Planning Guide]: Interpret the {ProductShortName} reports and develop a project plan.
 
 == Additional Resources
 
