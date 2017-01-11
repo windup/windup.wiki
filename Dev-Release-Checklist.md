@@ -1,6 +1,8 @@
 # Windup Release Checklist
 
 * [Compile a list of "what's new in Windup <X.Y.Z>"](https://github.com/windup/windup/wiki/What's-new-in-Windup--and-Release-notes) [put to front as we should review that before releasing]
+
+There is http://github.com/windup/windup/build/release_windup.sh script which covers most steps followed below:
 * Build & upload artifacts
 ```
 mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -DdevelopmentVersion=<X.Y.Z+1-SNAPSHOT>
