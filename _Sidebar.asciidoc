@@ -13,7 +13,7 @@ https://github.com/windup/windup-quickstarts/releases[{ProductShortName} Quickst
 
 https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/{ProductDocVersion}/single/windup-user-guide[{ProductName} User Guide] +
 https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/{ProductDocVersion}/single/windup-rules-development-guide[{ProductName} Rules Development Guide] +
-https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/{ProductDocVersion}/single/windup-eclipse-plugin-guide[{ProductName} Rules Development Guide] +
+https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/{ProductDocVersion}/single/windup-eclipse-plugin-guide[{ProductName} Eclipse Plugin Guide] +
 
 ////
 === Unpublished Pre-Release Preview of the Guides
@@ -27,9 +27,6 @@ http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html[
 
 === Wiki Guides
 
-//link:./User-Guide[User Guide] +
-//link:./Rules-Development-Guide[Rules Development Guide] +
-link:http://htmlpreview.github.io/?https://github.com/windup/windup-documentation/blob/master/docs/windup-plugin-guide/windup-eclipse-plugin-guide-early-access.html[Windup Eclipse Plugin Guide] +
 link:./Core-Development-Guide[Core Development Guide] +
 link:./Migration-Planning-Guide[Migration Planning Guide] +
 
