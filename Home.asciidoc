@@ -28,19 +28,22 @@ mailing list].
 
 == What's New with Windup?
 
-The alpha version of the {ProductShortName} Eclipse plugin is now available! See the http://htmlpreview.github.io/?https://github.com/windup/windup-documentation/blob/master/docs/windup-plugin-guide/windup-eclipse-plugin-guide-early-access.html[{ProductName} Eclipse Plugin Guide] for basic installation instructions.
+The {ProductShortName} Eclipse Plugin is now available! See the link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/3.0/single/windup-eclipse-plugin-guide/[{ProductName} Eclipse Plugin Guide] for installation and usage information.
+
+See the link:https://access.redhat.com/articles/2658401[Windup 3.0.0 Release Notes] for more information about the {ProductShortName}  3.0 release.
 
 == {ProductName} Guides
 
-* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/2.7/single/windup-user-guide[{ProductName} User Guide]: Use {ProductName} to migrate applications or other components.
-* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/2.7/single/windup-rules-development-guide[{ProductName} Rules Development Guide]: Create custom rule add-ons for the {ProductName} project.
-* link:http://htmlpreview.github.io/?https://github.com/windup/windup-documentation/blob/master/docs/windup-plugin-guide/windup-eclipse-plugin-guide-early-access.html[{ProductName} Eclipse Plugin Guide (Early access)]: Integrate {ProductName} into Eclipse to assist with making the updates identified by {ProductName} directly in project source code.
+* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/3.0/single/windup-user-guide[{ProductName} User Guide]: Use {ProductName} to migrate applications or other components.
+* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/3.0/single/windup-rules-development-guide[{ProductName} Rules Development Guide]: Create custom rule add-ons for the {ProductName} project.
+* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/3.0/single/windup-eclipse-plugin-guide/[{ProductName} Eclipse Plugin Guide]: Identify and resolve migration issues by running {ProductName} against your applications in Eclipse.
 * link:./Core-Development-Guide[{ProductName} Core Development Guide]: Contribute source code updates or core rule add-ons to the {ProductName} project.
 * link:./Migration-Planning-Guide[Migration Planning Guide]: Interpret the {ProductShortName} reports and develop a project plan.
 
 == Additional Resources
 
 * {ProductShortName} Documentation
+** https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/[{ProductName} official documentation]
 ** http://windup.github.io/windup/docs/latest/javadoc[{ProductName} JavaDoc]
 * {ProductShortName} Knowledgebase articles on the Red Hat Customer Portal
 ** https://access.redhat.com/taxonomy/tags/windup[All {ProductShortName} articles]
