@@ -1,6 +1,6 @@
 :ProductName: Windup
 :ProductShortName: Windup
-:ProductDocVersion: 2.7
+:ProductDocVersion: 3.0
 :ProductDocUserGuideURL: http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html
 :ProductDocRulesGuideURL: http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
 :ProductDocCoreGuideURL: http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html
@@ -13,6 +13,7 @@ https://github.com/windup/windup-quickstarts/releases[{ProductShortName} Quickst
 
 https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/{ProductDocVersion}/single/windup-user-guide[{ProductName} User Guide] +
 https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/{ProductDocVersion}/single/windup-rules-development-guide[{ProductName} Rules Development Guide] +
+https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/{ProductDocVersion}/single/windup-eclipse-plugin-guide[{ProductName} Rules Development Guide] +
 
 ////
 === Unpublished Pre-Release Preview of the Guides
