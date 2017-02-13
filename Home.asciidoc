@@ -30,7 +30,7 @@ mailing list].
 
 The {ProductShortName} Eclipse Plugin is now available! See the link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/3.0/single/windup-eclipse-plugin-guide/[{ProductName} Eclipse Plugin Guide] for installation and usage information.
 
-See the link:https://access.redhat.com/articles/2658401[Windup 3.0.0 Release Notes] for more information about the {ProductShortName}  3.0 release.
+See the link:https://access.redhat.com/articles/2658401[Windup 3.0.0 Release Notes] for more information about the {ProductShortName}  3.0.0 release.
 
 == {ProductName} Guides
 
