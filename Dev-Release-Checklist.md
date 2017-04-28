@@ -31,7 +31,7 @@ mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -Ddev
 
 #### Release Maven command example
 
-For `windup-core`, there's a release script at `build/release_windup.sh`.
+For `windup-core`, there's a release script at [build/release_windup.sh](https://github.com/windup/windup/blob/master/build/release_windup.sh).
 
 #### Release Maven command example
 
