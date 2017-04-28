@@ -13,25 +13,9 @@ Follow these instructions to tag a release of the {ProductShortName} quickstarts
 git checkout master
 git fetch upstream
 git reset –hard upstream/master
-----
-
-. Create the tag.
-+
-[options="nowrap"] 
-----
-git tag 2.3.0.Final -m "Tag 2.3.0.Final release" 
-----
-
-. Push it to your own repository to verify that it looks correct.
-+
-[options="nowrap"] 
-----
-git push origin HEAD --tags 2.3.0.Final
-----
-
-. If it looks correct, push the tag upstream.
-+
-[options="nowrap"] 
-----
-git push upstream HEAD --tags --tags 2.3.0.Final
+find . -name pom.xml -exec sed -i -e "s/$current_version/$REL/g"  {} \;
+git tag $REL
+git add -A && git ci -m "update for version $REL" && git push origin --all
+find . -name pom.xml -exec sed -i -e "s/$REL/$DEV/g"  {} \;
+git add -A && git ci -m "back to development" && git push origin --all
 ----
