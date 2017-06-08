@@ -15,9 +15,9 @@ mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -Ddev
   - `nexus-repository-indexer`
 * [optional] Release & upload a new version of `nexus-repository-indexer` to have a fresh Maven index next time
 * Build & upload the distribution ZIP
-* Javadoc to `windup/windup`, branch `gh-pages`
-* HTML single-page docs to `windup/windup`, branch `gh-pages`
-* Verify the distribution ZIP - download and run against some big app
+* Javadoc to `windup/windup`, branch `gh-pages` (only final versions)
+* ~~HTML single-page docs to `windup/windup`, branch `gh-pages`~~
+* Verify the distribution ZIP - download and run against some big app with targets eap6 and eap7
 * PR: Create a short video about what's new
 * PR: Announce the release to mailing lists (`windup-users@lists.jboss.org`, `jboss-announce@redhat.com`, `jboss-migration@redhat.com`), including:
   - What's new
@@ -33,14 +33,7 @@ mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -Ddev
 
 For `windup-core`, there's a release script at [build/release_windup.sh](https://github.com/windup/windup/blob/master/build/release_windup.sh).
 
-#### Release Maven command example
-
-    REL=6.0
-    DEV=6.1-SNAPSHOT
-    mvn release:prepare release:perform \
-    -DskipTests -Darguments=-DskipTests -Dmvn.test.skip=true -Dfurnace.dot.skip \
-    -DreleaseVersion=$REL \
-    -Dtag=$REL \
-    -DdevelopmentVersion=$DEV
+`sh windup/build/release_windup.sh 4.0.0.Final 4.1.0-SNAPSHOT`
+    
 
 
