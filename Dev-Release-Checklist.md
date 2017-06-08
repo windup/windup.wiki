@@ -15,7 +15,7 @@ mvn release:prepare release:perform -DreleaseVersion=<X.Y.Z> -Dtag=<X.Y.Z> -Ddev
   - `nexus-repository-indexer`
 * [optional] Release & upload a new version of `nexus-repository-indexer` to have a fresh Maven index next time
 * Build & upload the distribution ZIP
-* Javadoc to `windup/windup`, branch `gh-pages` (only final versions)
+* [Create JavaDoc API](https://github.com/windup/windup/wiki/Dev-Create-the-JavaDoc) in `windup/windup` repository, branch `gh-pages` (only final versions)
 * ~~HTML single-page docs to `windup/windup`, branch `gh-pages`~~
 * Verify the distribution ZIP - download and run against some big app with targets eap6 and eap7
 * PR: Create a short video about what's new
