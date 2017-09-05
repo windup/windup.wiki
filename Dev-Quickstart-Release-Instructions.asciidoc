@@ -15,8 +15,7 @@ git fetch upstream
 git reset –hard upstream/master
 find . -name pom.xml -exec sed -i -e "s/$current_version/$REL/g"  {} \;
 mvn clean install
-git add -A && git ci -m "update for version $REL" && git push origin --all
-git tag $REL
+git add -A && git ci -m "update for version $REL" && git tag $REL && git push origin --all
 find . -name pom.xml -exec sed -i -e "s/$REL/$DEV/g"  {} \;
 git add -A && git ci -m "back to development" && git push origin --all
 ----
