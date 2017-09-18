@@ -57,7 +57,7 @@ Now you can cast Gremlin queries.
 
 * Download and unzip the [Rexster dist by Jess](https://drive.google.com/a/redhat.com/file/d/0B38Q1IfkPpZnWVRHUmNsM3ExR28/view?usp=sharing)
 * `cd rexster-server-titan`
-* `bin/rexster.sh &`
+* `bin/rexster.sh -s&`
 * `cd ../rexster-console-2.5.0`
 * `bin/rexster-console.sh`
 * `g = rexster.getGraph("titan")`
