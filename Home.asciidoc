@@ -1,5 +1,6 @@
 :ProductName: Windup
 :ProductShortName: Windup
+:ProductDocVersion: 4.0
 ////
 :ProductDocUserGuideURL: http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html
 :ProductDocRulesGuideURL: http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
@@ -28,27 +29,29 @@ mailing list].
 
 == What's New with Windup?
 
-The {ProductShortName} Eclipse Plugin is now available! See the link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/3.0/single/windup-eclipse-plugin-guide/[{ProductName} Eclipse Plugin Guide] for installation and usage information.
+The web console is now available! See the link:https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/4.0/html-single/web_console_guide/[Web Console Guide] for installation and usage information.
 
-See the link:https://access.redhat.com/articles/2658401[Windup 3.0.0 Release Notes] for more information about the {ProductShortName}  3.0.0 release.
+See the link:https://access.redhat.com/articles/2991361[4.0.0 Release Notes] for more information about the 4.0.0 release.
 
 == {ProductName} Guides
 
-* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/3.0/single/windup-user-guide[{ProductName} User Guide]: Use {ProductName} to migrate applications or other components.
-* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/3.0/single/windup-rules-development-guide[{ProductName} Rules Development Guide]: Create custom rule add-ons for the {ProductName} project.
-* link:https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/3.0/single/windup-eclipse-plugin-guide/[{ProductName} Eclipse Plugin Guide]: Identify and resolve migration issues by running {ProductName} against your applications in Eclipse.
-* link:./Core-Development-Guide[{ProductName} Core Development Guide]: Contribute source code updates or core rule add-ons to the {ProductName} project.
-* link:./Migration-Planning-Guide[Migration Planning Guide]: Interpret the {ProductShortName} reports and develop a project plan.
+* link:https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/{ProductDocVersion}/html-single/getting_started_guide/[Getting Started Guide]: Learn about the various {ProductName} tools and how they can be used to migrate your applications.
+* link:https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/{ProductDocVersion}/html-single/cli_guide/[CLI Guide]: Use the {ProductName} CLI to migrate your applications.
+* link:https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/{ProductDocVersion}/html-single/web_console_guide/[Web Console Guide]: Use the {ProductName} web console to group your applications into projects for analysis.
+* link:https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/{ProductDocVersion}/html-single/eclipse_plugin_guide/[Eclipse Plugin Guide]: Identify and resolve migration issues by running {ProductName} against your applications in Eclipse.
+* link:https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/{ProductDocVersion}/html-single/rules_development_guide/[Rules Development Guide]: Create custom rule add-ons for {ProductName}.
 
 == Additional Resources
 
 * {ProductShortName} Documentation
-** https://access.redhat.com/documentation/en/red-hat-jboss-migration-toolkit/[{ProductName} official documentation]
+** https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/[{ProductName} official documentation]
 ** http://windup.github.io/windup/docs/latest/javadoc[{ProductName} JavaDoc]
 * {ProductShortName} Knowledgebase articles on the Red Hat Customer Portal
 ** https://access.redhat.com/taxonomy/tags/windup[All {ProductShortName} articles]
 ** https://access.redhat.com/search/#/?q=tag:%28%22websphere%22%29+tag:%28%22windup%22%29&p=1&srch=any&language=en&documentKind=[WebSphere migration articles]
 ** https://access.redhat.com/search/#/?q=tag:%28%22weblogic%22%29+tag:%28%22windup%22%29&p=1&srch=any&language=en&documentKind=[WebLogic migration articles]
+* link:./Core-Development-Guide[{ProductName} Core Development Guide]
+** Contribute source code updates or core rule add-ons to the {ProductName} project.
 * {ProductShortName} Forums: https://community.jboss.org/en/windup
 * {ProductShortName} Issue Trackers
 ** Core {ProductShortName}: https://issues.jboss.org/browse/WINDUP
