@@ -1,6 +1,6 @@
 :ProductName: Windup
 :ProductShortName: Windup
-:ProductDocVersion: 4.0
+:ProductDocVersion: 4.1
 :ProductDocUserGuideURL: http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html
 :ProductDocRulesGuideURL: http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
 :ProductDocCoreGuideURL: http://windup.github.io/windup/docs/latest/html/WindupCoreDevelopmentGuide.html
@@ -15,6 +15,7 @@ https://access.redhat.com/documentation/en-us/red_hat_application_migration_tool
 https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/{ProductDocVersion}/html-single/cli_guide/[CLI Guide] +
 https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/{ProductDocVersion}/html-single/web_console_guide/[Web Console Guide] +
 https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/{ProductDocVersion}/html-single/eclipse_plugin_guide/[Eclipse Plugin Guide] +
+https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/{ProductDocVersion}/html-single/maven_plugin_guide/[Maven Plugin Guide] +
 https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/{ProductDocVersion}/html-single/rules_development_guide/[Rules Development Guide] +
 
 ////
