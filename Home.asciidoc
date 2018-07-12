@@ -1,6 +1,6 @@
 :ProductName: Windup
 :ProductShortName: Windup
-:ProductDocVersion: 4.0
+:ProductDocVersion: 4.1
 ////
 :ProductDocUserGuideURL: http://windup.github.io/windup/docs/latest/html/WindupUserGuide.html
 :ProductDocRulesGuideURL: http://windup.github.io/windup/docs/latest/html/WindupRulesDevelopmentGuide.html
@@ -29,9 +29,9 @@ mailing list].
 
 == What's New with Windup?
 
-The web console is now available! See the link:https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/4.0/html-single/web_console_guide/[Web Console Guide] for installation and usage information.
+The Maven plugin is now available! See the link:https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/4.1/html-single/maven_plugin_guide/[Maven Plugin Guide] for installation and usage information.
 
-See the link:https://access.redhat.com/articles/2991361[4.0.0 Release Notes] for more information about the 4.0.0 release.
+See the link:https://access.redhat.com/articles/3487871[4.1.0 Release Notes] for more information about the 4.1.0 release.
 
 == {ProductName} Guides
 
@@ -39,6 +39,7 @@ See the link:https://access.redhat.com/articles/2991361[4.0.0 Release Notes] for
 * link:https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/{ProductDocVersion}/html-single/cli_guide/[CLI Guide]: Use the {ProductName} CLI to migrate your applications.
 * link:https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/{ProductDocVersion}/html-single/web_console_guide/[Web Console Guide]: Use the {ProductName} web console to group your applications into projects for analysis.
 * link:https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/{ProductDocVersion}/html-single/eclipse_plugin_guide/[Eclipse Plugin Guide]: Identify and resolve migration issues by running {ProductName} against your applications in Eclipse.
+* link:https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/{ProductDocVersion}/html-single/maven_plugin_guide/[Maven Plugin Guide]: Integrate into the Maven build process to identify migration issues with each build.
 * link:https://access.redhat.com/documentation/en-us/red_hat_application_migration_toolkit/{ProductDocVersion}/html-single/rules_development_guide/[Rules Development Guide]: Create custom rule add-ons for {ProductName}.
 
 == Additional Resources
