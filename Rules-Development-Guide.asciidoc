@@ -5,7 +5,7 @@
 [[Rules-Development-Guide]]
 === Windup Rules Development Guide
 
-The Windup Rules Development Guide can now be found on the Red Hat Customer Portal at https://access.redhat.com/documentation/en-us/migration_toolkit_for_applications/.
+The Windup Rules Development Guide can now be found on the Red Hat Customer Portal at https://access.redhat.com/documentation/en-us/migration_toolkit_for_applications/6.0/html/rules_development_guide/index.
 
 ////
 ==== Introduction
